@@ -33,6 +33,10 @@ python src/main.py --decomposition-json data/decompositions/IR_1215_decompositio
 python src/main.py --condition B
 python src/main.py --condition B --no-llm
 
+# 全出力を 1 つのディレクトリへ（同じ条件の複数回実行用）。検索語の生成までで終了する
+python src/main.py --decomposition-json data/decompositions/IR_1215_decomposition_1005.json \
+    --pattern-id DP-001 --stop-after keywords --out-dir outputs/scope_check/DP-001_run1
+
 # CiNii Research 自動検索（.env に CINII_APP_ID が必要。ネットワーク接続も必要）
 python src/main.py --fetch cinii --cinii-queries 4 --cinii-count 10 --max-sources 12 --num-ideas 5
 
@@ -40,6 +44,10 @@ python src/main.py --fetch cinii --cinii-queries 4 --cinii-count 10 --max-source
 python src/ir_loader.py data/IR_1215.jsonl
 python src/source_loader.py data/sources.csv CiNii
 ```
+
+出力先は既定で `outputs/`。`--out-dir` を指定すると全出力（`--fetch cinii` 時の `sources_fetched.csv` を含む）がその下に書き出される。個別の `--out-*` / `--save-fetched` を明示した場合はそちらが優先される。`--stop-after keywords` は検索語の生成・保存までで終了する（CiNii へのアクセスも行わない）。
+
+検証用の実験は `experiments/<名前>/` に置く（実行結果の複製・判定データ・集計スクリプト・README）。`outputs/` は git 管理外なので、根拠として残す結果はここへ複製する。
 
 テストスイート、リンター設定、ビルド手順はない。
 

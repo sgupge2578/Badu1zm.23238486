@@ -76,6 +76,10 @@ python src/main.py --condition B
 # 条件B を LLM を使わずルールベースで動かす（条件C では使えない）
 python src/main.py --condition B --no-llm
 
+# 全出力を outputs/scope_check/DP-001_run1/ に書き出し、検索語の生成までで終了する
+python src/main.py --decomposition-json data/decompositions/IR_1215_decomposition_1005.json \
+    --pattern-id DP-001 --stop-after keywords --out-dir outputs/scope_check/DP-001_run1
+
 # CiNii Research を自動検索して発散（.env に CINII_APP_ID が必要）
 python src/main.py --fetch cinii --cinii-queries 4 --cinii-count 10 --max-sources 12 --num-ideas 5
 ```
@@ -96,12 +100,14 @@ python src/main.py --fetch cinii --cinii-queries 4 --cinii-count 10 --max-source
 | `--max-sources` | `12` | マージ後に採用する情報源の最大件数 |
 | `--from-year` / `--until-year` | なし | 出版年の範囲（YYYY / YYYYMM） |
 | `--no-cache` | off | CiNii取得のキャッシュを使わない |
-| `--save-fetched` | `data/sources_fetched.csv` | CiNii取得結果の保存先CSV |
+| `--save-fetched` | `data/sources_fetched.csv`（`--out-dir` 指定時は `<out-dir>/sources_fetched.csv`） | CiNii取得結果の保存先CSV |
 | `--num-ideas` | `5` | 生成数（3〜5 にクランプ） |
-| `--out-json` | `outputs/generated_ideas.json` | JSON 出力先 |
-| `--out-md` | `outputs/generated_ideas.md` | Markdown 出力先 |
-| `--out-decomposition-json` / `--out-decomposition-md` | `outputs/problem_decomposition.{json,md}` | 問題分割結果の出力先（条件C） |
-| `--out-keywords-json` / `--out-keywords-md` | `outputs/keyword_plan.{json,md}` | 検索語生成結果の出力先 |
+| `--out-dir` | `outputs` | 全出力を書き出すディレクトリ。個別の `--out-*` を省略した出力はこの下に置かれる |
+| `--out-json` | `<out-dir>/generated_ideas.json` | JSON 出力先 |
+| `--out-md` | `<out-dir>/generated_ideas.md` | Markdown 出力先 |
+| `--out-decomposition-json` / `--out-decomposition-md` | `<out-dir>/problem_decomposition.{json,md}` | 問題分割結果の出力先（条件C） |
+| `--out-keywords-json` / `--out-keywords-md` | `<out-dir>/keyword_plan.{json,md}` | 検索語生成結果の出力先 |
+| `--stop-after` | なし | `keywords` を指定すると、検索語の生成・保存までで終了する |
 | `--no-llm` | off | LLM を使わずルールベース生成（条件B のみ） |
 
 `--pattern-id` の ID は問題分割の実行ごとに内容が変わります（毎回 LLM が分割を作り直すため）。

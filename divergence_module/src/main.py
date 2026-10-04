@@ -74,11 +74,40 @@ from problem_decomposer import (                       # noqa: E402
 )
 
 
+# 出力ファイルの既定名。--out-dir 指定時はそのディレクトリ、未指定時は outputs/ の下に置く。
+# 個別の --out-* / --save-fetched を明示した場合は、そちらを優先する。
+_DEFAULT_OUTPUT_DIR = "outputs"
+_OUTPUT_FILES = {
+    "out_json": "generated_ideas.json",
+    "out_md": "generated_ideas.md",
+    "out_decomposition_json": "problem_decomposition.json",
+    "out_decomposition_md": "problem_decomposition.md",
+    "out_keywords_json": "keyword_plan.json",
+    "out_keywords_md": "keyword_plan.md",
+}
+
+
+def _resolve_output_paths(args: argparse.Namespace) -> None:
+    """--out-dir と個別の出力先指定から、各出力ファイルのパスを確定する。"""
+    out_dir = args.out_dir or _DEFAULT_OUTPUT_DIR
+    for attr, filename in _OUTPUT_FILES.items():
+        if getattr(args, attr) is None:
+            setattr(args, attr, os.path.join(out_dir, filename))
+
+    # CiNii 取得結果は、--out-dir 未指定なら従来どおり data/ に保存する
+    # （コミット済みのスナップショットと同じ場所に置き、オフライン再実行に使うため）
+    if args.save_fetched is None:
+        if args.out_dir:
+            args.save_fetched = os.path.join(args.out_dir, "sources_fetched.csv")
+        else:
+            args.save_fetched = "data/sources_fetched.csv"
+
+
 def parse_args(argv=None) -> argparse.Namespace:
     """コマンドライン引数を解析して Namespace として返す。
 
     引数は用途ごとに 4 群に分かれる:
-        * 入出力・LLM 有無（--ir / --out-* / --no-llm）
+        * 入出力・LLM 有無・途中終了（--ir / --out-dir / --out-* / --no-llm / --stop-after）
         * 評価実験の条件と分割パターン（--condition / --pattern-id / --decomposition-json）
         * 外部情報源の取得方法（--fetch と、CSV モード / CiNii モードの各設定）
         * 生成条件（--num-ideas）
@@ -89,29 +118,26 @@ def parse_args(argv=None) -> argparse.Namespace:
     )
     p.add_argument("--ir", default="data/IR_1215.jsonl", help="IR ファイル(JSONL/JSON)パス")
     p.add_argument("--num-ideas", type=int, default=5, help="生成する企画案数（3〜5）")
-    p.add_argument("--out-json", default="outputs/generated_ideas.json")
-    p.add_argument("--out-md", default="outputs/generated_ideas.md")
+    # 出力先。--out-dir で全出力の置き場所をまとめて変えられる（同じ条件の複数回実行用）。
+    # 個別の --out-* を省略した場合は <out-dir>/<既定のファイル名> になる。
+    p.add_argument("--out-dir", default=None,
+                   help="全出力を書き出すディレクトリ（既定: outputs）")
+    p.add_argument("--out-json", default=None,
+                   help="企画案のJSON出力先（既定: <out-dir>/generated_ideas.json）")
+    p.add_argument("--out-md", default=None,
+                   help="企画案のMarkdown出力先（既定: <out-dir>/generated_ideas.md）")
     # 問題分割の結果は、企画案とは別ファイルに出す（分割の過程を単独で確認できるように）
-    p.add_argument(
-        "--out-decomposition-json",
-        default="outputs/problem_decomposition.json",
-        help="問題分割結果のJSON出力先",
-    )
-    p.add_argument(
-        "--out-decomposition-md",
-        default="outputs/problem_decomposition.md",
-        help="問題分割結果のMarkdown出力先",
-    )
-    p.add_argument(
-        "--out-keywords-json",
-        default="outputs/keyword_plan.json",
-        help="検索語生成結果のJSON出力先",
-    )
-    p.add_argument(
-        "--out-keywords-md",
-        default="outputs/keyword_plan.md",
-        help="検索語生成結果のMarkdown出力先",
-    )
+    p.add_argument("--out-decomposition-json", default=None,
+                   help="問題分割結果のJSON出力先（既定: <out-dir>/problem_decomposition.json）")
+    p.add_argument("--out-decomposition-md", default=None,
+                   help="問題分割結果のMarkdown出力先（既定: <out-dir>/problem_decomposition.md）")
+    p.add_argument("--out-keywords-json", default=None,
+                   help="検索語生成結果のJSON出力先（既定: <out-dir>/keyword_plan.json）")
+    p.add_argument("--out-keywords-md", default=None,
+                   help="検索語生成結果のMarkdown出力先（既定: <out-dir>/keyword_plan.md）")
+    # 途中の工程で終了する（確認対象を絞り、実行時間を短くするため）
+    p.add_argument("--stop-after", choices=["keywords"], default=None,
+                   help="指定した工程まで実行して終了する。keywords=検索語の生成・保存まで")
     p.add_argument("--no-llm", action="store_true",
                    help="API キーがあっても LLM を使わずルールベースで生成する（条件 B のみ）")
 
@@ -142,9 +168,12 @@ def parse_args(argv=None) -> argparse.Namespace:
     p.add_argument("--from-year", default=None, help="出版年の下限（YYYY / YYYYMM）")
     p.add_argument("--until-year", default=None, help="出版年の上限（YYYY / YYYYMM）")
     p.add_argument("--no-cache", action="store_true", help="CiNii 取得のキャッシュを使わない")
-    p.add_argument("--save-fetched", default="data/sources_fetched.csv",
-                   help="CiNii 取得結果を保存する CSV パス")
+    p.add_argument("--save-fetched", default=None,
+                   help="CiNii 取得結果を保存する CSV パス"
+                        "（既定: --out-dir 指定時は <out-dir>/sources_fetched.csv、"
+                        "未指定時は data/sources_fetched.csv）")
     args = p.parse_args(argv)
+    _resolve_output_paths(args)
 
     # 条件 B は問題分割を使わないため、分割に関する指定は黙って無視せずエラーにする
     if args.condition == "B" and (args.pattern_id or args.decomposition_json):
@@ -287,6 +316,10 @@ def main(argv=None) -> int:
     keywords = plan.merged()
     print(f"[info] キーワード: ja={len(keywords['ja'])}件, en={len(keywords['en'])}件 "
           f"/ ja={keywords['ja']}")
+
+    if args.stop_after == "keywords":
+        print("[完了] --stop-after keywords のため、検索語の生成までで終了します。")
+        return 0
 
     # 5. 外部情報源の用意
     # --fetch の値で「手動 CSV」と「CiNii 自動検索」を切り替える。
