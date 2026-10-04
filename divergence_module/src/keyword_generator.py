@@ -285,10 +285,13 @@ def generate_keywords(
     client=None,
     config: AppConfig = None
 ) -> Dict[str, List[str]]:
-    """IR からキーワードを生成する。LLM 利用可なら LLM、失敗時はルールベース。"""
+    """IR からキーワードを生成する。LLM 利用可なら LLM、失敗時はルールベース。
+
+    モデルと温度は KEYWORD_MODEL / KEYWORD_TEMPERATURE（config.for_keywords()）に従う。
+    """
     if client is not None and config is not None and config.use_llm:
         try:
-            return _llm_keywords(card, client, config)
+            return _llm_keywords(card, client, config.for_keywords())
         except LLMError:
             # LLM 失敗時はルールベースへ静かにフォールバック
             pass

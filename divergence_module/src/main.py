@@ -293,18 +293,25 @@ def main(argv=None) -> int:
         # 4. 部分問題ごとのキーワード生成（ルールベースの代替は持たない）
         try:
             plan = generate_subproblem_keywords(
-                card, pattern, client=client, config=config,
+                pattern, client=client, config=config,
                 decomposition_source=decomposition_source,
             )
         except SubProblemKeywordError as exc:
             print(f"[エラー] 部分問題ごとの検索語生成に失敗:\n{exc}", file=sys.stderr)
             return 1
+        print(f"[info] 検索語生成モデル: {plan.model} (temperature={plan.temperature})")
         for k in plan.subproblem_keywords:
-            print(f"[info] 検索語 {k.subproblem_id}: ja={k.ja} / en={k.en}")
+            facets = ", ".join(f"{f.facet}({len(f.ja)}+{len(f.en)})" for f in k.facets)
+            print(f"[info] 検索語 {k.subproblem_id}: 観点 {len(k.facets)} 件 [{facets}] "
+                  f"/ 検索式 {len(k.queries)} 本")
     else:
         # 4. IR 全体からのキーワード生成（LLM が無ければルールベース）
+        kw_config = config.for_keywords()
         plan = KeywordPlan(
             condition="B",
+            # LLM が使えない場合はルールベースで生成するため、モデル名は記録しない
+            model=kw_config.model if config.use_llm else "",
+            temperature=kw_config.temperature if config.use_llm else None,
             ir_keywords=generate_keywords(card, client=client, config=config),
         )
 

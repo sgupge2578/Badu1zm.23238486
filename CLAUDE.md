@@ -53,7 +53,7 @@ python src/source_loader.py data/sources.csv CiNii
 
 ## 設定
 
-`src/config.py` が `.env` を読み込み、`AppConfig` を組み立てる。キーは `OPENAI_API_KEY`、`OPENAI_BASE_URL`（任意の OpenAI 互換エンドポイント）、`OPENAI_MODEL`（既定 `gpt-4o-mini`）、`LLM_TEMPERATURE`（既定 0.7）、`LLM_MAX_JSON_RETRIES`（JSON 生成失敗時の再試行回数、既定 2）、`CINII_APP_ID`。空文字は未設定として扱われ、既定値が使われる。**`.env` は読まないこと**（`.claude/settings.json` で拒否設定済み。このルールは `.env.example` にも当たる）。
+`src/config.py` が `.env` を読み込み、`AppConfig` を組み立てる。キーは `OPENAI_API_KEY`、`OPENAI_BASE_URL`（任意の OpenAI 互換エンドポイント）、`OPENAI_MODEL`（既定 `gpt-4o-mini`）、`LLM_TEMPERATURE`（既定 0.7）、`LLM_MAX_JSON_RETRIES`（JSON 生成失敗時の再試行回数、既定 2）、`CINII_APP_ID`、`KEYWORD_MODEL`（検索語生成だけに使うモデル。既定は `OPENAI_MODEL`）、`KEYWORD_TEMPERATURE`（検索語生成の温度。既定は `LLM_TEMPERATURE`）。空文字は未設定として扱われ、既定値が使われる。gpt-5 系・o 系など既定値以外の temperature を受け付けないモデルでは `KEYWORD_TEMPERATURE=default` とし、temperature を送らない（`AppConfig.temperature` が None なら `llm_client.chat()` は送らない）。検索語生成は `config.for_keywords()` で得た設定を使う。**`.env` は読まないこと**（`.claude/settings.json` で拒否設定済み。このルールは `.env.example` にも当たる）。
 
 ## アーキテクチャ
 
@@ -63,7 +63,7 @@ python src/source_loader.py data/sources.csv CiNii
 2. （条件 C のみ）`problem_decomposer`: IR を複数の分割パターン（部分問題の集合）に分ける LLM エージェント。結果は `outputs/problem_decomposition.{json,md}` に書き出す。**設計上、ルールベースの代替を持たない**ため、LLM が無いとこの工程でエラー終了する。`--decomposition-json` を指定すると分割を実行せず、`load_decomposition_json()` で保存済みの結果を読み込む（LLM 出力と同じ正規化を通す）。続いて `pattern_selector.select_pattern()` が `--pattern-id`（未指定なら先頭）のパターンを 1 つ選ぶ。これは作業2の選択機能で置き換える予定の最小実装。パターン ID は分割の実行ごとに内容が変わる点に注意。
 3. 検索語生成。結果は `KeywordPlan`（`models.py`）にまとめ、`outputs/keyword_plan.{json,md}` に書き出す。
    - 条件 B: `keyword_generator.generate_keywords()` が IR 全体から `{"ja": [...], "en": [...]}` を生成する。LLM が無ければルールベースにフォールバックし、LLM 出力の後ろに辞書語（`_to_cinii_academic_terms`）を足して補強する。
-   - 条件 C: `subproblem_keyword_generator.generate_subproblem_keywords()` が部分問題ごとに LLM を 1 回呼び、ja・en 各 3〜5 語を生成する（`SubProblemKeywords`、`pattern_id` と `subproblem_id` で由来を保持）。`constraints` は検索語に含めない。**ルールベース代替も辞書語の補強も持たず**、LLM が無い・失敗・語数不足の場合はエラー終了する。
+   - 条件 C: `subproblem_keyword_generator.generate_subproblem_keywords()` が部分問題ごとに LLM を 1 回呼ぶ。入力は部分問題の項目だけ（description・decomposition_axis・linked_ir_items・search_intent・constraints。`PROMPT_FIELDS`）で、**IR の要約と変換例は渡さない**。依頼文は指導教員と決めた文面（`_REQUEST`）で、検索語の内容を誘導する例はプロンプトに入れない。出力は観点（facet）別の検索語（`KeywordFacet`、観点名は LLM が決める）、AND/OR の検索式（`SearchQuery`：対象・言語・検索の方向・狙い。保存のみで検索には未使用）、関連語。制約条件は抽象化した語なら検索語に含めてよく、具体的な値は部分問題側に残す。`SubProblemKeywords.ja/en` は観点別の語を観点をまたいで交互に並べた派生値で、`pattern_id` と `subproblem_id` で由来を保持する。**ルールベース代替も辞書語の補強も持たず**、LLM が無い・失敗・観点や検索式が無い・語数不足（各言語 3 語未満）の場合はエラー終了する。
    - 後続工程へは `KeywordPlan.merged()` の `{"ja": [...], "en": [...]}` を渡す。条件 C では部分問題をまたいで 1 語ずつ交互に並べる（CiNii 検索は先頭から `--cinii-queries` 語しか使わないため）。種抽出・企画案生成はまだ部分問題を直接受け取らない（作業5・6）。
 4. 情報源の取得。どちらの経路も共通の `Source` dataclass（`source_id, source_type, title, abstract, keywords, url`）を返すため、以降の処理は情報源の種類に依存しない。
    - `source_loader` は CSV を読み込む（`--fetch csv`）。

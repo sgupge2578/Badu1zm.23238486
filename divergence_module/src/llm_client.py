@@ -59,12 +59,14 @@ def chat(client, config: AppConfig, system: str, user: str,
 
     create_kwargs = {
         "model": config.model,
-        "temperature": config.temperature,
         "messages": [
             {"role": "system", "content": system},
             {"role": "user", "content": user},
         ],
     }
+    # temperature が None のときは送らない（既定値以外を受け付けないモデルがあるため）
+    if config.temperature is not None:
+        create_kwargs["temperature"] = config.temperature
     if force_json:
         # 対応モデルのみ有効。互換 API が未対応なら例外になるため握りつぶして再試行。
         create_kwargs["response_format"] = {"type": "json_object"}
@@ -72,15 +74,26 @@ def chat(client, config: AppConfig, system: str, user: str,
     try:
         resp = client.chat.completions.create(**create_kwargs)
     except Exception as exc:  # noqa: BLE001
-        if force_json:
-            # response_format 非対応の可能性 → 外して再試行
-            create_kwargs.pop("response_format", None)
+        if not force_json:
+            raise LLMError(_describe_call_error(exc, config)) from exc
+        # response_format 非対応の可能性 → 外して再試行
+        create_kwargs.pop("response_format", None)
+        try:
             resp = client.chat.completions.create(**create_kwargs)
-        else:
-            raise LLMError(f"LLM 呼び出しに失敗しました: {exc}") from exc
+        except Exception as exc2:  # noqa: BLE001
+            raise LLMError(_describe_call_error(exc2, config)) from exc2
 
     # content が None で返るモデルもあるため空文字に正規化する
     return resp.choices[0].message.content or ""
+
+
+def _describe_call_error(exc: Exception, config: AppConfig) -> str:
+    """LLM 呼び出しの失敗理由を、対処が分かる形のメッセージにする。"""
+    msg = f"LLM 呼び出しに失敗しました（model={config.model}）: {exc}"
+    if "temperature" in str(exc):
+        msg += ("\n  → このモデルは既定値以外の temperature を受け付けない可能性があります。"
+                "検索語生成なら .env に KEYWORD_TEMPERATURE=default を設定してください。")
+    return msg
 
 
 # --------------------------------------------------------------------------- #

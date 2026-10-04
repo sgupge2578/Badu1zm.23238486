@@ -277,6 +277,9 @@ def _keyword_plan_to_md(
     lines.append("# 検索語生成結果")
     lines.append("")
     lines.append(f"- condition: {plan.condition}")
+    if plan.model:
+        lines.append(f"- 検索語生成モデル: {plan.model}（temperature: "
+                     f"{'API既定値' if plan.temperature is None else plan.temperature}）")
 
     if plan.condition != "C":
         # 条件 B: IR 全体から生成した検索語だけを示す
@@ -292,6 +295,8 @@ def _keyword_plan_to_md(
                  + (f"（{pattern.pattern_name}）" if pattern is not None else ""))
     lines.append(f"- 分割結果の出どころ: {plan.decomposition_source}")
     lines.append(f"- 部分問題数: {len(plan.subproblem_keywords)}")
+    if plan.prompt_fields:
+        lines.append(f"- プロンプトに渡した項目: {', '.join(plan.prompt_fields)}")
     lines.append("")
 
     # 部分問題 ID から SubProblem を引けるようにする（検索意図・制約条件の表示用）
@@ -316,7 +321,7 @@ def _keyword_plan_to_md(
     lines.append("固有語: 他の部分問題の検索語に出てこない語の数 / その部分問題の語数")
     lines.append("")
 
-    # 2. 部分問題ごとの詳細（検索語と，検索語に含めなかった制約条件の対応）
+    # 2. 部分問題ごとの詳細（観点別の検索語・検索式・関連語）
     for k in plan.subproblem_keywords:
         lines.append(f"### {k.subproblem_id}: {k.subproblem_name}")
         lines.append("")
@@ -324,10 +329,33 @@ def _keyword_plan_to_md(
         if sp is not None:
             lines.append(f"- 検索意図: {sp.search_intent}")
             constraints = ", ".join(sp.constraints) or "（なし）"
-            lines.append(f"- 制約条件（検索語には含めず保持）: {constraints}")
+            lines.append(f"- 制約条件（具体的な値はフィルタリング用に保持）: {constraints}")
         lines.append(f"- 生成モード: `{k.generator_mode}`")
-        lines.append(f"- 日本語: {', '.join(k.ja)}")
-        lines.append(f"- 英語: {', '.join(k.en)}")
+        lines.append("")
+
+        lines.append(f"#### 観点別の検索語（{len(k.facets)} 観点）")
+        lines.append("")
+        lines.append("| 観点 | 日本語 | 英語 |")
+        lines.append("|---|---|---|")
+        for f in k.facets:
+            lines.append(f"| {f.facet} | {', '.join(f.ja)} | {', '.join(f.en)} |")
+        lines.append("")
+
+        lines.append(f"#### 検索式（{len(k.queries)} 本。保存のみで検索には未使用）")
+        lines.append("")
+        lines.append("| 対象 | 言語 | 検索の方向 | 検索式 | 狙い |")
+        lines.append("|---|---|---|---|---|")
+        for q in k.queries:
+            # 検索式の「|」が表を壊さないようにエスケープする
+            query = q.query.replace("|", "\\|")
+            lines.append(f"| {q.target} | {q.lang} | {q.direction} | `{query}` | {q.aim} |")
+        lines.append("")
+
+        related = k.related_terms or {}
+        lines.append("#### 関連語")
+        lines.append("")
+        lines.append(f"- 日本語: {', '.join(related.get('ja', [])) or '（なし）'}")
+        lines.append(f"- 英語: {', '.join(related.get('en', [])) or '（なし）'}")
         lines.append("")
 
     # 3. 後続工程へ実際に渡した順序（部分問題をまたいで交互に並べたもの）

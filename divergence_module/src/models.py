@@ -18,7 +18,7 @@ dataclasses を採用する。各データクラスには JSON 化のための `
 from __future__ import annotations
 
 from dataclasses import dataclass, field, asdict
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 
 # --------------------------------------------------------------------------- #
@@ -179,12 +179,38 @@ class ProblemDecompositionResult:
 # 検索語
 # --------------------------------------------------------------------------- #
 @dataclass
+class KeywordFacet:
+    """検索語の観点（facet）1 つ分。観点名は LLM が決める。"""
+
+    facet: str = ""
+    ja: List[str] = field(default_factory=list)
+    en: List[str] = field(default_factory=list)
+
+
+@dataclass
+class SearchQuery:
+    """AND / OR で組み立てた検索式 1 本。
+
+    現時点では保存するだけで，検索には使わない（CiNii は 1 語ずつ検索している）。
+    """
+
+    target: str = ""     # "文献" / "特許"
+    lang: str = ""       # "ja" / "en"
+    direction: str = ""  # 検索の方向（研究分野・技術分野など。LLM が決める）
+    query: str = ""      # 例: (家事負担 OR 家事時間) AND 共働き
+    aim: str = ""        # この検索式で何を見つけたいか
+
+
+@dataclass
 class SubProblemKeywords:
     """部分問題 1 件から生成した検索語。
 
     どの検索語がどの部分問題に由来するかを後からたどれるよう，
     pattern_id と subproblem_id の組で部分問題と対応づける。
     （subproblem_id はパターンをまたいで重複し得るため，pattern_id も必ず持つ）
+
+    ja / en は facets の語を観点をまたいで交互に並べたもの（重複なし）。
+    後続工程との互換のために持つ派生値で，元のデータは facets である。
     """
 
     pattern_id: str = ""
@@ -193,6 +219,10 @@ class SubProblemKeywords:
     ja: List[str] = field(default_factory=list)
     en: List[str] = field(default_factory=list)
     generator_mode: str = ""  # "llm"（条件 C はルールベース代替を持たない）
+    facets: List[KeywordFacet] = field(default_factory=list)
+    queries: List[SearchQuery] = field(default_factory=list)
+    # 検索語には入れないが，言い換えや検索の拡張に使える語
+    related_terms: Dict[str, List[str]] = field(default_factory=dict)
 
     def to_dict(self) -> Dict[str, Any]:
         """部分問題の検索語を dict 化する（JSON 出力用）。"""
@@ -203,7 +233,7 @@ class SubProblemKeywords:
         return {"ja": list(self.ja), "en": list(self.en)}
 
 
-def _interleave(lists: List[List[str]]) -> List[str]:
+def interleave_terms(lists: List[List[str]]) -> List[str]:
     """複数の語リストを先頭から 1 語ずつ交互に並べ，重複を除いて返す。
 
     例: [[a1, a2], [b1, b2, b3]] → [a1, b1, a2, b2, b3]
@@ -227,16 +257,22 @@ class KeywordPlan:
     """
 
     condition: str = ""  # "B" / "C"
+    # 検索語の生成に使ったモデルと温度（None は API の既定値）。試行の比較に使う
+    model: str = ""
+    temperature: Optional[float] = None
     # 条件 C のときだけ使う。どの分割パターンを選んだか，分割結果をどこから得たか
     pattern_id: str = ""
     decomposition_source: str = ""  # "generated" または読み込んだ JSON のパス
+    # 条件 C でプロンプトに渡した部分問題の項目名
+    prompt_fields: List[str] = field(default_factory=list)
     ir_keywords: Dict[str, List[str]] = field(default_factory=dict)
     subproblem_keywords: List[SubProblemKeywords] = field(default_factory=list)
 
     def merged(self) -> Dict[str, List[str]]:
         """後続工程に渡す {"ja": [...], "en": [...]} を返す。
 
-        条件 C では部分問題をまたいで 1 語ずつ交互に並べる。
+        条件 C では部分問題をまたいで 1 語ずつ交互に並べる（各部分問題の ja / en は
+        観点別の語を観点をまたいで交互に並べたもの）。
         CiNii 検索は先頭から --cinii-queries 語しか使わないため，単純に連結すると
         最初の部分問題の語だけが検索されてしまうのを防ぐ。
         """
@@ -246,16 +282,19 @@ class KeywordPlan:
                 "en": list(self.ir_keywords.get("en", [])),
             }
         return {
-            "ja": _interleave([k.ja for k in self.subproblem_keywords]),
-            "en": _interleave([k.en for k in self.subproblem_keywords]),
+            "ja": interleave_terms([k.ja for k in self.subproblem_keywords]),
+            "en": interleave_terms([k.en for k in self.subproblem_keywords]),
         }
 
     def to_dict(self) -> Dict[str, Any]:
         """検索語生成の結果全体を dict 化する（JSON 出力用）。"""
         return {
             "condition": self.condition,
+            "model": self.model,
+            "temperature": self.temperature,
             "pattern_id": self.pattern_id,
             "decomposition_source": self.decomposition_source,
+            "prompt_fields": self.prompt_fields,
             "ir_keywords": self.ir_keywords,
             "subproblem_keywords": [k.to_dict() for k in self.subproblem_keywords],
             "merged": self.merged(),

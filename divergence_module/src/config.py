@@ -8,6 +8,10 @@ OpenAI 互換 API を想定しているため、以下を環境変数で受け�
     OPENAI_BASE_URL  : 互換 API のエンドポイント（省略可。OpenAI 本家なら不要）
     OPENAI_MODEL     : 使用モデル名（省略時 gpt-4o-mini）
     LLM_TEMPERATURE  : 生成温度（省略時 0.7）
+    KEYWORD_MODEL    : 検索語生成（条件 B・C）だけに使うモデル名（省略時 OPENAI_MODEL）
+    KEYWORD_TEMPERATURE : 検索語生成の温度（省略時 LLM_TEMPERATURE）。
+                       "default" と書くと temperature を送らず API の既定値を使う
+                       （gpt-5 系・o 系など、既定値以外の温度を受け付けないモデル用）
 
 API キーが無くてもパイプライン自体は通せるよう、use_llm フラグで分岐する。
 """
@@ -15,7 +19,7 @@ API キーが無くてもパイプライン自体は通せるよう、use_llm �
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Optional
 
 # python-dotenv は必須依存にしない。未インストール環境でも import エラーで
@@ -43,7 +47,12 @@ class AppConfig:
     api_key: Optional[str] = None
     base_url: Optional[str] = None
     model: str = "gpt-4o-mini"
-    temperature: float = 0.7
+    # None のときは temperature を送らず API の既定値を使う
+    temperature: Optional[float] = 0.7
+    # 検索語生成だけに使うモデルと温度（None なら model / temperature と同じ）
+    keyword_model: Optional[str] = None
+    keyword_temperature: Optional[float] = None
+    keyword_temperature_is_default: bool = False
     # JSON 生成失敗時の再試行回数
     max_json_retries: int = 2
     # CiNii Research OpenSearch API のアプリケーションID（自動検索モードで必須）
@@ -57,6 +66,19 @@ class AppConfig:
         唯一の分岐点になる（--no-llm 指定時は呼び出し側が api_key を None にする）。
         """
         return bool(self.api_key)
+
+    def for_keywords(self) -> "AppConfig":
+        """検索語生成用の設定（モデルと温度だけを差し替えた複製）を返す。
+
+        検索語生成は企画案生成などとは別のモデルで試せるようにするため、
+        呼び出し側（keyword_generator / subproblem_keyword_generator）で使う。
+        """
+        temperature = self.temperature
+        if self.keyword_temperature_is_default:
+            temperature = None
+        elif self.keyword_temperature is not None:
+            temperature = self.keyword_temperature
+        return replace(self, model=self.keyword_model or self.model, temperature=temperature)
 
 
 def load_config() -> AppConfig:
@@ -86,11 +108,26 @@ def load_config() -> AppConfig:
     except ValueError:
         max_json_retries = 2
 
+    # 検索語生成の温度: 未設定なら全体の温度、"default" なら API の既定値、数値ならその値
+    keyword_temperature: Optional[float] = None
+    keyword_temperature_is_default = False
+    raw_kw_temp = (os.getenv("KEYWORD_TEMPERATURE") or "").strip()
+    if raw_kw_temp.lower() == "default":
+        keyword_temperature_is_default = True
+    elif raw_kw_temp:
+        try:
+            keyword_temperature = float(raw_kw_temp)
+        except ValueError:
+            keyword_temperature = None
+
     return AppConfig(
         api_key=api_key,
         base_url=base_url,
         model=model,
         temperature=temperature,
+        keyword_model=os.getenv("KEYWORD_MODEL") or None,
+        keyword_temperature=keyword_temperature,
+        keyword_temperature_is_default=keyword_temperature_is_default,
         max_json_retries=max_json_retries,
         cinii_app_id=os.getenv("CINII_APP_ID") or None,
     )
