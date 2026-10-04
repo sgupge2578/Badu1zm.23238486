@@ -1,0 +1,74 @@
+{
+  "condition": "C",
+  "pattern_id": "DP-002",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-003",
+      "subproblem_name": "手作りの納得感を維持するための工夫",
+      "ja": [
+        "料理効率",
+        "時短料理",
+        "手作り料理",
+        "食事準備",
+        "家庭料理"
+      ],
+      "en": [
+        "cooking efficiency",
+        "time-saving recipes",
+        "homemade meals",
+        "meal preparation",
+        "family cooking"
+      ],
+      "generator_mode": "llm"
+    },
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-004",
+      "subproblem_name": "外食や総菜利用に対する心理的障壁",
+      "ja": [
+        "外食利用意識",
+        "心理的抵抗",
+        "食事選択",
+        "栄養意識",
+        "心理的要因"
+      ],
+      "en": [
+        "eating out attitudes",
+        "psychological barriers",
+        "meal choices",
+        "nutrition awareness",
+        "psychological factors"
+      ],
+      "generator_mode": "llm"
+    }
+  ],
+  "merged": {
+    "ja": [
+      "料理効率",
+      "外食利用意識",
+      "時短料理",
+      "心理的抵抗",
+      "手作り料理",
+      "食事選択",
+      "食事準備",
+      "栄養意識",
+      "家庭料理",
+      "心理的要因"
+    ],
+    "en": [
+      "cooking efficiency",
+      "eating out attitudes",
+      "time-saving recipes",
+      "psychological barriers",
+      "homemade meals",
+      "meal choices",
+      "meal preparation",
+      "nutrition awareness",
+      "family cooking",
+      "psychological factors"
+    ]
+  }
+}

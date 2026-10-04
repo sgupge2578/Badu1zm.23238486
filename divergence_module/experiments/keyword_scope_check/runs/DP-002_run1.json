@@ -1,0 +1,74 @@
+{
+  "condition": "C",
+  "pattern_id": "DP-002",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-003",
+      "subproblem_name": "手作りの納得感を維持するための工夫",
+      "ja": [
+        "効率的な料理",
+        "時短調理",
+        "家庭料理の工夫",
+        "料理の合理化",
+        "食事準備の効率化"
+      ],
+      "en": [
+        "cooking efficiency",
+        "time-saving recipes",
+        "home cooking strategies",
+        "meal preparation optimization",
+        "culinary techniques"
+      ],
+      "generator_mode": "llm"
+    },
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-004",
+      "subproblem_name": "外食や総菜利用に対する心理的障壁",
+      "ja": [
+        "心理的障壁",
+        "外食利用",
+        "総菜利用",
+        "心理的要因",
+        "食事選択"
+      ],
+      "en": [
+        "psychological barriers",
+        "food choices",
+        "takeout consumption",
+        "eating out",
+        "decision-making factors"
+      ],
+      "generator_mode": "llm"
+    }
+  ],
+  "merged": {
+    "ja": [
+      "効率的な料理",
+      "心理的障壁",
+      "時短調理",
+      "外食利用",
+      "家庭料理の工夫",
+      "総菜利用",
+      "料理の合理化",
+      "心理的要因",
+      "食事準備の効率化",
+      "食事選択"
+    ],
+    "en": [
+      "cooking efficiency",
+      "psychological barriers",
+      "time-saving recipes",
+      "food choices",
+      "home cooking strategies",
+      "takeout consumption",
+      "meal preparation optimization",
+      "eating out",
+      "culinary techniques",
+      "decision-making factors"
+    ]
+  }
+}

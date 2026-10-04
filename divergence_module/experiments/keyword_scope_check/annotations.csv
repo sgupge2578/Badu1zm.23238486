@@ -1,0 +1,141 @@
+pattern_id,subproblem_id,lang,term,category,related_subproblem,reason
+DP-001,SP-001,ja,時間管理,A,,検索意図「時間管理に関する文献」
+DP-001,SP-001,ja,家事効率,A,,検索意図「効率的な家事の方法」
+DP-001,SP-001,ja,育児支援,D,,育児全般の支援語。SP-001 の焦点（時間の配分）ではなく、どの部分問題にも明記されていない
+DP-001,SP-001,ja,生活時間,A,,説明「平日17時から20時の時間帯」の学術語
+DP-001,SP-001,ja,親子コミュニケーション,C,SP-006,関わりの質は SP-006 の焦点。SP-001 が扱うのは子どもとの「時間の配分」
+DP-001,SP-001,ja,親子関係,C,SP-006,SP-006 の検索意図「親子関係の向上」
+DP-001,SP-001,ja,家族時間,A,,説明「子どもとの時間の配分」
+DP-001,SP-001,ja,生活の質,D,,汎用語。どの部分問題にも明記されていない
+DP-001,SP-001,en,time management,A,,検索意図「時間管理」
+DP-001,SP-001,en,household efficiency,A,,検索意図「効率的な家事」
+DP-001,SP-001,en,daily routines,A,,説明「17時から20時の時間帯」の配分
+DP-001,SP-001,en,parenting support,D,,育児支援と同じ
+DP-001,SP-001,en,parent-child interaction,C,SP-006,SP-006「子どもとの関わりを増やす」
+DP-001,SP-001,en,childcare support,D,,育児支援と同じ
+DP-001,SP-001,en,family interaction,C,SP-006,SP-006「子どもとの関わり」
+DP-001,SP-001,en,family time,A,,説明「子どもとの時間の配分」
+DP-001,SP-001,en,quality of life,D,,汎用語
+DP-001,SP-001,en,parent-child relationship,C,SP-006,SP-006 の検索意図「親子関係の向上」
+DP-001,SP-002,ja,料理効率化,A,,検索意図「料理効率化」
+DP-001,SP-002,ja,時短レシピ,A,,検索意図「時短レシピ」
+DP-001,SP-002,ja,食事準備,A,,説明「夕食準備」
+DP-001,SP-002,ja,時短調理,A,,名称「料理にかかる時間の短縮」
+DP-001,SP-002,ja,調理器具,A,,説明「便利な調理器具」
+DP-001,SP-002,ja,夕食準備,A,,説明「夕食準備」
+DP-001,SP-002,ja,調理時間短縮,A,,名称
+DP-001,SP-002,ja,家事時間,B,SP-001,料理に限らない家事全般の時間は SP-001 の対象
+DP-001,SP-002,ja,家事時間管理,B,SP-001,同上
+DP-001,SP-002,ja,家事管理,B,SP-001,同上
+DP-001,SP-002,ja,料理時間短縮,A,,名称
+DP-001,SP-002,ja,調理効率,A,,検索意図「料理効率化」
+DP-001,SP-002,ja,家事効率化,B,SP-001,SP-001 の検索意図「効率的な家事の方法」
+DP-001,SP-002,ja,家事時間短縮,B,SP-001,料理に限らない家事全般の時間は SP-001 の対象
+DP-001,SP-002,en,cooking efficiency,A,,検索意図「料理効率化」
+DP-001,SP-002,en,meal preparation,A,,説明「夕食準備」
+DP-001,SP-002,en,time-saving cooking,A,,名称
+DP-001,SP-002,en,dinner preparation,A,,説明「夕食準備」
+DP-001,SP-002,en,meal preparation time reduction,A,,説明
+DP-001,SP-002,en,quick recipes,A,,検索意図「時短レシピ」
+DP-001,SP-002,en,household management,B,SP-001,家事全般は SP-001 の対象
+DP-001,SP-002,en,cooking tools,A,,説明「便利な調理器具」
+DP-001,SP-002,en,time management in cooking,A,,名称
+DP-001,SP-002,en,time-saving recipes,A,,検索意図「時短レシピ」
+DP-001,SP-002,en,cooking time optimization,A,,名称
+DP-001,SP-002,en,kitchen tools,A,,説明「便利な調理器具」
+DP-002,SP-003,ja,料理効率,A,,説明「効率的に料理をする」
+DP-002,SP-003,ja,時短調理,A,,検索意図「時短レシピ」
+DP-002,SP-003,ja,家庭料理,A,,名称「手作り」
+DP-002,SP-003,ja,手作り料理,A,,検索意図「手作り料理の工夫」
+DP-002,SP-003,ja,調理方法,A,,説明「工夫や方法」
+DP-002,SP-003,ja,時短料理,A,,検索意図「時短レシピ」
+DP-002,SP-003,ja,食事準備,A,,説明「料理をする」
+DP-002,SP-003,ja,効率的な料理,A,,説明
+DP-002,SP-003,ja,家庭料理の工夫,A,,検索意図「手作り料理の工夫」
+DP-002,SP-003,ja,料理の合理化,A,,説明「効率的に料理をする」
+DP-002,SP-003,ja,食事準備の効率化,A,,説明
+DP-002,SP-003,ja,手作り食品,A,,名称「手作り」
+DP-002,SP-003,ja,育児支援,D,,どの部分問題にも明記されていない育児全般の語
+DP-002,SP-003,en,cooking efficiency,A,,説明「効率的に料理をする」
+DP-002,SP-003,en,time-saving recipes,A,,検索意図「時短レシピ」
+DP-002,SP-003,en,homemade meals,A,,名称「手作り」
+DP-002,SP-003,en,family cooking,A,,家庭料理
+DP-002,SP-003,en,meal preparation,A,,説明「料理をする」
+DP-002,SP-003,en,home cooking strategies,A,,検索意図「手作り料理の工夫」
+DP-002,SP-003,en,meal preparation optimization,A,,説明
+DP-002,SP-003,en,culinary techniques,A,,説明「工夫や方法」
+DP-002,SP-003,en,home cooking,A,,名称「手作り」
+DP-002,SP-003,en,homemade food,A,,名称「手作り」
+DP-002,SP-003,en,cooking techniques,A,,説明「工夫や方法」
+DP-002,SP-003,en,quick recipes,A,,検索意図「時短レシピ」
+DP-002,SP-003,en,preparation techniques,A,,説明「工夫や方法」
+DP-002,SP-003,en,parenting support,D,,育児支援と同じ
+DP-002,SP-004,ja,食事選択,A,,外食・総菜を利用するかの選択（上位概念）
+DP-002,SP-004,ja,栄養意識,D,,栄養は IR と SP-003 の制約条件にあるが、どの部分問題の名称・説明・検索意図にも無い
+DP-002,SP-004,ja,心理的障壁,A,,名称
+DP-002,SP-004,ja,外食利用,A,,名称
+DP-002,SP-004,ja,心理的要因,A,,検索意図「心理的要因」
+DP-002,SP-004,ja,外食心理,A,,名称
+DP-002,SP-004,ja,心理的抵抗,A,,説明「心理的な抵抗」
+DP-002,SP-004,ja,総菜利用,A,,名称
+DP-002,SP-004,ja,食事に対する抵抗,A,,説明「心理的な抵抗」
+DP-002,SP-004,ja,家庭料理の価値,B,SP-003,手作りの価値は SP-003 の焦点
+DP-002,SP-004,ja,食品選好,A,,外食・総菜の選択（上位概念）
+DP-002,SP-004,ja,外食利用意識,A,,名称
+DP-002,SP-004,ja,食生活改善,D,,汎用語。どの部分問題にも明記されていない
+DP-002,SP-004,en,psychological barriers,A,,名称
+DP-002,SP-004,en,meal choices,A,,外食・総菜の選択
+DP-002,SP-004,en,nutrition awareness,D,,栄養意識と同じ
+DP-002,SP-004,en,food choices,A,,外食・総菜の選択
+DP-002,SP-004,en,takeout consumption,A,,名称「総菜利用」
+DP-002,SP-004,en,eating out,A,,名称
+DP-002,SP-004,en,decision-making factors,A,,検索意図「心理的要因」
+DP-002,SP-004,en,eating out behavior,A,,名称
+DP-002,SP-004,en,meal choice psychology,A,,検索意図「心理的要因」
+DP-002,SP-004,en,nutrition perception,D,,栄養意識と同じ
+DP-002,SP-004,en,barriers to convenience food,A,,名称
+DP-002,SP-004,en,home-cooked meal value,B,SP-003,手作りの価値は SP-003 の焦点
+DP-002,SP-004,en,restaurant usage,A,,名称「外食」
+DP-002,SP-004,en,food preferences,A,,外食・総菜の選択
+DP-002,SP-004,en,nutritional awareness,D,,栄養意識と同じ
+DP-002,SP-004,en,eating out attitudes,A,,名称
+DP-002,SP-004,en,psychological factors,A,,検索意図「心理的要因」
+DP-002,SP-004,en,dining behavior,A,,名称「外食」
+DP-002,SP-004,en,food choice,A,,外食・総菜の選択
+DP-002,SP-004,en,meal planning,B,SP-003,献立の工夫は家庭で料理する側（SP-003「料理の工夫」）
+DP-003,SP-005,ja,家事負担,A,,説明「家事に対する心理的負担」
+DP-003,SP-005,ja,心理的ストレス,A,,名称
+DP-003,SP-005,ja,育児支援,D,,どの部分問題にも明記されていない育児全般の語
+DP-003,SP-005,ja,生活の質,D,,汎用語
+DP-003,SP-005,ja,時間管理,C,SP-001,SP-001 の検索意図「時間管理」
+DP-003,SP-005,ja,家庭生活,D,,汎用語
+DP-003,SP-005,ja,情緒的安定,D,,IR の value「親子の情緒が安定」に由来。部分問題には明記されていない
+DP-003,SP-005,ja,家族関係,B,SP-006,関係の質は SP-006 の焦点
+DP-003,SP-005,ja,家庭の健康,D,,汎用語
+DP-003,SP-005,en,household burden,A,,説明「家事に対する心理的負担」
+DP-003,SP-005,en,psychological stress,A,,名称
+DP-003,SP-005,en,parenting support,D,,育児支援と同じ
+DP-003,SP-005,en,family dynamics,B,SP-006,関係の質は SP-006 の焦点
+DP-003,SP-005,en,quality of life,D,,汎用語
+DP-003,SP-005,en,time management,C,SP-001,SP-001 の検索意図「時間管理」
+DP-003,SP-005,en,emotional stability,D,,情緒的安定と同じ
+DP-003,SP-005,en,family well-being,D,,汎用語
+DP-003,SP-006,ja,親子関係,A,,検索意図「親子関係の向上」
+DP-003,SP-006,ja,育児支援,A,,子どもとの関わりを増やす支援の上位概念（SP-006 の焦点を含む）
+DP-003,SP-006,ja,親子コミュニケーション,A,,名称「子どもとの情緒的な関わり」
+DP-003,SP-006,ja,家庭環境,A,,説明「環境作り」
+DP-003,SP-006,ja,情緒的関与,A,,名称
+DP-003,SP-006,ja,情緒的つながり,A,,名称
+DP-003,SP-006,ja,情緒的発達,D,,子どもの発達は SP-006 の焦点（親の関わり方）ではなく、どの部分問題にも明記されていない
+DP-003,SP-006,ja,コミュニケーション,A,,名称「関わり」（汎用的すぎる）
+DP-003,SP-006,ja,家庭教育,A,,説明「子どもとの関わりを増やす具体的な方法」
+DP-003,SP-006,ja,情緒的サポート,A,,名称「情緒的な関わり」
+DP-003,SP-006,en,parent-child relationship,A,,検索意図「親子関係の向上」
+DP-003,SP-006,en,parenting support,A,,育児支援と同じ（SP-006 では上位概念）
+DP-003,SP-006,en,child development,D,,情緒的発達と同じ
+DP-003,SP-006,en,family dynamics,A,,親子関係の上位概念
+DP-003,SP-006,en,emotional engagement,A,,名称「情緒的な関わり」
+DP-003,SP-006,en,emotional connection,A,,名称
+DP-003,SP-006,en,emotional development,D,,情緒的発達と同じ
+DP-003,SP-006,en,child engagement,A,,名称「関わり」
+DP-003,SP-006,en,family communication,A,,名称「関わり」

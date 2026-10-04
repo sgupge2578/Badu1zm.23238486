@@ -1,0 +1,72 @@
+{
+  "condition": "C",
+  "pattern_id": "DP-003",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-005",
+      "subproblem_name": "家事による心理的ストレスの軽減",
+      "ja": [
+        "家事負担",
+        "心理的ストレス",
+        "育児支援",
+        "情緒的安定",
+        "家族関係"
+      ],
+      "en": [
+        "household burden",
+        "psychological stress",
+        "parenting support",
+        "emotional stability",
+        "family dynamics"
+      ],
+      "generator_mode": "llm"
+    },
+    {
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-006",
+      "subproblem_name": "子どもとの情緒的な関わりを増やす方法",
+      "ja": [
+        "親子関係",
+        "育児支援",
+        "コミュニケーション",
+        "情緒的関与",
+        "家庭教育"
+      ],
+      "en": [
+        "parent-child relationship",
+        "parenting support",
+        "emotional engagement",
+        "family communication",
+        "child development"
+      ],
+      "generator_mode": "llm"
+    }
+  ],
+  "merged": {
+    "ja": [
+      "家事負担",
+      "親子関係",
+      "心理的ストレス",
+      "育児支援",
+      "コミュニケーション",
+      "情緒的安定",
+      "情緒的関与",
+      "家族関係",
+      "家庭教育"
+    ],
+    "en": [
+      "household burden",
+      "parent-child relationship",
+      "psychological stress",
+      "parenting support",
+      "emotional engagement",
+      "emotional stability",
+      "family communication",
+      "family dynamics",
+      "child development"
+    ]
+  }
+}

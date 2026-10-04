@@ -1,0 +1,74 @@
+{
+  "condition": "C",
+  "pattern_id": "DP-002",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-003",
+      "subproblem_name": "手作りの納得感を維持するための工夫",
+      "ja": [
+        "料理効率",
+        "時短調理",
+        "家庭料理",
+        "手作り食品",
+        "調理方法"
+      ],
+      "en": [
+        "cooking efficiency",
+        "time-saving recipes",
+        "home cooking",
+        "homemade food",
+        "cooking techniques"
+      ],
+      "generator_mode": "llm"
+    },
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-004",
+      "subproblem_name": "外食や総菜利用に対する心理的障壁",
+      "ja": [
+        "外食心理",
+        "食事選択",
+        "栄養意識",
+        "食事に対する抵抗",
+        "家庭料理の価値"
+      ],
+      "en": [
+        "eating out behavior",
+        "meal choice psychology",
+        "nutrition perception",
+        "barriers to convenience food",
+        "home-cooked meal value"
+      ],
+      "generator_mode": "llm"
+    }
+  ],
+  "merged": {
+    "ja": [
+      "料理効率",
+      "外食心理",
+      "時短調理",
+      "食事選択",
+      "家庭料理",
+      "栄養意識",
+      "手作り食品",
+      "食事に対する抵抗",
+      "調理方法",
+      "家庭料理の価値"
+    ],
+    "en": [
+      "cooking efficiency",
+      "eating out behavior",
+      "time-saving recipes",
+      "meal choice psychology",
+      "home cooking",
+      "nutrition perception",
+      "homemade food",
+      "barriers to convenience food",
+      "cooking techniques",
+      "home-cooked meal value"
+    ]
+  }
+}

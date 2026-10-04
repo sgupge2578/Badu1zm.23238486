@@ -1,0 +1,74 @@
+{
+  "condition": "C",
+  "pattern_id": "DP-001",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-001",
+      "subproblem_name": "夕方の時間管理の最適化",
+      "ja": [
+        "時間管理",
+        "家事効率",
+        "親子コミュニケーション",
+        "育児支援",
+        "生活時間"
+      ],
+      "en": [
+        "time management",
+        "household efficiency",
+        "parent-child interaction",
+        "childcare support",
+        "daily routines"
+      ],
+      "generator_mode": "llm"
+    },
+    {
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-002",
+      "subproblem_name": "料理にかかる時間の短縮",
+      "ja": [
+        "料理効率化",
+        "時短調理",
+        "調理器具",
+        "夕食準備",
+        "家事時間"
+      ],
+      "en": [
+        "cooking efficiency",
+        "meal preparation",
+        "time-saving cooking",
+        "cooking tools",
+        "dinner preparation"
+      ],
+      "generator_mode": "llm"
+    }
+  ],
+  "merged": {
+    "ja": [
+      "時間管理",
+      "料理効率化",
+      "家事効率",
+      "時短調理",
+      "親子コミュニケーション",
+      "調理器具",
+      "育児支援",
+      "夕食準備",
+      "生活時間",
+      "家事時間"
+    ],
+    "en": [
+      "time management",
+      "cooking efficiency",
+      "household efficiency",
+      "meal preparation",
+      "parent-child interaction",
+      "time-saving cooking",
+      "childcare support",
+      "cooking tools",
+      "daily routines",
+      "dinner preparation"
+    ]
+  }
+}
