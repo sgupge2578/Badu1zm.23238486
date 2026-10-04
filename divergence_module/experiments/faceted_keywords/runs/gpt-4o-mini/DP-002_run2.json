@@ -1,0 +1,307 @@
+{
+  "condition": "C",
+  "model": "gpt-4o-mini",
+  "temperature": 0.7,
+  "pattern_id": "DP-002",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "prompt_fields": [
+    "description",
+    "decomposition_axis",
+    "linked_ir_items",
+    "search_intent",
+    "constraints"
+  ],
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-003",
+      "subproblem_name": "手作りの納得感を維持するための工夫",
+      "ja": [
+        "手作り料理",
+        "栄養バランス",
+        "調理器具",
+        "新鮮な食材",
+        "効率的な料理",
+        "健康的な食事",
+        "調理道具",
+        "季節の食材",
+        "時短レシピ",
+        "栄養価",
+        "キッチンツール",
+        "無添加"
+      ],
+      "en": [
+        "homemade cooking",
+        "nutritional balance",
+        "cooking utensils",
+        "fresh ingredients",
+        "efficient cooking",
+        "healthy meals",
+        "kitchen tools",
+        "seasonal ingredients",
+        "quick recipes",
+        "nutritional value",
+        "cooking devices",
+        "additive-free"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "料理手法",
+          "ja": [
+            "手作り料理",
+            "効率的な料理",
+            "時短レシピ"
+          ],
+          "en": [
+            "homemade cooking",
+            "efficient cooking",
+            "quick recipes"
+          ]
+        },
+        {
+          "facet": "栄養バランス",
+          "ja": [
+            "栄養バランス",
+            "健康的な食事",
+            "栄養価"
+          ],
+          "en": [
+            "nutritional balance",
+            "healthy meals",
+            "nutritional value"
+          ]
+        },
+        {
+          "facet": "調理器具",
+          "ja": [
+            "調理器具",
+            "調理道具",
+            "キッチンツール"
+          ],
+          "en": [
+            "cooking utensils",
+            "kitchen tools",
+            "cooking devices"
+          ]
+        },
+        {
+          "facet": "食材の選択",
+          "ja": [
+            "新鮮な食材",
+            "季節の食材",
+            "無添加"
+          ],
+          "en": [
+            "fresh ingredients",
+            "seasonal ingredients",
+            "additive-free"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "料理技術や健康に関する研究",
+          "query": "(手作り料理 OR 効率的な料理 OR 時短レシピ) AND (栄養バランス OR 健康的な食事 OR 栄養価)",
+          "aim": "手作り料理の工夫や時短レシピに関する文献を見つける"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "cooking techniques and health-related technologies",
+          "query": "(homemade cooking OR efficient cooking OR quick recipes) AND (nutritional balance OR healthy meals OR nutritional value)",
+          "aim": "手作り料理の工夫や時短レシピに関する特許を見つける"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "料理方法",
+          "調理プロセス",
+          "食事計画",
+          "栄養管理"
+        ],
+        "en": [
+          "cooking methods",
+          "cooking processes",
+          "meal planning",
+          "nutritional management"
+        ]
+      }
+    },
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-004",
+      "subproblem_name": "外食や総菜利用に対する心理的障壁",
+      "ja": [
+        "心理的抵抗",
+        "外食",
+        "改善方法",
+        "手作り",
+        "価値観",
+        "総菜",
+        "解決策",
+        "家庭料理",
+        "納得感",
+        "食事選択",
+        "対策",
+        "手作りの納得感"
+      ],
+      "en": [
+        "psychological resistance",
+        "eating out",
+        "improvement methods",
+        "homemade",
+        "value system",
+        "prepared food",
+        "solutions",
+        "home-cooked meals",
+        "sense of satisfaction",
+        "meal selection",
+        "countermeasures",
+        "sense of satisfaction in homemade"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "心理的要因",
+          "ja": [
+            "心理的抵抗",
+            "価値観",
+            "納得感"
+          ],
+          "en": [
+            "psychological resistance",
+            "value system",
+            "sense of satisfaction"
+          ]
+        },
+        {
+          "facet": "外食・総菜の利用",
+          "ja": [
+            "外食",
+            "総菜",
+            "食事選択"
+          ],
+          "en": [
+            "eating out",
+            "prepared food",
+            "meal selection"
+          ]
+        },
+        {
+          "facet": "改善策",
+          "ja": [
+            "改善方法",
+            "解決策",
+            "対策"
+          ],
+          "en": [
+            "improvement methods",
+            "solutions",
+            "countermeasures"
+          ]
+        },
+        {
+          "facet": "手作りの価値",
+          "ja": [
+            "手作り",
+            "家庭料理",
+            "手作りの納得感"
+          ],
+          "en": [
+            "homemade",
+            "home-cooked meals",
+            "sense of satisfaction in homemade"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "心理学・食文化",
+          "query": "(心理的抵抗 OR 価値観 OR 納得感) AND (外食 OR 総菜 OR 食事選択) AND (改善方法 OR 解決策 OR 対策)",
+          "aim": "外食や総菜に対する心理的要因や改善策についての情報を見つける"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "food technology",
+          "query": "(psychological resistance OR value system OR sense of satisfaction) AND (eating out OR prepared food OR meal selection) AND (improvement methods OR solutions OR countermeasures)",
+          "aim": "外食や総菜に関する心理的要因や改善策に関する特許情報を見つける"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "食文化",
+          "食事の選択",
+          "ライフスタイル",
+          "健康志向"
+        ],
+        "en": [
+          "food culture",
+          "meal choices",
+          "lifestyle",
+          "health consciousness"
+        ]
+      }
+    }
+  ],
+  "merged": {
+    "ja": [
+      "手作り料理",
+      "心理的抵抗",
+      "栄養バランス",
+      "外食",
+      "調理器具",
+      "改善方法",
+      "新鮮な食材",
+      "手作り",
+      "効率的な料理",
+      "価値観",
+      "健康的な食事",
+      "総菜",
+      "調理道具",
+      "解決策",
+      "季節の食材",
+      "家庭料理",
+      "時短レシピ",
+      "納得感",
+      "栄養価",
+      "食事選択",
+      "キッチンツール",
+      "対策",
+      "無添加",
+      "手作りの納得感"
+    ],
+    "en": [
+      "homemade cooking",
+      "psychological resistance",
+      "nutritional balance",
+      "eating out",
+      "cooking utensils",
+      "improvement methods",
+      "fresh ingredients",
+      "homemade",
+      "efficient cooking",
+      "value system",
+      "healthy meals",
+      "prepared food",
+      "kitchen tools",
+      "solutions",
+      "seasonal ingredients",
+      "home-cooked meals",
+      "quick recipes",
+      "sense of satisfaction",
+      "nutritional value",
+      "meal selection",
+      "cooking devices",
+      "countermeasures",
+      "additive-free",
+      "sense of satisfaction in homemade"
+    ]
+  }
+}

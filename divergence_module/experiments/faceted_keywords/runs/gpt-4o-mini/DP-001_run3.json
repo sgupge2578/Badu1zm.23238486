@@ -1,0 +1,337 @@
+{
+  "condition": "C",
+  "model": "gpt-4o-mini",
+  "temperature": 0.7,
+  "pattern_id": "DP-001",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "prompt_fields": [
+    "description",
+    "decomposition_axis",
+    "linked_ir_items",
+    "search_intent",
+    "constraints"
+  ],
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-001",
+      "subproblem_name": "夕方の時間管理の最適化",
+      "ja": [
+        "時間管理",
+        "家事効率",
+        "育児支援",
+        "時間の制約",
+        "時間の最適化",
+        "家事の最適化",
+        "子どもとの時間",
+        "時間的制約",
+        "時間配分",
+        "家事の管理",
+        "育児の効率化",
+        "時間的な制約"
+      ],
+      "en": [
+        "time management",
+        "household efficiency",
+        "childcare support",
+        "time constraints",
+        "time optimization",
+        "household optimization",
+        "time with children",
+        "temporal constraints",
+        "time allocation",
+        "household management",
+        "childcare efficiency",
+        "time-related constraints"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "時間管理",
+          "ja": [
+            "時間管理",
+            "時間の最適化",
+            "時間配分"
+          ],
+          "en": [
+            "time management",
+            "time optimization",
+            "time allocation"
+          ]
+        },
+        {
+          "facet": "家事効率",
+          "ja": [
+            "家事効率",
+            "家事の最適化",
+            "家事の管理"
+          ],
+          "en": [
+            "household efficiency",
+            "household optimization",
+            "household management"
+          ]
+        },
+        {
+          "facet": "育児支援",
+          "ja": [
+            "育児支援",
+            "子どもとの時間",
+            "育児の効率化"
+          ],
+          "en": [
+            "childcare support",
+            "time with children",
+            "childcare efficiency"
+          ]
+        },
+        {
+          "facet": "時間の制約",
+          "ja": [
+            "時間の制約",
+            "時間的制約",
+            "時間的な制約"
+          ],
+          "en": [
+            "time constraints",
+            "temporal constraints",
+            "time-related constraints"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "時間管理や家事効率の研究",
+          "query": "(時間管理 OR 時間の最適化 OR 時間配分) AND (家事効率 OR 家事の最適化 OR 家事の管理) AND (育児支援 OR 子どもとの時間 OR 育児の効率化) AND (時間の制約 OR 時間的制約)",
+          "aim": "時間管理や家事の効率化に関する文献を見つける"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "Research on time management and household efficiency",
+          "query": "(time management OR time optimization OR time allocation) AND (household efficiency OR household optimization OR household management) AND (childcare support OR time with children OR childcare efficiency) AND (time constraints OR temporal constraints)",
+          "aim": "Find literature on time management and household efficiency"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "家事や育児に関連する技術",
+          "query": "(時間管理 OR 時間の最適化 OR 時間配分) AND (家事効率 OR 家事の最適化 OR 家事の管理) AND (育児支援 OR 子どもとの時間 OR 育児の効率化) AND (時間の制約 OR 時間的制約)",
+          "aim": "家事や育児に関連する特許を見つける"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "Technologies related to household chores and childcare",
+          "query": "(time management OR time optimization OR time allocation) AND (household efficiency OR household optimization OR household management) AND (childcare support OR time with children OR childcare efficiency) AND (time constraints OR temporal constraints)",
+          "aim": "Find patents related to household chores and childcare"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "ライフスタイル",
+          "ワークライフバランス",
+          "時短",
+          "効率的な家事",
+          "家庭の時間管理"
+        ],
+        "en": [
+          "lifestyle",
+          "work-life balance",
+          "time-saving",
+          "efficient household chores",
+          "family time management"
+        ]
+      }
+    },
+    {
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-002",
+      "subproblem_name": "料理にかかる時間の短縮",
+      "ja": [
+        "料理効率",
+        "調理器具",
+        "時短レシピ",
+        "時間制約",
+        "時短調理",
+        "キッチンガジェット",
+        "簡単レシピ",
+        "準備時間",
+        "簡便調理",
+        "調理機器",
+        "夕食レシピ",
+        "効率的な時間管理"
+      ],
+      "en": [
+        "cooking efficiency",
+        "cooking utensils",
+        "time-saving recipes",
+        "time constraint",
+        "time-saving cooking",
+        "kitchen gadgets",
+        "easy recipes",
+        "preparation time",
+        "convenient cooking",
+        "cooking appliances",
+        "dinner recipes",
+        "efficient time management"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "調理効率",
+          "ja": [
+            "料理効率",
+            "時短調理",
+            "簡便調理"
+          ],
+          "en": [
+            "cooking efficiency",
+            "time-saving cooking",
+            "convenient cooking"
+          ]
+        },
+        {
+          "facet": "調理器具",
+          "ja": [
+            "調理器具",
+            "キッチンガジェット",
+            "調理機器"
+          ],
+          "en": [
+            "cooking utensils",
+            "kitchen gadgets",
+            "cooking appliances"
+          ]
+        },
+        {
+          "facet": "レシピ",
+          "ja": [
+            "時短レシピ",
+            "簡単レシピ",
+            "夕食レシピ"
+          ],
+          "en": [
+            "time-saving recipes",
+            "easy recipes",
+            "dinner recipes"
+          ]
+        },
+        {
+          "facet": "時間の制約",
+          "ja": [
+            "時間制約",
+            "準備時間",
+            "効率的な時間管理"
+          ],
+          "en": [
+            "time constraint",
+            "preparation time",
+            "efficient time management"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "料理効率化",
+          "query": "(料理効率 OR 時短調理 OR 簡便調理) AND (調理器具 OR キッチンガジェット OR 調理機器) AND (時短レシピ OR 簡単レシピ OR 夕食レシピ) AND (時間制約 OR 準備時間 OR 効率的な時間管理)",
+          "aim": "料理効率を向上させる方法や器具についての文献を見つけたい"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "調理器具の革新",
+          "query": "(料理効率 OR 時短調理 OR 簡便調理) AND (調理器具 OR キッチンガジェット OR 調理機器) AND (時間制約 OR 準備時間 OR 効率的な時間管理)",
+          "aim": "夕食準備を短縮するための新しい調理器具に関する特許を見つけたい"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "cooking efficiency improvement",
+          "query": "(cooking efficiency OR time-saving cooking OR convenient cooking) AND (cooking utensils OR kitchen gadgets OR cooking appliances) AND (time-saving recipes OR easy recipes OR dinner recipes) AND (time constraint OR preparation time OR efficient time management)",
+          "aim": "Methods and tools to improve cooking efficiency in literature"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "innovation in cooking tools",
+          "query": "(cooking efficiency OR time-saving cooking OR convenient cooking) AND (cooking utensils OR kitchen gadgets OR cooking appliances) AND (time constraint OR preparation time OR efficient time management)",
+          "aim": "Patents related to new cooking tools that shorten dinner preparation time"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "料理時短",
+          "効率的な調理法",
+          "自炊支援",
+          "調理プロセスの最適化"
+        ],
+        "en": [
+          "cooking shortcuts",
+          "efficient cooking methods",
+          "home cooking support",
+          "cooking process optimization"
+        ]
+      }
+    }
+  ],
+  "merged": {
+    "ja": [
+      "時間管理",
+      "料理効率",
+      "家事効率",
+      "調理器具",
+      "育児支援",
+      "時短レシピ",
+      "時間の制約",
+      "時間制約",
+      "時間の最適化",
+      "時短調理",
+      "家事の最適化",
+      "キッチンガジェット",
+      "子どもとの時間",
+      "簡単レシピ",
+      "時間的制約",
+      "準備時間",
+      "時間配分",
+      "簡便調理",
+      "家事の管理",
+      "調理機器",
+      "育児の効率化",
+      "夕食レシピ",
+      "時間的な制約",
+      "効率的な時間管理"
+    ],
+    "en": [
+      "time management",
+      "cooking efficiency",
+      "household efficiency",
+      "cooking utensils",
+      "childcare support",
+      "time-saving recipes",
+      "time constraints",
+      "time constraint",
+      "time optimization",
+      "time-saving cooking",
+      "household optimization",
+      "kitchen gadgets",
+      "time with children",
+      "easy recipes",
+      "temporal constraints",
+      "preparation time",
+      "time allocation",
+      "convenient cooking",
+      "household management",
+      "cooking appliances",
+      "childcare efficiency",
+      "dinner recipes",
+      "time-related constraints",
+      "efficient time management"
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "condition": "C",
+  "model": "gpt-4o-mini",
+  "temperature": 0.7,
+  "pattern_id": "DP-002",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "prompt_fields": [
+    "description",
+    "decomposition_axis",
+    "linked_ir_items",
+    "search_intent",
+    "constraints"
+  ],
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-003",
+      "subproblem_name": "手作りの納得感を維持するための工夫",
+      "ja": [
+        "手作り料理",
+        "栄養バランス",
+        "料理の工夫",
+        "効率的な料理",
+        "健康的な食事",
+        "調理技術",
+        "時短レシピ",
+        "アイデア"
+      ],
+      "en": [
+        "homemade cooking",
+        "nutritional balance",
+        "cooking tricks",
+        "efficient cooking",
+        "healthy meals",
+        "cooking techniques",
+        "time-saving recipes",
+        "ideas"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "手作り料理の効率化",
+          "ja": [
+            "手作り料理",
+            "効率的な料理",
+            "時短レシピ"
+          ],
+          "en": [
+            "homemade cooking",
+            "efficient cooking",
+            "time-saving recipes"
+          ]
+        },
+        {
+          "facet": "栄養バランス",
+          "ja": [
+            "栄養バランス",
+            "健康的な食事"
+          ],
+          "en": [
+            "nutritional balance",
+            "healthy meals"
+          ]
+        },
+        {
+          "facet": "工夫や技術",
+          "ja": [
+            "料理の工夫",
+            "調理技術",
+            "アイデア"
+          ],
+          "en": [
+            "cooking tricks",
+            "cooking techniques",
+            "ideas"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "料理学",
+          "query": "(手作り料理 OR 効率的な料理 OR 時短レシピ) AND (栄養バランス OR 健康的な食事) AND (料理の工夫 OR 調理技術 OR アイデア)",
+          "aim": "手作り料理の工夫や時短レシピに関する情報を探す"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "cooking technology",
+          "query": "(homemade cooking OR efficient cooking OR time-saving recipes) AND (nutritional balance OR healthy meals) AND (cooking tricks OR cooking techniques OR ideas)",
+          "aim": "手作り料理の工夫や時短レシピに関する情報を探す"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "料理の時短",
+          "健康的なレシピ",
+          "家庭料理",
+          "調理効率"
+        ],
+        "en": [
+          "cooking shortcuts",
+          "healthy recipes",
+          "home cooking",
+          "cooking efficiency"
+        ]
+      }
+    },
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-004",
+      "subproblem_name": "外食や総菜利用に対する心理的障壁",
+      "ja": [
+        "心理的抵抗",
+        "外食",
+        "手作りの価値",
+        "抵抗感軽減",
+        "心理的要因",
+        "総菜",
+        "健康志向",
+        "心理的アプローチ",
+        "認知バイアス",
+        "食品選択",
+        "品質重視",
+        "フードマインドフルネス"
+      ],
+      "en": [
+        "psychological resistance",
+        "eating out",
+        "value of homemade",
+        "resistance reduction",
+        "psychological factors",
+        "prepared meals",
+        "health-conscious",
+        "psychological approaches",
+        "cognitive bias",
+        "food choice",
+        "quality-oriented",
+        "food mindfulness"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "心理的要因",
+          "ja": [
+            "心理的抵抗",
+            "心理的要因",
+            "認知バイアス"
+          ],
+          "en": [
+            "psychological resistance",
+            "psychological factors",
+            "cognitive bias"
+          ]
+        },
+        {
+          "facet": "外食・総菜の利用",
+          "ja": [
+            "外食",
+            "総菜",
+            "食品選択"
+          ],
+          "en": [
+            "eating out",
+            "prepared meals",
+            "food choice"
+          ]
+        },
+        {
+          "facet": "価値観",
+          "ja": [
+            "手作りの価値",
+            "健康志向",
+            "品質重視"
+          ],
+          "en": [
+            "value of homemade",
+            "health-conscious",
+            "quality-oriented"
+          ]
+        },
+        {
+          "facet": "改善策",
+          "ja": [
+            "抵抗感軽減",
+            "心理的アプローチ",
+            "フードマインドフルネス"
+          ],
+          "en": [
+            "resistance reduction",
+            "psychological approaches",
+            "food mindfulness"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "心理学・食品科学",
+          "query": "(心理的抵抗 OR 心理的要因 OR 認知バイアス) AND (外食 OR 総菜 OR 食品選択) AND (手作りの価値 OR 健康志向 OR 品質重視) AND (抵抗感軽減 OR 心理的アプローチ OR フードマインドフルネス)",
+          "aim": "外食や総菜の利用に関する心理的要因や改善策について調査する"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "psychology and food science",
+          "query": "(psychological resistance OR psychological factors OR cognitive bias) AND (eating out OR prepared meals OR food choice) AND (value of homemade OR health-conscious OR quality-oriented) AND (resistance reduction OR psychological approaches OR food mindfulness)",
+          "aim": "Investigate psychological factors and improvement measures regarding the use of eating out and prepared meals"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "食品技術・心理学",
+          "query": "(心理的抵抗 OR 心理的要因 OR 認知バイアス) AND (外食 OR 総菜 OR 食品選択) AND (手作りの価値 OR 健康志向 OR 品質重視) AND (抵抗感軽減 OR 心理的アプローチ OR フードマインドフルネス)",
+          "aim": "外食や総菜の利用に関する心理的要因や改善策について調査する特許"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "food technology and psychology",
+          "query": "(psychological resistance OR psychological factors OR cognitive bias) AND (eating out OR prepared meals OR food choice) AND (value of homemade OR health-conscious OR quality-oriented) AND (resistance reduction OR psychological approaches OR food mindfulness)",
+          "aim": "Patents investigating psychological factors and improvement measures regarding the use of eating out and prepared meals"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "食文化",
+          "食事選択",
+          "ライフスタイル",
+          "健康",
+          "便利さ"
+        ],
+        "en": [
+          "food culture",
+          "meal selection",
+          "lifestyle",
+          "health",
+          "convenience"
+        ]
+      }
+    }
+  ],
+  "merged": {
+    "ja": [
+      "手作り料理",
+      "心理的抵抗",
+      "栄養バランス",
+      "外食",
+      "料理の工夫",
+      "手作りの価値",
+      "効率的な料理",
+      "抵抗感軽減",
+      "健康的な食事",
+      "心理的要因",
+      "調理技術",
+      "総菜",
+      "時短レシピ",
+      "健康志向",
+      "アイデア",
+      "心理的アプローチ",
+      "認知バイアス",
+      "食品選択",
+      "品質重視",
+      "フードマインドフルネス"
+    ],
+    "en": [
+      "homemade cooking",
+      "psychological resistance",
+      "nutritional balance",
+      "eating out",
+      "cooking tricks",
+      "value of homemade",
+      "efficient cooking",
+      "resistance reduction",
+      "healthy meals",
+      "psychological factors",
+      "cooking techniques",
+      "prepared meals",
+      "time-saving recipes",
+      "health-conscious",
+      "ideas",
+      "psychological approaches",
+      "cognitive bias",
+      "food choice",
+      "quality-oriented",
+      "food mindfulness"
+    ]
+  }
+}

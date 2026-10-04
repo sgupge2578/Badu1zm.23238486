@@ -1,0 +1,320 @@
+{
+  "condition": "C",
+  "model": "gpt-4o-mini",
+  "temperature": 0.7,
+  "pattern_id": "DP-003",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "prompt_fields": [
+    "description",
+    "decomposition_axis",
+    "linked_ir_items",
+    "search_intent",
+    "constraints"
+  ],
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-005",
+      "subproblem_name": "家事による心理的ストレスの軽減",
+      "ja": [
+        "心理的負担",
+        "家事管理",
+        "勤務ストレス",
+        "時間の制約",
+        "メンタルストレス",
+        "家事効率",
+        "仕事の圧力",
+        "時間管理"
+      ],
+      "en": [
+        "psychological burden",
+        "housework management",
+        "work stress",
+        "time constraints",
+        "mental stress",
+        "household efficiency",
+        "job pressure",
+        "time management"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "psychological_burden",
+          "ja": [
+            "心理的負担",
+            "メンタルストレス"
+          ],
+          "en": [
+            "psychological burden",
+            "mental stress"
+          ]
+        },
+        {
+          "facet": "housework_management",
+          "ja": [
+            "家事管理",
+            "家事効率"
+          ],
+          "en": [
+            "housework management",
+            "household efficiency"
+          ]
+        },
+        {
+          "facet": "work_stress",
+          "ja": [
+            "勤務ストレス",
+            "仕事の圧力"
+          ],
+          "en": [
+            "work stress",
+            "job pressure"
+          ]
+        },
+        {
+          "facet": "time_constraints",
+          "ja": [
+            "時間の制約",
+            "時間管理"
+          ],
+          "en": [
+            "time constraints",
+            "time management"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "心理学・家事管理に関する研究",
+          "query": "(心理的負担 OR メンタルストレス) AND (家事管理 OR 家事効率) AND (勤務ストレス OR 仕事の圧力) AND (時間の制約 OR 時間管理)",
+          "aim": "家事の心理的負担を軽減する方法や研究を見つけたい"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "Psychology and housework management research",
+          "query": "(psychological burden OR mental stress) AND (housework management OR household efficiency) AND (work stress OR job pressure) AND (time constraints OR time management)",
+          "aim": "Find methods and research to reduce the psychological burden of housework"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "家事関連の技術",
+          "query": "(心理的負担 OR メンタルストレス) AND (家事管理 OR 家事効率) AND (勤務ストレス OR 仕事の圧力) AND (時間の制約 OR 時間管理)",
+          "aim": "家事の心理的負担を軽減するための技術やアイデアを見つけたい"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "Technologies related to housework",
+          "query": "(psychological burden OR mental stress) AND (housework management OR household efficiency) AND (work stress OR job pressure) AND (time constraints OR time management)",
+          "aim": "Find technologies and ideas to alleviate the psychological burden of housework"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "家事の負担",
+          "ストレス軽減",
+          "家庭内役割",
+          "時間の使い方",
+          "効率的な家事"
+        ],
+        "en": [
+          "burden of housework",
+          "stress reduction",
+          "household roles",
+          "time usage",
+          "efficient housework"
+        ]
+      }
+    },
+    {
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-006",
+      "subproblem_name": "子どもとの情緒的な関わりを増やす方法",
+      "ja": [
+        "親子関係",
+        "心理的負担",
+        "環境作り",
+        "時間の制約",
+        "情緒的なつながり",
+        "親子のつながり",
+        "ストレス",
+        "家庭環境",
+        "短時間",
+        "情緒的サポート",
+        "親子のコミュニケーション",
+        "感情的負担",
+        "遊び場の設計",
+        "平日",
+        "感情的結びつき"
+      ],
+      "en": [
+        "parent-child relationship",
+        "psychological burden",
+        "environment creation",
+        "time constraints",
+        "emotional connection",
+        "parent-child bonding",
+        "stress",
+        "home environment",
+        "short duration",
+        "emotional support",
+        "parent-child communication",
+        "emotional burden",
+        "playground design",
+        "weekday",
+        "emotional bonding"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "親子関係",
+          "ja": [
+            "親子関係",
+            "親子のつながり",
+            "親子のコミュニケーション"
+          ],
+          "en": [
+            "parent-child relationship",
+            "parent-child bonding",
+            "parent-child communication"
+          ]
+        },
+        {
+          "facet": "心理的負担",
+          "ja": [
+            "心理的負担",
+            "ストレス",
+            "感情的負担"
+          ],
+          "en": [
+            "psychological burden",
+            "stress",
+            "emotional burden"
+          ]
+        },
+        {
+          "facet": "環境作り",
+          "ja": [
+            "環境作り",
+            "家庭環境",
+            "遊び場の設計"
+          ],
+          "en": [
+            "environment creation",
+            "home environment",
+            "playground design"
+          ]
+        },
+        {
+          "facet": "時間の制約",
+          "ja": [
+            "時間の制約",
+            "短時間",
+            "平日"
+          ],
+          "en": [
+            "time constraints",
+            "short duration",
+            "weekday"
+          ]
+        },
+        {
+          "facet": "情緒的なつながり",
+          "ja": [
+            "情緒的なつながり",
+            "情緒的サポート",
+            "感情的結びつき"
+          ],
+          "en": [
+            "emotional connection",
+            "emotional support",
+            "emotional bonding"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "親子関係の向上に関する研究",
+          "query": "(親子関係 OR 親子のつながり OR 親子のコミュニケーション) AND (心理的負担 OR ストレス OR 感情的負担) AND (環境作り OR 家庭環境 OR 遊び場の設計) AND (時間の制約 OR 短時間 OR 平日) AND (情緒的なつながり OR 情緒的サポート OR 感情的結びつき)",
+          "aim": "親子関係を向上させる方法や環境作りに関する文献を探す"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "practical examples for enhancing parent-child relationships",
+          "query": "(parent-child relationship OR parent-child bonding OR parent-child communication) AND (psychological burden OR stress OR emotional burden) AND (environment creation OR home environment OR playground design) AND (time constraints OR short duration OR weekday) AND (emotional connection OR emotional support OR emotional bonding)",
+          "aim": "親子関係を向上させるための具体的な方法や環境作りに関する特許を探す"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "育児",
+          "家庭の幸福感",
+          "親子活動",
+          "心理的健康"
+        ],
+        "en": [
+          "child-rearing",
+          "family well-being",
+          "parent-child activities",
+          "psychological health"
+        ]
+      }
+    }
+  ],
+  "merged": {
+    "ja": [
+      "心理的負担",
+      "親子関係",
+      "家事管理",
+      "勤務ストレス",
+      "環境作り",
+      "時間の制約",
+      "メンタルストレス",
+      "情緒的なつながり",
+      "家事効率",
+      "親子のつながり",
+      "仕事の圧力",
+      "ストレス",
+      "時間管理",
+      "家庭環境",
+      "短時間",
+      "情緒的サポート",
+      "親子のコミュニケーション",
+      "感情的負担",
+      "遊び場の設計",
+      "平日",
+      "感情的結びつき"
+    ],
+    "en": [
+      "psychological burden",
+      "parent-child relationship",
+      "housework management",
+      "work stress",
+      "environment creation",
+      "time constraints",
+      "mental stress",
+      "emotional connection",
+      "household efficiency",
+      "parent-child bonding",
+      "job pressure",
+      "stress",
+      "time management",
+      "home environment",
+      "short duration",
+      "emotional support",
+      "parent-child communication",
+      "emotional burden",
+      "playground design",
+      "weekday",
+      "emotional bonding"
+    ]
+  }
+}

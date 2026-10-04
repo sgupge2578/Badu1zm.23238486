@@ -1,0 +1,840 @@
+{
+  "condition": "C",
+  "model": "gpt-5.5",
+  "temperature": null,
+  "pattern_id": "DP-002",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "prompt_fields": [
+    "description",
+    "decomposition_axis",
+    "linked_ir_items",
+    "search_intent",
+    "constraints"
+  ],
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-003",
+      "subproblem_name": "手作りの納得感を維持するための工夫",
+      "ja": [
+        "手作り料理",
+        "時短調理",
+        "栄養バランス",
+        "下ごしらえ",
+        "調理キット",
+        "レシピ最適化",
+        "自炊",
+        "効率的調理",
+        "バランス献立",
+        "作り置き",
+        "食材キット",
+        "献立支援",
+        "家庭料理",
+        "調理時間短縮",
+        "栄養管理",
+        "ミールプレップ",
+        "下処理済み食材",
+        "レシピ推薦",
+        "手作り",
+        "調理効率",
+        "健康的な食事",
+        "調理計画",
+        "カット野菜",
+        "調理手順提示",
+        "家庭内調理",
+        "短時間調理",
+        "栄養適正",
+        "調理工程設計",
+        "半調理食材",
+        "献立作成"
+      ],
+      "en": [
+        "home cooking",
+        "time-saving cooking",
+        "balanced nutrition",
+        "meal prep",
+        "meal kit",
+        "recipe optimization",
+        "homemade meals",
+        "cooking efficiency",
+        "nutritional balance",
+        "batch cooking",
+        "ingredient kit",
+        "menu planning support",
+        "scratch cooking",
+        "reduced cooking time",
+        "nutrition management",
+        "mise en place",
+        "pre-prepared ingredients",
+        "recipe recommendation",
+        "home-prepared meals",
+        "quick cooking",
+        "healthy meals",
+        "meal planning",
+        "cut vegetables",
+        "cooking instruction system",
+        "domestic cooking",
+        "efficient meal preparation",
+        "nutrient adequacy",
+        "cooking workflow design",
+        "partially prepared ingredients"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "手作り性・家庭料理",
+          "ja": [
+            "手作り料理",
+            "自炊",
+            "家庭料理",
+            "手作り",
+            "家庭内調理"
+          ],
+          "en": [
+            "home cooking",
+            "homemade meals",
+            "scratch cooking",
+            "home-prepared meals",
+            "domestic cooking"
+          ]
+        },
+        {
+          "facet": "効率化・時短",
+          "ja": [
+            "時短調理",
+            "効率的調理",
+            "調理時間短縮",
+            "調理効率",
+            "短時間調理"
+          ],
+          "en": [
+            "time-saving cooking",
+            "cooking efficiency",
+            "reduced cooking time",
+            "quick cooking",
+            "efficient meal preparation"
+          ]
+        },
+        {
+          "facet": "栄養バランス・健康性",
+          "ja": [
+            "栄養バランス",
+            "バランス献立",
+            "栄養管理",
+            "健康的な食事",
+            "栄養適正"
+          ],
+          "en": [
+            "balanced nutrition",
+            "nutritional balance",
+            "nutrition management",
+            "healthy meals",
+            "nutrient adequacy"
+          ]
+        },
+        {
+          "facet": "下ごしらえ・作り置き・調理計画",
+          "ja": [
+            "下ごしらえ",
+            "作り置き",
+            "ミールプレップ",
+            "調理計画",
+            "調理工程設計"
+          ],
+          "en": [
+            "meal prep",
+            "batch cooking",
+            "mise en place",
+            "meal planning",
+            "cooking workflow design"
+          ]
+        },
+        {
+          "facet": "手作り支援食材・キット",
+          "ja": [
+            "調理キット",
+            "食材キット",
+            "下処理済み食材",
+            "カット野菜",
+            "半調理食材"
+          ],
+          "en": [
+            "meal kit",
+            "ingredient kit",
+            "pre-prepared ingredients",
+            "cut vegetables",
+            "partially prepared ingredients"
+          ]
+        },
+        {
+          "facet": "レシピ・献立支援",
+          "ja": [
+            "レシピ最適化",
+            "献立支援",
+            "レシピ推薦",
+            "調理手順提示",
+            "献立作成"
+          ],
+          "en": [
+            "recipe optimization",
+            "menu planning support",
+            "recipe recommendation",
+            "cooking instruction system",
+            "meal planning"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "家政学・栄養学・食生活研究の方向から探す",
+          "query": "(手作り料理 OR 自炊 OR 家庭料理) AND (時短調理 OR 効率的調理 OR 調理時間短縮 OR 短時間調理) AND (栄養バランス OR バランス献立 OR 栄養管理 OR 健康的な食事)",
+          "aim": "栄養バランスを保ちながら手作り料理を効率化するレシピ、献立、調理行動の研究を見つける"
+        },
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "調理科学・調理工程・生活工学の方向から探す",
+          "query": "(家庭料理 OR 自炊 OR 手作り料理) AND (下ごしらえ OR 作り置き OR ミールプレップ OR 調理計画 OR 調理工程設計) AND (調理効率 OR 効率的調理 OR 調理時間短縮)",
+          "aim": "手作り感を維持しつつ調理工程を短縮する段取り、下処理、作り置きの方法を見つける"
+        },
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "情報科学・推薦システム・献立支援の方向から探す",
+          "query": "(献立支援 OR レシピ最適化 OR レシピ推薦 OR 調理手順提示 OR 献立作成) AND (自炊 OR 手作り料理 OR 家庭料理) AND (栄養バランス OR 栄養管理 OR 調理時間短縮 OR 調理効率)",
+          "aim": "栄養と調理時間を同時に考慮した手作り向け献立支援・レシピ推薦技術を見つける"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "Food studies, nutrition, and home economics",
+          "query": "(\"home cooking\" OR \"homemade meals\" OR \"scratch cooking\" OR \"home-prepared meals\") AND (\"time-saving cooking\" OR \"cooking efficiency\" OR \"reduced cooking time\" OR \"quick cooking\") AND (\"balanced nutrition\" OR \"nutritional balance\" OR \"nutrition management\" OR \"healthy meals\")",
+          "aim": "Find studies on efficient home cooking practices and recipes that maintain nutritional balance and a homemade character"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "Cooking science, workflow design, and domestic engineering",
+          "query": "(\"home cooking\" OR \"homemade meals\" OR \"domestic cooking\") AND (\"meal prep\" OR \"batch cooking\" OR \"mise en place\" OR \"meal planning\" OR \"cooking workflow design\") AND (\"cooking efficiency\" OR \"efficient meal preparation\" OR \"reduced cooking time\")",
+          "aim": "Find methods for streamlining preparation, batch cooking, and workflow while keeping meals home-prepared"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "Information systems, recommender systems, and meal planning",
+          "query": "(\"recipe optimization\" OR \"menu planning support\" OR \"recipe recommendation\" OR \"cooking instruction system\" OR \"meal planning\") AND (\"home cooking\" OR \"homemade meals\" OR \"scratch cooking\") AND (\"nutritional balance\" OR \"nutrition management\" OR \"cooking time\" OR \"cooking efficiency\")",
+          "aim": "Find systems and algorithms that optimize homemade meal plans or recipes for nutrition and shorter preparation time"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "調理機器・キッチン家電・調理支援装置の方向から探す",
+          "query": "(家庭料理 OR 手作り料理 OR 自炊 OR 家庭内調理) AND (調理時間短縮 OR 時短調理 OR 効率的調理 OR 調理効率) AND (調理装置 OR 調理支援装置 OR キッチン機器 OR 調理機器) AND (栄養バランス OR 献立 OR 栄養管理)",
+          "aim": "手作り調理を支援し、調理時間短縮と栄養管理を両立する機器・装置の特許を見つける"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "食材キット・半調理食材・食品加工の方向から探す",
+          "query": "(調理キット OR 食材キット OR 下処理済み食材 OR カット野菜 OR 半調理食材) AND (手作り OR 家庭料理 OR 自炊) AND (時短調理 OR 調理時間短縮 OR 効率的調理) AND (栄養バランス OR 栄養管理 OR バランス献立)",
+          "aim": "手作り感を損なわず調理を効率化する食材キット、下処理済み食材、半調理食材の特許を見つける"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "献立作成ソフトウェア・レシピ提示システムの方向から探す",
+          "query": "(献立支援 OR レシピ最適化 OR レシピ推薦 OR 調理手順提示 OR 献立作成) AND (栄養バランス OR 栄養管理 OR 栄養適正) AND (調理時間短縮 OR 調理効率 OR 効率的調理) AND (家庭料理 OR 手作り料理 OR 自炊)",
+          "aim": "栄養条件と調理効率を考慮して手作り料理を支援するソフトウェア・システム特許を見つける"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "Cooking appliances, kitchen devices, and cooking support apparatus",
+          "query": "(\"home cooking\" OR \"homemade meals\" OR \"scratch cooking\" OR \"domestic cooking\") AND (\"reduced cooking time\" OR \"time-saving cooking\" OR \"cooking efficiency\" OR \"quick cooking\") AND (\"cooking apparatus\" OR \"cooking support device\" OR \"kitchen appliance\" OR \"cooking device\") AND (\"balanced nutrition\" OR \"menu planning\" OR \"nutrition management\")",
+          "aim": "Find patents for appliances or support devices that enable efficient homemade cooking while considering nutritional balance"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "Meal kits, prepared ingredients, and food processing technologies",
+          "query": "(\"meal kit\" OR \"ingredient kit\" OR \"pre-prepared ingredients\" OR \"cut vegetables\" OR \"partially prepared ingredients\") AND (\"homemade\" OR \"home cooking\" OR \"scratch cooking\") AND (\"time-saving cooking\" OR \"reduced preparation time\" OR \"cooking efficiency\") AND (\"balanced nutrition\" OR \"nutrition management\" OR \"nutritional balance\")",
+          "aim": "Find patents on kits or prepared ingredients that reduce cooking effort while preserving a homemade cooking experience"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "Meal planning software, recipe recommendation, and cooking instruction systems",
+          "query": "(\"menu planning support\" OR \"recipe optimization\" OR \"recipe recommendation\" OR \"cooking instruction system\" OR \"meal planning\") AND (\"balanced nutrition\" OR \"nutrition management\" OR \"nutrient adequacy\") AND (\"reduced cooking time\" OR \"cooking efficiency\" OR \"efficient meal preparation\") AND (\"home cooking\" OR \"homemade meals\" OR \"scratch cooking\")",
+          "aim": "Find patents on systems that generate or guide homemade recipes considering both nutrition and efficient preparation"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "内食",
+          "おうちごはん",
+          "家庭内食",
+          "段取り",
+          "省力化",
+          "家事負担",
+          "調理負担",
+          "ワンパン調理",
+          "冷凍保存",
+          "冷蔵保存",
+          "常備菜",
+          "同時調理",
+          "食材ロス削減",
+          "栄養密度",
+          "食事パターン",
+          "パーソナライズ献立",
+          "ライフスタイル介入",
+          "調理スキル",
+          "簡便化",
+          "健康志向"
+        ],
+        "en": [
+          "at-home eating",
+          "home meal replacement",
+          "domestic food preparation",
+          "kitchen workflow",
+          "labor saving",
+          "household workload",
+          "cooking burden",
+          "one-pan cooking",
+          "freezer meals",
+          "ready-to-cook",
+          "cook-chill",
+          "make-ahead meals",
+          "parallel cooking",
+          "food waste reduction",
+          "nutrient density",
+          "dietary pattern",
+          "personalized meal planning",
+          "lifestyle intervention",
+          "cooking skills",
+          "convenience cooking"
+        ]
+      }
+    },
+    {
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-004",
+      "subproblem_name": "外食や総菜利用に対する心理的障壁",
+      "ja": [
+        "外食",
+        "心理的抵抗",
+        "手作り",
+        "受容",
+        "フレーミング",
+        "半調理",
+        "健康感",
+        "中食",
+        "抵抗感",
+        "家庭料理",
+        "態度変容",
+        "ナッジ",
+        "仕上げ調理",
+        "栄養",
+        "惣菜",
+        "罪悪感",
+        "自炊",
+        "利用意向",
+        "情報提示",
+        "共同調理",
+        "安全性",
+        "調理済み食品",
+        "後ろめたさ",
+        "手料理",
+        "購買意向",
+        "透明性",
+        "カスタマイズ",
+        "原材料",
+        "テイクアウト",
+        "ためらい",
+        "家族への配慮",
+        "正当化",
+        "ストーリーテリング",
+        "アレンジ",
+        "鮮度",
+        "デリバリー",
+        "不安",
+        "母親規範",
+        "納得感",
+        "推奨",
+        "ひと手間",
+        "品質保証",
+        "ミールキット",
+        "スティグマ",
+        "食の価値観",
+        "満足感",
+        "パーソナライズ",
+        "調理体験",
+        "信頼"
+      ],
+      "en": [
+        "eating out",
+        "psychological resistance",
+        "homemade",
+        "acceptance",
+        "framing",
+        "semi-prepared",
+        "healthfulness",
+        "restaurant meals",
+        "reluctance",
+        "home cooking",
+        "attitude change",
+        "nudging",
+        "finishing cooking",
+        "nutrition",
+        "ready-made meals",
+        "guilt",
+        "cooking from scratch",
+        "usage intention",
+        "information provision",
+        "co-cooking",
+        "food safety",
+        "prepared foods",
+        "ambivalence",
+        "family care",
+        "purchase intention",
+        "transparency",
+        "customization",
+        "ingredients",
+        "takeout",
+        "hesitation",
+        "maternal norms",
+        "justification",
+        "storytelling",
+        "recipe adaptation",
+        "freshness",
+        "food delivery",
+        "anxiety",
+        "food values",
+        "perceived legitimacy",
+        "recommendation",
+        "final touch",
+        "quality assurance",
+        "meal kits",
+        "stigma",
+        "domestic foodwork",
+        "satisfaction",
+        "personalization",
+        "cooking experience",
+        "trust"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "利用対象・食形態",
+          "ja": [
+            "外食",
+            "中食",
+            "惣菜",
+            "調理済み食品",
+            "テイクアウト",
+            "デリバリー",
+            "ミールキット"
+          ],
+          "en": [
+            "eating out",
+            "restaurant meals",
+            "ready-made meals",
+            "prepared foods",
+            "takeout",
+            "food delivery",
+            "meal kits"
+          ]
+        },
+        {
+          "facet": "心理的抵抗・否定感情",
+          "ja": [
+            "心理的抵抗",
+            "抵抗感",
+            "罪悪感",
+            "後ろめたさ",
+            "ためらい",
+            "不安",
+            "スティグマ"
+          ],
+          "en": [
+            "psychological resistance",
+            "reluctance",
+            "guilt",
+            "ambivalence",
+            "hesitation",
+            "anxiety",
+            "stigma"
+          ]
+        },
+        {
+          "facet": "価値観・手作り志向",
+          "ja": [
+            "手作り",
+            "家庭料理",
+            "自炊",
+            "手料理",
+            "家族への配慮",
+            "母親規範",
+            "食の価値観"
+          ],
+          "en": [
+            "homemade",
+            "home cooking",
+            "cooking from scratch",
+            "family care",
+            "maternal norms",
+            "food values",
+            "domestic foodwork"
+          ]
+        },
+        {
+          "facet": "受容・態度変容",
+          "ja": [
+            "受容",
+            "態度変容",
+            "利用意向",
+            "購買意向",
+            "正当化",
+            "納得感",
+            "満足感"
+          ],
+          "en": [
+            "acceptance",
+            "attitude change",
+            "usage intention",
+            "purchase intention",
+            "justification",
+            "perceived legitimacy",
+            "satisfaction"
+          ]
+        },
+        {
+          "facet": "抵抗低減施策・コミュニケーション",
+          "ja": [
+            "フレーミング",
+            "ナッジ",
+            "情報提示",
+            "透明性",
+            "ストーリーテリング",
+            "推奨",
+            "パーソナライズ"
+          ],
+          "en": [
+            "framing",
+            "nudging",
+            "information provision",
+            "transparency",
+            "storytelling",
+            "recommendation",
+            "personalization"
+          ]
+        },
+        {
+          "facet": "手作り感・参加感を残す仕組み",
+          "ja": [
+            "半調理",
+            "仕上げ調理",
+            "共同調理",
+            "カスタマイズ",
+            "アレンジ",
+            "ひと手間",
+            "調理体験"
+          ],
+          "en": [
+            "semi-prepared",
+            "finishing cooking",
+            "co-cooking",
+            "customization",
+            "recipe adaptation",
+            "final touch",
+            "cooking experience"
+          ]
+        },
+        {
+          "facet": "信頼・品質・健康感",
+          "ja": [
+            "健康感",
+            "栄養",
+            "安全性",
+            "原材料",
+            "鮮度",
+            "品質保証",
+            "信頼"
+          ],
+          "en": [
+            "healthfulness",
+            "nutrition",
+            "food safety",
+            "ingredients",
+            "freshness",
+            "quality assurance",
+            "trust"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "消費者心理・マーケティング研究の方向",
+          "query": "(外食 OR 中食 OR 惣菜 OR 調理済み食品 OR テイクアウト OR デリバリー) AND (心理的抵抗 OR 抵抗感 OR 罪悪感 OR 後ろめたさ OR ためらい) AND (手作り OR 家庭料理 OR 自炊 OR 手料理 OR 食の価値観) AND (受容 OR 態度変容 OR 利用意向 OR 正当化 OR 納得感)",
+          "aim": "外食・惣菜利用に対する抵抗感や罪悪感が、手作り志向や家庭料理の価値観とどのように関係するかを見つける"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "consumer psychology and marketing research",
+          "query": "(\"eating out\" OR \"restaurant meals\" OR \"ready-made meals\" OR \"prepared foods\" OR takeout OR \"food delivery\") AND (\"psychological resistance\" OR reluctance OR guilt OR ambivalence OR hesitation OR stigma) AND (homemade OR \"home cooking\" OR \"cooking from scratch\" OR \"food values\" OR \"domestic foodwork\") AND (acceptance OR \"attitude change\" OR \"usage intention\" OR justification OR \"perceived legitimacy\")",
+          "aim": "Find studies on psychological barriers, guilt, and legitimacy of using restaurant or prepared foods while valuing homemade meals"
+        },
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "栄養・家政・食行動研究の方向",
+          "query": "(中食 OR 惣菜 OR ミールキット OR 半調理 OR 調理済み食品) AND (家庭料理 OR 自炊 OR 手作り OR 家族への配慮) AND (健康感 OR 栄養 OR 安全性 OR 原材料 OR 鮮度 OR 信頼) AND (満足感 OR 納得感 OR 受容 OR 利用意向)",
+          "aim": "健康感・安全性・原材料の透明性などが、惣菜やミールキットの納得感や受容に与える影響を探す"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "nutrition, home economics, and food behavior research",
+          "query": "(\"ready-made meals\" OR \"prepared foods\" OR \"meal kits\" OR \"semi-prepared\" OR \"takeout\") AND (\"home cooking\" OR homemade OR \"family care\" OR \"cooking from scratch\") AND (healthfulness OR nutrition OR \"food safety\" OR ingredients OR freshness OR trust) AND (satisfaction OR acceptance OR \"purchase intention\" OR \"perceived legitimacy\")",
+          "aim": "Identify evidence on how healthfulness, safety, and ingredient transparency improve acceptance of prepared foods without undermining home-cooking values"
+        },
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "行動変容・コミュニケーション研究の方向",
+          "query": "(外食 OR 中食 OR 惣菜 OR デリバリー OR ミールキット) AND (フレーミング OR ナッジ OR 情報提示 OR 透明性 OR ストーリーテリング OR 推奨) AND (心理的抵抗 OR 罪悪感 OR 不安 OR 抵抗感) AND (態度変容 OR 受容 OR 利用意向 OR 満足感)",
+          "aim": "情報提示、フレーミング、ナッジにより、外食・惣菜利用への心理的抵抗を軽減する方法を見つける"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "behavior change and food communication research",
+          "query": "(\"eating out\" OR \"prepared foods\" OR \"ready-made meals\" OR \"food delivery\" OR \"meal kits\") AND (framing OR nudging OR \"information provision\" OR transparency OR storytelling OR recommendation) AND (\"psychological resistance\" OR guilt OR anxiety OR reluctance OR stigma) AND (\"attitude change\" OR acceptance OR \"usage intention\" OR satisfaction)",
+          "aim": "Find interventions using framing, nudges, transparency, or storytelling to reduce resistance and guilt toward prepared or restaurant meals"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "食品提供・ミールキット・惣菜加工技術の方向",
+          "query": "(惣菜 OR 調理済み食品 OR 半調理 OR ミールキット OR テイクアウト OR デリバリー) AND (仕上げ調理 OR ひと手間 OR アレンジ OR カスタマイズ OR 調理体験) AND (手作り OR 家庭料理 OR 手料理 OR 納得感 OR 満足感)",
+          "aim": "購入後に仕上げ調理やアレンジを行わせることで、手作り感や納得感を保持する食品・サービス技術を探す"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "food service, meal-kit, and prepared-food technologies",
+          "query": "(\"prepared foods\" OR \"ready-made meals\" OR \"semi-prepared\" OR \"meal kits\" OR takeout OR \"food delivery\") AND (\"finishing cooking\" OR \"final touch\" OR customization OR \"recipe adaptation\" OR \"cooking experience\") AND (homemade OR \"home cooking\" OR satisfaction OR \"perceived legitimacy\")",
+          "aim": "Find patented systems or products that preserve a homemade feeling by enabling final cooking, customization, or user participation"
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "食品情報表示・推薦・購買支援システムの方向",
+          "query": "(外食 OR 中食 OR 惣菜 OR 調理済み食品 OR ミールキット) AND (情報提示 OR 原材料 OR 栄養 OR 安全性 OR 鮮度 OR 透明性 OR 品質保証) AND (推奨 OR パーソナライズ OR 購買支援 OR 注文支援) AND (不安 OR 抵抗感 OR 受容 OR 満足感)",
+          "aim": "原材料・栄養・安全性などの情報提示や個別推薦により、外食・惣菜利用への不安や抵抗を下げる技術を探す"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "food information display, recommendation, and ordering support systems",
+          "query": "(\"eating out\" OR \"prepared foods\" OR \"ready-made meals\" OR \"meal kits\" OR takeout OR \"food delivery\") AND (\"information provision\" OR ingredients OR nutrition OR \"food safety\" OR freshness OR transparency OR \"quality assurance\") AND (recommendation OR personalization OR \"purchase support\" OR \"ordering support\") AND (anxiety OR reluctance OR acceptance OR satisfaction)",
+          "aim": "Find technologies that reduce anxiety or reluctance by presenting trustworthy food information or personalized recommendations"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "食育",
+          "ウェルビーイング",
+          "家事負担",
+          "料理アイデンティティ",
+          "ケア責任",
+          "献立支援",
+          "食卓演出",
+          "共食",
+          "食文化",
+          "生活者インサイト",
+          "エシカル消費",
+          "フードテック"
+        ],
+        "en": [
+          "food literacy",
+          "well-being",
+          "household labor",
+          "cooking identity",
+          "care responsibility",
+          "menu planning support",
+          "table presentation",
+          "commensality",
+          "food culture",
+          "consumer insight",
+          "ethical consumption",
+          "food tech"
+        ]
+      }
+    }
+  ],
+  "merged": {
+    "ja": [
+      "手作り料理",
+      "外食",
+      "時短調理",
+      "心理的抵抗",
+      "栄養バランス",
+      "手作り",
+      "下ごしらえ",
+      "受容",
+      "調理キット",
+      "フレーミング",
+      "レシピ最適化",
+      "半調理",
+      "自炊",
+      "健康感",
+      "効率的調理",
+      "中食",
+      "バランス献立",
+      "抵抗感",
+      "作り置き",
+      "家庭料理",
+      "食材キット",
+      "態度変容",
+      "献立支援",
+      "ナッジ",
+      "仕上げ調理",
+      "調理時間短縮",
+      "栄養",
+      "栄養管理",
+      "惣菜",
+      "ミールプレップ",
+      "罪悪感",
+      "下処理済み食材",
+      "レシピ推薦",
+      "利用意向",
+      "情報提示",
+      "調理効率",
+      "共同調理",
+      "健康的な食事",
+      "安全性",
+      "調理計画",
+      "調理済み食品",
+      "カット野菜",
+      "後ろめたさ",
+      "調理手順提示",
+      "手料理",
+      "家庭内調理",
+      "購買意向",
+      "短時間調理",
+      "透明性",
+      "栄養適正",
+      "カスタマイズ",
+      "調理工程設計",
+      "原材料",
+      "半調理食材",
+      "テイクアウト",
+      "献立作成",
+      "ためらい",
+      "家族への配慮",
+      "正当化",
+      "ストーリーテリング",
+      "アレンジ",
+      "鮮度",
+      "デリバリー",
+      "不安",
+      "母親規範",
+      "納得感",
+      "推奨",
+      "ひと手間",
+      "品質保証",
+      "ミールキット",
+      "スティグマ",
+      "食の価値観",
+      "満足感",
+      "パーソナライズ",
+      "調理体験",
+      "信頼"
+    ],
+    "en": [
+      "home cooking",
+      "eating out",
+      "time-saving cooking",
+      "psychological resistance",
+      "balanced nutrition",
+      "homemade",
+      "meal prep",
+      "acceptance",
+      "meal kit",
+      "framing",
+      "recipe optimization",
+      "semi-prepared",
+      "homemade meals",
+      "healthfulness",
+      "cooking efficiency",
+      "restaurant meals",
+      "nutritional balance",
+      "reluctance",
+      "batch cooking",
+      "ingredient kit",
+      "attitude change",
+      "menu planning support",
+      "nudging",
+      "scratch cooking",
+      "finishing cooking",
+      "reduced cooking time",
+      "nutrition",
+      "nutrition management",
+      "ready-made meals",
+      "mise en place",
+      "guilt",
+      "pre-prepared ingredients",
+      "cooking from scratch",
+      "recipe recommendation",
+      "usage intention",
+      "home-prepared meals",
+      "information provision",
+      "quick cooking",
+      "co-cooking",
+      "healthy meals",
+      "food safety",
+      "meal planning",
+      "prepared foods",
+      "cut vegetables",
+      "ambivalence",
+      "cooking instruction system",
+      "family care",
+      "domestic cooking",
+      "purchase intention",
+      "efficient meal preparation",
+      "transparency",
+      "nutrient adequacy",
+      "customization",
+      "cooking workflow design",
+      "ingredients",
+      "partially prepared ingredients",
+      "takeout",
+      "hesitation",
+      "maternal norms",
+      "justification",
+      "storytelling",
+      "recipe adaptation",
+      "freshness",
+      "food delivery",
+      "anxiety",
+      "food values",
+      "perceived legitimacy",
+      "recommendation",
+      "final touch",
+      "quality assurance",
+      "meal kits",
+      "stigma",
+      "domestic foodwork",
+      "satisfaction",
+      "personalization",
+      "cooking experience",
+      "trust"
+    ]
+  }
+}

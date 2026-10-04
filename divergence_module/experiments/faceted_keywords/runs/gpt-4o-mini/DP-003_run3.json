@@ -1,0 +1,305 @@
+{
+  "condition": "C",
+  "model": "gpt-4o-mini",
+  "temperature": 0.7,
+  "pattern_id": "DP-003",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "prompt_fields": [
+    "description",
+    "decomposition_axis",
+    "linked_ir_items",
+    "search_intent",
+    "constraints"
+  ],
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-005",
+      "subproblem_name": "家事による心理的ストレスの軽減",
+      "ja": [
+        "家事の心理的負担",
+        "家事の負担",
+        "仕事のストレス",
+        "時間管理",
+        "心理的ストレス",
+        "家庭内業務",
+        "フルタイム勤務",
+        "夕方の家事",
+        "メンタルヘルス",
+        "日常生活の管理",
+        "仕事と家庭のバランス",
+        "短時間での家事"
+      ],
+      "en": [
+        "psychological burden of household chores",
+        "burden of household chores",
+        "work-related stress",
+        "time management",
+        "psychological stress",
+        "domestic tasks",
+        "full-time employment",
+        "evening household chores",
+        "mental health",
+        "management of daily life",
+        "work-life balance",
+        "short time household tasks"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "心理的負担",
+          "ja": [
+            "家事の心理的負担",
+            "心理的ストレス",
+            "メンタルヘルス"
+          ],
+          "en": [
+            "psychological burden of household chores",
+            "psychological stress",
+            "mental health"
+          ]
+        },
+        {
+          "facet": "家事",
+          "ja": [
+            "家事の負担",
+            "家庭内業務",
+            "日常生活の管理"
+          ],
+          "en": [
+            "burden of household chores",
+            "domestic tasks",
+            "management of daily life"
+          ]
+        },
+        {
+          "facet": "ストレス",
+          "ja": [
+            "仕事のストレス",
+            "フルタイム勤務",
+            "仕事と家庭のバランス"
+          ],
+          "en": [
+            "work-related stress",
+            "full-time employment",
+            "work-life balance"
+          ]
+        },
+        {
+          "facet": "時間の制約",
+          "ja": [
+            "時間管理",
+            "夕方の家事",
+            "短時間での家事"
+          ],
+          "en": [
+            "time management",
+            "evening household chores",
+            "short time household tasks"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "心理学・社会学",
+          "query": "(家事の心理的負担 OR 心理的ストレス OR メンタルヘルス) AND (家事の負担 OR 家庭内業務 OR 日常生活の管理) AND (仕事のストレス OR フルタイム勤務 OR 仕事と家庭のバランス) AND (時間管理 OR 夕方の家事 OR 短時間での家事)",
+          "aim": "家事の心理的負担を軽減するための方法や研究を探す"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "家事支援技術",
+          "query": "(psychological burden of household chores OR psychological stress OR mental health) AND (burden of household chores OR domestic tasks OR management of daily life) AND (work-related stress OR full-time employment OR work-life balance) AND (time management OR evening household chores OR short time household tasks)",
+          "aim": "家事の心理的負担を軽減するための技術やアイデアを探す"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "家事効率化",
+          "ストレス管理",
+          "家庭支援システム"
+        ],
+        "en": [
+          "household efficiency",
+          "stress management",
+          "home support systems"
+        ]
+      }
+    },
+    {
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-006",
+      "subproblem_name": "子どもとの情緒的な関わりを増やす方法",
+      "ja": [
+        "親子関係",
+        "家庭環境",
+        "情緒的な支援",
+        "短時間の活動",
+        "子どもとのコミュニケーション",
+        "遊び場",
+        "親子の絆",
+        "平日",
+        "親の役割",
+        "学習環境",
+        "感情の共有",
+        "夕方"
+      ],
+      "en": [
+        "parent-child relationship",
+        "home environment",
+        "emotional support",
+        "short duration activities",
+        "communication with children",
+        "playgrounds",
+        "parent-child bonding",
+        "weekdays",
+        "parenting roles",
+        "learning environment",
+        "sharing emotions",
+        "evening"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "子どもとの関わり",
+          "ja": [
+            "親子関係",
+            "子どもとのコミュニケーション",
+            "親の役割"
+          ],
+          "en": [
+            "parent-child relationship",
+            "communication with children",
+            "parenting roles"
+          ]
+        },
+        {
+          "facet": "環境作り",
+          "ja": [
+            "家庭環境",
+            "遊び場",
+            "学習環境"
+          ],
+          "en": [
+            "home environment",
+            "playgrounds",
+            "learning environment"
+          ]
+        },
+        {
+          "facet": "情緒的なつながり",
+          "ja": [
+            "情緒的な支援",
+            "親子の絆",
+            "感情の共有"
+          ],
+          "en": [
+            "emotional support",
+            "parent-child bonding",
+            "sharing emotions"
+          ]
+        },
+        {
+          "facet": "時間的制約",
+          "ja": [
+            "短時間の活動",
+            "平日",
+            "夕方"
+          ],
+          "en": [
+            "short duration activities",
+            "weekdays",
+            "evening"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "心理学・教育学",
+          "query": "(親子関係 OR 子どもとのコミュニケーション OR 親の役割) AND (家庭環境 OR 遊び場 OR 学習環境) AND (情緒的な支援 OR 親子の絆 OR 感情の共有) AND (短時間の活動 OR 平日 OR 夕方)",
+          "aim": "親子関係の向上に関する文献や実践例を探す"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "family and relationships, educational technology",
+          "query": "(parent-child relationship OR communication with children OR parenting roles) AND (home environment OR playgrounds OR learning environment) AND (emotional support OR parent-child bonding OR sharing emotions) AND (short duration activities OR weekdays OR evening)",
+          "aim": "親子関係の向上に寄与する特許情報を探す"
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "育児",
+          "家族関係",
+          "コミュニティ活動",
+          "心理的支援"
+        ],
+        "en": [
+          "child rearing",
+          "family relations",
+          "community activities",
+          "psychological support"
+        ]
+      }
+    }
+  ],
+  "merged": {
+    "ja": [
+      "家事の心理的負担",
+      "親子関係",
+      "家事の負担",
+      "家庭環境",
+      "仕事のストレス",
+      "情緒的な支援",
+      "時間管理",
+      "短時間の活動",
+      "心理的ストレス",
+      "子どもとのコミュニケーション",
+      "家庭内業務",
+      "遊び場",
+      "フルタイム勤務",
+      "親子の絆",
+      "夕方の家事",
+      "平日",
+      "メンタルヘルス",
+      "親の役割",
+      "日常生活の管理",
+      "学習環境",
+      "仕事と家庭のバランス",
+      "感情の共有",
+      "短時間での家事",
+      "夕方"
+    ],
+    "en": [
+      "psychological burden of household chores",
+      "parent-child relationship",
+      "burden of household chores",
+      "home environment",
+      "work-related stress",
+      "emotional support",
+      "time management",
+      "short duration activities",
+      "psychological stress",
+      "communication with children",
+      "domestic tasks",
+      "playgrounds",
+      "full-time employment",
+      "parent-child bonding",
+      "evening household chores",
+      "weekdays",
+      "mental health",
+      "parenting roles",
+      "management of daily life",
+      "learning environment",
+      "work-life balance",
+      "sharing emotions",
+      "short time household tasks",
+      "evening"
+    ]
+  }
+}
