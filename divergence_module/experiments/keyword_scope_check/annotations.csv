@@ -1,21 +1,21 @@
 pattern_id,subproblem_id,lang,term,category,related_subproblem,reason
 DP-001,SP-001,ja,時間管理,A,,検索意図「時間管理に関する文献」
 DP-001,SP-001,ja,家事効率,A,,検索意図「効率的な家事の方法」
-DP-001,SP-001,ja,育児支援,D,,育児全般の支援語。SP-001 の焦点（時間の配分）ではなく、どの部分問題にも明記されていない
+DP-001,SP-001,ja,育児支援,C,SP-006,育児支援は SP-006 の中心概念（子どもとの関わり）を含む上位概念（他パターン）
 DP-001,SP-001,ja,生活時間,A,,説明「平日17時から20時の時間帯」の学術語
 DP-001,SP-001,ja,親子コミュニケーション,C,SP-006,関わりの質は SP-006 の焦点。SP-001 が扱うのは子どもとの「時間の配分」
 DP-001,SP-001,ja,親子関係,C,SP-006,SP-006 の検索意図「親子関係の向上」
 DP-001,SP-001,ja,家族時間,A,,説明「子どもとの時間の配分」
-DP-001,SP-001,ja,生活の質,D,,汎用語。どの部分問題にも明記されていない
+DP-001,SP-001,ja,生活の質,D,,成果・状態を表す汎用語。特定の中心概念を含む上位概念とはみなさない
 DP-001,SP-001,en,time management,A,,検索意図「時間管理」
 DP-001,SP-001,en,household efficiency,A,,検索意図「効率的な家事」
 DP-001,SP-001,en,daily routines,A,,説明「17時から20時の時間帯」の配分
-DP-001,SP-001,en,parenting support,D,,育児支援と同じ
+DP-001,SP-001,en,parenting support,C,SP-006,育児支援は SP-006 の中心概念（子どもとの関わり）を含む上位概念（他パターン）
 DP-001,SP-001,en,parent-child interaction,C,SP-006,SP-006「子どもとの関わりを増やす」
-DP-001,SP-001,en,childcare support,D,,育児支援と同じ
+DP-001,SP-001,en,childcare support,C,SP-006,育児支援は SP-006 の中心概念（子どもとの関わり）を含む上位概念（他パターン）
 DP-001,SP-001,en,family interaction,C,SP-006,SP-006「子どもとの関わり」
 DP-001,SP-001,en,family time,A,,説明「子どもとの時間の配分」
-DP-001,SP-001,en,quality of life,D,,汎用語
+DP-001,SP-001,en,quality of life,D,,成果・状態を表す汎用語。特定の中心概念を含む上位概念とはみなさない
 DP-001,SP-001,en,parent-child relationship,C,SP-006,SP-006 の検索意図「親子関係の向上」
 DP-001,SP-002,ja,料理効率化,A,,検索意図「料理効率化」
 DP-001,SP-002,ja,時短レシピ,A,,検索意図「時短レシピ」
@@ -55,7 +55,7 @@ DP-002,SP-003,ja,家庭料理の工夫,A,,検索意図「手作り料理の工�
 DP-002,SP-003,ja,料理の合理化,A,,説明「効率的に料理をする」
 DP-002,SP-003,ja,食事準備の効率化,A,,説明
 DP-002,SP-003,ja,手作り食品,A,,名称「手作り」
-DP-002,SP-003,ja,育児支援,D,,どの部分問題にも明記されていない育児全般の語
+DP-002,SP-003,ja,育児支援,C,SP-006,育児支援は SP-006 の中心概念（子どもとの関わり）を含む上位概念（他パターン）
 DP-002,SP-003,en,cooking efficiency,A,,説明「効率的に料理をする」
 DP-002,SP-003,en,time-saving recipes,A,,検索意図「時短レシピ」
 DP-002,SP-003,en,homemade meals,A,,名称「手作り」
@@ -69,7 +69,7 @@ DP-002,SP-003,en,homemade food,A,,名称「手作り」
 DP-002,SP-003,en,cooking techniques,A,,説明「工夫や方法」
 DP-002,SP-003,en,quick recipes,A,,検索意図「時短レシピ」
 DP-002,SP-003,en,preparation techniques,A,,説明「工夫や方法」
-DP-002,SP-003,en,parenting support,D,,育児支援と同じ
+DP-002,SP-003,en,parenting support,C,SP-006,育児支援は SP-006 の中心概念（子どもとの関わり）を含む上位概念（他パターン）
 DP-002,SP-004,ja,食事選択,A,,外食・総菜を利用するかの選択（上位概念）
 DP-002,SP-004,ja,栄養意識,D,,栄養は IR と SP-003 の制約条件にあるが、どの部分問題の名称・説明・検索意図にも無い
 DP-002,SP-004,ja,心理的障壁,A,,名称
@@ -105,21 +105,21 @@ DP-002,SP-004,en,food choice,A,,外食・総菜の選択
 DP-002,SP-004,en,meal planning,B,SP-003,献立の工夫は家庭で料理する側（SP-003「料理の工夫」）
 DP-003,SP-005,ja,家事負担,A,,説明「家事に対する心理的負担」
 DP-003,SP-005,ja,心理的ストレス,A,,名称
-DP-003,SP-005,ja,育児支援,D,,どの部分問題にも明記されていない育児全般の語
-DP-003,SP-005,ja,生活の質,D,,汎用語
+DP-003,SP-005,ja,育児支援,B,SP-006,育児支援は SP-006 の中心概念（子どもとの関わり）を含む上位概念（同じパターン DP-003）
+DP-003,SP-005,ja,生活の質,D,,成果・状態を表す汎用語。特定の中心概念を含む上位概念とはみなさない
 DP-003,SP-005,ja,時間管理,C,SP-001,SP-001 の検索意図「時間管理」
-DP-003,SP-005,ja,家庭生活,D,,汎用語
+DP-003,SP-005,ja,家庭生活,D,,成果・状態を表す汎用語。特定の中心概念を含む上位概念とはみなさない
 DP-003,SP-005,ja,情緒的安定,D,,IR の value「親子の情緒が安定」に由来。部分問題には明記されていない
 DP-003,SP-005,ja,家族関係,B,SP-006,関係の質は SP-006 の焦点
-DP-003,SP-005,ja,家庭の健康,D,,汎用語
+DP-003,SP-005,ja,家庭の健康,D,,成果・状態を表す汎用語。特定の中心概念を含む上位概念とはみなさない
 DP-003,SP-005,en,household burden,A,,説明「家事に対する心理的負担」
 DP-003,SP-005,en,psychological stress,A,,名称
-DP-003,SP-005,en,parenting support,D,,育児支援と同じ
+DP-003,SP-005,en,parenting support,B,SP-006,育児支援は SP-006 の中心概念（子どもとの関わり）を含む上位概念（同じパターン DP-003）
 DP-003,SP-005,en,family dynamics,B,SP-006,関係の質は SP-006 の焦点
-DP-003,SP-005,en,quality of life,D,,汎用語
+DP-003,SP-005,en,quality of life,D,,成果・状態を表す汎用語。特定の中心概念を含む上位概念とはみなさない
 DP-003,SP-005,en,time management,C,SP-001,SP-001 の検索意図「時間管理」
 DP-003,SP-005,en,emotional stability,D,,情緒的安定と同じ
-DP-003,SP-005,en,family well-being,D,,汎用語
+DP-003,SP-005,en,family well-being,D,,成果・状態を表す汎用語。特定の中心概念を含む上位概念とはみなさない
 DP-003,SP-006,ja,親子関係,A,,検索意図「親子関係の向上」
 DP-003,SP-006,ja,育児支援,A,,子どもとの関わりを増やす支援の上位概念（SP-006 の焦点を含む）
 DP-003,SP-006,ja,親子コミュニケーション,A,,名称「子どもとの情緒的な関わり」
