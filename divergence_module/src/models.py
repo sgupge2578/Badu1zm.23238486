@@ -223,6 +223,8 @@ class SubProblemKeywords:
     queries: List[SearchQuery] = field(default_factory=list)
     # 検索語には入れないが，言い換えや検索の拡張に使える語
     related_terms: Dict[str, List[str]] = field(default_factory=dict)
+    # プロンプト条件 P1 / P2 で LLM が示した中心概念（解釈・言い換え・重要度・根拠）
+    central_concept: Dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> Dict[str, Any]:
         """部分問題の検索語を dict 化する（JSON 出力用）。"""
@@ -263,8 +265,9 @@ class KeywordPlan:
     # 条件 C のときだけ使う。どの分割パターンを選んだか，分割結果をどこから得たか
     pattern_id: str = ""
     decomposition_source: str = ""  # "generated" または読み込んだ JSON のパス
-    # 条件 C でプロンプトに渡した部分問題の項目名
+    # 条件 C でプロンプトに渡した部分問題の項目名と，プロンプト条件（base / P0 / P1 / P2）
     prompt_fields: List[str] = field(default_factory=list)
+    prompt_variant: str = ""
     ir_keywords: Dict[str, List[str]] = field(default_factory=dict)
     subproblem_keywords: List[SubProblemKeywords] = field(default_factory=list)
 
@@ -295,6 +298,7 @@ class KeywordPlan:
             "pattern_id": self.pattern_id,
             "decomposition_source": self.decomposition_source,
             "prompt_fields": self.prompt_fields,
+            "prompt_variant": self.prompt_variant,
             "ir_keywords": self.ir_keywords,
             "subproblem_keywords": [k.to_dict() for k in self.subproblem_keywords],
             "merged": self.merged(),

@@ -1,0 +1,155 @@
+{
+  "generator_mode": "llm",
+  "patterns": [
+    {
+      "pattern_id": "DP-001",
+      "pattern_name": "時間制約中心の分割",
+      "viewpoint": "時間的な制約を中心に問題を分割",
+      "reason": "平日夕方の限られた時間における家事と子どもとの関わりの調整が鍵となるため",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-001",
+          "name": "調理時間の最適化",
+          "description": "調理にかかる時間を短縮するための方法を探る",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "調理時間を短縮するための技術や方法に関する文献を探す",
+          "constraints": [
+            "平日17時退社後の限られた時間"
+          ]
+        },
+        {
+          "subproblem_id": "SP-002",
+          "name": "子どもとの時間確保",
+          "description": "子どもとの関わり時間を確保するための工夫を調査",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "objective",
+            "value"
+          ],
+          "search_intent": "子どもとの時間を確保するための活動や方法に関する文献を探す",
+          "constraints": [
+            "夕食調理の時間と子どもの空腹感"
+          ]
+        },
+        {
+          "subproblem_id": "SP-003",
+          "name": "家事の効率化",
+          "description": "家事全般の効率を上げる方法について調査",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "value"
+          ],
+          "search_intent": "家事の効率化に関する文献や技術を探す",
+          "constraints": [
+            "夕方の家事量が多い"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-002",
+      "pattern_name": "矛盾・トレードオフ中心の分割",
+      "viewpoint": "手作り志向と時間的制約の矛盾に着目して分割",
+      "reason": "納得感と効率の両立が難しいため、矛盾点を明確にすることが重要",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-001",
+          "name": "手作り食へのこだわり",
+          "description": "手作り食に対する納得感を保つための方法を探る",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "contradiction",
+            "objective"
+          ],
+          "search_intent": "手作り食へのこだわりを継続するための提案や事例を探す",
+          "constraints": [
+            "栄養バランスの確保と時間の制約"
+          ]
+        },
+        {
+          "subproblem_id": "SP-002",
+          "name": "外食・総菜の選択肢",
+          "description": "外食や総菜を利用する際の納得感を高める方法を調査",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "contradiction",
+            "value"
+          ],
+          "search_intent": "外食や総菜を選ぶ際の納得感を向上させる方法に関する文献を探す",
+          "constraints": [
+            "外食の質や原材料への懸念"
+          ]
+        },
+        {
+          "subproblem_id": "SP-003",
+          "name": "家事の分担",
+          "description": "夫婦間での家事分担の最適化策を探る",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "background",
+            "value"
+          ],
+          "search_intent": "家事分担の最適化に関する事例や研究を探す",
+          "constraints": [
+            "夫と役割分担をしているが負担が大きい"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-003",
+      "pattern_name": "心理的負担中心の分割",
+      "viewpoint": "心理的負担を中心に問題を分割",
+      "reason": "心身の余裕が削られることが全体のストレス要因となっているため",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-001",
+          "name": "罪悪感の軽減",
+          "description": "家事や食事に対する罪悪感を軽減するための方法を調査",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "value",
+            "contradiction"
+          ],
+          "search_intent": "罪悪感を軽減するための心理的アプローチや事例を探す",
+          "constraints": [
+            "手作り感を維持しつつ効率化"
+          ]
+        },
+        {
+          "subproblem_id": "SP-002",
+          "name": "疲労感の軽減",
+          "description": "日常的な疲労感を軽減するための工夫を探る",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "value",
+            "background"
+          ],
+          "search_intent": "疲労感を軽減するためのライフスタイルや活動に関する文献を探す",
+          "constraints": [
+            "フルタイム勤務と持ち帰り仕事"
+          ]
+        },
+        {
+          "subproblem_id": "SP-003",
+          "name": "情緒的な関わりの増加",
+          "description": "子どもとの情緒的な関わりを増やすための方法を調査",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "objective",
+            "value"
+          ],
+          "search_intent": "子どもとの情緒的な関わりを深めるための活動や方法に関する文献を探す",
+          "constraints": [
+            "夕方の時間が限られている"
+          ]
+        }
+      ]
+    }
+  ]
+}

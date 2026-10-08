@@ -296,7 +296,8 @@ def _keyword_plan_to_md(
     lines.append(f"- 分割結果の出どころ: {plan.decomposition_source}")
     lines.append(f"- 部分問題数: {len(plan.subproblem_keywords)}")
     if plan.prompt_fields:
-        lines.append(f"- プロンプトに渡した項目: {', '.join(plan.prompt_fields)}")
+        lines.append(f"- プロンプトに渡した項目: {', '.join(plan.prompt_fields)}"
+                     f"（プロンプト条件: {plan.prompt_variant or 'base'}）")
     lines.append("")
 
     # 部分問題 ID から SubProblem を引けるようにする（検索意図・制約条件の表示用）
@@ -332,6 +333,21 @@ def _keyword_plan_to_md(
             lines.append(f"- 制約条件（具体的な値はフィルタリング用に保持）: {constraints}")
         lines.append(f"- 生成モード: `{k.generator_mode}`")
         lines.append("")
+
+        # プロンプト条件 P1 / P2 で LLM が示した中心概念
+        cc = k.central_concept or {}
+        if cc:
+            para = cc.get("academic_paraphrases") or {}
+            lines.append("#### 中心概念（LLM の分析）")
+            lines.append("")
+            lines.append(f"- 中心概念: {cc.get('concept', '')}")
+            lines.append(f"- 解釈: {cc.get('interpretation', '')}")
+            lines.append(f"- 学術的な言い換え: {', '.join((para.get('ja') or []) + (para.get('en') or []))}")
+            if cc.get("importance"):
+                lines.append(f"- 重要度: {cc.get('importance')}（{cc.get('importance_reason', '')}）")
+            for ev in cc.get("evidence") or []:
+                lines.append(f"- 根拠（{ev.get('ir_item', '')}）: 「{ev.get('ir_text', '')}」→ {ev.get('correspondence', '')}")
+            lines.append("")
 
         lines.append(f"#### 観点別の検索語（{len(k.facets)} 観点）")
         lines.append("")

@@ -1,0 +1,114 @@
+{
+  "generator_mode": "llm",
+  "patterns": [
+    {
+      "pattern_id": "DP-001",
+      "pattern_name": "時間制約中心の分割",
+      "viewpoint": "時間の制約を中心に考えることで、各タスクの優先順位や効率化の可能性を探ることができる。",
+      "reason": "時間の制約が大きな問題であり、どのタスクが時間を圧迫しているのかを明確にすることで、改善の余地が見えてくるため。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-001",
+          "name": "夕方のタスクの所要時間",
+          "description": "保育園から帰宅後の各タスク（送迎、調理、片付け、入浴）の所要時間を把握し、最適化の余地を探る。",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "各タスクにかかる時間や効率的な家事の手法に関する文献を探したい。",
+          "constraints": [
+            "平日17時退社",
+            "夕方の可処分時間が慢性的に不足"
+          ]
+        },
+        {
+          "subproblem_id": "SP-002",
+          "name": "食事準備の効率化",
+          "description": "食事準備にかかる時間を短縮するための手法や食材の工夫を調査する。",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "短時間で栄養バランスの取れた食事を作るためのレシピやテクニックを探したい。",
+          "constraints": [
+            "栄養と納得感のある食事づくりが必要"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-002",
+      "pattern_name": "矛盾・トレードオフ中心の分割",
+      "viewpoint": "親の納得感と子どもとの時間を両立させるための矛盾点を明確にする。",
+      "reason": "親の価値観と現実の生活の間にある矛盾を理解することで、どの部分を調整すればよいかが見えてくるため。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-003",
+          "name": "手作り感と時間のトレードオフ",
+          "description": "手作り感を維持しながら、調理時間を短縮する方法や工夫を調査する。",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "contradiction",
+            "objective"
+          ],
+          "search_intent": "手作り感を保ちながら短時間で調理を行うためのアイデアや事例を探したい。",
+          "constraints": [
+            "手作り・栄養への納得感を守りたい"
+          ]
+        },
+        {
+          "subproblem_id": "SP-004",
+          "name": "外食と子どもとの時間のバランス",
+          "description": "外食を選択することで得られる時間の余裕と、子どもとの情緒的な関わりの減少とのトレードオフを理解する。",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "contradiction",
+            "value"
+          ],
+          "search_intent": "外食が親子関係に与える影響や代替案に関する研究を探したい。",
+          "constraints": [
+            "外食や総菜を避けたい価値観"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-003",
+      "pattern_name": "心理的負担中心の分割",
+      "viewpoint": "心理的な負担の要因を明確にし、軽減策を探ることで、全体のストレスを低減できる可能性がある。",
+      "reason": "親の心理的負担を理解することで、どの問題が最も影響を与えているかを特定しやすくなるため。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-005",
+          "name": "罪悪感の要因",
+          "description": "自炊に対する罪悪感の要因を特定し、その軽減策を調査する。",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "problem",
+            "value"
+          ],
+          "search_intent": "罪悪感を軽減するための心理的アプローチや事例を探したい。",
+          "constraints": [
+            "自炊の負担が増えることによる心身の余裕の削減"
+          ]
+        },
+        {
+          "subproblem_id": "SP-006",
+          "name": "疲労感の原因",
+          "description": "夕方の家事や仕事による疲労感の要因を分析し、改善策を模索する。",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "problem",
+            "value"
+          ],
+          "search_intent": "疲労感を軽減するための生活改善策やタイムマネジメントに関する文献を探したい。",
+          "constraints": [
+            "フルタイム勤務と家事の両立"
+          ]
+        }
+      ]
+    }
+  ]
+}

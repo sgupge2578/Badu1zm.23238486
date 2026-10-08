@@ -18,6 +18,12 @@ IR 全体から検索語を作る keyword_generator.py（条件 B）とは別フ
   具体的な値（17時退社など）は部分問題の側に残し，文献フィルタリングで使う
 * 部分問題ごとに LLM を 1 回呼ぶ。モデルと温度は KEYWORD_MODEL /
   KEYWORD_TEMPERATURE で他の工程と別に指定できる（config.for_keywords()）
+* プロンプト条件（--keyword-prompt）を切り替えられる。「納得感」確認実験（2026-10-08、
+  experiments/central_concept_check/）で比較するための条件で，既定は base（従来どおり）
+    - base: 依頼文 ＋ 部分問題の項目（name なし）
+    - P0  : base ＋ name（「問題名」）
+    - P1  : P0 ＋ 中心概念の特定・解釈・学術的な言い換えを先に出力させる（1 回の呼び出し）
+    - P2  : 2 段階。central_concept_analyzer で中心概念・重要度・根拠を出し，それを入力に生成する
 * 問題分割と同じく，ルールベースの代替は持たない。
   LLM が使えない・失敗した場合は SubProblemKeywordError を送出する
 
@@ -30,12 +36,14 @@ from __future__ import annotations
 
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
+from central_concept_analyzer import CentralConceptError, analyze_central_concept
 from config import AppConfig
 from llm_client import LLMError, chat_json
 from models import (
     DecompositionPattern,
     KeywordFacet,
     KeywordPlan,
+    ObjectiveCard,
     SearchQuery,
     SubProblem,
     SubProblemKeywords,
@@ -51,6 +59,19 @@ PROMPT_FIELDS: Tuple[str, ...] = (
     "search_intent",
     "constraints",
 )
+# プロンプト条件と，そのときにプロンプトへ渡す部分問題の項目
+PROMPT_VARIANTS = ("base", "P0", "P1", "P2")
+_FIELDS_WITH_NAME: Tuple[str, ...] = ("name",) + PROMPT_FIELDS
+
+# P1: 中心概念を先に出力させる指示と，出力スキーマに足す項目
+_P1_INSTRUCTION = """- 検索キーワードを作る前に，この問題の中心概念（問題の核になっている概念）を特定し，
+  その解釈と学術的な言い換え（日本語・英語）を出力してください。
+  そのうえで，中心概念が観点・検索キーワード・検索式に反映されるようにしてください。
+"""
+_P1_SCHEMA = """  "central_concept": {"concept": "中心概念", "interpretation": "解釈",
+                      "academic_paraphrases": {"ja": ["..."], "en": ["..."]}},
+"""
+
 _FIELD_LABELS: Dict[str, str] = {
     "name": "問題名",
     "description": "問題の説明",
@@ -101,23 +122,48 @@ def _field_text(subproblem: SubProblem, name: str) -> str:
     return value or "（なし）"
 
 
+def _format_analysis(analysis: Dict[str, Any]) -> str:
+    """P2 の 1 段目の結果を，2 段目のプロンプトに渡す箇条書きにする。"""
+    paraphrases = analysis.get("academic_paraphrases") or {}
+    lines = [
+        f"- 中心概念: {analysis.get('concept', '')}",
+        f"- 解釈: {analysis.get('interpretation', '')}",
+        f"- 学術的な言い換え（日本語）: {', '.join(paraphrases.get('ja', []) or [])}",
+        f"- 学術的な言い換え（英語）: {', '.join(paraphrases.get('en', []) or [])}",
+        f"- 重要度: {analysis.get('importance', '')}（{analysis.get('importance_reason', '')}）",
+    ]
+    return "\n".join(lines)
+
+
 def _build_prompt(subproblem: SubProblem,
-                  fields: Sequence[str] = PROMPT_FIELDS) -> Tuple[str, str]:
+                  fields: Sequence[str] = PROMPT_FIELDS,
+                  variant: str = "base",
+                  analysis: Optional[Dict[str, Any]] = None) -> Tuple[str, str]:
     """部分問題 1 件の検索語を生成するプロンプト（system, user）を組み立てる。
 
     依頼文のあとに部分問題の各項目を箇条書きで渡し，出力形式だけを指定する。
     検索語の内容を誘導する例（変換例・検索の方向の具体例）は入れない。
+    P1 は中心概念を先に出力させる指示を加え，P2 は 1 段目の分析結果を渡す。
     """
     system = "あなたは文献調査と特許調査に詳しいリサーチャーです。出力はJSONのみとします。"
 
     items = "\n".join(
         f"- {_FIELD_LABELS.get(f, f)}: {_field_text(subproblem, f)}" for f in fields
     )
+    analysis_section = ""
+    extra_instruction = ""
+    schema_extra = ""
+    if variant == "P1":
+        extra_instruction = _P1_INSTRUCTION
+        schema_extra = _P1_SCHEMA
+    elif variant == "P2" and analysis is not None:
+        analysis_section = "\n# この問題の中心概念の分析\n" + _format_analysis(analysis) + "\n"
+        extra_instruction = "- 上の中心概念の分析を踏まえ，中心概念が観点・検索キーワード・検索式に反映されるようにしてください。\n"
 
     user = f"""{_REQUEST}
 
 {items}
-
+{analysis_section}
 # 作成の条件
 - 検索キーワードを観点（facet）ごとに分けてください。観点の数と名前はあなたが決めてください。
 - 各観点に，日本語と英語の検索キーワードを付けてください。
@@ -127,10 +173,10 @@ def _build_prompt(subproblem: SubProblem,
   文献と特許のそれぞれについて，日本語と英語の検索式を作ってください。
   各検索式には，対象（文献 / 特許），言語（ja / en），検索の方向（どの研究分野・技術分野の方向から探すか），狙い（何を見つけたいか）を付けてください。
 - 検索キーワードには入れないものの，言い換えや検索の拡張に使える関連語も挙げてください。
-
+{extra_instruction}
 # 出力スキーマ（このJSONのみを出力）
 {{
-  "facets": [
+{schema_extra}  "facets": [
     {{"facet": "観点名", "ja": ["..."], "en": ["..."]}}
   ],
   "queries": [
@@ -202,6 +248,8 @@ def _llm_subproblem_keywords(
     client,
     config: AppConfig,
     fields: Sequence[str],
+    variant: str = "base",
+    card: Optional[ObjectiveCard] = None,
 ) -> SubProblemKeywords:
     """LLM で部分問題 1 件の観点別検索語・検索式・関連語を生成する。
 
@@ -210,7 +258,18 @@ def _llm_subproblem_keywords(
     （補完のために辞書語などを足すと，LLM 由来の出力ではなくなるため）。
     """
     label = f"{pattern_id}/{subproblem.subproblem_id}"
-    system, user = _build_prompt(subproblem, fields)
+
+    # P2 の 1 段目: 中心概念・重要度・根拠を先に出す
+    analysis: Optional[Dict[str, Any]] = None
+    if variant == "P2":
+        if card is None:
+            raise SubProblemKeywordError("P2 には IR（card）が必要です。")
+        try:
+            analysis = analyze_central_concept(subproblem, card, client, config)
+        except CentralConceptError as exc:
+            raise SubProblemKeywordError(str(exc)) from exc
+
+    system, user = _build_prompt(subproblem, fields, variant, analysis)
 
     try:
         data = chat_json(client, config, system, user)
@@ -247,6 +306,9 @@ def _llm_subproblem_keywords(
         facets=facets,
         queries=queries,
         related_terms=_parse_related(data.get("related_terms")),
+        # P1 は出力に含まれる中心概念，P2 は 1 段目の分析結果を保存する
+        central_concept=(analysis if variant == "P2"
+                         else (data.get("central_concept") or {}) if variant == "P1" else {}),
     )
 
 
@@ -255,7 +317,9 @@ def generate_subproblem_keywords(
     client=None,
     config: Optional[AppConfig] = None,
     decomposition_source: str = "generated",
-    fields: Sequence[str] = PROMPT_FIELDS,
+    fields: Optional[Sequence[str]] = None,
+    variant: str = "base",
+    card: Optional[ObjectiveCard] = None,
 ) -> KeywordPlan:
     """選択した分割パターンの部分問題ごとに検索語を生成する（条件 C）。
 
@@ -264,7 +328,9 @@ def generate_subproblem_keywords(
         client: OpenAI 互換クライアント（None ならエラー）
         config: LLM 設定（KEYWORD_MODEL / KEYWORD_TEMPERATURE を反映して使う）
         decomposition_source: 分割結果の出どころ（"generated" または JSON のパス）
-        fields: プロンプトに渡す部分問題の項目（既定は PROMPT_FIELDS）
+        fields: プロンプトに渡す部分問題の項目（省略時は variant に応じて決める）
+        variant: プロンプト条件（base / P0 / P1 / P2）
+        card: 元の IR（P2 の 1 段目で linked_ir_items の記述を渡すために使う）
 
     Raises:
         SubProblemKeywordError: LLM が使えない場合，または 1 件でも生成に失敗した場合
@@ -279,9 +345,15 @@ def generate_subproblem_keywords(
     if not pattern.subproblems:
         raise SubProblemKeywordError(f"分割パターン {pattern.pattern_id} に部分問題がありません。")
 
+    if variant not in PROMPT_VARIANTS:
+        raise SubProblemKeywordError(f"不明なプロンプト条件です: {variant}")
+    if fields is None:
+        fields = PROMPT_FIELDS if variant == "base" else _FIELDS_WITH_NAME
+
     kw_config = config.for_keywords()
     subproblem_keywords = [
-        _llm_subproblem_keywords(pattern.pattern_id, sp, client, kw_config, fields)
+        _llm_subproblem_keywords(pattern.pattern_id, sp, client, kw_config, fields,
+                                 variant=variant, card=card)
         for sp in pattern.subproblems
     ]
 
@@ -292,5 +364,6 @@ def generate_subproblem_keywords(
         pattern_id=pattern.pattern_id,
         decomposition_source=decomposition_source,
         prompt_fields=list(fields),
+        prompt_variant=variant,
         subproblem_keywords=subproblem_keywords,
     )

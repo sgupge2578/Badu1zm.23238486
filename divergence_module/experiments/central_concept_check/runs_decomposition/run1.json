@@ -1,0 +1,133 @@
+{
+  "generator_mode": "llm",
+  "patterns": [
+    {
+      "pattern_id": "DP-001",
+      "pattern_name": "時間制約中心の分割",
+      "viewpoint": "時間的な制約に焦点を当てて問題を分割",
+      "reason": "時間制約は、家事や子どもとの関わりに直接的な影響を与えるため、解決の鍵となる部分問題を特定しやすい。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-001",
+          "name": "平日夕方の時間配分",
+          "description": "保育園迎えから夕食準備、片付けまでの具体的な時間配分を調査する。",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "時間管理に関する文献や特許を探したい。",
+          "constraints": [
+            "平日17時退社",
+            "保育園迎えの時間"
+          ]
+        },
+        {
+          "subproblem_id": "SP-002",
+          "name": "料理にかかる時間の短縮方法",
+          "description": "調理プロセスを短縮するための技術や手法を調査する。",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "調理時間を短縮するための方法や技術に関する文献を探す。",
+          "constraints": [
+            "家庭での自炊を重視",
+            "時間が限られている"
+          ]
+        },
+        {
+          "subproblem_id": "SP-003",
+          "name": "夕食後の片付け時間の最適化",
+          "description": "夕食後の片付けに要する時間を削減する方法を探索する。",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "片付け効率を向上させるための文献を探す。",
+          "constraints": [
+            "限られた時間内での片付け"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-002",
+      "pattern_name": "矛盾・トレードオフ中心の分割",
+      "viewpoint": "納得感と時間のトレードオフを中心に問題を分割",
+      "reason": "納得感と時間の制約が相反するため、それぞれの要素を明確にすることで解決策が見えやすくなる。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-004",
+          "name": "手作りに対する納得感の要素",
+          "description": "手作り料理に対する納得感を高める要素を探求する。",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "contradiction",
+            "value"
+          ],
+          "search_intent": "納得感を高めるための手法や要素に関する文献を探す。",
+          "constraints": [
+            "手作り志向",
+            "外食を避けたい"
+          ]
+        },
+        {
+          "subproblem_id": "SP-005",
+          "name": "時間短縮と料理の質のトレードオフ",
+          "description": "時間を短縮しつつも料理の質を維持する手法を調査する。",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "contradiction",
+            "value"
+          ],
+          "search_intent": "料理の質を保つための時間短縮技術に関する文献を探す。",
+          "constraints": [
+            "自炊を優先",
+            "納得感を持ちたい"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-003",
+      "pattern_name": "心理的負担中心の分割",
+      "viewpoint": "心理的な負担に焦点を当てて問題を分割",
+      "reason": "心理的な負担を軽減することで、家事と子どもとの時間をより充実させるための要因を探ることができる。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-006",
+          "name": "自炊に対する罪悪感の軽減方法",
+          "description": "自炊に伴う罪悪感を軽減するための方法や考え方を調査する。",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "problem",
+            "value"
+          ],
+          "search_intent": "罪悪感を軽減するための心理学的アプローチに関する文献を探す。",
+          "constraints": [
+            "自炊を重視",
+            "時間が不足している"
+          ]
+        },
+        {
+          "subproblem_id": "SP-007",
+          "name": "家事分担によるストレス軽減",
+          "description": "夫婦間での家事分担がどのようにストレスを軽減するかを調査する。",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "background",
+            "value"
+          ],
+          "search_intent": "家事分担の効果に関する研究や文献を探す。",
+          "constraints": [
+            "夫と役割分担をしている",
+            "夕方のタスクが集中"
+          ]
+        }
+      ]
+    }
+  ]
+}

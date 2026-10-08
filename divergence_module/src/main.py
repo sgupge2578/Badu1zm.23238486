@@ -136,8 +136,9 @@ def parse_args(argv=None) -> argparse.Namespace:
     p.add_argument("--out-keywords-md", default=None,
                    help="検索語生成結果のMarkdown出力先（既定: <out-dir>/keyword_plan.md）")
     # 途中の工程で終了する（確認対象を絞り、実行時間を短くするため）
-    p.add_argument("--stop-after", choices=["keywords"], default=None,
-                   help="指定した工程まで実行して終了する。keywords=検索語の生成・保存まで")
+    p.add_argument("--stop-after", choices=["decomposition", "keywords"], default=None,
+                   help="指定した工程まで実行して終了する。decomposition=問題分割の保存まで"
+                        "（条件Cのみ）/ keywords=検索語の生成・保存まで")
     p.add_argument("--no-llm", action="store_true",
                    help="API キーがあっても LLM を使わずルールベースで生成する（条件 B のみ）")
 
@@ -146,6 +147,9 @@ def parse_args(argv=None) -> argparse.Namespace:
                    help="B=IR全体から検索語を生成 / C=問題分割し部分問題ごとに検索語を生成")
     p.add_argument("--pattern-id", default=None,
                    help="条件Cで使う分割パターンのID（例: DP-002）。省略時は先頭のパターン")
+    p.add_argument("--keyword-prompt", choices=["base", "P0", "P1", "P2"], default="base",
+                   help="条件Cの検索語生成のプロンプト条件。base=従来 / P0=name を追加 / "
+                        "P1=中心概念を先に出力 / P2=中心概念の分析と検索語生成の2段階")
     p.add_argument("--decomposition-json", default=None,
                    help="条件Cで、問題分割を実行せずに読み込む保存済みの分割結果JSON")
 
@@ -178,6 +182,8 @@ def parse_args(argv=None) -> argparse.Namespace:
     # 条件 B は問題分割を使わないため、分割に関する指定は黙って無視せずエラーにする
     if args.condition == "B" and (args.pattern_id or args.decomposition_json):
         p.error("--pattern-id / --decomposition-json は --condition C のときだけ指定できます。")
+    if args.condition == "B" and args.stop_after == "decomposition":
+        p.error("--stop-after decomposition は --condition C のときだけ指定できます。")
     return args
 
 
@@ -273,6 +279,10 @@ def main(argv=None) -> int:
             f"{args.out_decomposition_json}, {args.out_decomposition_md}"
         )
 
+        if args.stop_after == "decomposition":
+            print("[完了] --stop-after decomposition のため、問題分割の保存までで終了します。")
+            return 0
+
         # 後続へ渡す分割パターンを 1 つ選ぶ（作業 2 で選択機能に置き換える予定）
         try:
             pattern = select_pattern(decomposition, args.pattern_id)
@@ -295,11 +305,13 @@ def main(argv=None) -> int:
             plan = generate_subproblem_keywords(
                 pattern, client=client, config=config,
                 decomposition_source=decomposition_source,
+                variant=args.keyword_prompt, card=card,
             )
         except SubProblemKeywordError as exc:
             print(f"[エラー] 部分問題ごとの検索語生成に失敗:\n{exc}", file=sys.stderr)
             return 1
-        print(f"[info] 検索語生成モデル: {plan.model} (temperature={plan.temperature})")
+        print(f"[info] 検索語生成モデル: {plan.model} (temperature={plan.temperature}, "
+              f"プロンプト条件={plan.prompt_variant})")
         for k in plan.subproblem_keywords:
             facets = ", ".join(f"{f.facet}({len(f.ja)}+{len(f.en)})" for f in k.facets)
             print(f"[info] 検索語 {k.subproblem_id}: 観点 {len(k.facets)} 件 [{facets}] "

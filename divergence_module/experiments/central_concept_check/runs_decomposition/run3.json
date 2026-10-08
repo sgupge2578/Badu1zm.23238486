@@ -1,0 +1,117 @@
+{
+  "generator_mode": "llm",
+  "patterns": [
+    {
+      "pattern_id": "DP-001",
+      "pattern_name": "時間制約中心の分割",
+      "viewpoint": "時間が限られていることに着目し、どのように効率的にタスクをこなすかを考える",
+      "reason": "夕方の時間的制約が子どもとの関わりや家事に大きな影響を与えているため、時間に関連する部分問題を分けることが重要",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-001",
+          "name": "夕食準備の効率化",
+          "description": "夕食準備にかかる時間を短縮するための方法や手法を探る",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "効率的な夕食準備のための文献や特許を探す",
+          "constraints": [
+            "平日17時以降の時間が限られている",
+            "家事を減らすことでの納得感の維持"
+          ]
+        },
+        {
+          "subproblem_id": "SP-002",
+          "name": "子どもとの時間の確保",
+          "description": "限られた時間の中で子どもと向き合うための時間管理方法を探る",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "objective",
+            "value"
+          ],
+          "search_intent": "子どもとの時間を確保するための方法に関する文献を探す",
+          "constraints": [
+            "夕食準備と子どもの対応が同時に発生する"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-002",
+      "pattern_name": "矛盾・トレードオフ中心の分割",
+      "viewpoint": "家事の合理化と手作り感の維持という矛盾に焦点を当てる",
+      "reason": "手作りの納得感を維持しながら、家事を減らす方法を模索することが必要で、矛盾を解決するための分割が重要",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-003",
+          "name": "自炊と外部サービスのバランス",
+          "description": "自炊と外食・総菜の利用のバランスを取る方法を探る",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "contradiction",
+            "value"
+          ],
+          "search_intent": "自炊と外食のメリット・デメリットに関する文献を探す",
+          "constraints": [
+            "手作り感への強いこだわりがある",
+            "外食を避けたい価値観"
+          ]
+        },
+        {
+          "subproblem_id": "SP-004",
+          "name": "食事の栄養バランスの維持",
+          "description": "短時間で栄養バランスの良い食事を作るための方法を探る",
+          "decomposition_axis": "contradiction",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "栄養バランスを考慮した簡単な料理法の文献を探す",
+          "constraints": [
+            "栄養と納得感を両立させたい"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-003",
+      "pattern_name": "心理的負担中心の分割",
+      "viewpoint": "親としての心理的負担の軽減に着目する",
+      "reason": "家事や子どもとの時間における心理的負担が重要な要素であり、これに関連する部分問題を分けることで解決策を見出せる",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-005",
+          "name": "罪悪感の軽減方法",
+          "description": "家事の減少や外部サービス利用に対する罪悪感を軽減する方法を探る",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "value",
+            "contradiction"
+          ],
+          "search_intent": "罪悪感を軽減するための心理学的アプローチに関する文献を探す",
+          "constraints": [
+            "手作り感へのこだわりが強い",
+            "外食や総菜を避けたい"
+          ]
+        },
+        {
+          "subproblem_id": "SP-006",
+          "name": "家事の精神的負担の軽減",
+          "description": "家事に伴う精神的な負担を軽減するための方法を探る",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "problem",
+            "extras"
+          ],
+          "search_intent": "家事の負担を軽減するための方法や事例に関する文献を探す",
+          "constraints": [
+            "フルタイム勤務で時間が限られている",
+            "家事の分担が必要"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "generator_mode": "llm",
+  "patterns": [
+    {
+      "pattern_id": "DP-001",
+      "pattern_name": "時間制約中心の分割",
+      "viewpoint": "時間の制約を中心に分割した",
+      "reason": "平日夕方の時間が限られていることから、各タスクにかかる時間とその管理方法を探ることが有効。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-001",
+          "name": "夕食準備にかかる時間の把握",
+          "description": "夕食の準備にどれくらいの時間がかかっているか、具体的な時間配分を把握すること。",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "家庭の夕食準備にかかる平均的な時間に関する文献や調査",
+          "constraints": [
+            "平日17時退社",
+            "保育園迎えの時間"
+          ]
+        },
+        {
+          "subproblem_id": "SP-002",
+          "name": "家事の効率化手法の調査",
+          "description": "家事を効率的に行うための手法やツールについて調査すること。",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem"
+          ],
+          "search_intent": "家事の効率化に関する文献や特許",
+          "constraints": [
+            "フルタイム勤務",
+            "夕方の可処分時間不足"
+          ]
+        },
+        {
+          "subproblem_id": "SP-003",
+          "name": "夕食後の片付け時間の短縮",
+          "description": "夕食後の片付けにかかる時間を短縮する方法。",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "objective"
+          ],
+          "search_intent": "夕食後の片付けを効率化するための文献や研究",
+          "constraints": [
+            "片付けの負担軽減"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-002",
+      "pattern_name": "心理的負担中心の分割",
+      "viewpoint": "心理的負担を中心に分割した",
+      "reason": "家事や育児に伴う心理的な負担が大きいため、これに関連する要因を探ることが重要。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-004",
+          "name": "罪悪感の軽減方法",
+          "description": "自炊をしないことへの罪悪感を軽減する方法を探る。",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "contradiction",
+            "value"
+          ],
+          "search_intent": "罪悪感を軽減するための心理学的アプローチに関する文献",
+          "constraints": [
+            "手作り志向",
+            "外食を避けたい"
+          ]
+        },
+        {
+          "subproblem_id": "SP-005",
+          "name": "育児と家事の両立によるストレス",
+          "description": "育児と家事の両立によって生じるストレス要因を特定する。",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "problem",
+            "background"
+          ],
+          "search_intent": "育児と家事の両立に関するストレスに関する研究",
+          "constraints": [
+            "フルタイム勤務",
+            "子どもとの情緒的な関わり"
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-003",
+      "pattern_name": "関係者・役割中心の分割",
+      "viewpoint": "関係者や役割分担を中心に分割した",
+      "reason": "家族の役割分担が問題解決の鍵となるため、各関係者の役割を明確にすることが重要。",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-006",
+          "name": "夫との役割分担の最適化",
+          "description": "夫との家事や育児の役割分担をどのように最適化するかを考える。",
+          "decomposition_axis": "stakeholder_roles",
+          "linked_ir_items": [
+            "background",
+            "value"
+          ],
+          "search_intent": "役割分担の最適化に関する文献や成功事例",
+          "constraints": [
+            "夫と分担している",
+            "夕方のタスク集中"
+          ]
+        },
+        {
+          "subproblem_id": "SP-007",
+          "name": "子どもとの関わり方の工夫",
+          "description": "子どもとの情緒的な関わりを増やすための工夫を探る。",
+          "decomposition_axis": "stakeholder_roles",
+          "linked_ir_items": [
+            "objective",
+            "value"
+          ],
+          "search_intent": "親子の情緒的な関わりを深めるための活動や方法に関する文献",
+          "constraints": [
+            "子どもと落ち着いて向き合う時間が確保しづらい"
+          ]
+        }
+      ]
+    }
+  ]
+}
