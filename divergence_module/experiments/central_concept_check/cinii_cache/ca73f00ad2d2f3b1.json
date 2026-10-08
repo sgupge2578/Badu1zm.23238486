@@ -1,0 +1,111 @@
+{
+  "query": "(scheduling OR task management OR prioritization OR planning support) AND (household tasks OR housework OR childcare) AND (optimization OR decision support OR task recommendation OR behavior recommendation) AND (time constraint OR temporal constraint OR fixed appointment OR schedule constraint)",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28scheduling%20OR%20task%20management%20OR%20prioritization%20OR%20planning%20support%29%20AND%20%28household%20tasks%20OR%20housework%20OR%20childcare%29%20AND%20%28optimization%20OR%20decision%20support%20OR%20task%20recommendation%20OR%20behavior%20recommendation%29%20AND%20%28time%20constraint%20OR%20temporal%20constraint%20OR%20fixed%20appointment%20OR%20schedule%20constraint%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - (scheduling OR task management OR prioritization OR planning support) AND (household tasks OR housework OR childcare) AND (optimization OR decision support OR task recommendation OR behavior recommendation) AND (time constraint OR temporal constraint OR fixed appointment OR schedule constraint) 3 1 ja 4 json",
+    "description": "CiNii Research articles - (scheduling OR task management OR prioritization OR planning support) AND (household tasks OR housework OR childcare) AND (optimization OR decision support OR task recommendation OR behavior recommendation) AND (time constraint OR temporal constraint OR fixed appointment OR schedule constraint) 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28scheduling%20OR%20task%20management%20OR%20prioritization%20OR%20planning%20support%29%20AND%20%28household%20tasks%20OR%20housework%20OR%20childcare%29%20AND%20%28optimization%20OR%20decision%20support%20OR%20task%20recommendation%20OR%20behavior%20recommendation%29%20AND%20%28time%20constraint%20OR%20temporal%20constraint%20OR%20fixed%20appointment%20OR%20schedule%20constraint%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:25:15.27+09:00",
+    "opensearch:totalResults": 2,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 2,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1871434917746598528",
+        "@type": "item",
+        "title": "Demonstration of a Compatibility-Based Childcare Support Service using Quantum Annealing",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1871434917746598528"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1871434917746598528.json"
+        },
+        "dc:creator": [
+          "Matsumoto, Yuuma",
+          "Takabayashi, Taisei",
+          "Sato, Rima",
+          "Honda, Rumiko",
+          "Ohzeki, Masayuki"
+        ],
+        "dc:publisher": "Springer Science and Business Media LLC",
+        "dc:type": "Article",
+        "prism:publicationDate": "2025-10-28",
+        "description": "<title>Abstract</title>                 <p>In contemporary Japan, isolated parenting has become a serious social issue, increasing psychological stress on parents and potentially affecting children’s development. Existing childcare support services tend to focus on physical assistance, while psychological support and community connections remain insufficient.To address this gap, we developed a service that connects parents with senior community members who have parenting experience, aiming to provide psychological support and foster intergenerational exchange. Achieving high-quality matching requires considering pair compatibility, balancing supporter workload, and handling scheduling constraints, which can be formulated as a combinatorial optimization problem.We designed a matching framework using the Quadratic Unconstrained Binary Optimization (QUBO) formulation and evaluated quantum annealing (QA) against simulated annealing (SA). QA achieved higher solution quality and diversity, particularly for larger problem instances. Furthermore, a proof-of-concept field experiment conducted in Sendai City, Japan, demonstrated that the framework can generate multiple high-quality matching candidates, enabling flexible scheduling in real-world operations.</p>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.21203/rs.3.rs-7582372/v1"
+          },
+          {
+            "@type": "cir:DOI",
+            "@value": "10.48550/arxiv.2509.08520"
+          }
+        ],
+        "dc:subject": [
+          "Quantum Physics",
+          "FOS: Physical sciences",
+          "Quantum Physics (quant-ph)"
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1050010687833515392",
+        "@type": "item",
+        "title": "生活保護ケースワーカーの業務とは何か : 週間業務日誌の分析から",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1050010687833515392"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1050010687833515392.json"
+        },
+        "dc:creator": [
+          "内田, 充範"
+        ],
+        "dc:type": "Article",
+        "prism:publicationName": "山口県立大学学術情報",
+        "prism:issn": "2189-4825",
+        "prism:volume": "15",
+        "prism:startingPage": "61",
+        "prism:endingPage": "72",
+        "prism:publicationDate": "2022-03-31",
+        "description": "本稿は、山口県内の生活保護ケースワーカーの週間業務日誌を分析し、生活保護法及び社会福祉法に規定された業務と比較検討を行うことで、その実態を明らかにするものである。生活保護ケースワーカーは、細分化すると21項目にも及ぶ内容の業務を遂行している。この業務内容を社会福祉法に規定されている生活保護ケースワーカー（現業員）の事務4項目に分類したところ、それぞれ「面接」44.6％、「調査」24.5%、「判断」47.9%、「指導」1％（重複計上あり）を占めていた。このことから、生活保護ケースワーカーは、生活保護の適正実施の根拠となる「調査」を目的として、被保護者及びその関係者と「面接」し、生活保護の可否を「判断」し、状況に応じて「指導」を行っていることが明らかとなった。また、それぞれの占める割合から、不正受給等に対する「指導」的業務はわずかであり、生活保護ケースワーカーは、被保護者との「面接」を基本としつつ、「調査」から得られた情報を根拠に国民の生存権の具現化である生活保護実施の可否を決定するという高度な「判断」を要する責任の重い業務を担っているといえる。\n　さらに、生活保護ケースワーカーの業務遂行にあたっての裁量は、最低生活の保障に関しては、法定受託事務であり「法適用の裁量」の余地はないものの、自立の助長に関しては、福祉事務所の実態に合わせた自立支援プログラムを実施していることなどから裁量を有していることを明らかにした。また、「エネルギー振り分けの裁量」に関しては、開始及び変更の申請があった場合には、決定までの時間的制約があることから裁量の余地はないものの、継続世帯への訪問については、年間及び月間予定を立てたうえで計画的に実施していることから生活保護ケースワーカーに裁量が与えられていることを明らかにした。",
+        "dc:identifier": [
+          {
+            "@type": "cir:URI",
+            "@value": "http://ypir.lib.yamaguchi-u.ac.jp/yp/1705"
+          }
+        ],
+        "dc:subject": [
+          "生活保護ケースワーカー",
+          "業務日誌",
+          "生活保護法",
+          "社会福祉法",
+          "裁量",
+          "Public assistance caseworker",
+          "work diary",
+          "Public Assistance Act",
+          "Social Welfare Act",
+          "discretion"
+        ],
+        "dc:source": [
+          {
+            "@id": "http://ypir.lib.yamaguchi-u.ac.jp/yp/1705"
+          }
+        ]
+      }
+    ]
+  }
+}

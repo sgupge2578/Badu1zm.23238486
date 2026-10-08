@@ -1,0 +1,28 @@
+{
+  "query": "(下ごしらえ OR 下処理 OR 段取り OR 作り置き OR 同時調理 OR ワンポット OR 電子レンジ調理) AND (時短 OR 工程短縮 OR 効率化 OR 省力化) AND (手作り OR 家庭料理 OR レシピ) AND (栄養 OR 栄養バランス)",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%E4%B8%8B%E3%81%94%E3%81%97%E3%82%89%E3%81%88%20OR%20%E4%B8%8B%E5%87%A6%E7%90%86%20OR%20%E6%AE%B5%E5%8F%96%E3%82%8A%20OR%20%E4%BD%9C%E3%82%8A%E7%BD%AE%E3%81%8D%20OR%20%E5%90%8C%E6%99%82%E8%AA%BF%E7%90%86%20OR%20%E3%83%AF%E3%83%B3%E3%83%9D%E3%83%83%E3%83%88%20OR%20%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8%E8%AA%BF%E7%90%86%29%20AND%20%28%E6%99%82%E7%9F%AD%20OR%20%E5%B7%A5%E7%A8%8B%E7%9F%AD%E7%B8%AE%20OR%20%E5%8A%B9%E7%8E%87%E5%8C%96%20OR%20%E7%9C%81%E5%8A%9B%E5%8C%96%29%20AND%20%28%E6%89%8B%E4%BD%9C%E3%82%8A%20OR%20%E5%AE%B6%E5%BA%AD%E6%96%99%E7%90%86%20OR%20%E3%83%AC%E3%82%B7%E3%83%94%29%20AND%20%28%E6%A0%84%E9%A4%8A%20OR%20%E6%A0%84%E9%A4%8A%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - (下ごしらえ OR 下処理 OR 段取り OR 作り置き OR 同時調理 OR ワンポット OR 電子レンジ調理) AND (時短 OR 工程短縮 OR 効率化 OR 省力化) AND (手作り OR 家庭料理 OR レシピ) AND (栄養 OR 栄養バランス) 3 1 ja 4 json",
+    "description": "CiNii Research articles - (下ごしらえ OR 下処理 OR 段取り OR 作り置き OR 同時調理 OR ワンポット OR 電子レンジ調理) AND (時短 OR 工程短縮 OR 効率化 OR 省力化) AND (手作り OR 家庭料理 OR レシピ) AND (栄養 OR 栄養バランス) 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%E4%B8%8B%E3%81%94%E3%81%97%E3%82%89%E3%81%88%20OR%20%E4%B8%8B%E5%87%A6%E7%90%86%20OR%20%E6%AE%B5%E5%8F%96%E3%82%8A%20OR%20%E4%BD%9C%E3%82%8A%E7%BD%AE%E3%81%8D%20OR%20%E5%90%8C%E6%99%82%E8%AA%BF%E7%90%86%20OR%20%E3%83%AF%E3%83%B3%E3%83%9D%E3%83%83%E3%83%88%20OR%20%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8%E8%AA%BF%E7%90%86%29%20AND%20%28%E6%99%82%E7%9F%AD%20OR%20%E5%B7%A5%E7%A8%8B%E7%9F%AD%E7%B8%AE%20OR%20%E5%8A%B9%E7%8E%87%E5%8C%96%20OR%20%E7%9C%81%E5%8A%9B%E5%8C%96%29%20AND%20%28%E6%89%8B%E4%BD%9C%E3%82%8A%20OR%20%E5%AE%B6%E5%BA%AD%E6%96%99%E7%90%86%20OR%20%E3%83%AC%E3%82%B7%E3%83%94%29%20AND%20%28%E6%A0%84%E9%A4%8A%20OR%20%E6%A0%84%E9%A4%8A%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:24:56.072+09:00",
+    "opensearch:totalResults": 0,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 0,
+    "items": []
+  }
+}

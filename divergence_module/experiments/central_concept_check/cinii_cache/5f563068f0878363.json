@@ -1,0 +1,132 @@
+{
+  "query": "((scheduling OR optimization OR task allocation OR prioritization OR constraint satisfaction) AND (household tasks OR household chores OR childcare OR parenting) AND (time constraints OR fixed commitments OR limited time) AND (decision support OR action planning OR planning support))",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%28scheduling%20OR%20optimization%20OR%20task%20allocation%20OR%20prioritization%20OR%20constraint%20satisfaction%29%20AND%20%28household%20tasks%20OR%20household%20chores%20OR%20childcare%20OR%20parenting%29%20AND%20%28time%20constraints%20OR%20fixed%20commitments%20OR%20limited%20time%29%20AND%20%28decision%20support%20OR%20action%20planning%20OR%20planning%20support%29%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - ((scheduling OR optimization OR task allocation OR prioritization OR constraint satisfaction) AND (household tasks OR household chores OR childcare OR parenting) AND (time constraints OR fixed commitments OR limited time) AND (decision support OR action planning OR planning support)) 3 1 ja 4 json",
+    "description": "CiNii Research articles - ((scheduling OR optimization OR task allocation OR prioritization OR constraint satisfaction) AND (household tasks OR household chores OR childcare OR parenting) AND (time constraints OR fixed commitments OR limited time) AND (decision support OR action planning OR planning support)) 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%28scheduling%20OR%20optimization%20OR%20task%20allocation%20OR%20prioritization%20OR%20constraint%20satisfaction%29%20AND%20%28household%20tasks%20OR%20household%20chores%20OR%20childcare%20OR%20parenting%29%20AND%20%28time%20constraints%20OR%20fixed%20commitments%20OR%20limited%20time%29%20AND%20%28decision%20support%20OR%20action%20planning%20OR%20planning%20support%29%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:24:36.903+09:00",
+    "opensearch:totalResults": 11,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 3,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1871432393450926848",
+        "@type": "item",
+        "title": "1399. Parental Perceptions of the Childhood Vaccination Schedule and Combination Vaccines in the United States (US)",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1871432393450926848"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1871432393450926848.json"
+        },
+        "dc:creator": [
+          "Petigara, Tanaz",
+          "Ng, Xinyi",
+          "Chen, Ya-Ting",
+          "Aggarwal, Jyoti",
+          "Bhaloo, Jenna",
+          "Goveia, Michelle",
+          "Johnson, David",
+          "Marshall, Gary S"
+        ],
+        "dc:publisher": "Oxford University Press (OUP)",
+        "dc:type": "Article",
+        "prism:publicationName": "Open Forum Infectious Diseases",
+        "prism:issn": "2328-8957",
+        "prism:volume": "7",
+        "prism:startingPage": "S708",
+        "prism:endingPage": "S708",
+        "prism:publicationDate": "2020-10-01",
+        "description": "<jats:title>Abstract</jats:title>                <jats:sec>                   <jats:title>Background</jats:title>                   <jats:p>Ten different vaccine series are recommended by the US Advisory Committee on Immunization Practices from birth to 18 months. Combination vaccines can reduce the number of injections and visits required to complete the schedule in a timely manner. There is limited current information on parents’ perception of the vaccine schedule and combination vaccines.</jats:p>                </jats:sec>                <jats:sec>                   <jats:title>Methods</jats:title>                   <jats:p>An online survey was completed by 100 parents who had at least one child under 2 years, were involved in vaccination decisions, and had accompanied their child to a vaccination appointment. Parents who reported not ever vaccinating their children were excluded. Parents’ perception of, and adherence to, the recommended schedule, communication with providers, and knowledge of combination vaccines were collected. Descriptive analyses were performed.</jats:p>                </jats:sec>                <jats:sec>                   <jats:title>Results</jats:title>                   <jats:p>Ninety-six percent of parents (mean age=30.7 years; range 19.0-50.0; 91% white) reported their provider as a source of vaccination information, followed by internet searches (63%), family and friends (45%). Most (84%) followed all their provider’s recommendations and trusted the information given to them (87%). State day care and pre-school requirements influenced vaccination decisions for nearly 80% of parents.</jats:p>                   <jats:p>Over 80% of parents thought it is important to protect against diseases covered by the vaccination schedule. One-third had at some time asked to delay or not administer vaccines; depending on the vaccine, up to 50% ultimately had their child vaccinated as recommended. Top reasons for delaying vaccination were to avoid crying and pain from multiple injections (82%), and the concern that too many vaccines would overwhelm the immune system (64%). Top reasons for refusal were religious views (57%) and the belief that the vaccine was not needed (52%).</jats:p>                   <jats:p>On average, parents would accept their child receiving 3 injections in one visit. Most parents were aware of combination vaccines (84%); however, one-third reported that their child had not received, or they were unaware of their child receiving, a combination vaccine.</jats:p>                </jats:sec>                <jats:sec>                   <jats:title>Conclusion</jats:title>                   <jats:p>Providers are in a strong position to influence vaccination decisions by parents. Whereas parents are motivated to avoid the pain of multiple injections, many are unaware that their children are receiving combination vaccines.</jats:p>                </jats:sec>                <jats:sec>                   <jats:title>Disclosures</jats:title>                   <jats:p>Tanaz Petigara, PhD, Merck & Co., Inc. (Employee, Shareholder) Xinyi Ng, PhD, Merck & Co., Inc. (Consultant) Ya-Ting Chen, PhD, Merck & Co., Inc. (Employee, Shareholder) Jyoti Aggarwal, MHS, Merck & Co., Inc. (Consultant) Jenna Bhaloo, MPH, Merck & Co., Inc. (Consultant) Michelle Goveia, MD, Merck & Co., Inc (Employee, Shareholder) David Johnson, MD, MPH, Sanofi Pasteur (Employee, Shareholder) Gary S. Marshall, MD, GlaxoSmithKline (Consultant, Scientific Research Study Investigator)Merck (Consultant, Scientific Research Study Investigator)Pfizer (Consultant, Scientific Research Study Investigator)Sanofi Pasteur (Consultant, Grant/Research Support, Scientific Research Study Investigator, Honorarium for conference lecture)Seqirus (Consultant, Scientific Research Study Investigator)</jats:p>                </jats:sec>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.1093/ofid/ofaa439.1581"
+          }
+        ],
+        "dc:subject": [
+          "Poster Abstracts"
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1871997868610486784",
+        "@type": "item",
+        "title": "A Novel eDNA-Based Approach for Hybrid Detection: Implications for Conservation Management",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1871997868610486784"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1871997868610486784.json"
+        },
+        "dc:creator": [
+          "Masayuki K. Sakata",
+          "Nanako Yano",
+          "Akio Imamura",
+          "Hiroki Yamanaka",
+          "Toshifumi Minamoto"
+        ],
+        "dc:publisher": "openRxiv",
+        "dc:type": "Article",
+        "prism:publicationDate": "2026-03-27",
+        "description": "<jats:title>Abstract</jats:title>                 <jats:p>                   Hybridization between invasive and native species poses a hidden but critical threat to biodiversity. While environmental DNA (eDNA) has revolutionized species monitoring, it has lacked the resolution to detect hybrid individuals. Here, we present the first experimental demonstration of hybrid identification using eDNA. Our method isolates a single cell in the environment (hereafter, eCell) and enables cellular-level analysis using multiplex digital PCR targeting nuclear markers from both parental species. Validation with controlled tank experiments using                   <jats:italic>Oncorhynchus masou masou</jats:italic>                   ×                   <jats:italic>Salvelinus leucomaenis leucomaenis</jats:italic>                   hybrid individuals confirmed the method’s ability to separately detect hybrid individuals from co-habiting purebred parent individuals. This eCell analysis overcomes the limitations of traditional eDNA methods and offers a scalable, non-invasive tool for detecting cryptic hybridization. By enabling early and accurate detection of hybrid individuals, it supports timely conservation decisions, including management prioritization and the protection of purebred populations. This novel technique bridges a critical gap in conservation genetics and enhances eDNA’s utility for biodiversity management in the face of global change.                 </jats:p>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.64898/2026.03.26.714632"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1363670318653105792",
+        "@type": "item",
+        "title": "Child Life Services",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1363670318653105792"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1363670318653105792.json"
+        },
+        "dc:publisher": "American Academy of Pediatrics (AAP)",
+        "dc:type": "Article",
+        "prism:publicationName": "Pediatrics",
+        "prism:issn": "0031-4005",
+        "prism:volume": "118",
+        "prism:number": "4",
+        "prism:startingPage": "1757",
+        "prism:endingPage": "1763",
+        "prism:publicationDate": "2006-10-01",
+        "description": "<jats:p>Child life programs have become standard in most large pediatric centers and even on some smaller pediatric inpatient units to address the psychosocial concerns that accompany hospitalization and other health care experiences. The child life specialist focuses on the strengths and sense of well-being of children while promoting their optimal development and minimizing the adverse effects of children’s experiences in health care or other potentially stressful settings. Using play and psychological preparation as primary tools, child life interventions facilitate coping and adjustment at times and under circumstances that might prove overwhelming otherwise. Play and age-appropriate communication may be used to (1) promote optimal development, (2) present information, (3) plan and rehearse useful coping strategies for medical events or procedures, (4) work through feelings about past or impending experiences, and (5) establish therapeutic relationships with children and parents to support family involvement in each child’s care, with continuity across the care continuum. The benefits of this collaborative work with the family and health care team are not limited to the health care setting; it may also optimize reintegration into schools and the community.</jats:p>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.1542/peds.2006-1941"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://publications.aap.org/pediatrics/article-pdf/118/4/1757/1115666/zpe01006001757.pdf"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "https://publications.aap.org/pediatrics/article-pdf/118/4/1757/1115666/zpe01006001757.pdf"
+          }
+        ]
+      }
+    ]
+  }
+}

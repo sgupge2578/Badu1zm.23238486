@@ -1,0 +1,361 @@
+[
+  {
+    "condition": "old",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "時間管理",
+    "total": 1534,
+    "top3": [
+      "時間管理の学び方に関する基礎的研究",
+      "親の時間管理支援に関する基礎的研究",
+      "時間管理研究の現在"
+    ]
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "家事効率",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "親子コミュニケーション",
+    "total": 50,
+    "top3": [
+      "親子コミュニケーションの実態",
+      "親子コミュニケーションの実態",
+      ""
+    ]
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "育児支援",
+    "total": 3272,
+    "top3": [
+      "",
+      "特集 母子の納得をめざす母乳育児支援  防災面でも役に立つ母乳育児",
+      "解析《新儿童及育儿支援制度》的育儿支援动向"
+    ]
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "生活時間",
+    "total": 2941,
+    "top3": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "効率的な料理",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "時短調理",
+    "total": 23,
+    "top3": [
+      "電子レンジを活用した時短調理",
+      "商品戦略 エスビー食品 : 内食志向の追い風を生かす時短調理と本格の味わいを提案",
+      "卸オリジナル商品 : 健康志向、時短調理などに対応したオリジナル商品が続々"
+    ]
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "家庭料理の工夫",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "料理の合理化",
+    "total": 1,
+    "top3": [
+      "鶏卵料理の合理化と普及をめざして"
+    ]
+  },
+  {
+    "condition": "old",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "（従来の方式：1 語ずつ）",
+    "aim": "",
+    "query": "食事準備の効率化",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "家政学・生活時間研究・ワークライフバランス研究の方向",
+    "aim": "限られた家庭時間の中で、家事と子どもとの時間をどのように配分しているか、また効率化できるかに関する研究を見つける。",
+    "query": "((時間管理 OR 時間配分 OR 生活時間 OR タイムマネジメント) AND (家事 OR 家事労働 OR 家事効率化 OR 家庭内タスク) AND (育児 OR 子育て OR 親子時間 OR 子どもとの時間) AND (時間制約 OR 固定予定 OR スケジューリング OR ワークライフバランス))",
+    "total": 7,
+    "top3": [
+      "在宅勤務とワークライフバランス――コロナ禍における変化と課題――",
+      "乳幼児子育て中の雇用者のワークライフバランスに影響を及ぼす要因",
+      "生活時間を考慮した貧困分析"
+    ]
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-001",
+    "lang": "en",
+    "direction": "time-use studies, family studies, and work-family balance research",
+    "aim": "Find studies on allocation of constrained household time between chores and parent-child time, especially for working parents.",
+    "query": "((time management OR time allocation OR time use OR daily routine) AND (housework OR household chores OR domestic labor OR household tasks) AND (childcare OR parenting OR parent-child time OR family time) AND (time constraints OR fixed commitments OR scheduling OR work-family balance))",
+    "total": 30,
+    "top3": [
+      "The impact of the overtime cap on working time and on time spent on housework and childcare in Japan",
+      "Reconsidering the Division of Household Labor: Incorporating Volunteer Work and Informal Support",
+      "The Intergenerational Transmission of Gender Roles: Children's Contribution to Housework in Germany"
+    ]
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "経営工学・オペレーションズリサーチ・行動計画支援の方向",
+    "aim": "固定された予定を前提に、家庭内タスクの順序、優先度、時間配分を決める最適化手法や意思決定支援手法を見つける。",
+    "query": "((スケジューリング OR 最適化 OR タスク割当 OR 優先順位付け OR 制約充足) AND (家事 OR 家庭内タスク OR 育児 OR 子育て) AND (時間制約 OR 固定予定 OR 限られた時間) AND (意思決定支援 OR 行動計画 OR 生活支援))",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-001",
+    "lang": "en",
+    "direction": "operations research, scheduling, planning, and decision-support research",
+    "aim": "Find optimization and scheduling methods for allocating household and childcare tasks under fixed time constraints.",
+    "query": "((scheduling OR optimization OR task allocation OR prioritization OR constraint satisfaction) AND (household tasks OR household chores OR childcare OR parenting) AND (time constraints OR fixed commitments OR limited time) AND (decision support OR action planning OR planning support))",
+    "total": 11,
+    "top3": [
+      "1399. Parental Perceptions of the Childhood Vaccination Schedule and Combination Vaccines in the United States (US)",
+      "A Novel eDNA-Based Approach for Hybrid Detection: Implications for Conservation Management",
+      "Child Life Services"
+    ]
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "家庭料理・食生活研究の方向",
+    "aim": "手作り志向を保ちながら効率よく栄養バランスのよい料理を行う方法や実践例を見つける",
+    "query": "(手作り OR 手づくり OR 自家製 OR 家庭料理) AND (時短 OR 短時間調理 OR 効率化 OR 簡便調理 OR 手間削減) AND (栄養バランス OR 栄養管理 OR 献立設計 OR バランス食)",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-003",
+    "lang": "en",
+    "direction": "Home cooking and dietary behavior research",
+    "aim": "Find studies on efficient home cooking practices that preserve homemade orientation and nutritional balance",
+    "query": "(homemade OR \"home cooking\" OR \"from scratch\" OR \"scratch cooking\") AND (\"time-saving\" OR \"quick cooking\" OR \"efficient cooking\" OR convenience OR \"labor-saving\") AND (\"nutritional balance\" OR \"balanced diet\" OR \"meal planning\" OR \"healthy diet\")",
+    "total": 1,
+    "top3": [
+      "日本人学生の抱くおいしい食のイメージ 大手前大学学生の事例"
+    ]
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "消費者心理・食品マーケティングの方向",
+    "aim": "簡便化しても手作りらしさや納得感が損なわれにくい要因を見つける",
+    "query": "(手作り感 OR 手作り志向 OR 自家製感 OR 本格感 OR 納得感 OR 満足感) AND (簡便 OR 利便性 OR 時短 OR 半調理 OR ミールキット) AND (料理 OR 食品 OR レシピ OR 家庭料理)",
+    "total": 8,
+    "top3": [
+      "「簡便性」「手作り感」「メニュー提案」の具現化を模索する調味料市場",
+      "調理方法の違いが調理者の心理におよぼす影響",
+      "アンケートと特許分析による新規ビジネスモデルの提案"
+    ]
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-003",
+    "lang": "en",
+    "direction": "Consumer perception and food marketing research",
+    "aim": "Find factors that maintain perceived homemade quality and user satisfaction despite convenience-oriented cooking",
+    "query": "(\"homemade feel\" OR \"perceived homemade\" OR authenticity OR \"from scratch\" OR satisfaction) AND (convenience OR \"time-saving\" OR \"semi-prepared\" OR \"meal kit\") AND (cooking OR food OR recipe OR \"home cooking\")",
+    "total": 65,
+    "top3": [
+      "Aiming for better use of convenience food: an analysis based on meal production functions at home",
+      "COVID-19 as an Opportunity for a Healthy-Sustainable Food Transition. An Analysis of Dietary Transformations during the First Italian Lockdown",
+      "A Comparative Study of the User Interaction Behavior and Experience in a Home-Oriented Multi-User Interface (MUI) During Family Collaborative Cooking"
+    ]
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "調理科学・家政学の方向",
+    "aim": "家庭料理で使える具体的な調理工程短縮や段取り改善の知見を見つける",
+    "query": "(下ごしらえ OR 下処理 OR 段取り OR 作り置き OR 同時調理 OR ワンポット OR 電子レンジ調理) AND (時短 OR 工程短縮 OR 効率化 OR 省力化) AND (手作り OR 家庭料理 OR レシピ) AND (栄養 OR 栄養バランス)",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P0",
+    "subproblem_id": "SP-003",
+    "lang": "en",
+    "direction": "Food science and household technology research",
+    "aim": "Find cooking-process techniques that reduce time and labor while retaining home-cooked characteristics",
+    "query": "(\"prep work\" OR \"pre-preparation\" OR \"batch cooking\" OR \"simultaneous cooking\" OR \"one-pot cooking\" OR \"microwave cooking\") AND (\"time-saving\" OR \"process simplification\" OR \"efficient cooking\" OR \"labor-saving\") AND (homemade OR \"home cooking\" OR recipe) AND (nutrition OR \"nutritional balance\")",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "生活時間研究・家族社会学・ワークライフバランス研究の方向",
+    "aim": "時間制約のある家庭生活において、家事と育児・親子時間をどのように配分しているかを扱う実証研究や理論研究を見つける。",
+    "query": "(時間管理 OR 時間配分 OR 生活時間 OR タイムユース) AND (家事 OR 家事労働 OR 家庭内労働 OR 家庭内タスク) AND (育児 OR 子育て OR 親子時間 OR 親子相互作用) AND (時間制約 OR 固定スケジュール OR 予定制約 OR ワークファミリーバランス)",
+    "total": 3,
+    "top3": [
+      "ワーク・ライフ・バランス時代における男性の家事育児時間の規定要因等に関する実証分析",
+      "＜翻訳＞董晓(暁)媛・安新莉著『無償労働のジェンダー・パターンと貨幣評価 : 中国初の大規模時間使用調査の結果から』",
+      "残業時間の要因分析"
+    ]
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-001",
+    "lang": "en",
+    "direction": "time-use research, family studies, and work-family balance",
+    "aim": "To find studies on allocating household chores and parent-child time under temporal constraints in everyday family life.",
+    "query": "(time management OR time allocation OR time use OR time-use) AND (housework OR household chores OR domestic labor OR household tasks) AND (childcare OR parenting OR parent-child time OR parent-child interaction) AND (time constraint OR temporal constraint OR fixed schedule OR schedule constraint OR work-family balance)",
+    "total": 8,
+    "top3": [
+      "The impact of the overtime cap on working time and on time spent on housework and childcare in Japan",
+      "The Intergenerational Transmission of Gender Roles: Children's Contribution to Housework in Germany",
+      "The constraints on women's marriage, childbirth and employment, and effects of work-life balance policies : empirical analysis using Japanese household panel surveys"
+    ]
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "経営工学・オペレーションズリサーチ・行動計画支援の方向",
+    "aim": "家庭内タスクの順序・優先順位・時間配分を最適化するモデルやアルゴリズム、意思決定支援手法を見つける。",
+    "query": "(スケジューリング OR タスク管理 OR 優先順位付け OR 計画支援) AND (家庭内タスク OR 家事 OR 育児) AND (最適化 OR 意思決定支援 OR 行動推薦) AND (時間制約 OR 制約条件 OR 固定予定)",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-001",
+    "lang": "en",
+    "direction": "operations research, human-computer interaction, and planning support",
+    "aim": "To identify optimization models, scheduling methods, or decision-support approaches for household and childcare tasks under time constraints.",
+    "query": "(scheduling OR task management OR prioritization OR planning support) AND (household tasks OR housework OR childcare) AND (optimization OR decision support OR task recommendation OR behavior recommendation) AND (time constraint OR temporal constraint OR fixed appointment OR schedule constraint)",
+    "total": 2,
+    "top3": [
+      "Demonstration of a Compatibility-Based Childcare Support Service using Quantum Annealing",
+      "生活保護ケースワーカーの業務とは何か : 週間業務日誌の分析から"
+    ]
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-001",
+    "lang": "ja",
+    "direction": "家政学・生活科学・家事効率化研究の方向",
+    "aim": "家事の時短・効率化により、子どもとの時間や家庭生活の質を高める方法に関する文献を見つける。",
+    "query": "(家事効率化 OR 家事時短 OR 家事支援 OR 生活支援) AND (食事準備 OR 片付け OR 掃除 OR 洗濯 OR 家庭内労働) AND (時間管理 OR 時間配分 OR ルーティン設計) AND (育児 OR 子育て OR 家庭生活)",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-001",
+    "lang": "en",
+    "direction": "home economics, domestic labor studies, and family well-being",
+    "aim": "To find research on reducing or streamlining household chores to secure family time and improve household well-being.",
+    "query": "(household efficiency OR housework reduction OR household support OR domestic labor saving) AND (meal preparation OR cleaning OR laundry OR household chores) AND (time management OR time allocation OR routine design) AND (childcare OR parenting OR family time OR family life)",
+    "total": 9,
+    "top3": [
+      "生活時間構造からみた既婚看護婦の家庭経営",
+      "Teleworking in Portuguese communities during the COVID-19 pandemic",
+      "A qualitative study exploring the dietary gatekeeper's food literacy and barriers to healthy eating in the home environment"
+    ]
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "家政学・栄養学・消費者行動研究の方向から探す",
+    "aim": "手作り感や調理満足を維持しながら調理時間を短縮し、栄養バランスも確保する家庭料理の方法・行動研究を見つける。",
+    "query": "(手作り OR 手作り感 OR 自家製 OR 家庭料理 OR 手料理) AND (時短調理 OR 調理時間短縮 OR 調理効率化 OR 省力化 OR 下ごしらえ OR 作り置き) AND (納得感 OR 満足感 OR 達成感 OR 自己効力感 OR 自己関与) AND (栄養バランス OR 健康的食事 OR 献立設計 OR 栄養管理)",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-003",
+    "lang": "en",
+    "direction": "home economics, nutrition, consumer behavior, and food studies",
+    "aim": "Find studies on methods that preserve perceived homemade authenticity and satisfaction while improving cooking efficiency and nutritional quality.",
+    "query": "(homemade OR \"home cooking\" OR \"scratch cooking\" OR \"from scratch\" OR \"culinary authenticity\") AND (\"time-saving cooking\" OR \"cooking time reduction\" OR \"efficient cooking\" OR \"meal prep\" OR \"make-ahead cooking\" OR \"labor-saving cooking\") AND (satisfaction OR \"sense of accomplishment\" OR \"self-efficacy\" OR \"self-involvement\" OR \"perceived effort\") AND (\"nutritional balance\" OR \"healthy diet\" OR \"meal planning\" OR \"menu planning\" OR \"diet quality\")",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-003",
+    "lang": "ja",
+    "direction": "HCI・レシピ推薦・調理支援システムの方向から探す",
+    "aim": "手作り志向を損なわずに効率的で栄養配慮された調理を支援するシステム、アプリ、機器の研究を見つける。",
+    "query": "(調理支援 OR レシピ推薦 OR 献立提案 OR スマートキッチン OR 調理家電) AND (手作り OR 手作り感 OR 家庭料理 OR 自家製) AND (時短 OR 効率化 OR 調理時間短縮 OR 省力化) AND (栄養バランス OR 健康的食事 OR 栄養管理)",
+    "total": 0,
+    "top3": []
+  },
+  {
+    "condition": "P1",
+    "subproblem_id": "SP-003",
+    "lang": "en",
+    "direction": "HCI, recommender systems, and smart kitchen research",
+    "aim": "Identify digital or appliance-based approaches that support efficient, nutritionally balanced cooking while retaining a homemade experience.",
+    "query": "(\"cooking support\" OR \"recipe recommendation\" OR \"meal planning\" OR \"smart kitchen\" OR \"cooking appliance\") AND (homemade OR \"home cooking\" OR \"scratch cooking\" OR \"perceived homemade quality\") AND (\"time-saving\" OR efficiency OR \"cooking time reduction\" OR \"labor-saving\") AND (\"nutritional balance\" OR \"healthy meal\" OR \"nutrition management\" OR \"diet quality\")",
+    "total": 0,
+    "top3": []
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "query": "(\"homemade feel\" OR \"perceived homemade\" OR authenticity OR \"from scratch\" OR satisfaction) AND (convenience OR \"time-saving\" OR \"semi-prepared\" OR \"meal kit\") AND (cooking OR food OR recipe OR \"home cooking\")",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%22homemade%20feel%22%20OR%20%22perceived%20homemade%22%20OR%20authenticity%20OR%20%22from%20scratch%22%20OR%20satisfaction%29%20AND%20%28convenience%20OR%20%22time-saving%22%20OR%20%22semi-prepared%22%20OR%20%22meal%20kit%22%29%20AND%20%28cooking%20OR%20food%20OR%20recipe%20OR%20%22home%20cooking%22%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - (\"homemade feel\" OR \"perceived homemade\" OR authenticity OR \"from scratch\" OR satisfaction) AND (convenience OR \"time-saving\" OR \"semi-prepared\" OR \"meal kit\") AND (cooking OR food OR recipe OR \"home cooking\") 3 1 ja 4 json",
+    "description": "CiNii Research articles - (\"homemade feel\" OR \"perceived homemade\" OR authenticity OR \"from scratch\" OR satisfaction) AND (convenience OR \"time-saving\" OR \"semi-prepared\" OR \"meal kit\") AND (cooking OR food OR recipe OR \"home cooking\") 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%22homemade%20feel%22%20OR%20%22perceived%20homemade%22%20OR%20authenticity%20OR%20%22from%20scratch%22%20OR%20satisfaction%29%20AND%20%28convenience%20OR%20%22time-saving%22%20OR%20%22semi-prepared%22%20OR%20%22meal%20kit%22%29%20AND%20%28cooking%20OR%20food%20OR%20recipe%20OR%20%22home%20cooking%22%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:24:52.251+09:00",
+    "opensearch:totalResults": 65,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 3,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1360849946843456896",
+        "@type": "item",
+        "title": "Aiming for better use of convenience food: an analysis based on meal production functions at home",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1360849946843456896"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1360849946843456896.json"
+        },
+        "dc:creator": [
+          "Satoshi Nakano",
+          "Ayu Washizu"
+        ],
+        "dc:publisher": "Springer Science and Business Media LLC",
+        "dc:type": "Article",
+        "prism:publicationName": "Journal of Health, Population and Nutrition",
+        "prism:issn": "2072-1315",
+        "prism:volume": "39",
+        "prism:number": "1",
+        "prism:publicationDate": "2020-02-11",
+        "description": "<jats:title>Abstract</jats:title><jats:sec>\n                <jats:title>Background</jats:title>\n                <jats:p>In recent years, the evaluation of convenience food has changed. It came to be considered not to have a negative effect on health and is now positioned as a tool to support dietary habits of elderly and other people. In advanced countries where the population is aging, convenience foods are expected to improve the eating habits of the elderly.</jats:p>\n              </jats:sec><jats:sec>\n                <jats:title>Methods</jats:title>\n                <jats:p>We defined the indicators of cooking effort and usage intensity of convenience food and presented a model wherein a “meal” is home-produced. In the model, a home cook decides the optimal cooking effort to apply for a given usage intensity of convenience food. Using an empirical form of the proposed model, we performed a multiple regression analysis and calculated “the elasticity of cooking effort with respect to the usage intensity of convenience food” for home cooks, with each attribute defined by a combination of different personality and demographic factors, using the estimated coefficients.</jats:p>\n              </jats:sec><jats:sec>\n                <jats:title>Results</jats:title>\n                <jats:p>Regression analysis results revealed a negative correlation between cooking effort and the usage intensity of convenience food, which is consistent with our theoretical model of home meal production. The results showed that home cooks who have special food preferences may not be satisfied with accepting convenience foods purchased from the market as they are and that these home cooks will require a higher cooking effort to obtain higher satisfaction. The elasticity of elderly home cooks was low, implying that they are not flexible enough to accept convenience food.</jats:p>\n              </jats:sec><jats:sec>\n                <jats:title>Conclusions</jats:title>\n                <jats:p>The results revealed that existing convenience foods do not have the same impact on home cooks with attributes. This problem can be solved with smart food systems that utilize information and communication technology, which allow home cooks to explore information on convenience foods that match their preferences and enable food providers to offer food that matches the specific tastes of home cooks. The regression results suggest this possibility.</jats:p>\n              </jats:sec>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.1186/s41043-020-0211-3"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "http://link.springer.com/content/pdf/10.1186/s41043-020-0211-3.pdf"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "http://link.springer.com/article/10.1186/s41043-020-0211-3/fulltext.html"
+          },
+          {
+            "@type": "cir:PMID",
+            "@value": "32046784"
+          }
+        ],
+        "dc:subject": [
+          "Adult",
+          "Male",
+          "Aging",
+          "RC620-627",
+          "Smart food system",
+          "Indicator of cooking effort",
+          "Food Preferences",
+          "Young Adult",
+          "Home production",
+          "Humans",
+          "Cooking",
+          "Nutritional diseases. Deficiency diseases",
+          "Meals",
+          "Proximity score",
+          "Indicator of convenience food usage intensity",
+          "Feeding Behavior",
+          "Consumer Behavior",
+          "Middle Aged",
+          "Models, Theoretical",
+          "Fast Foods",
+          "Regression Analysis",
+          "Female",
+          "Public aspects of medicine",
+          "RA1-1270",
+          "Research Article"
+        ],
+        "dc:source": [
+          {
+            "@id": "http://link.springer.com/content/pdf/10.1186/s41043-020-0211-3.pdf"
+          },
+          {
+            "@id": "http://link.springer.com/article/10.1186/s41043-020-0211-3/fulltext.html"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1360861710472737664",
+        "@type": "item",
+        "title": "COVID-19 as an Opportunity for a Healthy-Sustainable Food Transition. An Analysis of Dietary Transformations during the First Italian Lockdown",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1360861710472737664"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1360861710472737664.json"
+        },
+        "dc:creator": [
+          "Raffaele Matacena",
+          "Mariangela Zenga",
+          "Marco D’Addario",
+          "Silvia Mari",
+          "Massimo Labra"
+        ],
+        "dc:publisher": "MDPI AG",
+        "dc:type": "Article",
+        "prism:publicationName": "Sustainability",
+        "prism:issn": "2071-1050",
+        "prism:volume": "13",
+        "prism:number": "10",
+        "prism:startingPage": "5661",
+        "prism:publicationDate": "2021-05-18",
+        "description": "<jats:p>The COVID-19 emergency and the consequent social distancing requirements have caused major disruptions in daily food-related practices at the household level. In this paper, we evaluate the transformations that occurred in the daily nutritional choices and behaviors of a convenience sample (n = 2288) of Italian residents during the first nation-wide lockdown (March–May 2020) to assess the impact on the health and socio-environmental sustainability of their diets. Results portray a scenario of wide-spread change, especially in relation to the quantity of daily food consumed, the composition of diets and the time and commitment devoted to home-cooking, with young individuals emerging as the most impacted generational cohort. Through the construction of an indicator for healthy–sustainable transition (HST index), we demonstrate that such changes unfold on a gradient, revealing that while for many respondents lockdown nutrition implied overeating and weight gain, a substantial segment of the population conversely improved the healthiness and sustainability of their daily nutritional patterns. In this sense, improvements are associated with young age, socio-economic status, frequency and enjoyment of cooking-from-scratch and, more generally, an attentive attitude towards the quality, provenance and materiality of food that, in turn, the COVID-19 crisis appears to have re-kindled. We conclude by highlighting five areas of institutional intervention (i.e., young people, time, tools, food supply at work, and local food chains) on which to focus in order to ensure the current crisis does not represent a missed opportunity for creating the necessary conditions for sustainable food production and consumption to take hold as the ‘new’ normal in the post-pandemic era.</jats:p>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.3390/su13105661"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://www.mdpi.com/2071-1050/13/10/5661/pdf"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "https://www.mdpi.com/2071-1050/13/10/5661/pdf"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1872558295310937088",
+        "@type": "item",
+        "title": "A Comparative Study of the User Interaction Behavior and Experience in a Home-Oriented Multi-User Interface (MUI) During Family Collaborative Cooking",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1872558295310937088"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1872558295310937088.json"
+        },
+        "dc:creator": [
+          "Mengcai Zhou",
+          "Minglun Li",
+          "Kenta Ono",
+          "Makoto Watanabe"
+        ],
+        "dc:publisher": "MDPI AG",
+        "dc:type": "Article",
+        "prism:publicationName": "Future Internet",
+        "prism:issn": "1999-5903",
+        "prism:volume": "16",
+        "prism:startingPage": "478",
+        "prism:publicationDate": "2024-12-20",
+        "description": "<jats:p>This study sought to ascertain the necessity of crafting specialized multi-user interfaces for scenarios involving multiple users and to provide guidance for the design of multi-user human–computer interactions by identifying the disparities in the interaction behavior and user experience when employing a conventional one-user interface (OUI) recipe versus a multi-user interface (MUI) recipe in the context of family collaborative cooking. To address this objective, this study employed a before-and-after comparison approach. Subsequently, adult users submitted self-assessments of their experiences using the OUI and MUI. The evaluation tools included a user experience survey questionnaire and a Likert seven-point scale, including aspects such as visual confirmation, content, operation, and satisfaction. Post-experiment interviews were also conducted with family members. The MUI exhibited greater effectiveness in terms of visual confirmation, with the “layout” assuming a role analogous to that of “text” in facilitating visual confirmation. Moreover, the operation of the MUI was found to be somewhat enjoyable. Nevertheless, no significant disparities were observed between the OUI group and the MUI group concerning content readability and most operational aspects. Furthermore, the users described their satisfaction with the MUI to be superior to that of the OUI, offering fun, convenience, and a clear appearance. Findings from my research clearly demonstrate that it is both valuable and essential to design a dedicated MUI.</jats:p>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.3390/fi16120478"
+          }
+        ],
+        "dc:subject": [
+          "multi-user interface (MUI)",
+          "collaborative cooking",
+          "user experience",
+          "human–computer interaction (HCI)",
+          "Information technology",
+          "T58.5-58.64"
+        ]
+      }
+    ]
+  }
+}

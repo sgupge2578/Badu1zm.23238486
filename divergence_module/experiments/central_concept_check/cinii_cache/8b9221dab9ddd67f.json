@@ -1,0 +1,216 @@
+{
+  "query": "時間管理",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - 時間管理 3 1 ja 4 json",
+    "description": "CiNii Research articles - 時間管理 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:06:39.965+09:00",
+    "opensearch:totalResults": 1534,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 3,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1050568937752660736",
+        "@type": "item",
+        "title": "時間管理の学び方に関する基礎的研究",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1050568937752660736"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1050568937752660736.json"
+        },
+        "dc:creator": [
+          "井邑, 智哉",
+          "塚脇, 涼太"
+        ],
+        "dc:publisher": "佐賀大学大学院学校教育学研究科",
+        "dc:type": "Article",
+        "prism:publicationName": "佐賀大学大学院学校教育学研究科研究紀要",
+        "prism:issn": "24325074",
+        "prism:volume": "4",
+        "prism:startingPage": "2",
+        "prism:endingPage": "9",
+        "prism:publicationDate": "2020-03",
+        "description": "application/pdf",
+        "dc:identifier": [
+          {
+            "@type": "cir:URI",
+            "@value": "https://saga-u.repo.nii.ac.jp/records/22447"
+          },
+          {
+            "@type": "cir:NDL_BIB_ID",
+            "@value": "030344396"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "http://id.ndl.go.jp/bib/030344396"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I030344396"
+          },
+          {
+            "@type": "cir:NAID",
+            "@value": "120006990150"
+          }
+        ],
+        "dc:subject": [
+          "時間管理の学び方",
+          "時間管理を学ぶ時期・相手",
+          "時間管理について教わった内容"
+        ],
+        "dc:source": [
+          {
+            "@id": "https://saga-u.repo.nii.ac.jp/records/22447"
+          },
+          {
+            "@id": "http://id.ndl.go.jp/bib/030344396"
+          },
+          {
+            "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I030344396"
+          },
+          {
+            "@id": "http://id.nii.ac.jp/1730/00022440/"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1390854717886929664",
+        "@type": "item",
+        "title": "親の時間管理支援に関する基礎的研究",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1390854717886929664"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1390854717886929664.json"
+        },
+        "dc:creator": [
+          "井邑 智哉",
+          "塚脇 涼太"
+        ],
+        "dc:publisher": "佐賀大学大学院学校教育学研究科",
+        "dc:type": "Article",
+        "prism:publicationName": "佐賀大学大学院学校教育学研究科紀要",
+        "prism:issn": "24325074",
+        "prism:volume": "6",
+        "prism:startingPage": "110",
+        "prism:endingPage": "116",
+        "prism:publicationDate": "2022-03",
+        "description": "本研究では，親による子どもへの時間管理支援に関する探索的な検討を行った。8歳から15歳の子どもがいる親400名に対してweb調査を行ない，時間管理支援の内容を分類した結果，（a）意思の尊重，（b）動機付けの支援，（c）時間の構造化，（d）目標の設定・視覚化・確認，（e）環境面の支援という5種類が得られた。また，時間管理支援の難しさについても併せて調査した。",
+        "abstractLicenseFlag": "allow",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.34551/00023189"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://saga-u.repo.nii.ac.jp/records/23233"
+          },
+          {
+            "@type": "cir:NDL_BIB_ID",
+            "@value": "032062597"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "http://id.ndl.go.jp/bib/032062597"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032062597"
+          }
+        ],
+        "dc:subject": [
+          "時間管理",
+          "親の時間管理支援",
+          "時間管理支援の難しさ"
+        ],
+        "dc:source": [
+          {
+            "@id": "https://saga-u.repo.nii.ac.jp/records/23233"
+          },
+          {
+            "@id": "http://id.ndl.go.jp/bib/032062597"
+          },
+          {
+            "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032062597"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1390282680779457024",
+        "@type": "item",
+        "title": "時間管理研究の現在",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1390282680779457024"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1390282680779457024.json"
+        },
+        "dc:creator": [
+          "岡崎 善弘"
+        ],
+        "dc:publisher": "日本時間学会",
+        "dc:type": "Article",
+        "prism:publicationName": "時間学研究",
+        "prism:issn": "18820093",
+        "prism:volume": "2",
+        "prism:number": "0",
+        "prism:startingPage": "45",
+        "prism:endingPage": "53",
+        "prism:publicationDate": "2012",
+        "description": "これまでに行われた時間管理の研究を概観し，今後の展望について述べた。時間管理の研究は， 時間管理効果の研究と時間管理能力の研究の2つのパラダイムに分けることができる。時間管理効果の研究は，(a) 時間管理とその他の指標の相関関係を調べた研究，(b) 時間管理のプロセスモデルの研究，(c) 時間管理トレーニングの研究，の3タイプに分類される。時間管理能力の研究では，時間見積もりの研究を紹介した。今後の展望として，(a) プロセスモデルの拡張，(b) 時間管理と時間見積もりの研究，(c) 実践研究，の3つの必要性について述べた。",
+        "abstractLicenseFlag": "disallow",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.20740/timestudies.2.0_45"
+          },
+          {
+            "@type": "cir:NDL_BIB_ID",
+            "@value": "024240960"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "http://id.ndl.go.jp/bib/024240960"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I024240960"
+          },
+          {
+            "@type": "cir:NAID",
+            "@value": "130005403589"
+          },
+          {
+            "@type": "cir:NAID",
+            "@value": "40019567326"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "http://id.ndl.go.jp/bib/024240960"
+          },
+          {
+            "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I024240960"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "query": "(homemade OR \"home cooking\" OR \"from scratch\" OR \"scratch cooking\") AND (\"time-saving\" OR \"quick cooking\" OR \"efficient cooking\" OR convenience OR \"labor-saving\") AND (\"nutritional balance\" OR \"balanced diet\" OR \"meal planning\" OR \"healthy diet\")",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28homemade%20OR%20%22home%20cooking%22%20OR%20%22from%20scratch%22%20OR%20%22scratch%20cooking%22%29%20AND%20%28%22time-saving%22%20OR%20%22quick%20cooking%22%20OR%20%22efficient%20cooking%22%20OR%20convenience%20OR%20%22labor-saving%22%29%20AND%20%28%22nutritional%20balance%22%20OR%20%22balanced%20diet%22%20OR%20%22meal%20planning%22%20OR%20%22healthy%20diet%22%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - (homemade OR \"home cooking\" OR \"from scratch\" OR \"scratch cooking\") AND (\"time-saving\" OR \"quick cooking\" OR \"efficient cooking\" OR convenience OR \"labor-saving\") AND (\"nutritional balance\" OR \"balanced diet\" OR \"meal planning\" OR \"healthy diet\") 3 1 ja 4 json",
+    "description": "CiNii Research articles - (homemade OR \"home cooking\" OR \"from scratch\" OR \"scratch cooking\") AND (\"time-saving\" OR \"quick cooking\" OR \"efficient cooking\" OR convenience OR \"labor-saving\") AND (\"nutritional balance\" OR \"balanced diet\" OR \"meal planning\" OR \"healthy diet\") 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28homemade%20OR%20%22home%20cooking%22%20OR%20%22from%20scratch%22%20OR%20%22scratch%20cooking%22%29%20AND%20%28%22time-saving%22%20OR%20%22quick%20cooking%22%20OR%20%22efficient%20cooking%22%20OR%20convenience%20OR%20%22labor-saving%22%29%20AND%20%28%22nutritional%20balance%22%20OR%20%22balanced%20diet%22%20OR%20%22meal%20planning%22%20OR%20%22healthy%20diet%22%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:24:44.544+09:00",
+    "opensearch:totalResults": 1,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 1,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1050001337734689024",
+        "@type": "item",
+        "title": "日本人学生の抱くおいしい食のイメージ 大手前大学学生の事例",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1050001337734689024"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1050001337734689024.json"
+        },
+        "dc:creator": [
+          "MIZOGUCHI, Tadashi",
+          "溝口, 正"
+        ],
+        "dc:publisher": "Otemae University",
+        "dc:type": "Article",
+        "prism:publicationName": "大手前大学社会文化学部論集",
+        "prism:issn": "13462113",
+        "prism:volume": "2",
+        "prism:startingPage": "23",
+        "prism:endingPage": "31",
+        "prism:publicationDate": "2002-03-25",
+        "description": "コンビニ食に依存しがちな日本人学生の食意識は如何様なものか、それを知るために大手前大学の男女学生にアンケートをとり、彼等が抱くおいしい食のイメージを概観した。大部分の学生はよい雰囲気と答えており、例えば心地よい音楽があって薄暗い場所より昼間の明るさがあり、窓腰に見る眺めがよいことである。孤食より友人達と、あるいは家族達と一緒の食事であることが好ましい。家庭料理ならばおふくろの手製がよく、祖母や父親の手製は好まない。食品に対する感性は新鮮で、香りがよく、味がよく、豊かな色彩があり、そして暖かいのを好む。彼等は高級レストランやホテルでの食事を選ばなかった。一般の人々と同じようにおいしい食のイメージは彼等学生においても変わらないことがわかった。ただ、おいしいとする彼等の食選択には栄養バランスは含まれない。",
+        "dc:identifier": [
+          {
+            "@type": "cir:URI",
+            "@value": "https://otemae.repo.nii.ac.jp/records/446"
+          },
+          {
+            "@type": "cir:NAID",
+            "@value": "120005427536"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "https://otemae.repo.nii.ac.jp/records/446"
+          },
+          {
+            "@id": "http://id.nii.ac.jp/1160/00000420/"
+          }
+        ]
+      }
+    ]
+  }
+}

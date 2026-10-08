@@ -1,0 +1,198 @@
+{
+  "query": "(household efficiency OR housework reduction OR household support OR domestic labor saving) AND (meal preparation OR cleaning OR laundry OR household chores) AND (time management OR time allocation OR routine design) AND (childcare OR parenting OR family time OR family life)",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28household%20efficiency%20OR%20housework%20reduction%20OR%20household%20support%20OR%20domestic%20labor%20saving%29%20AND%20%28meal%20preparation%20OR%20cleaning%20OR%20laundry%20OR%20household%20chores%29%20AND%20%28time%20management%20OR%20time%20allocation%20OR%20routine%20design%29%20AND%20%28childcare%20OR%20parenting%20OR%20family%20time%20OR%20family%20life%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - (household efficiency OR housework reduction OR household support OR domestic labor saving) AND (meal preparation OR cleaning OR laundry OR household chores) AND (time management OR time allocation OR routine design) AND (childcare OR parenting OR family time OR family life) 3 1 ja 4 json",
+    "description": "CiNii Research articles - (household efficiency OR housework reduction OR household support OR domestic labor saving) AND (meal preparation OR cleaning OR laundry OR household chores) AND (time management OR time allocation OR routine design) AND (childcare OR parenting OR family time OR family life) 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28household%20efficiency%20OR%20housework%20reduction%20OR%20household%20support%20OR%20domestic%20labor%20saving%29%20AND%20%28meal%20preparation%20OR%20cleaning%20OR%20laundry%20OR%20household%20chores%29%20AND%20%28time%20management%20OR%20time%20allocation%20OR%20routine%20design%29%20AND%20%28childcare%20OR%20parenting%20OR%20family%20time%20OR%20family%20life%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:25:22.985+09:00",
+    "opensearch:totalResults": 9,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 3,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1050282814026964608",
+        "@type": "item",
+        "title": "生活時間構造からみた既婚看護婦の家庭経営",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1050282814026964608"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1050282814026964608.json"
+        },
+        "dc:creator": [
+          "藤田, 祥子"
+        ],
+        "dc:publisher": "奈良教育大学",
+        "dc:type": "Article",
+        "prism:publicationName": "奈良教育大学紀要. 人文・社会科学",
+        "prism:issn": "05472393",
+        "prism:volume": "35",
+        "prism:number": "1",
+        "prism:startingPage": "183",
+        "prism:endingPage": "200",
+        "prism:publicationDate": "1986-11-25",
+        "description": "Home management of the married nurses was investigated from a viewpoint of the time structure of daily life based on the data taken on July, 1984 at three public hospitals in Nara. The structure is grasped continuously in a working cycle for the three-shift work system (day-time, semi-night and midnight work). The results can be summarized as follows: (1) Number of midnight duty is normally 8 times a month, but 20 percent of them are performing the duty more than 10 times. Most of them are living near the hospital and 40 percent of them use their own cars as a transportation. (2) The economic reason is one of the dominant reasons for their working. Degree of intention to continue working is closely related with their own age and with the age of their children. (3) The portion of household works done by other family members is higher as compared with the family of a usual employed wife. Especially on the day of semi-night work, preparation of supper is done by family members and also on the day of midnight work, the room cleaning and washing are usually done by them. On the contrary, on an off-day, the portion is low. As important senses of living, they put in mind the preparation of good meal for their family and the efficiency at the time of washing and cleaning. (4) The amount of sleep is the shortest on a day of midnight duty. On a day of seminight duty, some of the nurses can't take a nap being pressed by household works. The amount of sleep on an off-day is dependent on what shift they took on the previous day. (5) Household work is perfomed efficiently using a time of off duty. For example, on a day of semi-night work, preparation of supper is done by about 4 o'clock in the afternoon and on a day of day-time work, washing is done at night. The amount of time and performance ratio for shopping are large on an off-day, while those on the previous day and the following day are low. (6) Their free time is short on a working day and its content are poor. Especially, on a day of semi-night work there are some nurses who can't have free time. Further more even on an off-day, they spend a long time for household works. Thus their free time is shorter as compared with that of a usual employed wife or a non-employed wife.",
+        "dc:identifier": [
+          {
+            "@type": "cir:HDL",
+            "@value": "http://hdl.handle.net/10105/2141"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://nara-edu.repo.nii.ac.jp/records/8020"
+          },
+          {
+            "@type": "cir:NDL_BIB_ID",
+            "@value": "2799711"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "http://id.ndl.go.jp/bib/2799711"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I2799711"
+          },
+          {
+            "@type": "cir:NAID",
+            "@value": "120001821956"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "https://nara-edu.repo.nii.ac.jp/records/8020"
+          },
+          {
+            "@id": "http://id.ndl.go.jp/bib/2799711"
+          },
+          {
+            "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I2799711"
+          },
+          {
+            "@id": "http://hdl.handle.net/10105/2141"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1360579820072807936",
+        "@type": "item",
+        "title": "Teleworking in Portuguese communities during the COVID-19 pandemic",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1360579820072807936"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1360579820072807936.json"
+        },
+        "dc:creator": [
+          "Fernando Tavares",
+          "Eulália Santos",
+          "Ana Diogo",
+          "Vanessa Ratten"
+        ],
+        "dc:publisher": "Emerald",
+        "dc:type": "Article",
+        "prism:publicationName": "Journal of Enterprising Communities: People and Places in the Global Economy",
+        "prism:issn": "1750-6204",
+        "prism:volume": "15",
+        "prism:number": "3",
+        "prism:startingPage": "334",
+        "prism:endingPage": "349",
+        "prism:publicationDate": "2020-09-23",
+        "description": "<jats:sec>\n<jats:title content-type=\"abstract-subheading\">Purpose</jats:title>\n<jats:p>Human beings spend about a third of their day working, so it is very important that they are integrated into a good community work environment. When the setting is teleworking in a family and housing context, it is important to keep a good environment and also a good physical, psychological and ergonomic aspects to attain job performance. The purpose of this paper is to characterize teleworking carried out in Portuguese communities in the context of the state of emergency caused by the COVID-19 pandemic.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title content-type=\"abstract-subheading\">Design/methodology/approach</jats:title>\n<jats:p>A survey questionnaire was used, which analyzed general information about teleworking and the individual’s adaptation process and the difficulties they faced during the teleworking period. The sample consists of 359 individuals aged 18 years or over, who were teleworking in their homes and in a family environment.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title content-type=\"abstract-subheading\">Findings</jats:title>\n<jats:p>The results show that adapting to teleworking was easy or very easy and that it happened very quickly. The main difficulties encountered by the individuals were the lack of professional interaction/communication with coworkers, the lack of resources related to support infrastructures, such as the internet or a printer, and the reconciliation of teleworking with family life/household chores/dedication to children and time/schedule management.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title content-type=\"abstract-subheading\">Originality/value</jats:title>\n<jats:p>This study hopes to contribute to the increase of the scientific knowledge in the teleworking field and to allow companies to rethink the teleworking strategies to optimize resources and costs and to improve the organization’s productivity without harming the quality of life and well-being of their workers.</jats:p>\n</jats:sec>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.1108/jec-06-2020-0113"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://www.emerald.com/insight/content/doi/10.1108/JEC-06-2020-0113/full/xml"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://www.emerald.com/insight/content/doi/10.1108/JEC-06-2020-0113/full/html"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "https://www.emerald.com/insight/content/doi/10.1108/JEC-06-2020-0113/full/xml"
+          },
+          {
+            "@id": "https://www.emerald.com/insight/content/doi/10.1108/JEC-06-2020-0113/full/html"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1360869859981070464",
+        "@type": "item",
+        "title": "A qualitative study exploring the dietary gatekeeper's food literacy and barriers to healthy eating in the home environment",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1360869859981070464"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1360869859981070464.json"
+        },
+        "dc:creator": [
+          "Sanjeewa Wijayaratne",
+          "Kate Westberg",
+          "Mike Reid",
+          "Anthony Worsley"
+        ],
+        "dc:publisher": "Wiley",
+        "dc:type": "Article",
+        "prism:publicationName": "Health Promotion Journal of Australia",
+        "prism:issn": "1036-1073",
+        "prism:volume": "32",
+        "prism:number": "S2",
+        "prism:startingPage": "292",
+        "prism:endingPage": "300",
+        "prism:publicationDate": "2020-09-16",
+        "description": "<jats:title>Abstract</jats:title><jats:sec><jats:title>Issue addressed</jats:title><jats:p>Food literacy has been recognised as a collection of interrelated food skills and knowledge to support healthy dietary outcomes. In the home environment, the dietary gatekeeper is the individual most responsible for food preparation, and therefore, has a significant influence on the family diet. This study explored how the dietary gatekeeper's food literacy skills are used to manage dietary barriers to facilitate healthy eating in the home environment.</jats:p></jats:sec><jats:sec><jats:title>Methods</jats:title><jats:p>Qualitative data were collected from a sample of household dietary gatekeepers with children (n = 17). Participants were also instructed to take photographs of family meals prior to the interview and these were used as interview prompts to gain deeper insights into gatekeeper behaviour.</jats:p></jats:sec><jats:sec><jats:title>Results</jats:title><jats:p>Participants reported the two most significant barriers to healthy eating in households were time pressure and fussy eating. Four strategies were identified that used gatekeepers' food literacy to manage these barriers: breaking up meal tasks; customising meals for family tastes; camouflaging healthy ingredients; and facilitating food choice autonomy. These strategies incorporated interrelated food literacy skills related to the planning, preparation, selection and eating domains.</jats:p></jats:sec><jats:sec><jats:title>Conclusion</jats:title><jats:p>The current findings highlight the dietary gatekeeper's food literacy as an interrelated concept and show how it is operationalised to successfully manage barriers to healthy eating experienced in the home environment.</jats:p></jats:sec><jats:sec><jats:title>So what?</jats:title><jats:p>Future health promotion campaigns must offer tailored communications and interventions that provide resources and support to dietary gatekeepers to foster food literacy and counteract the influence of barriers to healthy eating.</jats:p></jats:sec>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.1002/hpja.398"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fhpja.398"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/hpja.398"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/hpja.398"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fhpja.398"
+          },
+          {
+            "@id": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/hpja.398"
+          },
+          {
+            "@id": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/hpja.398"
+          }
+        ]
+      }
+    ]
+  }
+}

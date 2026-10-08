@@ -1,0 +1,28 @@
+{
+  "query": "(\"prep work\" OR \"pre-preparation\" OR \"batch cooking\" OR \"simultaneous cooking\" OR \"one-pot cooking\" OR \"microwave cooking\") AND (\"time-saving\" OR \"process simplification\" OR \"efficient cooking\" OR \"labor-saving\") AND (homemade OR \"home cooking\" OR recipe) AND (nutrition OR \"nutritional balance\")",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%22prep%20work%22%20OR%20%22pre-preparation%22%20OR%20%22batch%20cooking%22%20OR%20%22simultaneous%20cooking%22%20OR%20%22one-pot%20cooking%22%20OR%20%22microwave%20cooking%22%29%20AND%20%28%22time-saving%22%20OR%20%22process%20simplification%22%20OR%20%22efficient%20cooking%22%20OR%20%22labor-saving%22%29%20AND%20%28homemade%20OR%20%22home%20cooking%22%20OR%20recipe%29%20AND%20%28nutrition%20OR%20%22nutritional%20balance%22%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - (\"prep work\" OR \"pre-preparation\" OR \"batch cooking\" OR \"simultaneous cooking\" OR \"one-pot cooking\" OR \"microwave cooking\") AND (\"time-saving\" OR \"process simplification\" OR \"efficient cooking\" OR \"labor-saving\") AND (homemade OR \"home cooking\" OR recipe) AND (nutrition OR \"nutritional balance\") 3 1 ja 4 json",
+    "description": "CiNii Research articles - (\"prep work\" OR \"pre-preparation\" OR \"batch cooking\" OR \"simultaneous cooking\" OR \"one-pot cooking\" OR \"microwave cooking\") AND (\"time-saving\" OR \"process simplification\" OR \"efficient cooking\" OR \"labor-saving\") AND (homemade OR \"home cooking\" OR recipe) AND (nutrition OR \"nutritional balance\") 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%22prep%20work%22%20OR%20%22pre-preparation%22%20OR%20%22batch%20cooking%22%20OR%20%22simultaneous%20cooking%22%20OR%20%22one-pot%20cooking%22%20OR%20%22microwave%20cooking%22%29%20AND%20%28%22time-saving%22%20OR%20%22process%20simplification%22%20OR%20%22efficient%20cooking%22%20OR%20%22labor-saving%22%29%20AND%20%28homemade%20OR%20%22home%20cooking%22%20OR%20recipe%29%20AND%20%28nutrition%20OR%20%22nutritional%20balance%22%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:24:59.873+09:00",
+    "opensearch:totalResults": 0,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 0,
+    "items": []
+  }
+}

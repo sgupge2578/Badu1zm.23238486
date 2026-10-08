@@ -1,0 +1,183 @@
+{
+  "query": "((時間管理 OR 時間配分 OR 生活時間 OR タイムマネジメント) AND (家事 OR 家事労働 OR 家事効率化 OR 家庭内タスク) AND (育児 OR 子育て OR 親子時間 OR 子どもとの時間) AND (時間制約 OR 固定予定 OR スケジューリング OR ワークライフバランス))",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%28%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86%20OR%20%E6%99%82%E9%96%93%E9%85%8D%E5%88%86%20OR%20%E7%94%9F%E6%B4%BB%E6%99%82%E9%96%93%20OR%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%29%20AND%20%28%E5%AE%B6%E4%BA%8B%20OR%20%E5%AE%B6%E4%BA%8B%E5%8A%B4%E5%83%8D%20OR%20%E5%AE%B6%E4%BA%8B%E5%8A%B9%E7%8E%87%E5%8C%96%20OR%20%E5%AE%B6%E5%BA%AD%E5%86%85%E3%82%BF%E3%82%B9%E3%82%AF%29%20AND%20%28%E8%82%B2%E5%85%90%20OR%20%E5%AD%90%E8%82%B2%E3%81%A6%20OR%20%E8%A6%AA%E5%AD%90%E6%99%82%E9%96%93%20OR%20%E5%AD%90%E3%81%A9%E3%82%82%E3%81%A8%E3%81%AE%E6%99%82%E9%96%93%29%20AND%20%28%E6%99%82%E9%96%93%E5%88%B6%E7%B4%84%20OR%20%E5%9B%BA%E5%AE%9A%E4%BA%88%E5%AE%9A%20OR%20%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%20OR%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%95%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%29%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - ((時間管理 OR 時間配分 OR 生活時間 OR タイムマネジメント) AND (家事 OR 家事労働 OR 家事効率化 OR 家庭内タスク) AND (育児 OR 子育て OR 親子時間 OR 子どもとの時間) AND (時間制約 OR 固定予定 OR スケジューリング OR ワークライフバランス)) 3 1 ja 4 json",
+    "description": "CiNii Research articles - ((時間管理 OR 時間配分 OR 生活時間 OR タイムマネジメント) AND (家事 OR 家事労働 OR 家事効率化 OR 家庭内タスク) AND (育児 OR 子育て OR 親子時間 OR 子どもとの時間) AND (時間制約 OR 固定予定 OR スケジューリング OR ワークライフバランス)) 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%28%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86%20OR%20%E6%99%82%E9%96%93%E9%85%8D%E5%88%86%20OR%20%E7%94%9F%E6%B4%BB%E6%99%82%E9%96%93%20OR%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%29%20AND%20%28%E5%AE%B6%E4%BA%8B%20OR%20%E5%AE%B6%E4%BA%8B%E5%8A%B4%E5%83%8D%20OR%20%E5%AE%B6%E4%BA%8B%E5%8A%B9%E7%8E%87%E5%8C%96%20OR%20%E5%AE%B6%E5%BA%AD%E5%86%85%E3%82%BF%E3%82%B9%E3%82%AF%29%20AND%20%28%E8%82%B2%E5%85%90%20OR%20%E5%AD%90%E8%82%B2%E3%81%A6%20OR%20%E8%A6%AA%E5%AD%90%E6%99%82%E9%96%93%20OR%20%E5%AD%90%E3%81%A9%E3%82%82%E3%81%A8%E3%81%AE%E6%99%82%E9%96%93%29%20AND%20%28%E6%99%82%E9%96%93%E5%88%B6%E7%B4%84%20OR%20%E5%9B%BA%E5%AE%9A%E4%BA%88%E5%AE%9A%20OR%20%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%20OR%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%95%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%29%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:24:25.399+09:00",
+    "opensearch:totalResults": 7,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 3,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1390854882621847808",
+        "@type": "item",
+        "title": "在宅勤務とワークライフバランス――コロナ禍における変化と課題――",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1390854882621847808"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1390854882621847808.json"
+        },
+        "dc:creator": [
+          "高見 具広"
+        ],
+        "dc:publisher": "日本家族社会学会",
+        "dc:type": "Article",
+        "prism:publicationName": "家族社会学研究",
+        "prism:issn": "0916-328X",
+        "prism:volume": "34",
+        "prism:number": "1",
+        "prism:startingPage": "50",
+        "prism:endingPage": "57",
+        "prism:publicationDate": "2022-04-30",
+        "description": "<p>在宅勤務（テレワーク）は，新型コロナウイルス感染症の感染拡大を受けて急速に拡大したが，その実施有無には，学歴，業種，職種，企業規模，所得など，仕事特性や社会経済的地位による格差が見られた．コロナ禍で在宅勤務を行った者においては，生活時間の変化があり，男性も含め家事・育児時間が増加する傾向が確認された．在宅勤務は，その面でワークライフバランスに寄与した部分があるが，今後は，「働きすぎ」をいかに防ぐかが課題となる．場所を問わない柔軟な働き方は，コロナ禍以前から，情報通信技術（ICT）の利用可能性拡大に伴う論点であり，勤務先以外でも仕事を行えることでアウトプットを高められる反面，「いつでもどこでも仕事」という状況に陥り，生活領域（生活時間）が侵食されるリスクも存在する．今後の在宅勤務においては，ワークライフバランス上の課題に向き合うことが求められる．</p>",
+        "abstractLicenseFlag": "disallow",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.4234/jjoffamilysociology.34.50"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://www.jstage.jst.go.jp/article/jjoffamilysociology/34/1/34_50/_pdf"
+          }
+        ],
+        "dc:subject": [
+          "在宅勤務",
+          "ワークライフバランス",
+          "新型コロナウイルス感染症"
+        ],
+        "dc:source": [
+          {
+            "@id": "https://www.jstage.jst.go.jp/article/jjoffamilysociology/34/1/34_50/_pdf"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1390001205557163264",
+        "@type": "item",
+        "title": "乳幼児子育て中の雇用者のワークライフバランスに影響を及ぼす要因",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1390001205557163264"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1390001205557163264.json"
+        },
+        "dc:creator": [
+          "重川 純子",
+          "吉川 はる奈",
+          "首藤 敏元",
+          "伊藤 嘉余子"
+        ],
+        "dc:publisher": "一般社団法人 日本家政学会",
+        "dc:type": "Article",
+        "prism:publicationName": "一般社団法人日本家政学会研究発表要旨集",
+        "prism:volume": "62",
+        "prism:number": "0",
+        "prism:startingPage": "125",
+        "prism:endingPage": "125",
+        "prism:publicationDate": "2010",
+        "description": "<B>目的</B>　パートタイムを含む労働者の労働時間は減少傾向にあるが、就業形態別の労働時間はほとんど変化しておらず、長時間労働者の割合も高い。生活時間配分の希望と現実が乖離しており、ワークライフバランスの実現は個人、社会にとっての課題とされている。本研究では、乳幼児を子育て中の男女を対象に調査を行い、ワークライフバランスの現状認識とその影響要因を明らかにすることを目的とする。<BR><B>方法</B>　埼玉県内の保育所・幼稚園の保護者を対象に2008年11・12月に調査票調査<SUP>＊</SUP>を実施（4000配布、回収1107）。本分析では、正規雇用の男性438名、正規雇用の女性299名、パートタイム（以下ではパート）の女性156名の計893名を対象としている。<BR><B>結果</B>　生活と仕事のバランスがとれていると考える割合は、パートが最も高く6割を超える。女性正規では45％、男性正規では36％である。バランスがとれていないと考える者について、男性正規、女性正規の68％が仕事時間を減らしたいが減らせそうにないと考えており、理由に勤め先への迷惑をあげる割合が高い。影響要因として、家計状況、配偶者との家事分担、性別分業意識、仕事没頭意識、親の協力、勤務先の両立支援状況を取り上げ、回帰分析を行った結果、いずれの就業形態でも勤務先の両立支援状況が個人の生活と仕事のバランス評価に好影響を及ぼしていた。この他、男性正規では、世帯収入満足度、仕事没頭度意識との関係がみられた。<BR><B>＊</B>　本調査は埼玉県福祉部少子政策課委託研究の中で埼玉大学教育学部「ワークライフバランス推進のための調査グループ」により実施されたものである。",
+        "abstractLicenseFlag": "disallow",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.11428/kasei.62.0.125.0"
+          },
+          {
+            "@type": "cir:NAID",
+            "@value": "130006955334"
+          }
+        ],
+        "dc:subject": [
+          "ワークライフバランス",
+          "子育て世帯",
+          "調査票調査",
+          "就業状態",
+          "勤務先の両立支援策"
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1390872309996234624",
+        "@type": "item",
+        "title": "生活時間を考慮した貧困分析",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1390872309996234624"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1390872309996234624.json"
+        },
+        "dc:creator": [
+          "石井 加代子",
+          "浦川 邦夫"
+        ],
+        "dc:publisher": "慶應義塾大学出版会",
+        "dc:type": "Article",
+        "prism:publicationName": "三田商学研究",
+        "prism:issn": "0544-571X",
+        "prism:volume": "57",
+        "prism:number": "4",
+        "prism:startingPage": "97",
+        "prism:endingPage": "121",
+        "prism:publicationDate": "2014-10",
+        "description": "type:text",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.14991/007.20141000-0097"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00234698-20141000-0097"
+          },
+          {
+            "@type": "cir:NDL_BIB_ID",
+            "@value": "026228989"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "http://id.ndl.go.jp/bib/026228989"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I026228989"
+          },
+          {
+            "@type": "cir:NAID",
+            "@value": "120005741722"
+          }
+        ],
+        "dc:subject": [
+          "所得貧困,時間貧困,家事の外部化,ワークライフバランス,ひとり親世帯"
+        ],
+        "dc:source": [
+          {
+            "@id": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00234698-20141000-0097"
+          },
+          {
+            "@id": "http://id.ndl.go.jp/bib/026228989"
+          },
+          {
+            "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I026228989"
+          }
+        ]
+      }
+    ]
+  }
+}

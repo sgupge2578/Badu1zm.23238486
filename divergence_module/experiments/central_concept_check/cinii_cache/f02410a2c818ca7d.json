@@ -1,0 +1,28 @@
+{
+  "query": "(\"cooking support\" OR \"recipe recommendation\" OR \"meal planning\" OR \"smart kitchen\" OR \"cooking appliance\") AND (homemade OR \"home cooking\" OR \"scratch cooking\" OR \"perceived homemade quality\") AND (\"time-saving\" OR efficiency OR \"cooking time reduction\" OR \"labor-saving\") AND (\"nutritional balance\" OR \"healthy meal\" OR \"nutrition management\" OR \"diet quality\")",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%22cooking%20support%22%20OR%20%22recipe%20recommendation%22%20OR%20%22meal%20planning%22%20OR%20%22smart%20kitchen%22%20OR%20%22cooking%20appliance%22%29%20AND%20%28homemade%20OR%20%22home%20cooking%22%20OR%20%22scratch%20cooking%22%20OR%20%22perceived%20homemade%20quality%22%29%20AND%20%28%22time-saving%22%20OR%20efficiency%20OR%20%22cooking%20time%20reduction%22%20OR%20%22labor-saving%22%29%20AND%20%28%22nutritional%20balance%22%20OR%20%22healthy%20meal%22%20OR%20%22nutrition%20management%22%20OR%20%22diet%20quality%22%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - (\"cooking support\" OR \"recipe recommendation\" OR \"meal planning\" OR \"smart kitchen\" OR \"cooking appliance\") AND (homemade OR \"home cooking\" OR \"scratch cooking\" OR \"perceived homemade quality\") AND (\"time-saving\" OR efficiency OR \"cooking time reduction\" OR \"labor-saving\") AND (\"nutritional balance\" OR \"healthy meal\" OR \"nutrition management\" OR \"diet quality\") 3 1 ja 4 json",
+    "description": "CiNii Research articles - (\"cooking support\" OR \"recipe recommendation\" OR \"meal planning\" OR \"smart kitchen\" OR \"cooking appliance\") AND (homemade OR \"home cooking\" OR \"scratch cooking\" OR \"perceived homemade quality\") AND (\"time-saving\" OR efficiency OR \"cooking time reduction\" OR \"labor-saving\") AND (\"nutritional balance\" OR \"healthy meal\" OR \"nutrition management\" OR \"diet quality\") 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%22cooking%20support%22%20OR%20%22recipe%20recommendation%22%20OR%20%22meal%20planning%22%20OR%20%22smart%20kitchen%22%20OR%20%22cooking%20appliance%22%29%20AND%20%28homemade%20OR%20%22home%20cooking%22%20OR%20%22scratch%20cooking%22%20OR%20%22perceived%20homemade%20quality%22%29%20AND%20%28%22time-saving%22%20OR%20efficiency%20OR%20%22cooking%20time%20reduction%22%20OR%20%22labor-saving%22%29%20AND%20%28%22nutritional%20balance%22%20OR%20%22healthy%20meal%22%20OR%20%22nutrition%20management%22%20OR%20%22diet%20quality%22%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:25:39.068+09:00",
+    "opensearch:totalResults": 0,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 0,
+    "items": []
+  }
+}

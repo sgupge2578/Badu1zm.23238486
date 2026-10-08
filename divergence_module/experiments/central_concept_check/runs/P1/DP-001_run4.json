@@ -1,0 +1,703 @@
+{
+  "condition": "C",
+  "model": "gpt-5.5",
+  "temperature": null,
+  "pattern_id": "DP-001",
+  "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+  "prompt_fields": [
+    "name",
+    "description",
+    "decomposition_axis",
+    "linked_ir_items",
+    "search_intent",
+    "constraints"
+  ],
+  "prompt_variant": "P1",
+  "ir_keywords": {},
+  "subproblem_keywords": [
+    {
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-001",
+      "subproblem_name": "夕方の時間管理の最適化",
+      "ja": [
+        "時間配分",
+        "家事",
+        "育児",
+        "時間制約",
+        "意思決定支援",
+        "時間管理",
+        "家庭内労働",
+        "子どもとの時間",
+        "固定予定",
+        "タスク管理",
+        "スケジューリング",
+        "家事効率化",
+        "親子時間",
+        "制約条件",
+        "生活支援システム",
+        "最適化",
+        "家庭内タスク",
+        "親子相互作用",
+        "退勤後",
+        "スマートホーム",
+        "タイムマネジメント",
+        "家事分担",
+        "子育て",
+        "送迎",
+        "リマインダー",
+        "タスク順序化",
+        "家事負担",
+        "養育行動",
+        "ワーク・ファミリー・コンフリクト",
+        "行動計画"
+      ],
+      "en": [
+        "time allocation",
+        "housework",
+        "childcare",
+        "time constraints",
+        "decision support",
+        "time management",
+        "household chores",
+        "parent-child time",
+        "fixed schedule",
+        "task management",
+        "scheduling",
+        "domestic labor",
+        "parent-child interaction",
+        "constraint conditions",
+        "life support system",
+        "optimization",
+        "household tasks",
+        "parenting",
+        "after work",
+        "smart home",
+        "task sequencing",
+        "housework efficiency",
+        "child rearing",
+        "daycare pickup",
+        "reminder",
+        "time-use optimization",
+        "division of household labor",
+        "caregiving behavior",
+        "work-family conflict",
+        "action planning"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "時間配分・最適化",
+          "ja": [
+            "時間配分",
+            "時間管理",
+            "スケジューリング",
+            "最適化",
+            "タイムマネジメント",
+            "タスク順序化"
+          ],
+          "en": [
+            "time allocation",
+            "time management",
+            "scheduling",
+            "optimization",
+            "task sequencing",
+            "time-use optimization"
+          ]
+        },
+        {
+          "facet": "家事・家庭内タスク",
+          "ja": [
+            "家事",
+            "家庭内労働",
+            "家事効率化",
+            "家庭内タスク",
+            "家事分担",
+            "家事負担"
+          ],
+          "en": [
+            "housework",
+            "household chores",
+            "domestic labor",
+            "household tasks",
+            "housework efficiency",
+            "division of household labor"
+          ]
+        },
+        {
+          "facet": "育児・親子時間",
+          "ja": [
+            "育児",
+            "子どもとの時間",
+            "親子時間",
+            "親子相互作用",
+            "子育て",
+            "養育行動"
+          ],
+          "en": [
+            "childcare",
+            "parent-child time",
+            "parent-child interaction",
+            "parenting",
+            "child rearing",
+            "caregiving behavior"
+          ]
+        },
+        {
+          "facet": "時間制約・固定予定",
+          "ja": [
+            "時間制約",
+            "固定予定",
+            "制約条件",
+            "退勤後",
+            "送迎",
+            "ワーク・ファミリー・コンフリクト"
+          ],
+          "en": [
+            "time constraints",
+            "fixed schedule",
+            "constraint conditions",
+            "after work",
+            "daycare pickup",
+            "work-family conflict"
+          ]
+        },
+        {
+          "facet": "支援方法・システム",
+          "ja": [
+            "意思決定支援",
+            "タスク管理",
+            "生活支援システム",
+            "スマートホーム",
+            "リマインダー",
+            "行動計画"
+          ],
+          "en": [
+            "decision support",
+            "task management",
+            "life support system",
+            "smart home",
+            "reminder",
+            "action planning"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "家政学・生活時間研究・ワークファミリー研究の方向",
+          "query": "(時間配分 OR 時間管理 OR タイムマネジメント OR 生活時間) AND (家事 OR 家庭内労働 OR 家事効率化 OR 家事負担) AND (育児 OR 子どもとの時間 OR 親子時間 OR 子育て) AND (時間制約 OR 固定予定 OR 退勤後 OR ワーク・ファミリー・コンフリクト)",
+          "aim": "限られた家庭時間の中で、家事と育児・親子時間をどう配分しているか、またその最適化要因を扱う研究を見つける。"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "time-use studies, family studies, and work-family research",
+          "query": "(\"time allocation\" OR \"time management\" OR \"time-use optimization\" OR scheduling) AND (housework OR \"household chores\" OR \"domestic labor\" OR \"housework efficiency\") AND (childcare OR parenting OR \"parent-child time\" OR \"parent-child interaction\") AND (\"time constraints\" OR \"fixed schedule\" OR \"after work\" OR \"work-family conflict\")",
+          "aim": "Find studies on allocation of limited household time between domestic labor and parenting or parent-child interaction under schedule constraints."
+        },
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "経営工学・オペレーションズリサーチ・スケジューリング研究の方向",
+          "query": "(スケジューリング OR 最適化 OR タスク順序化 OR 意思決定支援) AND (家庭内タスク OR 家事 OR 育児 OR 生活支援) AND (時間制約 OR 制約条件 OR 固定予定) AND (優先度 OR 効率化 OR 負担軽減)",
+          "aim": "家事・育児を制約付きタスクとしてモデル化し、順序や優先度を最適化する手法を見つける。"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "operations research, human-computer interaction, and personal informatics",
+          "query": "(scheduling OR optimization OR \"task sequencing\" OR \"decision support\") AND (\"household tasks\" OR housework OR childcare OR \"life support system\") AND (\"time constraints\" OR \"constraint conditions\" OR \"fixed schedule\") AND (priority OR efficiency OR \"burden reduction\")",
+          "aim": "Find computational or decision-support approaches for optimizing household and childcare task schedules under time constraints."
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "生活支援アプリ・タスク管理システム・家庭向けスケジューリング技術の方向",
+          "query": "(スケジューリング OR タスク管理 OR 意思決定支援 OR 最適化) AND (家事 OR 家庭内タスク OR 育児 OR 子育て) AND (時間制約 OR 固定予定 OR 制約条件 OR 優先度) AND (アプリ OR システム OR リマインダー OR 生活支援システム)",
+          "aim": "家事・育児タスクを時間制約下で提示・並べ替え・通知するアプリやシステムの特許を見つける。"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "personal scheduling applications, task management systems, and household decision-support technologies",
+          "query": "(scheduling OR \"task management\" OR \"decision support\" OR optimization) AND (housework OR \"household tasks\" OR childcare OR parenting) AND (\"time constraints\" OR \"fixed schedule\" OR \"constraint conditions\" OR priority) AND (application OR system OR reminder OR \"life support system\")",
+          "aim": "Find patents for applications or systems that schedule, prioritize, or notify household and childcare tasks under time constraints."
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "スマートホーム・家電連携・家庭内自動化技術の方向",
+          "query": "(スマートホーム OR 家電連携 OR 自動化 OR 生活支援システム) AND (家事 OR 家庭内タスク OR 家事効率化) AND (育児 OR 子育て OR 親子時間) AND (スケジューリング OR タスク管理 OR 時間管理 OR リマインダー)",
+          "aim": "家電やスマートホーム機能を用いて家事を効率化し、親子時間を確保する技術を見つける。"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "smart home, connected appliances, and domestic automation technologies",
+          "query": "(\"smart home\" OR \"connected appliances\" OR automation OR \"life support system\") AND (housework OR \"household chores\" OR \"household tasks\" OR \"housework efficiency\") AND (childcare OR parenting OR \"parent-child time\") AND (scheduling OR \"task management\" OR \"time management\" OR reminder)",
+          "aim": "Find patents on smart home or appliance-based technologies that reduce housework time and support securing parent-child time."
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "ワークライフバランス",
+          "共働き世帯",
+          "メンタルロード",
+          "生活リズム",
+          "家庭ルーティン",
+          "段取り",
+          "献立計画",
+          "ミールプランニング",
+          "時短家事",
+          "ながら家事",
+          "家族ウェルビーイング",
+          "親のストレス",
+          "保育サービス",
+          "生活導線",
+          "習慣形成"
+        ],
+        "en": [
+          "work-life balance",
+          "dual-earner families",
+          "mental load",
+          "daily rhythm",
+          "family routines",
+          "meal planning",
+          "domestic workflow",
+          "time-saving chores",
+          "multitasking",
+          "family well-being",
+          "parental stress",
+          "childcare services",
+          "habit formation",
+          "domestic coordination",
+          "routine optimization"
+        ]
+      },
+      "central_concept": {
+        "concept": "制約付き家庭時間配分の最適化",
+        "interpretation": "退勤後から就寝前までの限られた家庭時間において、固定された予定や時間制約のもとで、家事タスクと子どもとの関わり時間をどのように配分・順序化・効率化するかという問題。",
+        "academic_paraphrases": {
+          "ja": [
+            "制約付き時間配分",
+            "家庭内時間使用の最適化",
+            "家事・育児タスクスケジューリング",
+            "ワーク・ファミリー境界管理",
+            "家庭生活における時間管理",
+            "家事労働と育児時間の配分"
+          ],
+          "en": [
+            "constrained time allocation",
+            "optimization of household time use",
+            "household and childcare task scheduling",
+            "work-family boundary management",
+            "domestic time management",
+            "allocation of housework and parenting time"
+          ]
+        }
+      }
+    },
+    {
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-002",
+      "subproblem_name": "料理にかかる時間の短縮",
+      "ja": [
+        "料理効率化",
+        "家庭料理",
+        "献立計画",
+        "調理器具",
+        "時間制約",
+        "調理時間短縮",
+        "自炊",
+        "調理手順",
+        "調理装置",
+        "家事負担",
+        "時短調理",
+        "家庭調理",
+        "下ごしらえ",
+        "自動調理器",
+        "調理負担",
+        "時短レシピ",
+        "夕食準備",
+        "作り置き",
+        "電気調理器",
+        "家事時間",
+        "食事準備時間短縮",
+        "家庭内食事準備",
+        "同時調理",
+        "圧力鍋",
+        "生活時間",
+        "調理プロセス効率化",
+        "ホームクッキング",
+        "一括調理",
+        "電子レンジ調理",
+        "ワークライフバランス",
+        "ミールプレップ",
+        "多機能調理器",
+        "調理ワークフロー",
+        "スマートキッチン"
+      ],
+      "en": [
+        "cooking efficiency",
+        "home cooking",
+        "meal planning",
+        "cooking utensil",
+        "time constraint",
+        "cooking time reduction",
+        "self-cooking",
+        "cooking procedure",
+        "cooking appliance",
+        "housework burden",
+        "time-saving cooking",
+        "domestic cooking",
+        "food preparation",
+        "automatic cooker",
+        "cooking burden",
+        "time-saving recipe",
+        "dinner preparation",
+        "make-ahead cooking",
+        "electric cooker",
+        "domestic labor time",
+        "meal preparation time reduction",
+        "household meal preparation",
+        "simultaneous cooking",
+        "pressure cooker",
+        "time use",
+        "cooking process optimization",
+        "home meal preparation",
+        "batch cooking",
+        "microwave cooking",
+        "work-life balance",
+        "meal prep",
+        "multifunction cooker",
+        "cooking workflow",
+        "smart kitchen"
+      ],
+      "generator_mode": "llm",
+      "facets": [
+        {
+          "facet": "時間短縮・効率化",
+          "ja": [
+            "料理効率化",
+            "調理時間短縮",
+            "時短調理",
+            "時短レシピ",
+            "食事準備時間短縮",
+            "調理プロセス効率化"
+          ],
+          "en": [
+            "cooking efficiency",
+            "cooking time reduction",
+            "time-saving cooking",
+            "time-saving recipe",
+            "meal preparation time reduction",
+            "cooking process optimization"
+          ]
+        },
+        {
+          "facet": "家庭料理・自炊",
+          "ja": [
+            "家庭料理",
+            "自炊",
+            "家庭調理",
+            "夕食準備",
+            "家庭内食事準備",
+            "ホームクッキング"
+          ],
+          "en": [
+            "home cooking",
+            "self-cooking",
+            "domestic cooking",
+            "dinner preparation",
+            "household meal preparation",
+            "home meal preparation"
+          ]
+        },
+        {
+          "facet": "方法・段取り・レシピ設計",
+          "ja": [
+            "献立計画",
+            "調理手順",
+            "下ごしらえ",
+            "作り置き",
+            "同時調理",
+            "一括調理",
+            "ミールプレップ",
+            "調理ワークフロー"
+          ],
+          "en": [
+            "meal planning",
+            "cooking procedure",
+            "food preparation",
+            "make-ahead cooking",
+            "simultaneous cooking",
+            "batch cooking",
+            "meal prep",
+            "cooking workflow"
+          ]
+        },
+        {
+          "facet": "調理器具・調理装置",
+          "ja": [
+            "調理器具",
+            "調理装置",
+            "自動調理器",
+            "電気調理器",
+            "圧力鍋",
+            "電子レンジ調理",
+            "多機能調理器",
+            "スマートキッチン"
+          ],
+          "en": [
+            "cooking utensil",
+            "cooking appliance",
+            "automatic cooker",
+            "electric cooker",
+            "pressure cooker",
+            "microwave cooking",
+            "multifunction cooker",
+            "smart kitchen"
+          ]
+        },
+        {
+          "facet": "時間制約・家事負担",
+          "ja": [
+            "時間制約",
+            "家事負担",
+            "調理負担",
+            "家事時間",
+            "生活時間",
+            "ワークライフバランス"
+          ],
+          "en": [
+            "time constraint",
+            "housework burden",
+            "cooking burden",
+            "domestic labor time",
+            "time use",
+            "work-life balance"
+          ]
+        }
+      ],
+      "queries": [
+        {
+          "target": "文献",
+          "lang": "ja",
+          "direction": "家政学・生活時間研究・栄養学の方向から、家庭の夕食準備における時短方法を探す",
+          "query": "(料理効率化 OR 調理時間短縮 OR 時短調理 OR 時短レシピ OR 食事準備時間短縮) AND (家庭料理 OR 自炊 OR 家庭調理 OR 夕食準備 OR 家庭内食事準備) AND (献立計画 OR 調理手順 OR 下ごしらえ OR 作り置き OR 同時調理 OR 一括調理 OR ミールプレップ) AND (時間制約 OR 家事負担 OR 調理負担 OR 家事時間)",
+          "aim": "自炊を前提に、夕食準備時間を短縮する段取り、献立設計、調理手順、生活時間上の工夫に関する研究や実践報告を見つける。"
+        },
+        {
+          "target": "文献",
+          "lang": "en",
+          "direction": "home economics, nutrition, time-use studies, and consumer behavior perspectives on efficient home meal preparation",
+          "query": "(cooking efficiency OR cooking time reduction OR time-saving cooking OR time-saving recipe OR meal preparation time reduction OR cooking process optimization) AND (home cooking OR self-cooking OR domestic cooking OR dinner preparation OR household meal preparation OR home meal preparation) AND (meal planning OR cooking procedure OR food preparation OR make-ahead cooking OR simultaneous cooking OR batch cooking OR meal prep OR cooking workflow) AND (time constraint OR housework burden OR cooking burden OR domestic labor time OR time use)",
+          "aim": "Find studies on methods, meal planning, workflow design, and behavioral strategies for reducing dinner preparation time while maintaining home cooking."
+        },
+        {
+          "target": "特許",
+          "lang": "ja",
+          "direction": "調理器具・厨房機器・スマートキッチン技術の方向から、調理時間を短縮する装置や制御方法を探す",
+          "query": "(調理時間短縮 OR 時短調理 OR 料理効率化 OR 調理プロセス効率化) AND (家庭料理 OR 自炊 OR 家庭調理 OR 夕食準備) AND (調理器具 OR 調理装置 OR 自動調理器 OR 電気調理器 OR 圧力鍋 OR 電子レンジ調理 OR 多機能調理器 OR スマートキッチン) AND (調理手順 OR 下ごしらえ OR 同時調理 OR 一括調理 OR 調理ワークフロー)",
+          "aim": "家庭での夕食準備を短縮する自動調理器、複数工程を統合する調理装置、同時調理・下ごしらえ支援・制御方法に関する特許を見つける。"
+        },
+        {
+          "target": "特許",
+          "lang": "en",
+          "direction": "kitchen appliance, cooking device, and smart kitchen technology perspectives for time-saving home cooking",
+          "query": "(cooking time reduction OR time-saving cooking OR cooking efficiency OR cooking process optimization) AND (home cooking OR self-cooking OR domestic cooking OR dinner preparation OR household meal preparation) AND (cooking utensil OR cooking appliance OR automatic cooker OR electric cooker OR pressure cooker OR microwave cooking OR multifunction cooker OR smart kitchen) AND (cooking procedure OR food preparation OR simultaneous cooking OR batch cooking OR cooking workflow)",
+          "aim": "Find patents on appliances, devices, and control methods that reduce home dinner preparation time through automation, integrated processes, pre-preparation support, or simultaneous cooking."
+        }
+      ],
+      "related_terms": {
+        "ja": [
+          "食材宅配",
+          "カット野菜",
+          "冷凍食品活用",
+          "半調理食品",
+          "惣菜利用",
+          "キッチン家電",
+          "レシピ推薦",
+          "在庫管理",
+          "買い物計画",
+          "家事分担",
+          "調理教育",
+          "食品保存",
+          "再加熱",
+          "片付け時間短縮",
+          "洗い物削減"
+        ],
+        "en": [
+          "meal kit delivery",
+          "pre-cut vegetables",
+          "frozen food utilization",
+          "semi-prepared food",
+          "ready-to-eat side dishes",
+          "kitchen electronics",
+          "recipe recommendation",
+          "food inventory management",
+          "grocery planning",
+          "household task sharing",
+          "cooking education",
+          "food storage",
+          "reheating",
+          "cleanup time reduction",
+          "dishwashing reduction"
+        ]
+      },
+      "central_concept": {
+        "concept": "家庭での夕食準備における調理時間短縮",
+        "interpretation": "自炊を維持しながら、時間制約のある状況で夕食準備に要する作業時間・待ち時間・段取り時間を減らすための方法、レシピ設計、作業工程、調理器具・調理装置を探すこと。",
+        "academic_paraphrases": {
+          "ja": [
+            "家庭内食事準備の効率化",
+            "家庭調理における時間資源管理",
+            "調理プロセスの省時間化",
+            "家事労働における食事準備時間の削減",
+            "自炊行動を前提とした調理負担軽減"
+          ],
+          "en": [
+            "efficiency improvement in household meal preparation",
+            "time management in home cooking",
+            "time reduction in cooking processes",
+            "reduction of meal preparation time in domestic labor",
+            "cooking burden reduction while maintaining home cooking"
+          ]
+        }
+      }
+    }
+  ],
+  "merged": {
+    "ja": [
+      "時間配分",
+      "料理効率化",
+      "家事",
+      "家庭料理",
+      "育児",
+      "献立計画",
+      "時間制約",
+      "調理器具",
+      "意思決定支援",
+      "時間管理",
+      "調理時間短縮",
+      "家庭内労働",
+      "自炊",
+      "子どもとの時間",
+      "調理手順",
+      "固定予定",
+      "調理装置",
+      "タスク管理",
+      "家事負担",
+      "スケジューリング",
+      "時短調理",
+      "家事効率化",
+      "家庭調理",
+      "親子時間",
+      "下ごしらえ",
+      "制約条件",
+      "自動調理器",
+      "生活支援システム",
+      "調理負担",
+      "最適化",
+      "時短レシピ",
+      "家庭内タスク",
+      "夕食準備",
+      "親子相互作用",
+      "作り置き",
+      "退勤後",
+      "電気調理器",
+      "スマートホーム",
+      "家事時間",
+      "タイムマネジメント",
+      "食事準備時間短縮",
+      "家事分担",
+      "家庭内食事準備",
+      "子育て",
+      "同時調理",
+      "送迎",
+      "圧力鍋",
+      "リマインダー",
+      "生活時間",
+      "タスク順序化",
+      "調理プロセス効率化",
+      "ホームクッキング",
+      "養育行動",
+      "一括調理",
+      "ワーク・ファミリー・コンフリクト",
+      "電子レンジ調理",
+      "行動計画",
+      "ワークライフバランス",
+      "ミールプレップ",
+      "多機能調理器",
+      "調理ワークフロー",
+      "スマートキッチン"
+    ],
+    "en": [
+      "time allocation",
+      "cooking efficiency",
+      "housework",
+      "home cooking",
+      "childcare",
+      "meal planning",
+      "time constraints",
+      "cooking utensil",
+      "decision support",
+      "time constraint",
+      "time management",
+      "cooking time reduction",
+      "household chores",
+      "self-cooking",
+      "parent-child time",
+      "cooking procedure",
+      "fixed schedule",
+      "cooking appliance",
+      "task management",
+      "housework burden",
+      "scheduling",
+      "time-saving cooking",
+      "domestic labor",
+      "domestic cooking",
+      "parent-child interaction",
+      "food preparation",
+      "constraint conditions",
+      "automatic cooker",
+      "life support system",
+      "cooking burden",
+      "optimization",
+      "time-saving recipe",
+      "household tasks",
+      "dinner preparation",
+      "parenting",
+      "make-ahead cooking",
+      "after work",
+      "electric cooker",
+      "smart home",
+      "domestic labor time",
+      "task sequencing",
+      "meal preparation time reduction",
+      "housework efficiency",
+      "household meal preparation",
+      "child rearing",
+      "simultaneous cooking",
+      "daycare pickup",
+      "pressure cooker",
+      "reminder",
+      "time use",
+      "time-use optimization",
+      "cooking process optimization",
+      "division of household labor",
+      "home meal preparation",
+      "caregiving behavior",
+      "batch cooking",
+      "work-family conflict",
+      "microwave cooking",
+      "action planning",
+      "work-life balance",
+      "meal prep",
+      "multifunction cooker",
+      "cooking workflow",
+      "smart kitchen"
+    ]
+  }
+}

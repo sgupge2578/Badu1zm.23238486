@@ -1,0 +1,153 @@
+{
+  "query": "((time management OR time allocation OR time use OR daily routine) AND (housework OR household chores OR domestic labor OR household tasks) AND (childcare OR parenting OR parent-child time OR family time) AND (time constraints OR fixed commitments OR scheduling OR work-family balance))",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%28time%20management%20OR%20time%20allocation%20OR%20time%20use%20OR%20daily%20routine%29%20AND%20%28housework%20OR%20household%20chores%20OR%20domestic%20labor%20OR%20household%20tasks%29%20AND%20%28childcare%20OR%20parenting%20OR%20parent-child%20time%20OR%20family%20time%29%20AND%20%28time%20constraints%20OR%20fixed%20commitments%20OR%20scheduling%20OR%20work-family%20balance%29%29&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - ((time management OR time allocation OR time use OR daily routine) AND (housework OR household chores OR domestic labor OR household tasks) AND (childcare OR parenting OR parent-child time OR family time) AND (time constraints OR fixed commitments OR scheduling OR work-family balance)) 3 1 ja 4 json",
+    "description": "CiNii Research articles - ((time management OR time allocation OR time use OR daily routine) AND (housework OR household chores OR domestic labor OR household tasks) AND (childcare OR parenting OR parent-child time OR family time) AND (time constraints OR fixed commitments OR scheduling OR work-family balance)) 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%28%28time%20management%20OR%20time%20allocation%20OR%20time%20use%20OR%20daily%20routine%29%20AND%20%28housework%20OR%20household%20chores%20OR%20domestic%20labor%20OR%20household%20tasks%29%20AND%20%28childcare%20OR%20parenting%20OR%20parent-child%20time%20OR%20family%20time%29%20AND%20%28time%20constraints%20OR%20fixed%20commitments%20OR%20scheduling%20OR%20work-family%20balance%29%29&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:24:29.281+09:00",
+    "opensearch:totalResults": 30,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 3,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1872842293514443136",
+        "@type": "item",
+        "title": "The impact of the overtime cap on working time and on time spent on housework and childcare in Japan",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1872842293514443136"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1872842293514443136.json"
+        },
+        "dc:creator": [
+          "Erina INOUE"
+        ],
+        "dc:publisher": "Elsevier BV",
+        "dc:type": "Article",
+        "prism:publicationDate": "2026-01-01",
+        "description": "<jats:p>This paper examines the effects of Japan’s 2018 Work Style Reform legislation, which introduced a statutory cap on overtime hours, on married men’s paid working hours and their time spent on housework and childcare. Motivated by concerns that long working hours reinforce a gendered division of labor and hinder work–family balance, the study evaluates whether working-time regulation can reshape men’s time allocation both inside and outside the workplace. Using individual-level panel data from the Japanese Panel Study of Employment Dynamics for the period 2016–2020, the analysis employs an event-study framework. Individuals are classified into a treatment group—those with predicted pre-reform weekly working hours of 47 hours or more—and a control group with predicted hours below this threshold, based on time-invariant characteristics measured prior to the reform. The results show that the overtime cap primarily affected men who had worked longer hours before the reform. In 2019, average weekly working hours among the treatment group declined by 99 minutes. At the same time, time devoted to housework and childcare on working days increased by approximately 58 minutes per week. These findings suggest that roughly half of the reduction in paid working time was reallocated to unpaid domestic activities. Overall, the evidence indicates that statutory limits on overtime can reduce excessive working hours and promote a more equitable division of household labor, with important implications for work–life balance and gender equality.</jats:p>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.2139/ssrn.6313723"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1363951794671341824",
+        "@type": "item",
+        "title": "Reconsidering the Division of Household Labor: Incorporating Volunteer Work and Informal Support",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1363951794671341824"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1363951794671341824.json"
+        },
+        "dc:creator": [
+          "Jennifer L. Hook"
+        ],
+        "dc:publisher": "Wiley",
+        "dc:type": "Article",
+        "prism:publicationName": "Journal of Marriage and Family",
+        "prism:issn": "0022-2445",
+        "prism:volume": "66",
+        "prism:number": "1",
+        "prism:startingPage": "101",
+        "prism:endingPage": "117",
+        "prism:publicationDate": "2004-02",
+        "description": "<jats:p> <jats:italic>The gendered division of household labor is more multifaceted than the allocation of paid work and domestic work. People also engage in volunteer work and informal support. I investigate the applicability of household labor allocation theories—specifically the time constraints, economic, and “doing gender” perspectives—to all unpaid work. I analyze the 1997 Australian Time Use Survey diaries of 1,797 married couples using logistic, ordinary least squares, and seemingly unrelated regressions. Analyses show that volunteer work and support work are substantial expenditures associated with paid work and housework, but they do not create a “third shift.” Volunteer work and support work are part of the gendered household labor allocation process determined, in part, by time constraints and by gender.</jats:italic> </jats:p>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.1111/1467-6478.00050-i1"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2F1467-6478.00050-i1"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/1467-6478.00050-i1"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2F1467-6478.00050-i1"
+          },
+          {
+            "@id": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/1467-6478.00050-i1"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1360305195740473216",
+        "@type": "item",
+        "title": "The Intergenerational Transmission of Gender Roles: Children's Contribution to Housework in Germany",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1360305195740473216"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1360305195740473216.json"
+        },
+        "dc:creator": [
+          "Julia Cordero‐Coma",
+          "Gøsta Esping‐Andersen"
+        ],
+        "dc:publisher": "Wiley",
+        "dc:type": "Article",
+        "prism:publicationName": "Journal of Marriage and Family",
+        "prism:issn": "0022-2445",
+        "prism:volume": "80",
+        "prism:number": "4",
+        "prism:startingPage": "1005",
+        "prism:endingPage": "1019",
+        "prism:publicationDate": "2018-05-12",
+        "description": "<jats:p>Research on children's participation in housework is scarce and mainly descriptive. Drawing on theories of gender role socialization, the authors identify how children's contributions are influenced by how their parents allocate domestic tasks. Using data from the German Socioeconomic Panel, which include annual information on time dedicated to housework for all family members, they analyze a sample of 2,293 sons and daughters born 1976 to 1995 who live with their parents at ages 18 and 19 and whose parents reported their own time spent on housework when the children were aged 8 to 11 years. The authors find that parents' housework division when children were ages 8 to 11 affects the likelihood of sons (and less so, daughters) participating in such tasks, even after controlling for parental education, the mother's work attachment, time constraints, and parents' division of housework in adolescence. Analysis of siblings provides additional support for our hypothesis.</jats:p>",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.1111/jomf.12497"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fjomf.12497"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jomf.12497"
+          },
+          {
+            "@type": "cir:URI",
+            "@value": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/jomf.12497"
+          }
+        ],
+        "dc:source": [
+          {
+            "@id": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fjomf.12497"
+          },
+          {
+            "@id": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jomf.12497"
+          },
+          {
+            "@id": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/jomf.12497"
+          }
+        ]
+      }
+    ]
+  }
+}

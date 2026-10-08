@@ -1,0 +1,116 @@
+{
+  "query": "育児支援",
+  "response": {
+    "@context": {
+      "@vocab": "http://purl.org/rss/1.0/",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "dc": "http://purl.org/dc/elements/1.1/",
+      "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+      "ndl": "http://ndl.go.jp/dcndl/terms",
+      "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+      "cir": "https://cir.nii.ac.jp/schema/1.0/",
+      "@language": "ja"
+    },
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%82%B2%E5%85%90%E6%94%AF%E6%8F%B4&count=3&start=1&lang=ja&sortorder=4&format=json",
+    "@type": "channel",
+    "title": "CiNii Research articles - 育児支援 3 1 ja 4 json",
+    "description": "CiNii Research articles - 育児支援 3 1 ja 4 json",
+    "link": {
+      "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%82%B2%E5%85%90%E6%94%AF%E6%8F%B4&count=3&start=1&lang=ja&sortorder=4&format=json"
+    },
+    "dc:date": "2026-10-08T10:06:52.387+09:00",
+    "opensearch:totalResults": 3272,
+    "opensearch:startIndex": 1,
+    "opensearch:itemsPerPage": 3,
+    "items": [
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1571417125955134976",
+        "@type": "item",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1571417125955134976"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1571417125955134976.json"
+        },
+        "dc:creator": [
+          "母乳育児支援ネットワーク (BSNJapan)"
+        ],
+        "dc:type": "Article",
+        "prism:publicationName": "http://www.bonyuikuji.net/",
+        "dc:identifier": [
+          {
+            "@type": "cir:NAID",
+            "@value": "10026559805"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1390576678801534592",
+        "@type": "item",
+        "title": "特集 母子の納得をめざす母乳育児支援  防災面でも役に立つ母乳育児",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1390576678801534592"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1390576678801534592.json"
+        },
+        "dc:creator": [
+          "母と子の育児支援ネットワーク(災害時の母と子の育児支援共同特別委員会)",
+          "本郷 寛子"
+        ],
+        "dc:publisher": "(株)診断と治療社",
+        "dc:type": "Article",
+        "prism:publicationName": "チャイルド ヘルス",
+        "prism:issn": "1344-3151",
+        "prism:volume": "23",
+        "prism:number": "5",
+        "prism:startingPage": "358",
+        "prism:endingPage": "361",
+        "prism:publicationDate": "2020-05-01",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.34433/j03252.2020264503"
+          }
+        ]
+      },
+      {
+        "@id": "https://cir.nii.ac.jp/crid/1390306506443113088",
+        "@type": "item",
+        "title": "解析《新儿童及育儿支援制度》的育儿支援动向",
+        "link": {
+          "@id": "https://cir.nii.ac.jp/crid/1390306506443113088"
+        },
+        "rdfs:seeAlso": {
+          "@id": "https://cir.nii.ac.jp/crid/1390306506443113088.json"
+        },
+        "dc:creator": [
+          "日暮 トモ子"
+        ],
+        "dc:publisher": "一般社団法人 中日教育研究学会",
+        "dc:type": "Article",
+        "prism:publicationName": "中日教育論壇",
+        "prism:issn": "2187-5510",
+        "prism:volume": "5",
+        "prism:number": "0",
+        "prism:startingPage": "16",
+        "prism:endingPage": "21",
+        "prism:publicationDate": "2015-04-10",
+        "description": "本文论述了在新儿童及育儿支援制度颁布之前实施的各种制度的变迁过程，考察了当今育儿支援所面临的课题。现今日本的育儿支援主要是把重点放在应对个别育儿家庭父母的个别需求之上，在本文中把其定义为‚个体化‛。育儿支援的个体化倾向难免会与以培养下一代为目标，在地区全体范围内开展育儿支援这一新制度的理念发生偏离。今后育儿支援的课题是有必要构筑把重点放在地区全体育儿支援的这一‚整体化‛理念的援助体系。",
+        "abstractLicenseFlag": "allow",
+        "dc:identifier": [
+          {
+            "@type": "cir:DOI",
+            "@value": "10.82632/scjer.5.0_16"
+          }
+        ],
+        "dc:subject": [
+          "新儿童及育儿支援制度",
+          "育儿支援",
+          "育儿支援的个体化及整体化"
+        ]
+      }
+    ]
+  }
+}
