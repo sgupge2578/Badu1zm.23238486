@@ -1,0 +1,44 @@
+{
+  "_note": "実験前（2026-10-08）に、固定の分割結果の name と description だけから決めた中心概念と、言い換えを含めて判定するための正規表現。結果を見てから変更しない。正規表現は大文字小文字を区別せずに部分一致で使う。",
+  "SP-001": {
+    "name": "夕方の時間管理の最適化",
+    "central_concept": "夕方の時間配分・時間管理（家事と子どもとの時間の配分）",
+    "basis": "name「時間管理の最適化」、description「家事と子どもとの時間の配分を最適化」",
+    "pattern": "時間管理|時間配分|時間の配分|時間割当|時間の割り当て|時間利用|時間使用|生活時間|タイムマネジメント|タイムユース|time management|time allocation|time use|time-use|time budget"
+  },
+  "SP-002": {
+    "name": "料理にかかる時間の短縮",
+    "central_concept": "調理（夕食準備）時間の短縮",
+    "basis": "name「料理にかかる時間の短縮」、description「夕食準備にかかる時間を短縮」",
+    "pattern": "時短|調理時間|料理時間|準備時間|時間短縮|短時間調理|time-saving|time saving|cooking time|preparation time|quick (cooking|meal|recipe)|(reduc|shorten)\\w* .*time"
+  },
+  "SP-003": {
+    "name": "手作りの納得感を維持するための工夫",
+    "central_concept": "手作りの納得感（自分で手作りしたことへの納得・満足）",
+    "basis": "name「手作りの納得感」。description は「手作り志向を維持」で、納得感そのものは name にしか無い",
+    "pattern": "納得|満足|充足|達成感|手作り感|自己効力|やりがい|心理的所有|IKEA効果|イケア効果|努力の正当化|satisf|fulfil|accomplishment|self-efficacy|ownership|ikea effect|effort justification",
+    "excluded": "「こだわり」「手作り志向」は手作りへの志向（好み）であり、納得・満足ではないため含めない。「本物感」「authenticity」も含めない"
+  },
+  "SP-004": {
+    "name": "外食や総菜利用に対する心理的障壁",
+    "central_concept": "外食・総菜を利用することへの心理的抵抗",
+    "basis": "name「心理的障壁」、description「心理的な抵抗を軽減」",
+    "pattern": "心理的障壁|心理的抵抗|心理的な抵抗|抵抗感|罪悪感|後ろめたさ|ためらい|psychological barrier|resistance|reluctance|guilt|hesitation"
+  },
+  "SP-005": {
+    "name": "家事による心理的ストレスの軽減",
+    "central_concept": "家事による心理的ストレス・心理的負担",
+    "basis": "name「心理的ストレス」、description「心理的負担を軽減」",
+    "pattern": "ストレス|心理的負担|精神的負担|負担感|メンタルロード|stress|psychological burden|mental burden|mental load"
+  },
+  "SP-006": {
+    "name": "子どもとの情緒的な関わりを増やす方法",
+    "central_concept": "子どもとの情緒的な関わり",
+    "basis": "name「情緒的な関わり」、description「子どもとの関わりを増やす」",
+    "pattern": "情緒的|情動的|愛着|親子の絆|情緒的つながり|emotional|affective|attachment|bonding"
+  },
+  "_ir_extraction": {
+    "_note": "実験1の1（IR の中の「納得感」に近い表現の抽出）に使う。SP-003 の pattern に加え、関連表現（反対の向きを含む）を別枠で抜き出す",
+    "related_pattern": "罪悪感|後ろめたさ|手抜き|手作り|こだわり|妥協"
+  }
+}
