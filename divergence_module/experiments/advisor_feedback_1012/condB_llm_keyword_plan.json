@@ -1,0 +1,54 @@
+{
+  "condition": "B",
+  "pattern_id": "",
+  "decomposition_source": "",
+  "ir_keywords": {
+    "ja": [
+      "共働き 家事負担",
+      "育児 家事時間",
+      "夕食 調理 簡便化",
+      "ワークライフバランス 食生活",
+      "親子関係 コミュニケーション",
+      "母親 ストレス",
+      "栄養バランス 簡便料理",
+      "育児支援 時間管理",
+      "食生活",
+      "調理"
+    ],
+    "en": [
+      "work-life balance",
+      "dual-income households",
+      "child-rearing stress",
+      "nutritional meal preparation",
+      "family communication",
+      "time management in parenting",
+      "cooking burden",
+      "psychological well-being in parenting"
+    ]
+  },
+  "subproblem_keywords": [],
+  "merged": {
+    "ja": [
+      "共働き 家事負担",
+      "育児 家事時間",
+      "夕食 調理 簡便化",
+      "ワークライフバランス 食生活",
+      "親子関係 コミュニケーション",
+      "母親 ストレス",
+      "栄養バランス 簡便料理",
+      "育児支援 時間管理",
+      "食生活",
+      "調理"
+    ],
+    "en": [
+      "work-life balance",
+      "dual-income households",
+      "child-rearing stress",
+      "nutritional meal preparation",
+      "family communication",
+      "time management in parenting",
+      "cooking burden",
+      "psychological well-being in parenting"
+    ]
+  }
+}

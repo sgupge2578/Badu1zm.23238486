@@ -1,0 +1,296 @@
+method,unit,lang,term,verdict,related_term,reason
+条件B（LLM＋辞書語の補強）,B-LLM,ja,共働き 家事負担,ずれ,dual-income households,en 側は共働きだけ
+条件B（LLM＋辞書語の補強）,B-LLM,ja,育児 家事時間,ずれ,time management in parenting,家事時間に当たる語がない
+条件B（LLM＋辞書語の補強）,B-LLM,ja,夕食 調理 簡便化,ずれ,nutritional meal preparation,簡便化に当たる語がない
+条件B（LLM＋辞書語の補強）,B-LLM,ja,ワークライフバランス 食生活,ずれ,work-life balance,食生活に当たる語がない
+条件B（LLM＋辞書語の補強）,B-LLM,ja,親子関係 コミュニケーション,ずれ,family communication,親子 ↔ 家族
+条件B（LLM＋辞書語の補強）,B-LLM,ja,母親 ストレス,ずれ,child-rearing stress,母親 ↔ 育児
+条件B（LLM＋辞書語の補強）,B-LLM,ja,栄養バランス 簡便料理,ずれ,nutritional meal preparation,簡便に当たる語がない
+条件B（LLM＋辞書語の補強）,B-LLM,ja,育児支援 時間管理,ずれ,time management in parenting,支援に当たる語がない
+条件B（LLM＋辞書語の補強）,B-LLM,ja,食生活,なし,,食生活に当たる語がない（辞書語の補強で足された語）
+条件B（LLM＋辞書語の補強）,B-LLM,ja,調理,ずれ,cooking burden,en は負担の語（辞書語の補強で足された語）
+条件B（LLM＋辞書語の補強）,B-LLM,en,work-life balance,ずれ,ワークライフバランス 食生活,ja 側は食生活との組み合わせ
+条件B（LLM＋辞書語の補強）,B-LLM,en,dual-income households,ずれ,共働き 家事負担,ja 側は家事負担との組み合わせ
+条件B（LLM＋辞書語の補強）,B-LLM,en,child-rearing stress,ずれ,母親 ストレス,育児 ↔ 母親
+条件B（LLM＋辞書語の補強）,B-LLM,en,nutritional meal preparation,ずれ,栄養バランス 簡便料理,簡便料理 ↔ 食事準備
+条件B（LLM＋辞書語の補強）,B-LLM,en,family communication,ずれ,親子関係 コミュニケーション,家族 ↔ 親子
+条件B（LLM＋辞書語の補強）,B-LLM,en,time management in parenting,ずれ,育児支援 時間管理,支援 ↔ 育児
+条件B（LLM＋辞書語の補強）,B-LLM,en,cooking burden,ずれ,共働き 家事負担,調理負担に当たる語がない
+条件B（LLM＋辞書語の補強）,B-LLM,en,psychological well-being in parenting,ずれ,母親 ストレス,ウェルビーイング ↔ ストレス
+条件B（ルールベース、図3）,B-RULE,ja,食生活,ずれ,nutrition,食生活 ↔ 栄養
+条件B（ルールベース、図3）,B-RULE,ja,調理,対応,,
+条件B（ルールベース、図3）,B-RULE,ja,家庭料理,ずれ,cooking,家庭料理 ↔ 調理一般
+条件B（ルールベース、図3）,B-RULE,ja,家事負担,ずれ,workload reduction,負担 ↔ 負担の軽減
+条件B（ルールベース、図3）,B-RULE,ja,調理負担,ずれ,cooking,負担に当たる語がない
+条件B（ルールベース、図3）,B-RULE,ja,家事労働,対応,,
+条件B（ルールベース、図3）,B-RULE,ja,家事分担,ずれ,household chores,分担に当たる語がない
+条件B（ルールベース、図3）,B-RULE,ja,夕食 調理 時間,ずれ,dinner routine,調理時間 ↔ 夕食の日課
+条件B（ルールベース、図3）,B-RULE,ja,調理時間,ずれ,cooking,時間に当たる語がない
+条件B（ルールベース、図3）,B-RULE,ja,食生活 簡便化,なし,,簡便化に当たる語がない
+条件B（ルールベース、図3）,B-RULE,en,household chores,対応,,
+条件B（ルールベース、図3）,B-RULE,en,cooking,対応,,
+条件B（ルールベース、図3）,B-RULE,en,nutrition,ずれ,食生活,栄養 ↔ 食生活
+条件B（ルールベース、図3）,B-RULE,en,time management,なし,,時間管理に当たる語がない
+条件B（ルールベース、図3）,B-RULE,en,kitchen cleanup,なし,,片付けに当たる語がない
+条件B（ルールベース、図3）,B-RULE,en,workload reduction,ずれ,家事負担,負担の軽減 ↔ 負担
+条件B（ルールベース、図3）,B-RULE,en,daycare,なし,,保育園に当たる語がない
+条件B（ルールベース、図3）,B-RULE,en,dinner routine,ずれ,夕食 調理 時間,夕食の日課 ↔ 調理時間
+旧方式の条件C,SP-001,ja,時間管理,対応,,
+旧方式の条件C,SP-001,ja,家事効率,対応,,
+旧方式の条件C,SP-001,ja,親子コミュニケーション,ずれ,parent-child interaction,コミュニケーション ↔ 相互作用
+旧方式の条件C,SP-001,ja,育児支援,対応,,
+旧方式の条件C,SP-001,ja,生活時間,ずれ,daily routines,時間の使い方 ↔ 日課
+旧方式の条件C,SP-001,en,time management,対応,,
+旧方式の条件C,SP-001,en,household efficiency,対応,,
+旧方式の条件C,SP-001,en,parent-child interaction,ずれ,親子コミュニケーション,相互作用 ↔ コミュニケーション
+旧方式の条件C,SP-001,en,childcare support,対応,,
+旧方式の条件C,SP-001,en,daily routines,ずれ,生活時間,日課 ↔ 時間の使い方
+旧方式の条件C,SP-002,ja,料理効率化,対応,,
+旧方式の条件C,SP-002,ja,時短調理,対応,,
+旧方式の条件C,SP-002,ja,調理器具,対応,,
+旧方式の条件C,SP-002,ja,夕食準備,対応,,
+旧方式の条件C,SP-002,ja,家事時間,なし,,家事時間に当たる語がない
+旧方式の条件C,SP-002,en,cooking efficiency,対応,,
+旧方式の条件C,SP-002,en,meal preparation,ずれ,夕食準備,食事全般 ↔ 夕食
+旧方式の条件C,SP-002,en,time-saving cooking,対応,,
+旧方式の条件C,SP-002,en,cooking tools,対応,,
+旧方式の条件C,SP-002,en,dinner preparation,対応,,
+旧方式の条件C,SP-003,ja,効率的な料理,対応,,
+旧方式の条件C,SP-003,ja,時短調理,ずれ,time-saving recipes,調理 ↔ レシピ
+旧方式の条件C,SP-003,ja,家庭料理の工夫,対応,,
+旧方式の条件C,SP-003,ja,料理の合理化,ずれ,meal preparation optimization,合理化 ↔ 最適化
+旧方式の条件C,SP-003,ja,食事準備の効率化,対応,,
+旧方式の条件C,SP-003,en,cooking efficiency,対応,,
+旧方式の条件C,SP-003,en,time-saving recipes,ずれ,時短調理,レシピ ↔ 調理
+旧方式の条件C,SP-003,en,home cooking strategies,対応,,
+旧方式の条件C,SP-003,en,meal preparation optimization,対応,,
+旧方式の条件C,SP-003,en,culinary techniques,ずれ,家庭料理の工夫,調理技術 ↔ 家庭料理の工夫
+旧方式の条件C,SP-004,ja,心理的障壁,対応,,
+旧方式の条件C,SP-004,ja,外食利用,対応,,
+旧方式の条件C,SP-004,ja,総菜利用,ずれ,takeout consumption,総菜 ↔ 持ち帰り
+旧方式の条件C,SP-004,ja,心理的要因,ずれ,decision-making factors,心理 ↔ 意思決定
+旧方式の条件C,SP-004,ja,食事選択,対応,,
+旧方式の条件C,SP-004,en,psychological barriers,対応,,
+旧方式の条件C,SP-004,en,food choices,対応,,
+旧方式の条件C,SP-004,en,takeout consumption,ずれ,総菜利用,持ち帰り ↔ 総菜
+旧方式の条件C,SP-004,en,eating out,対応,,
+旧方式の条件C,SP-004,en,decision-making factors,ずれ,心理的要因,意思決定 ↔ 心理
+旧方式の条件C,SP-005,ja,家事負担,対応,,
+旧方式の条件C,SP-005,ja,心理的ストレス,対応,,
+旧方式の条件C,SP-005,ja,育児支援,対応,,
+旧方式の条件C,SP-005,ja,生活の質,対応,,
+旧方式の条件C,SP-005,ja,時間管理,対応,,
+旧方式の条件C,SP-005,en,household burden,対応,,
+旧方式の条件C,SP-005,en,psychological stress,対応,,
+旧方式の条件C,SP-005,en,parenting support,対応,,
+旧方式の条件C,SP-005,en,quality of life,対応,,
+旧方式の条件C,SP-005,en,time management,対応,,
+旧方式の条件C,SP-006,ja,親子関係,対応,,
+旧方式の条件C,SP-006,ja,育児支援,対応,,
+旧方式の条件C,SP-006,ja,親子コミュニケーション,なし,,コミュニケーションに当たる語がない
+旧方式の条件C,SP-006,ja,情緒的つながり,対応,,
+旧方式の条件C,SP-006,ja,家庭環境,ずれ,family dynamics,環境 ↔ 力学・関係
+旧方式の条件C,SP-006,en,parent-child relationship,対応,,
+旧方式の条件C,SP-006,en,parenting support,対応,,
+旧方式の条件C,SP-006,en,emotional connection,対応,,
+旧方式の条件C,SP-006,en,family dynamics,ずれ,家庭環境,力学・関係 ↔ 環境
+旧方式の条件C,SP-006,en,child development,なし,,子どもの発達に当たる語がない
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,時間管理,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,時間配分,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,生活時間,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,タイムマネジメント,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,時間制約,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,固定予定,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,スケジューリング,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,ルーティン,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,ja,段取り,ずれ,routine planning,段取り ↔ 日課の計画
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,en,time management,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,en,time allocation,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,en,time use,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,en,time constraints,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,en,fixed commitments,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,en,scheduling,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,en,daily routine,対応,,
+新方式（P0、gpt-5.5）,SP-001/時間制約・時間配分,en,routine planning,ずれ,段取り,日課の計画 ↔ 段取り
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,家事,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,家事労働,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,家庭内タスク,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,家事効率化,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,時短家事,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,家事分担,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,調理,ずれ,meal preparation,調理 ↔ 食事の準備
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,掃除,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,ja,洗濯,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,housework,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,household chores,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,domestic labor,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,household tasks,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,household efficiency,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,time-saving housework,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,chore allocation,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,meal preparation,ずれ,調理,食事の準備 ↔ 調理
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,cleaning,対応,,
+新方式（P0、gpt-5.5）,SP-001/家事効率化,en,laundry,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,ja,育児,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,ja,子育て,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,ja,子どもとの時間,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,ja,親子時間,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,ja,親子関係,ずれ,parent-child interaction,関係 ↔ 相互作用
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,ja,保育,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,ja,送迎,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,ja,家庭教育,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,en,childcare,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,en,parenting,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,en,parent-child time,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,en,parent-child interaction,ずれ,親子関係,相互作用 ↔ 関係
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,en,family time,ずれ,親子時間,家族 ↔ 親子
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,en,daycare,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,en,pickup and drop-off,対応,,
+新方式（P0、gpt-5.5）,SP-001/育児・親子時間,en,home education,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,ja,最適化,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,ja,多目的最適化,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,ja,タスク割当,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,ja,優先順位付け,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,ja,制約充足,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,ja,意思決定支援,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,ja,行動計画,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,ja,資源配分,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,en,optimization,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,en,multi-objective optimization,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,en,task allocation,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,en,prioritization,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,en,constraint satisfaction,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,en,decision support,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,en,action planning,対応,,
+新方式（P0、gpt-5.5）,SP-001/最適化・意思決定支援,en,resource allocation,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,ja,ワークライフバランス,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,ja,仕事と家庭,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,ja,仕事と育児,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,ja,共働き,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,ja,働く親,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,ja,就労親,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,ja,家庭生活,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,en,work-life balance,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,en,work-family balance,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,en,work and family,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,en,work and childcare,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,en,dual-earner families,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,en,working parents,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,en,employed parents,対応,,
+新方式（P0、gpt-5.5）,SP-001/ワークライフバランス・働く親,en,family life,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,ja,家庭管理アプリ,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,ja,スケジュール管理システム,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,ja,タスク管理システム,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,ja,リマインダ,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,ja,レコメンド,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,ja,スマートホーム,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,ja,家電連携,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,ja,家庭内自動化,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,en,household management application,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,en,schedule management system,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,en,task management system,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,en,reminder,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,en,recommendation,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,en,smart home,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,en,connected appliances,対応,,
+新方式（P0、gpt-5.5）,SP-001/支援技術・自動化,en,home automation,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,手作り,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,手づくり,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,自家製,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,家庭料理,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,手作り感,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,手作り志向,ずれ,perceived homemade,志向 ↔ 知覚
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,納得感,ずれ,satisfaction,納得 ↔ 満足
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,満足感,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,ja,本格感,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,homemade,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,home-made,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,home cooking,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,from scratch,ずれ,手作り,一から作る ↔ 手作り
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,scratch cooking,ずれ,手作り,一から作る調理 ↔ 手作り
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,handmade,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,homemade feel,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,perceived homemade,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,authenticity,対応,,
+新方式（P0、gpt-5.5）,SP-003/手作り感・納得感,en,satisfaction,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,時短,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,短時間調理,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,効率化,ずれ,efficient cooking,効率化一般 ↔ 調理の効率
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,省力化,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,簡便,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,簡便調理,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,調理時間短縮,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,手間削減,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,ja,作り置き,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,time-saving,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,quick cooking,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,efficient cooking,ずれ,効率化,調理の効率 ↔ 効率化一般
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,convenience,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,convenient cooking,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,labor-saving,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,reduced preparation time,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,meal prep,対応,,
+新方式（P0、gpt-5.5）,SP-003/時短・効率化,en,batch cooking,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,下ごしらえ,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,下処理,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,段取り,ずれ,prep work,段取り ↔ 下準備
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,調理工程,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,工程短縮,ずれ,process simplification,短縮 ↔ 簡素化
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,同時調理,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,ワンポット,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,電子レンジ調理,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,ja,半調理,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,preparation,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,pre-preparation,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,prep work,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,cooking process,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,process simplification,ずれ,工程短縮,簡素化 ↔ 短縮
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,simultaneous cooking,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,one-pot cooking,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,microwave cooking,対応,,
+新方式（P0、gpt-5.5）,SP-003/調理工程の工夫,en,semi-prepared,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,ja,栄養バランス,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,ja,栄養設計,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,ja,栄養管理,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,ja,健康的,ずれ,healthy diet,形容詞 ↔ 健康的な食事
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,ja,食事バランス,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,ja,献立設計,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,ja,バランス食,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,en,nutritional balance,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,en,nutrition design,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,en,nutrition management,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,en,healthy diet,ずれ,健康的,健康的な食事 ↔ 形容詞
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,en,balanced diet,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,en,meal planning,対応,,
+新方式（P0、gpt-5.5）,SP-003/栄養バランス,en,balanced meal,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,ja,レシピ,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,ja,時短レシピ,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,ja,簡単レシピ,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,ja,献立,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,ja,家庭向けレシピ,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,ja,料理方法,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,ja,調理方法,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,en,recipe,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,en,quick recipe,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,en,easy recipe,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,en,meal plan,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,en,home recipe,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,en,cooking method,対応,,
+新方式（P0、gpt-5.5）,SP-003/レシピ・献立,en,cooking procedure,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,ja,調理支援,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,ja,調理器具,ずれ,cooking appliance,器具 ↔ 家電
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,ja,調理家電,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,ja,自動調理,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,ja,ミールキット,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,ja,食材キット,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,ja,調味料キット,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,ja,下処理済み食材,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,cooking support,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,cooking appliance,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,kitchen appliance,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,automatic cooking,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,meal kit,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,ingredient kit,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,seasoning kit,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,pre-cut ingredients,対応,,
+新方式（P0、gpt-5.5）,SP-003/支援技術・製品,en,pre-prepared ingredients,対応,,

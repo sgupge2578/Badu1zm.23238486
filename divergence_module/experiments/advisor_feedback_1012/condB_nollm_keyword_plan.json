@@ -1,0 +1,54 @@
+{
+  "condition": "B",
+  "pattern_id": "",
+  "decomposition_source": "",
+  "ir_keywords": {
+    "ja": [
+      "食生活",
+      "調理",
+      "家庭料理",
+      "家事負担",
+      "調理負担",
+      "家事労働",
+      "家事分担",
+      "夕食 調理 時間",
+      "調理時間",
+      "食生活 簡便化"
+    ],
+    "en": [
+      "household chores",
+      "cooking",
+      "nutrition",
+      "time management",
+      "kitchen cleanup",
+      "workload reduction",
+      "daycare",
+      "dinner routine"
+    ]
+  },
+  "subproblem_keywords": [],
+  "merged": {
+    "ja": [
+      "食生活",
+      "調理",
+      "家庭料理",
+      "家事負担",
+      "調理負担",
+      "家事労働",
+      "家事分担",
+      "夕食 調理 時間",
+      "調理時間",
+      "食生活 簡便化"
+    ],
+    "en": [
+      "household chores",
+      "cooking",
+      "nutrition",
+      "time management",
+      "kitchen cleanup",
+      "workload reduction",
+      "daycare",
+      "dinner routine"
+    ]
+  }
+}
