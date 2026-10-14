@@ -114,11 +114,50 @@ class IRRecord:
 # 問題分割
 # --------------------------------------------------------------------------- #
 @dataclass
+class IRField:
+    """部分問題の IR 項目（problem / objective / contradiction）1 つ分。
+
+    content は部分問題に合わせて LLM が書いた内容，quotes はその根拠として
+    元の IR の同じ項目から一字一句そのまま抜き出した引用（検証の対象）。
+    """
+
+    content: str = ""
+    quotes: List[str] = field(default_factory=list)
+
+
+@dataclass
+class ScopeItem:
+    """部分問題で扱わないこと（scope_out）の 1 項目。
+
+    同じパターン内の他の部分問題と扱う内容が重なる場合は，
+    重なる部分問題の ID を subproblem_ids に持つ（重なりは禁止せず明示させる）。
+    """
+
+    content: str = ""
+    subproblem_ids: List[str] = field(default_factory=list)
+
+
+@dataclass
+class IREvidence:
+    """部分問題の根拠となる IR の記述（項目名と，原文そのままの引用）。"""
+
+    ir_item: str = ""
+    quote: str = ""
+
+
+@dataclass
 class SubProblem:
     """IRから分割された部分問題を表す。
 
     1つのIRには複数の問題が含まれるため，検索・種抽出・企画生成の単位として
     部分問題を明示的に保持する。
+
+    プロンプト subir（2026-10-15〜）では，部分問題を元の IR と同じ項目名を持つ
+    「小さな IR」として出力させる（problem / objective / contradiction）。
+    target_user・value・background は部分問題で変わらないため，LLM には書かせず
+    コードで元の IR から引き継ぐ。これにより，後段（中心概念の抽出・検索語生成）を
+    条件 B（元の IR）と条件 C（分割された IR）で同じ処理にできる。
+    旧プロンプト（legacy）の出力や保存済みの分割結果では，これらの項目は空になる。
     """
 
     subproblem_id: str = ""
@@ -129,12 +168,43 @@ class SubProblem:
     linked_ir_items: List[str] = field(default_factory=list)
     # この部分問題を解決するために，どんな文献・特許を探したいか
     search_intent: str = ""
-    # IRから読み取れる制約条件（時間帯・人数・体力など）
+    # IRに書かれた外部の制約（時間・人手・費用など）。subir では守りたい価値は含めない
     constraints: List[str] = field(default_factory=list)
+
+    # ---- 以下は subir で追加した項目（小さな IR としての項目） ----
+    # 元の IR から引き継ぐ項目（LLM には書かせない）
+    target_user: str = ""
+    value: str = ""
+    background: str = ""
+    # 部分問題に合わせて LLM が書く IR 項目（内容と，元の IR の原文からの引用）
+    problem: IRField = field(default_factory=IRField)
+    objective: IRField = field(default_factory=IRField)
+    contradiction: IRField = field(default_factory=IRField)
+    # 割り当てた目標の要素（ProblemDecompositionResult.ir_analysis の ID）
+    goal_elements: List[str] = field(default_factory=list)
+    # 扱うこと / 扱わないこと（はみ出しの判定で照合する範囲）
+    scope_in: List[str] = field(default_factory=list)
+    scope_out: List[ScopeItem] = field(default_factory=list)
+    # 根拠となる IR の記述（原文そのままの引用）
+    ir_evidence: List[IREvidence] = field(default_factory=list)
 
     def to_dict(self) -> Dict[str, Any]:
         """部分問題を dict 化する（JSON 出力用）。"""
         return asdict(self)
+
+    def as_ir_dict(self) -> Dict[str, str]:
+        """部分問題を，元の IR と同じ項目名の dict（小さな IR）として返す。
+
+        後段（中心概念の抽出・検索語生成）に元の IR と同じ形で渡すために使う。
+        """
+        return {
+            "target_user": self.target_user,
+            "problem": self.problem.content,
+            "contradiction": self.contradiction.content,
+            "objective": self.objective.content,
+            "value": self.value,
+            "background": self.background,
+        }
 
 
 @dataclass
@@ -150,6 +220,8 @@ class DecompositionPattern:
     viewpoint: str = ""
     reason: str = ""
     subproblems: List[SubProblem] = field(default_factory=list)
+    # subir: この観点を選んだ根拠となる IR の記述（原文そのままの引用）
+    viewpoint_evidence: List[str] = field(default_factory=list)
 
     def to_dict(self) -> Dict[str, Any]:
         """分割パターンを dict 化する（部分問題も再帰的に dict 化する）。"""
@@ -160,19 +232,44 @@ class DecompositionPattern:
         return d
 
 
+# ir_analysis（分割エージェントの作業メモ）の性質を出力に明記するための説明文
+IR_ANALYSIS_NOTE = (
+    "分割エージェントが，目標の要素を部分問題に割り当てるために objective を読み取った"
+    "作業メモ。評価に使う中心概念（ルールで取り出し，人が確定するもの）とは別物であり，"
+    "評価の基準には使わない。"
+)
+
+
 @dataclass
 class ProblemDecompositionResult:
     """問題分割エージェントの出力全体を表す。"""
 
     patterns: List[DecompositionPattern] = field(default_factory=list)
     generator_mode: str = ""
+    # 分割に使ったモデル・温度（None は API の既定値）・プロンプトの版（legacy / subir）
+    model: str = ""
+    temperature: Optional[float] = None
+    prompt_version: str = ""
+    # subir: 分割エージェントによる objective の要素の読み取り（作業メモ）。
+    # 目標の要素を部分問題に割り当てるためのもので，評価の中心概念ではない（IR_ANALYSIS_NOTE）
+    ir_analysis: Dict[str, Any] = field(default_factory=dict)
+    # 出力の検証結果（引用・件数・ID・目標の要素の割り当て）。problem_decomposer が付ける
+    validation: Dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> Dict[str, Any]:
         """問題分割結果全体を dict 化する（JSON 出力用）。"""
-        return {
+        d: Dict[str, Any] = {
             "generator_mode": self.generator_mode,
-            "patterns": [p.to_dict() for p in self.patterns],
+            "model": self.model,
+            "temperature": self.temperature,
+            "prompt_version": self.prompt_version,
         }
+        if self.ir_analysis:
+            d["ir_analysis"] = self.ir_analysis
+        d["patterns"] = [p.to_dict() for p in self.patterns]
+        if self.validation:
+            d["validation"] = self.validation
+        return d
 
 
 # --------------------------------------------------------------------------- #

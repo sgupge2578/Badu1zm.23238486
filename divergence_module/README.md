@@ -36,6 +36,12 @@ CiNii・Scopus・特許DB 等から得た外部情報源（文献・特許）を
 | B | IR → 検索語 → 外部文献 → 種 → 企画案 |
 | C | IR → 問題分割 → 部分問題 → 検索語 → 外部文献 → 種 → 企画案（提案手法） |
 
+条件C の問題分割は、部分問題を元の IR と同じ項目名（problem・objective・contradiction）を持つ
+「小さな IR」として出力します（`--decomposition-prompt subir`、既定）。各項目には内容と、元の IR の原文からの引用が付き、
+扱うこと・扱わないこと・割り当てた目標の要素も出力されます。引用が原文の一部かなどの検証結果は、出力の `validation` に記録されます。
+比較用に、以前のプロンプトを `--decomposition-prompt legacy` で使えます。
+問題分割のモデルは `DECOMPOSITION_MODEL`（温度は `DECOMPOSITION_TEMPERATURE`）で他の工程と別に指定できます。
+
 条件C では、部分問題ごとに LLM で検索語を生成し、`outputs/keyword_plan.{json,md}` に
 「どの検索語がどの部分問題に由来するか」を保存します。
 

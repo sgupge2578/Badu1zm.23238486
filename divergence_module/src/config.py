@@ -12,6 +12,9 @@ OpenAI 互換 API を想定しているため、以下を環境変数で受け�
     KEYWORD_TEMPERATURE : 検索語生成の温度（省略時 LLM_TEMPERATURE）。
                        "default" と書くと temperature を送らず API の既定値を使う
                        （gpt-5 系・o 系など、既定値以外の温度を受け付けないモデル用）
+    DECOMPOSITION_MODEL / DECOMPOSITION_TEMPERATURE :
+                       問題分割だけに使うモデル名と温度（省略時 OPENAI_MODEL / LLM_TEMPERATURE）。
+                       温度の "default" の扱いは KEYWORD_TEMPERATURE と同じ
 
 API キーが無くてもパイプライン自体は通せるよう、use_llm フラグで分岐する。
 """
@@ -20,7 +23,7 @@ from __future__ import annotations
 
 import os
 from dataclasses import dataclass, replace
-from typing import Optional
+from typing import Optional, Tuple
 
 # python-dotenv は必須依存にしない。未インストール環境でも import エラーで
 # 落ちないように、同名のダミー関数で置き換えてから読み込みを続行する。
@@ -53,6 +56,10 @@ class AppConfig:
     keyword_model: Optional[str] = None
     keyword_temperature: Optional[float] = None
     keyword_temperature_is_default: bool = False
+    # 問題分割だけに使うモデルと温度（None なら model / temperature と同じ）
+    decomposition_model: Optional[str] = None
+    decomposition_temperature: Optional[float] = None
+    decomposition_temperature_is_default: bool = False
     # JSON 生成失敗時の再試行回数
     max_json_retries: int = 2
     # CiNii Research OpenSearch API のアプリケーションID（自動検索モードで必須）
@@ -79,6 +86,36 @@ class AppConfig:
         elif self.keyword_temperature is not None:
             temperature = self.keyword_temperature
         return replace(self, model=self.keyword_model or self.model, temperature=temperature)
+
+    def for_decomposition(self) -> "AppConfig":
+        """問題分割用の設定（モデルと温度だけを差し替えた複製）を返す。
+
+        問題分割のモデルを比べられるようにするため、problem_decomposer で使う。
+        """
+        temperature = self.temperature
+        if self.decomposition_temperature_is_default:
+            temperature = None
+        elif self.decomposition_temperature is not None:
+            temperature = self.decomposition_temperature
+        return replace(self, model=self.decomposition_model or self.model,
+                       temperature=temperature)
+
+
+def _read_stage_temperature(name: str) -> Tuple[Optional[float], bool]:
+    """工程別の温度の環境変数を読む。(温度, API の既定値を使うか) を返す。
+
+    未設定なら (None, False)＝全体の温度を使う。"default" なら (None, True)。
+    数値に変換できない値は未設定と同じに扱う。
+    """
+    raw = (os.getenv(name) or "").strip()
+    if raw.lower() == "default":
+        return None, True
+    if raw:
+        try:
+            return float(raw), False
+        except ValueError:
+            return None, False
+    return None, False
 
 
 def load_config() -> AppConfig:
@@ -108,17 +145,11 @@ def load_config() -> AppConfig:
     except ValueError:
         max_json_retries = 2
 
-    # 検索語生成の温度: 未設定なら全体の温度、"default" なら API の既定値、数値ならその値
-    keyword_temperature: Optional[float] = None
-    keyword_temperature_is_default = False
-    raw_kw_temp = (os.getenv("KEYWORD_TEMPERATURE") or "").strip()
-    if raw_kw_temp.lower() == "default":
-        keyword_temperature_is_default = True
-    elif raw_kw_temp:
-        try:
-            keyword_temperature = float(raw_kw_temp)
-        except ValueError:
-            keyword_temperature = None
+    # 工程別の温度: 未設定なら全体の温度、"default" なら API の既定値、数値ならその値
+    keyword_temperature, keyword_temperature_is_default = _read_stage_temperature(
+        "KEYWORD_TEMPERATURE")
+    decomposition_temperature, decomposition_temperature_is_default = _read_stage_temperature(
+        "DECOMPOSITION_TEMPERATURE")
 
     return AppConfig(
         api_key=api_key,
@@ -128,6 +159,9 @@ def load_config() -> AppConfig:
         keyword_model=os.getenv("KEYWORD_MODEL") or None,
         keyword_temperature=keyword_temperature,
         keyword_temperature_is_default=keyword_temperature_is_default,
+        decomposition_model=os.getenv("DECOMPOSITION_MODEL") or None,
+        decomposition_temperature=decomposition_temperature,
+        decomposition_temperature_is_default=decomposition_temperature_is_default,
         max_json_retries=max_json_retries,
         cinii_app_id=os.getenv("CINII_APP_ID") or None,
     )

@@ -152,6 +152,9 @@ def parse_args(argv=None) -> argparse.Namespace:
                         "P1=中心概念を先に出力 / P2=中心概念の分析と検索語生成の2段階")
     p.add_argument("--decomposition-json", default=None,
                    help="条件Cで、問題分割を実行せずに読み込む保存済みの分割結果JSON")
+    p.add_argument("--decomposition-prompt", choices=["subir", "legacy"], default="subir",
+                   help="問題分割のプロンプトの版。subir=部分問題を小さなIRとして出力（既定）/ "
+                        "legacy=2026-10-14 までのプロンプト（比較用）")
 
     # 外部情報源の取得方法
     p.add_argument("--fetch", choices=["csv", "cinii"], default="csv",
@@ -251,6 +254,7 @@ def main(argv=None) -> int:
                     client=client,
                     config=config,
                     num_patterns=3,
+                    prompt_version=args.decomposition_prompt,
                 )
                 decomposition_source = "generated"
         except ProblemDecompositionError as exc:
@@ -265,6 +269,13 @@ def main(argv=None) -> int:
         # 分割パターンの一覧を表示し、試行錯誤の過程を追えるようにする
         for dp in decomposition.patterns:
             print(f"  - {dp.pattern_id}: {dp.pattern_name} ({len(dp.subproblems)} subproblems)")
+        if decomposition_source == "generated":
+            v = decomposition.validation
+            print(f"[info] 問題分割のモデル: {decomposition.model} "
+                  f"(temperature={decomposition.temperature}, プロンプト={decomposition.prompt_version})")
+            print(f"[info] 検証: 引用 {v['quotes']['ok']}/{v['quotes']['total']} 件が原文と一致"
+                  f" / 部分問題数が範囲外のパターン {v['subproblem_count']['ng_patterns'] or 'なし'}"
+                  f" / LLM 出力の ID の重複 {v['ids']['duplicate_ids_in_llm_output'] or 'なし'}")
 
         # 3b. 問題分割結果の保存
         # 企画案とは別ファイルに残し、分割の妥当性を単独でレビューできるようにする。

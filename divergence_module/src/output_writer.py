@@ -184,8 +184,24 @@ def _decomposition_to_md(decomposition: ProblemDecompositionResult) -> str:
     lines.append("# 問題分割結果")
     lines.append("")
     lines.append(f"- generator_mode: `{decomposition.generator_mode}`")
+    if decomposition.model:
+        lines.append(f"- 問題分割モデル: {decomposition.model}（temperature: "
+                     f"{'API既定値' if decomposition.temperature is None else decomposition.temperature}）")
+    if decomposition.prompt_version:
+        lines.append(f"- プロンプトの版: {decomposition.prompt_version}")
     lines.append(f"- 分割パターン数: {len(decomposition.patterns)}")
     lines.append("")
+
+    # subir: 分割エージェントによる目標の要素の読み取り（作業メモ。評価の中心概念ではない）
+    elements = (decomposition.ir_analysis or {}).get("objective_elements") or []
+    if elements:
+        lines.append("## 目標の要素（分割エージェントの作業メモ）")
+        lines.append("")
+        lines.append(decomposition.ir_analysis.get("note", ""))
+        lines.append("")
+        for el in elements:
+            lines.append(f"- {el.get('id', '')}: {el.get('element', '')}（引用:「{el.get('quote', '')}」）")
+        lines.append("")
 
     # 各分割パターンを順番にMarkdownへ変換する。
     # 「分割は1通りではない」ことが読み手に伝わるよう，パターンごとに
@@ -195,6 +211,8 @@ def _decomposition_to_md(decomposition: ProblemDecompositionResult) -> str:
         lines.append("")
         lines.append(f"- 分割観点: {pattern.viewpoint}")
         lines.append(f"- この分割を行う理由: {pattern.reason}")
+        for quote in pattern.viewpoint_evidence:
+            lines.append(f"- 観点の根拠（引用）:「{quote}」")
         lines.append(f"- 部分問題数: {len(pattern.subproblems)}")
         lines.append("")
 
@@ -224,7 +242,41 @@ def _decomposition_to_md(decomposition: ProblemDecompositionResult) -> str:
             else:
                 lines.append("- 制約条件: （なし）")
 
+            # subir: 小さな IR としての項目（内容と，元の IR からの引用）
+            for label, item in (("problem", subproblem.problem),
+                                ("objective", subproblem.objective),
+                                ("contradiction", subproblem.contradiction)):
+                if item.content or item.quotes:
+                    quotes = " / ".join(f"「{q}」" for q in item.quotes) or "（なし）"
+                    lines.append(f"- {label}: {item.content or '（なし）'}（引用: {quotes}）")
+            if subproblem.goal_elements:
+                lines.append(f"- 割り当てた目標の要素: {', '.join(subproblem.goal_elements)}")
+            if subproblem.scope_in:
+                lines.append(f"- 扱うこと: {' / '.join(subproblem.scope_in)}")
+            for item in subproblem.scope_out:
+                ids = f"（重なる部分問題: {', '.join(item.subproblem_ids)}）" if item.subproblem_ids else ""
+                lines.append(f"- 扱わないこと: {item.content}{ids}")
+            for ev in subproblem.ir_evidence:
+                lines.append(f"- 根拠（{ev.ir_item}）:「{ev.quote}」")
+
             lines.append("")
+
+    # 出力の検証結果（新しく分割したときだけ付く）
+    v = decomposition.validation or {}
+    if v.get("quotes"):
+        lines.append("## 出力の検証（プログラムによる）")
+        lines.append("")
+        lines.append(f"- 引用が原文と一致: {v['quotes']['ok']} / {v['quotes']['total']}")
+        for ng in v["quotes"]["ng"]:
+            lines.append(f"    - 不一致: {ng['where']}「{ng['quote']}」")
+        sc = v.get("subproblem_count", {})
+        lines.append(f"- 部分問題数（{sc.get('min')}〜{sc.get('max')}）の範囲外のパターン: "
+                     f"{', '.join(sc.get('ng_patterns', [])) or 'なし'}")
+        for pid, cov in (v.get("goal_coverage") or {}).items():
+            lines.append(f"- {pid} で割り当てのない目標の要素: {', '.join(cov['unassigned']) or 'なし'}")
+        ids = v.get("ids", {})
+        lines.append(f"- LLM 出力の部分問題 ID の重複: {', '.join(ids.get('duplicate_ids_in_llm_output', [])) or 'なし'}")
+        lines.append("")
 
     return "\n".join(lines)
 
