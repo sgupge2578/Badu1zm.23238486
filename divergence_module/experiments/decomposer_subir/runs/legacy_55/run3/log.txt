@@ -1,0 +1,11 @@
+[info] LLM 使用: model=gpt-4o-mini
+[info] IR 選定: session_id=session-001, stage=evidence (全 1 件中)
+[info] 実験条件: C
+[info] 問題分割: 3 パターン (mode=llm, 出どころ=generated)
+  - DP-001: 時間制約中心の分割 (5 subproblems)
+  - DP-002: 矛盾・トレードオフ中心の分割 (5 subproblems)
+  - DP-003: 関係者・役割中心の分割 (5 subproblems)
+[info] 問題分割のモデル: gpt-5.5 (temperature=None, プロンプト=legacy)
+[info] 検証: 引用 0/0 件が原文と一致 / 部分問題数が範囲外のパターン なし / LLM 出力の ID の重複 なし
+[info] 問題分割結果を保存: experiments/decomposer_subir/runs/legacy_55/run3/problem_decomposition.json, experiments/decomposer_subir/runs/legacy_55/run3/problem_decomposition.md
+[完了] --stop-after decomposition のため、問題分割の保存までで終了します。

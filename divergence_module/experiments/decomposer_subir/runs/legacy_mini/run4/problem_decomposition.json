@@ -1,0 +1,405 @@
+{
+  "generator_mode": "llm",
+  "model": "gpt-4o-mini",
+  "temperature": 0.7,
+  "prompt_version": "legacy",
+  "patterns": [
+    {
+      "pattern_id": "DP-001",
+      "pattern_name": "時間制約中心の分割",
+      "viewpoint": "時間の使い方に関する問題に焦点を当てることで、具体的な改善方法を見出すため",
+      "reason": "平日夕方の限られた時間にどのようにタスクを効率化できるかを探ることが重要であるため",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-001",
+          "name": "夕方のタスクの優先順位付け",
+          "description": "家事や子どもとの関わりの中で、どのタスクが最も優先度が高いかを分析する",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "夕方のタスク管理や優先順位付けに関する文献を探す",
+          "constraints": [
+            "平日の可処分時間が限られている",
+            "家事の負担を減らしたい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        },
+        {
+          "subproblem_id": "SP-002",
+          "name": "調理時間の短縮方法",
+          "description": "栄養価を保ちながら調理時間を短縮する手法を模索する",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "時短調理技術やレシピに関する情報を探す",
+          "constraints": [
+            "自炊を優先したい",
+            "手作り感を維持したい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        },
+        {
+          "subproblem_id": "SP-003",
+          "name": "片付けの効率化",
+          "description": "食事後の片付けを効率的に行うための方法を考える",
+          "decomposition_axis": "time_constraint",
+          "linked_ir_items": [
+            "problem",
+            "objective"
+          ],
+          "search_intent": "片付けの時間を短縮するためのアイディアやツールを探す",
+          "constraints": [
+            "家事を減らしたい",
+            "夕方の限られた時間を有効に使いたい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        }
+      ],
+      "viewpoint_evidence": []
+    },
+    {
+      "pattern_id": "DP-002",
+      "pattern_name": "矛盾・トレードオフ中心の分割",
+      "viewpoint": "手作りの納得感と時間的制約の間でのトレードオフに注目するため",
+      "reason": "納得感を維持しつつ、実行可能な解決策を見出すことが重要だから",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-004",
+          "name": "手作り感の維持と時間の両立",
+          "description": "自炊の手間を減らしつつ、手作り感を維持する方法を探る",
+          "decomposition_axis": "trade_off",
+          "linked_ir_items": [
+            "contradiction",
+            "objective"
+          ],
+          "search_intent": "手作り感を重視した時短調理法に関する文献を探す",
+          "constraints": [
+            "外食を避けたい",
+            "栄養を重視したい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        },
+        {
+          "subproblem_id": "SP-005",
+          "name": "外食・総菜の利用基準",
+          "description": "外食や総菜を利用する際の基準やルールを設定する方法を模索する",
+          "decomposition_axis": "trade_off",
+          "linked_ir_items": [
+            "contradiction"
+          ],
+          "search_intent": "外食や総菜の健康的な利用法に関する文献を探す",
+          "constraints": [
+            "手作り志向",
+            "納得感を保ちたい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        },
+        {
+          "subproblem_id": "SP-006",
+          "name": "家事の役割分担の最適化",
+          "description": "夫婦間での家事の役割分担を見直し、負担を軽減する方法を考える",
+          "decomposition_axis": "trade_off",
+          "linked_ir_items": [
+            "contradiction"
+          ],
+          "search_intent": "家事の効率的な分担に関する研究や事例を探す",
+          "constraints": [
+            "夕方にタスクが集中している",
+            "情緒的な関わりを増やしたい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        }
+      ],
+      "viewpoint_evidence": []
+    },
+    {
+      "pattern_id": "DP-003",
+      "pattern_name": "心理的負担中心の分割",
+      "viewpoint": "心理的な負担やストレスの軽減に焦点を当てることで、解決策を導くため",
+      "reason": "心理的な負担を理解することで、より効果的な支援策を考慮できるから",
+      "subproblems": [
+        {
+          "subproblem_id": "SP-007",
+          "name": "罪悪感の軽減方法",
+          "description": "自炊や子どもとの時間に対する罪悪感を軽減するための方法を探る",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "value"
+          ],
+          "search_intent": "罪悪感を軽減するための心理的アプローチに関する文献を探す",
+          "constraints": [
+            "納得感を保ちたい",
+            "子どもとの時間を優先したい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        },
+        {
+          "subproblem_id": "SP-008",
+          "name": "ストレス軽減のためのタスク管理",
+          "description": "タスクの管理方法や手法を見直し、ストレスを軽減する方法を考える",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "problem"
+          ],
+          "search_intent": "ストレス管理に関する文献や実践法を探す",
+          "constraints": [
+            "平日の可処分時間が不足している",
+            "家事の負担が大きい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        },
+        {
+          "subproblem_id": "SP-009",
+          "name": "情緒的な関わりの質向上",
+          "description": "子どもとの関わりを深めるための方法を探る",
+          "decomposition_axis": "psychological_burden",
+          "linked_ir_items": [
+            "value"
+          ],
+          "search_intent": "親子関係を改善するための実践法に関する文献を探す",
+          "constraints": [
+            "子どもとの時間を確保したい",
+            "情緒的な安定を図りたい"
+          ],
+          "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+          "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "problem": {
+            "content": "",
+            "quotes": []
+          },
+          "objective": {
+            "content": "",
+            "quotes": []
+          },
+          "contradiction": {
+            "content": "",
+            "quotes": []
+          },
+          "goal_elements": [],
+          "scope_in": [],
+          "scope_out": [],
+          "ir_evidence": []
+        }
+      ],
+      "viewpoint_evidence": []
+    }
+  ],
+  "validation": {
+    "note": "プログラムで確かめた結果。記録するだけで分割は止めない。",
+    "quotes": {
+      "total": 0,
+      "ok": 0,
+      "ng": []
+    },
+    "pattern_count": {
+      "expected": 3,
+      "actual": 3,
+      "ok": true
+    },
+    "subproblem_count": {
+      "min": 3,
+      "max": 6,
+      "per_pattern": {
+        "DP-001": 3,
+        "DP-002": 3,
+        "DP-003": 3
+      },
+      "ng_patterns": []
+    },
+    "goal_coverage": {},
+    "ids": {
+      "duplicate_ids_in_llm_output": [
+        "SP-001",
+        "SP-002",
+        "SP-003"
+      ],
+      "renumbered": [
+        {
+          "kind": "subproblem",
+          "pattern_id": "DP-002",
+          "from": "SP-001",
+          "to": "SP-004"
+        },
+        {
+          "kind": "subproblem",
+          "pattern_id": "DP-002",
+          "from": "SP-002",
+          "to": "SP-005"
+        },
+        {
+          "kind": "subproblem",
+          "pattern_id": "DP-002",
+          "from": "SP-003",
+          "to": "SP-006"
+        },
+        {
+          "kind": "subproblem",
+          "pattern_id": "DP-003",
+          "from": "SP-001",
+          "to": "SP-007"
+        },
+        {
+          "kind": "subproblem",
+          "pattern_id": "DP-003",
+          "from": "SP-002",
+          "to": "SP-008"
+        },
+        {
+          "kind": "subproblem",
+          "pattern_id": "DP-003",
+          "from": "SP-003",
+          "to": "SP-009"
+        }
+      ]
+    }
+  }
+}
