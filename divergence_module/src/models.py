@@ -255,7 +255,9 @@ class KeywordPlan:
 
     * 条件 B: IR 全体から生成した検索語を ir_keywords に持つ
     * 条件 C: 選択した分割パターンの部分問題ごとの検索語を subproblem_keywords に持つ
-    後続工程（CiNii 検索・種抽出・企画案生成）へは merged() の形式で渡す。
+    後続工程（CiNii 検索・種抽出・企画案生成）へは downstream_keywords() の形式で渡す。
+    出力 JSON では同じ値を downstream_keywords に，その説明を downstream_keywords_note に書く
+    （2026-10-12 以前の出力では，このキーは merged という名前だった）。
     """
 
     condition: str = ""  # "B" / "C"
@@ -271,8 +273,10 @@ class KeywordPlan:
     ir_keywords: Dict[str, List[str]] = field(default_factory=dict)
     subproblem_keywords: List[SubProblemKeywords] = field(default_factory=list)
 
-    def merged(self) -> Dict[str, List[str]]:
+    def downstream_keywords(self) -> Dict[str, List[str]]:
         """後続工程に渡す {"ja": [...], "en": [...]} を返す。
+
+        条件 B では ir_keywords をそのまま返す（検索語の組が 1 つしかないため）。
 
         条件 C では部分問題をまたいで 1 語ずつ交互に並べる（各部分問題の ja / en は
         観点別の語を観点をまたいで交互に並べたもの）。
@@ -289,6 +293,16 @@ class KeywordPlan:
             "en": interleave_terms([k.en for k in self.subproblem_keywords]),
         }
 
+    def downstream_keywords_note(self) -> str:
+        """downstream_keywords と他の項目の関係の説明（出力を読む人のため）。"""
+        if self.condition != "C":
+            return ("後続工程（文献検索・アイデアの種抽出・企画案生成）に渡した検索語。"
+                    "条件 B では ir_keywords と同じ（検索語の組が 1 つしかないため）。")
+        return ("後続工程（文献検索・アイデアの種抽出・企画案生成）に渡した検索語。"
+                "条件 C では ir_keywords は使わず空になる。subproblem_keywords の各部分問題の"
+                "ja / en を，部分問題をまたいで 1 語ずつ交互に並べたもの"
+                "（CiNii 検索は先頭から --cinii-queries 語だけを使うため）。")
+
     def to_dict(self) -> Dict[str, Any]:
         """検索語生成の結果全体を dict 化する（JSON 出力用）。"""
         return {
@@ -301,7 +315,8 @@ class KeywordPlan:
             "prompt_variant": self.prompt_variant,
             "ir_keywords": self.ir_keywords,
             "subproblem_keywords": [k.to_dict() for k in self.subproblem_keywords],
-            "merged": self.merged(),
+            "downstream_keywords": self.downstream_keywords(),
+            "downstream_keywords_note": self.downstream_keywords_note(),
         }
 
 
@@ -475,7 +490,7 @@ class GeneratedIdeas:
     evaluations: List[IdeaEvaluation] = field(default_factory=list)
 
     # 補助情報（後続工程やデバッグ用。出力 JSON には含めるが評価モジュールは無視可）
-    # keywords は後続工程へ実際に渡した形式（KeywordPlan.merged() の結果）
+    # keywords は後続工程へ実際に渡した形式（KeywordPlan.downstream_keywords() の結果）
     keywords: Dict[str, List[str]] = field(default_factory=dict)
     used_source_type: str = ""
     generator_mode: str = ""  # "llm" / "rule-based"

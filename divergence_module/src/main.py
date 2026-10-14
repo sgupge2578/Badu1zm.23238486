@@ -332,7 +332,7 @@ def main(argv=None) -> int:
     print(f"[info] 検索語生成結果を保存: {args.out_keywords_json}, {args.out_keywords_md}")
 
     # 後続工程へは従来どおりの {"ja": [...], "en": [...]} 形式で渡す
-    keywords = plan.merged()
+    keywords = plan.downstream_keywords()
     print(f"[info] キーワード: ja={len(keywords['ja'])}件, en={len(keywords['en'])}件 "
           f"/ ja={keywords['ja']}")
 

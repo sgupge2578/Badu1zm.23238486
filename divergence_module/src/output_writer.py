@@ -289,6 +289,8 @@ def _keyword_plan_to_md(
         lines.append(f"- 日本語: {', '.join(plan.ir_keywords.get('ja', [])) or '（なし）'}")
         lines.append(f"- 英語: {', '.join(plan.ir_keywords.get('en', [])) or '（なし）'}")
         lines.append("")
+        lines.append(f"後続工程へ渡す検索語（downstream_keywords）: {plan.downstream_keywords_note()}")
+        lines.append("")
         return "\n".join(lines)
 
     lines.append(f"- 分割パターン: {plan.pattern_id}"
@@ -375,11 +377,13 @@ def _keyword_plan_to_md(
         lines.append("")
 
     # 3. 後続工程へ実際に渡した順序（部分問題をまたいで交互に並べたもの）
-    merged = plan.merged()
-    lines.append("## 後続工程へ渡す検索語（部分問題をまたいで交互に並べた順）")
+    downstream = plan.downstream_keywords()
+    lines.append("## 後続工程へ渡す検索語（downstream_keywords）")
     lines.append("")
-    lines.append(f"- 日本語: {', '.join(merged['ja']) or '（なし）'}")
-    lines.append(f"- 英語: {', '.join(merged['en']) or '（なし）'}")
+    lines.append(plan.downstream_keywords_note())
+    lines.append("")
+    lines.append(f"- 日本語: {', '.join(downstream['ja']) or '（なし）'}")
+    lines.append(f"- 英語: {', '.join(downstream['en']) or '（なし）'}")
     lines.append("")
     return "\n".join(lines)
 
