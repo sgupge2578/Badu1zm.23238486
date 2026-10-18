@@ -157,15 +157,16 @@ def build_examples(goal_run, card, runs, items, reps):
         chosen["J4_whole" if lab == "almost_whole" else "J4_part"] = it
 
     # ---- 4. 目標間の関係が達成条件に混ざった例 ----
-    L += ["## 4. 目標間の関係が達成条件に混ざった例（第2版の目標要素抽出の出力）", "",
-          "第2版の 1 回目の呼び出し（目標要素の取り出し）の応答の本文（`runs/v2/<run>/calls.json` の 1 番目の呼び出しの content）から，"
+    L += ["## 4. 目標間の関係が達成条件に混ざった例（第2版の目標要素抽出の出力）", ""]
+    if goal_run:
+        L += [f"対象 run：{goal_run}（報告書本文 4.4 で用いた run）", ""]
+    L += ["第2版の 1 回目の呼び出し（目標要素の取り出し）の応答の本文（`runs/v2/<run>/calls.json` の 1 番目の呼び出しの content）から，"
           "objective_elements の G1〜G3 を原文のまま載せる。部分問題の記述ではない。", ""]
     if goal_run:
         with open(os.path.join(EXP, "runs", "v2", goal_run, "calls.json"), encoding="utf-8") as f:
             call1 = json.load(f)["calls"][0]
         els = json.loads(call1["content"])["objective_elements"]
-        L += [f"- 対象の run：v2 {goal_run}（報告書の本文 4.4 で例に用いた run）",
-              f"- 取り出し元：`runs/v2/{goal_run}/calls.json` の 1 番目の呼び出し（開始 {call1['started_at']}）", ""]
+        L += [f"- 取り出し元：`runs/v2/{goal_run}/calls.json` の 1 番目の呼び出し（開始 {call1['started_at']}）", ""]
         for el in els:
             L += [f"**v2 {goal_run} / {el.get('id', '')}**", "",
                   f"- content：{el.get('content', '')}",

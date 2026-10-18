@@ -3,7 +3,7 @@ dump_prompts.py
 ===============
 第2版（全フラグ有効）のプロンプトの全文（2 回分）を，IR_1215 に当てて prompt_v2_full.md に書き出す。
 2 回目のプロンプトは 1 回目の出力で変わるため，runs/v2/run1 の目標の要素（1 回目の出力）を入れたものを示す。
-あわせて，run1 で実際に送ったプロンプトと文字数が一致するかを calls.json で確かめる。
+あわせて，run1 で実際に送ったプロンプトと文字数が一致するかを calls.json で確かめる（一致しなければ書き出さない）。
 divergence_module/ から実行する:
 
     .venv/bin/python experiments/decomposer_v2/dump_prompts.py
@@ -34,17 +34,31 @@ def main() -> int:
     with open(os.path.join(run1, "calls.json"), encoding="utf-8") as f:
         calls = json.load(f)["calls"]
     sent = [(c["system_chars"], c["user_chars"]) for c in calls]
-    match = sent[:1] == [(len(s1), len(u1))] and (len(s2), len(u2)) in sent[1:]
+    built = [(len(s1), len(u1)), (len(s2), len(u2))]
+    match = sent == built
+    if not match:
+        raise SystemExit(f"送信したプロンプトの文字数と一致しません（送った: {sent}，再構成: {built}）")
     lines = [
-        "# 第2版のプロンプトの全文（IR_1215，全フラグ有効）",
+        "# 参考資料：第2版の run1 のプロンプト（コードから再構成）",
         "",
-        "`dump_prompts.py` が作る。2 回目のプロンプトの「目標の要素」は，runs/v2/run1 の 1 回目の出力。",
-        f"run1 で実際に送ったプロンプトとの文字数の一致: {'一致' if match else '**不一致**'}"
-        f"（送った: {sent}，ここに示したもの: {[(len(s1), len(u1)), (len(s2), len(u2))]}）",
+        "**コードから再構成したプロンプトである。run1 で実際に送信したプロンプトの文字数"
+        f"（呼び出し 1：system {sent[0][0]}・user {sent[0][1]}、呼び出し 2：system {sent[1][0]}・user {sent[1][1]}）"
+        "と一致することを確認した。送信記録そのものではない。**",
         "",
-        "## 1 回目（目標の要素の取り出し）",
+        "確かめた方法：`dump_prompts.py` が、`problem_decomposer_v2.py` の `build_goal_prompt()` と "
+        "`build_decomposition_prompt()`（2 回目には run1 の `ir_analysis.objective_elements` を渡す）で組み立てた "
+        "system・user の文字数（Python の `len()`）を、`runs/v2/run1/calls.json` の各呼び出しの "
+        "`system_chars`・`user_chars`（送信時に同じく `len()` で記録した値）と、呼び出しの順に比べた。",
+        "",
+        "## 呼び出し 1：目標要素の取り出し（1 回目の呼び出し）",
+        "",
+        "- 呼び出しの順番：1 / 2",
+        "- 役割：目標要素の取り出し（1 回目の呼び出し）",
         "", "### system", "", "```text", s1, "```", "", "### user", "", "```text", u1, "```", "",
-        "## 2 回目（問題分割）",
+        "## 呼び出し 2：問題分割（2 回目の呼び出し）",
+        "",
+        "- 呼び出しの順番：2 / 2",
+        "- 役割：問題分割（2 回目の呼び出し）。「目標の要素」の節には、run1 の 1 回目の出力を入れている",
         "", "### system", "", "```text", s2, "```", "", "### user", "", "```text", u2, "```", "",
     ]
     with open(os.path.join(HERE, "prompt_v2_full.md"), "w", encoding="utf-8") as f:
