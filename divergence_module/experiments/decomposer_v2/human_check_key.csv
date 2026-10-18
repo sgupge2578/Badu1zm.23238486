@@ -1,0 +1,62 @@
+﻿check_id,judge,item_id,version,run,stratum,how,llm_status,llm_label,llm_labels_3
+H001,J3,J3-v1-run3-SP-002-SP-004,v1,run3,v1:different,層から抽出,confirmed,different,different / different / different
+H002,J3,J3-v1-run3-SP-001-SP-004,v1,run3,v1:partial,層から抽出,confirmed,partial,partial / partial / partial
+H003,J3,J3-v1-run1-SP-005-SP-008,v1,run1,v1:different,層から抽出,confirmed,different,different / different / different
+H004,J4,J4-v2-run1-SP-006,v2,run1,v2:不足分,不足分を v2 から補充,confirmed,part,part / part / part
+H005,J3,J3-v2-run1-SP-003-SP-007,v2,run1,v2:almost_same,層から抽出,confirmed,almost_same,almost_same / partial / almost_same
+H006,J3,J3-v2-run2-SP-002-SP-006,v2,run2,v2:almost_same,層から抽出,confirmed,almost_same,partial / almost_same / almost_same
+H007,J2,J2-v1-run2-SP-004-SP-003-2,v1,run2,v1:both,層から抽出,confirmed,both,both / both / both
+H008,J4,J4-v1-run2-SP-012,v1,run2,v1:almost_whole,層から抽出,confirmed,almost_whole,almost_whole / almost_whole / almost_whole
+H009,J1,J1-v2-run5-G2,v2,run5,v2:target,層から抽出,confirmed,target,target / target / target
+H010,J3,J3-v2-run2-SP-006-SP-009,v2,run2,v2:almost_same,層から抽出,confirmed,almost_same,almost_same / almost_same / partial
+H011,J2,J2-v1-run3-SP-009-SP-008-1,v1,run3,v1:other,層から抽出,confirmed,one_side,one_side / one_side / one_side
+H012,J3,J3-v2-run5-SP-006-SP-009,v2,run5,v2:partial,層から抽出,confirmed,partial,partial / partial / partial
+H013,J3,J3-v1-run5-SP-003-SP-010,v1,run5,v1:不足分,不足分を v1 から補充,confirmed,partial,partial / partial / partial
+H014,J1,J1-v1-run4-G4,v1,run4,v1:condition_only,層から抽出,confirmed,condition_only,condition_only / condition_only / condition_only
+H015,J3,J3-v1-run5-SP-006-SP-010,v1,run5,v1:不足分,不足分を v1 から補充,confirmed,partial,partial / partial / partial
+H016,J3,J3-v2-run4-SP-006-SP-009,v2,run4,v2:different,層から抽出,confirmed,different,different / different / different
+H017,J3,J3-v1-run1-SP-003-SP-004,v1,run1,v1:partial,層から抽出,confirmed,partial,partial / partial / different
+H018,J2,J2-v1-run1-SP-001-SP-002-0,v1,run1,v1:other,層から抽出,confirmed,one_side,one_side / one_side / one_side
+H019,J1,J1-v2-run5-G3,v2,run5,v2:不足分,不足分を v2 から補充,confirmed,target,target / target / target
+H020,J3,J3-v1-run2-SP-008-SP-010,v1,run2,v1:different,層から抽出,confirmed,different,different / different / different
+H021,J3,J3-v1-run2-SP-002-SP-007,v1,run2,v1:different,層から抽出,confirmed,different,different / different / different
+H022,J2,J2-v2-run5-SP-010-SP-011-1,v2,run5,v2:other,層から抽出,confirmed,one_side,one_side / one_side / one_side
+H023,J4,J4-v2-run1-SP-011,v2,run1,v2:part,層から抽出,confirmed,part,part / part / part
+H024,J1,J1-v2-run1-G1,v2,run1,v2:不足分,不足分を v2 から補充,confirmed,target,target / target / target
+H025,J1,J1-v2-run3-G3,v2,run3,v2:target,層から抽出,confirmed,target,target / target / target
+H026,J3,J3-v2-run1-SP-001-SP-009,v2,run1,v2:different,層から抽出,confirmed,different,different / partial / different
+H027,J3,J3-v1-run2-SP-001-SP-011,v1,run2,v1:different,層から抽出,confirmed,different,different / different / different
+H028,J4,J4-v2-run4-SP-003,v2,run4,v2:part,層から抽出,confirmed,part,part / part / part
+H029,J4,J4-v2-run2-SP-010,v2,run2,v2:不足分,不足分を v2 から補充,confirmed,part,part / part / part
+H030,J3,J3-v2-run3-SP-008-SP-011,v2,run3,v2:partial,層から抽出,confirmed,partial,partial / partial / partial
+H031,J3,J3-v2-run4-SP-003-SP-009,v2,run4,v2:different,層から抽出,confirmed,different,different / different / different
+H032,J4,J4-v1-run5-SP-005,v1,run5,v1:part,層から抽出,confirmed,part,part / part / part
+H033,J3,J3-v2-run1-SP-002-SP-009,v2,run1,v2:almost_same,層から抽出,confirmed,almost_same,almost_same / almost_same / almost_same
+H034,J1,J1-v1-run3-G3,v1,run3,v1:target,層から抽出,confirmed,target,target / target / target
+H035,J3,J3-v2-run1-SP-001-SP-011,v2,run1,v2:partial,層から抽出,confirmed,partial,partial / partial / partial
+H036,J2,J2-v2-run1-SP-012-SP-011-2,v2,run1,v2:both,層から抽出,confirmed,both,both / both / both
+H037,J3,J3-v2-run5-SP-002-SP-005,v2,run5,v2:partial,層から抽出,confirmed,partial,partial / partial / partial
+H038,J3,J3-v1-run3-SP-003-SP-009,v1,run3,v1:不足分,不足分を v1 から補充,confirmed,different,partial / different / different
+H039,J2,J2-v1-run2-SP-007-SP-008-2,v1,run2,v1:both,層から抽出,confirmed,both,one_side / both / both
+H040,J3,J3-v1-run2-SP-004-SP-007,v1,run2,v1:partial,層から抽出,confirmed,partial,partial / partial / partial
+H041,J3,J3-v2-run5-SP-002-SP-010,v2,run5,v2:almost_same,層から抽出,confirmed,almost_same,partial / almost_same / almost_same
+H042,J1,J1-v1-run5-G5,v1,run5,v1:condition_only,層から抽出,confirmed,condition_only,condition_only / condition_only / condition_only
+H043,J2,J2-v2-run1-SP-006-SP-007-1,v2,run1,v2:判定保留,判定保留（別枠）,hold,,one_side / both / neither
+H044,J1,J1-v2-run2-G2,v2,run2,v2:target,層から抽出,confirmed,target,target / target / target
+H045,J2,J2-v2-run5-SP-008-SP-006-1,v2,run5,v2:both,層から抽出,confirmed,both,both / both / both
+H046,J3,J3-v2-run4-SP-002-SP-007,v2,run4,v2:different,層から抽出,confirmed,different,different / different / different
+H047,J4,J4-v1-run4-SP-003,v1,run4,v1:不足分,不足分を v1 から補充,confirmed,part,part / part / part
+H048,J4,J4-v1-run5-SP-001,v1,run5,v1:part,層から抽出,confirmed,part,part / part / part
+H049,J3,J3-v2-run5-SP-003-SP-011,v2,run5,v2:different,層から抽出,confirmed,different,different / different / different
+H050,J3,J3-v1-run3-SP-002-SP-009,v1,run3,v1:不足分,不足分を v1 から補充,confirmed,different,different / different / different
+H051,J4,J4-v1-run1-SP-007,v1,run1,v1:part,層から抽出,confirmed,part,part / part / part
+H052,J1,J1-v1-run1-G3,v1,run1,v1:target,層から抽出,confirmed,target,target / target / target
+H053,J2,J2-v2-run5-SP-001-SP-002-0,v2,run5,v2:both,層から抽出,confirmed,both,both / both / both
+H054,J3,J3-v2-run1-SP-005-SP-011,v2,run1,v2:partial,層から抽出,confirmed,partial,partial / partial / partial
+H055,J2,J2-v2-run5-SP-003-SP-002-1,v2,run5,v2:other,層から抽出,confirmed,one_side,neither / one_side / one_side
+H056,J3,J3-v1-run1-SP-003-SP-005,v1,run1,v1:partial,層から抽出,confirmed,partial,partial / different / partial
+H057,J4,J4-v2-run5-SP-007,v2,run5,v2:part,層から抽出,confirmed,part,part / part / part
+H058,J1,J1-v1-run2-G1,v1,run2,v1:target,層から抽出,confirmed,target,target / target / target
+H059,J3,J3-v1-run5-SP-001-SP-004,v1,run5,v1:partial,層から抽出,confirmed,partial,partial / partial / partial
+H060,J2,J2-v1-run5-SP-003-SP-001-1,v1,run5,v1:other,層から抽出,confirmed,one_side,one_side / one_side / one_side
+H061,J3,J3-v1-run3-SP-001-SP-005,v1,run3,v1:不足分,不足分を v1 から補充,confirmed,different,different / different / different

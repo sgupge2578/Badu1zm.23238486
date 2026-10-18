@@ -1,0 +1,3095 @@
+{
+  "trials": [
+    {
+      "version": "v1",
+      "run": 1,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:19:14+09:00",
+      "finished_at": "2026-10-19T01:20:34+09:00",
+      "n_api_calls": 1,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v2",
+      "run": 1,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:20:34+09:00",
+      "finished_at": "2026-10-19T01:22:23+09:00",
+      "n_api_calls": 2,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v1",
+      "run": 2,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:22:23+09:00",
+      "finished_at": "2026-10-19T01:23:41+09:00",
+      "n_api_calls": 1,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v2",
+      "run": 2,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:23:41+09:00",
+      "finished_at": "2026-10-19T01:25:34+09:00",
+      "n_api_calls": 2,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v1",
+      "run": 3,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:25:34+09:00",
+      "finished_at": "2026-10-19T01:26:41+09:00",
+      "n_api_calls": 1,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v2",
+      "run": 3,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:26:41+09:00",
+      "finished_at": "2026-10-19T01:28:27+09:00",
+      "n_api_calls": 2,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v1",
+      "run": 4,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:28:27+09:00",
+      "finished_at": "2026-10-19T01:29:41+09:00",
+      "n_api_calls": 1,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v2",
+      "run": 4,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:29:41+09:00",
+      "finished_at": "2026-10-19T01:31:32+09:00",
+      "n_api_calls": 2,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v1",
+      "run": 5,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:31:32+09:00",
+      "finished_at": "2026-10-19T01:32:44+09:00",
+      "n_api_calls": 1,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    },
+    {
+      "version": "v2",
+      "run": 5,
+      "ok": true,
+      "exit_code": 0,
+      "started_at": "2026-10-19T01:32:44+09:00",
+      "finished_at": "2026-10-19T01:34:20+09:00",
+      "n_api_calls": 2,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ]
+    }
+  ],
+  "failed": [],
+  "n_ok": {
+    "v1": 5,
+    "v2": 5
+  },
+  "per_run": {
+    "v1|run1": {
+      "P1": {
+        "total": 97,
+        "ok": 97
+      },
+      "P1_own": {
+        "total": 97,
+        "ok": 97
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 3
+        },
+        "all": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 3
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 27,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 5,
+      "Q5": [],
+      "Q6": {
+        "total": 12,
+        "ng": [
+          {
+            "where": "DP-002/SP-004",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-002/SP-006",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          }
+        ]
+      },
+      "Q7": {
+        "total": 9,
+        "ok": 9,
+        "ng": []
+      },
+      "scope_out_with_ids_v2": null,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "平日17〜20時の時間帯で成立すること",
+          "quotes": [
+            "平日17〜20時に"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G2",
+          "content": "子どもと穏やかに関わる時間の確保",
+          "quotes": [
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G3",
+          "content": "栄養と納得感のある食事づくり",
+          "quotes": [
+            "栄養と納得感のある食事づくり"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G4",
+          "content": "必要最小限の片付け",
+          "quotes": [
+            "必要最小限の片付け"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G5",
+          "content": "無理なく終えられる状態",
+          "quotes": [
+            "無理なく終えられる状態"
+          ],
+          "conditions": []
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "subir",
+        "v2_flags": null
+      }
+    },
+    "v1|run2": {
+      "P1": {
+        "total": 103,
+        "ok": 103
+      },
+      "P1_own": {
+        "total": 103,
+        "ok": 103
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 4,
+          "DP-002": 4,
+          "DP-003": 4
+        },
+        "all": {
+          "DP-001": 4,
+          "DP-002": 4,
+          "DP-003": 4
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 44,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 4,
+      "Q5": [],
+      "Q6": {
+        "total": 19,
+        "ng": [
+          {
+            "where": "DP-001/SP-001",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-001/SP-002",
+            "quote": "家事を減らすと納得度が下がり"
+          },
+          {
+            "where": "DP-001/SP-003",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-001/SP-003",
+            "quote": "家事を減らすと納得度が下がり"
+          },
+          {
+            "where": "DP-001/SP-004",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-002/SP-005",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-002/SP-007",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-002/SP-007",
+            "quote": "家事を減らすと納得度が下がり"
+          },
+          {
+            "where": "DP-002/SP-008",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-003/SP-011",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          }
+        ]
+      },
+      "Q7": {
+        "total": 12,
+        "ok": 6,
+        "ng": [
+          {
+            "where": "DP-001/SP-001",
+            "linked": [
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ],
+            "source": [
+              "contradiction",
+              "objective",
+              "problem"
+            ]
+          },
+          {
+            "where": "DP-001/SP-002",
+            "linked": [
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ],
+            "source": [
+              "contradiction",
+              "objective",
+              "problem"
+            ]
+          },
+          {
+            "where": "DP-003/SP-009",
+            "linked": [
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ],
+            "source": [
+              "contradiction",
+              "objective",
+              "problem",
+              "target_user"
+            ]
+          },
+          {
+            "where": "DP-003/SP-010",
+            "linked": [
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ],
+            "source": [
+              "contradiction",
+              "objective",
+              "problem",
+              "target_user"
+            ]
+          },
+          {
+            "where": "DP-003/SP-011",
+            "linked": [
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ],
+            "source": [
+              "background",
+              "contradiction",
+              "objective",
+              "problem"
+            ]
+          },
+          {
+            "where": "DP-003/SP-012",
+            "linked": [
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ],
+            "source": [
+              "background",
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ]
+          }
+        ]
+      },
+      "scope_out_with_ids_v2": null,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "平日17〜20時の中で子どもと穏やかに関わる時間を確保する",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G2",
+          "content": "栄養と納得感のある食事づくりを行う",
+          "quotes": [
+            "栄養と納得感のある食事づくり"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G3",
+          "content": "必要最小限の片付けを行う",
+          "quotes": [
+            "必要最小限の片付け"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G4",
+          "content": "平日夕方の一連の対応を無理なく終えられる状態にする",
+          "quotes": [
+            "無理なく終えられる状態"
+          ],
+          "conditions": []
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "subir",
+        "v2_flags": null
+      }
+    },
+    "v1|run3": {
+      "P1": {
+        "total": 88,
+        "ok": 88
+      },
+      "P1_own": {
+        "total": 88,
+        "ok": 88
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 3
+        },
+        "all": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 3
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 26,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 5,
+      "Q5": [],
+      "Q6": {
+        "total": 12,
+        "ng": [
+          {
+            "where": "DP-001/SP-003",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない"
+          },
+          {
+            "where": "DP-001/SP-003",
+            "quote": "家事を減らすと納得度が下がり"
+          },
+          {
+            "where": "DP-002/SP-004",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない"
+          },
+          {
+            "where": "DP-002/SP-004",
+            "quote": "子どもとの情緒的な関わりも増えにくい"
+          },
+          {
+            "where": "DP-002/SP-006",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない"
+          },
+          {
+            "where": "DP-003/SP-008",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない"
+          }
+        ]
+      },
+      "Q7": {
+        "total": 9,
+        "ok": 7,
+        "ng": [
+          {
+            "where": "DP-002/SP-006",
+            "linked": [
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ],
+            "source": [
+              "contradiction",
+              "objective",
+              "problem"
+            ]
+          },
+          {
+            "where": "DP-003/SP-008",
+            "linked": [
+              "contradiction",
+              "extras",
+              "objective",
+              "problem"
+            ],
+            "source": [
+              "contradiction",
+              "objective",
+              "problem"
+            ]
+          }
+        ]
+      },
+      "scope_out_with_ids_v2": null,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "対象時間帯",
+          "quotes": [
+            "平日17〜20時に"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G2",
+          "content": "子どもと穏やかに関わる時間の確保",
+          "quotes": [
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G3",
+          "content": "栄養と納得感のある食事づくり",
+          "quotes": [
+            "栄養と納得感のある食事づくり"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G4",
+          "content": "必要最小限の片付け",
+          "quotes": [
+            "必要最小限の片付け"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G5",
+          "content": "無理なく終えられる状態",
+          "quotes": [
+            "無理なく終えられる状態"
+          ],
+          "conditions": []
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "subir",
+        "v2_flags": null
+      }
+    },
+    "v1|run4": {
+      "P1": {
+        "total": 95,
+        "ok": 95
+      },
+      "P1_own": {
+        "total": 95,
+        "ok": 95
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 3
+        },
+        "all": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 3
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 26,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 4,
+      "Q5": [],
+      "Q6": {
+        "total": 10,
+        "ng": [
+          {
+            "where": "DP-001/SP-003",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-002/SP-004",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-002/SP-006",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-003/SP-008",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          }
+        ]
+      },
+      "Q7": {
+        "total": 9,
+        "ok": 9,
+        "ng": []
+      },
+      "scope_out_with_ids_v2": null,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "子どもと穏やかに関わる時間の確保",
+          "quotes": [
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G2",
+          "content": "栄養と納得感のある食事づくり",
+          "quotes": [
+            "栄養と納得感のある食事づくり"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G3",
+          "content": "必要最小限の片付け",
+          "quotes": [
+            "必要最小限の片付け"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G4",
+          "content": "無理なく終えられる状態",
+          "quotes": [
+            "無理なく終えられる状態"
+          ],
+          "conditions": []
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "subir",
+        "v2_flags": null
+      }
+    },
+    "v1|run5": {
+      "P1": {
+        "total": 100,
+        "ok": 100
+      },
+      "P1_own": {
+        "total": 100,
+        "ok": 100
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 4,
+          "DP-003": 3
+        },
+        "all": {
+          "DP-001": 3,
+          "DP-002": 4,
+          "DP-003": 3
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 27,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 5,
+      "Q5": [],
+      "Q6": {
+        "total": 12,
+        "ng": [
+          {
+            "where": "DP-001/SP-003",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-002/SP-004",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          },
+          {
+            "where": "DP-002/SP-006",
+            "quote": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          }
+        ]
+      },
+      "Q7": {
+        "total": 10,
+        "ok": 10,
+        "ng": []
+      },
+      "scope_out_with_ids_v2": null,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "平日17〜20時の時間帯に収める",
+          "quotes": [
+            "平日17〜20時に"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G2",
+          "content": "子どもと穏やかに関わる時間を確保する",
+          "quotes": [
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G3",
+          "content": "栄養と納得感のある食事づくりを行う",
+          "quotes": [
+            "栄養と納得感のある食事づくり"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G4",
+          "content": "必要最小限の片付けを終える",
+          "quotes": [
+            "必要最小限の片付け"
+          ],
+          "conditions": []
+        },
+        {
+          "id": "G5",
+          "content": "無理なく終えられる状態にする",
+          "quotes": [
+            "無理なく終えられる状態"
+          ],
+          "conditions": []
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "subir",
+        "v2_flags": null
+      }
+    },
+    "v2|run1": {
+      "P1": {
+        "total": 105,
+        "ok": 105
+      },
+      "P1_own": {
+        "total": 105,
+        "ok": 105
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 3
+        },
+        "all": {
+          "DP-001": 4,
+          "DP-002": 4,
+          "DP-003": 4
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 45,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 3,
+      "Q5": [
+        {
+          "pattern_id": "DP-001",
+          "subproblem_id": "SP-004",
+          "name": "食事・片付けの負担と親子時間の調整",
+          "related": [
+            "SP-001",
+            "SP-002",
+            "SP-003"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        },
+        {
+          "pattern_id": "DP-002",
+          "subproblem_id": "SP-008",
+          "name": "夕方手順間の時間配分調整",
+          "related": [
+            "SP-005",
+            "SP-006",
+            "SP-007"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          ],
+          "problems": []
+        },
+        {
+          "pattern_id": "DP-003",
+          "subproblem_id": "SP-012",
+          "name": "母親の納得感と夫婦分担・親子時間の調整",
+          "related": [
+            "SP-009",
+            "SP-010",
+            "SP-011"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        }
+      ],
+      "Q6": {
+        "total": 17,
+        "ng": []
+      },
+      "Q7": {
+        "total": 12,
+        "ok": 12,
+        "ng": []
+      },
+      "scope_out_with_ids_v2": 0,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "子どもと関わる時間を確保する",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "30〜60分は",
+            "穏やかに"
+          ]
+        },
+        {
+          "id": "G2",
+          "content": "食事づくりを終える",
+          "quotes": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "栄養と納得感のある食事づくり",
+            "無理なく終えられる状態"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "栄養と納得感のある",
+            "無理なく"
+          ]
+        },
+        {
+          "id": "G3",
+          "content": "片付けを終える",
+          "quotes": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "必要最小限の片付け",
+            "無理なく終えられる状態"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "必要最小限の",
+            "無理なく"
+          ]
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "v2",
+        "v2_flags": {
+          "c1a": true,
+          "c1b": true,
+          "c2": true,
+          "c3": true,
+          "c4": true,
+          "c5": true,
+          "c6": true
+        }
+      }
+    },
+    "v2|run2": {
+      "P1": {
+        "total": 82,
+        "ok": 82
+      },
+      "P1_own": {
+        "total": 82,
+        "ok": 82
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 4
+        },
+        "all": {
+          "DP-001": 4,
+          "DP-002": 4,
+          "DP-003": 4
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 38,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 3,
+      "Q5": [
+        {
+          "pattern_id": "DP-001",
+          "subproblem_id": "SP-004",
+          "name": "親子時間・食事づくり・片付けの配分調整",
+          "related": [
+            "SP-001",
+            "SP-002",
+            "SP-003"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        },
+        {
+          "pattern_id": "DP-002",
+          "subproblem_id": "SP-008",
+          "name": "17〜20時内の手順間のしわ寄せ調整",
+          "related": [
+            "SP-005",
+            "SP-006",
+            "SP-007"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        }
+      ],
+      "Q6": {
+        "total": 19,
+        "ng": []
+      },
+      "Q7": {
+        "total": 12,
+        "ok": 12,
+        "ng": []
+      },
+      "scope_out_with_ids_v2": 0,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "子どもと関わる時間を確保する",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "30〜60分は",
+            "穏やかに"
+          ]
+        },
+        {
+          "id": "G2",
+          "content": "食事づくりを終える",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "栄養と納得感のある",
+            "無理なく"
+          ]
+        },
+        {
+          "id": "G3",
+          "content": "片付けを終える",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "必要最小限の",
+            "無理なく"
+          ]
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "v2",
+        "v2_flags": {
+          "c1a": true,
+          "c1b": true,
+          "c2": true,
+          "c3": true,
+          "c4": true,
+          "c5": true,
+          "c6": true
+        }
+      }
+    },
+    "v2|run3": {
+      "P1": {
+        "total": 76,
+        "ok": 76
+      },
+      "P1_own": {
+        "total": 76,
+        "ok": 76
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 4,
+          "DP-003": 3
+        },
+        "all": {
+          "DP-001": 4,
+          "DP-002": 5,
+          "DP-003": 3
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 40,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 3,
+      "Q5": [
+        {
+          "pattern_id": "DP-001",
+          "subproblem_id": "SP-004",
+          "name": "親子時間・食事づくり・片付けの時間配分調整",
+          "related": [
+            "SP-001",
+            "SP-002",
+            "SP-003"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        },
+        {
+          "pattern_id": "DP-002",
+          "subproblem_id": "SP-009",
+          "name": "17〜20時の手順間の詰まりと引き継ぎ調整",
+          "related": [
+            "SP-005",
+            "SP-006",
+            "SP-007",
+            "SP-008"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+          ],
+          "problems": []
+        }
+      ],
+      "Q6": {
+        "total": 15,
+        "ng": []
+      },
+      "Q7": {
+        "total": 12,
+        "ok": 12,
+        "ng": []
+      },
+      "scope_out_with_ids_v2": 0,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "子どもと関わる時間を確保する",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "30〜60分は",
+            "穏やかに"
+          ]
+        },
+        {
+          "id": "G2",
+          "content": "食事づくりを終える",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "栄養と納得感のある",
+            "無理なく"
+          ]
+        },
+        {
+          "id": "G3",
+          "content": "片付けを終える",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "必要最小限の",
+            "無理なく"
+          ]
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "v2",
+        "v2_flags": {
+          "c1a": true,
+          "c1b": true,
+          "c2": true,
+          "c3": true,
+          "c4": true,
+          "c5": true,
+          "c6": true
+        }
+      }
+    },
+    "v2|run4": {
+      "P1": {
+        "total": 126,
+        "ok": 126
+      },
+      "P1_own": {
+        "total": 126,
+        "ok": 126
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 4
+        },
+        "all": {
+          "DP-001": 4,
+          "DP-002": 4,
+          "DP-003": 5
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 63,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 3,
+      "Q5": [
+        {
+          "pattern_id": "DP-001",
+          "subproblem_id": "SP-004",
+          "name": "食事づくり・片付けと親子の関わり時間の調整",
+          "related": [
+            "SP-001",
+            "SP-002",
+            "SP-003"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        },
+        {
+          "pattern_id": "DP-002",
+          "subproblem_id": "SP-008",
+          "name": "17〜20時の場面間での時間配分調整",
+          "related": [
+            "SP-005",
+            "SP-006",
+            "SP-007"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        },
+        {
+          "pattern_id": "DP-003",
+          "subproblem_id": "SP-013",
+          "name": "価値観由来の自炊負担と夕方タスク集中の調整",
+          "related": [
+            "SP-009",
+            "SP-010",
+            "SP-011",
+            "SP-012"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        }
+      ],
+      "Q6": {
+        "total": 20,
+        "ng": []
+      },
+      "Q7": {
+        "total": 13,
+        "ok": 13,
+        "ng": []
+      },
+      "scope_out_with_ids_v2": 0,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "子どもと関わる時間を確保する",
+          "quotes": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "30〜60分は",
+            "穏やかに"
+          ]
+        },
+        {
+          "id": "G2",
+          "content": "食事づくりを終える",
+          "quotes": [
+            "平日17〜20時に",
+            "栄養と納得感のある食事づくり",
+            "無理なく終えられる状態"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "栄養と納得感のある",
+            "無理なく"
+          ]
+        },
+        {
+          "id": "G3",
+          "content": "片付けを終える",
+          "quotes": [
+            "平日17〜20時に",
+            "必要最小限の片付け",
+            "無理なく終えられる状態"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "必要最小限の",
+            "無理なく"
+          ]
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "v2",
+        "v2_flags": {
+          "c1a": true,
+          "c1b": true,
+          "c2": true,
+          "c3": true,
+          "c4": true,
+          "c5": true,
+          "c6": true
+        }
+      }
+    },
+    "v2|run5": {
+      "P1": {
+        "total": 86,
+        "ok": 86
+      },
+      "P1_own": {
+        "total": 86,
+        "ok": 86
+      },
+      "P2": 3,
+      "P3": {
+        "regular": {
+          "DP-001": 3,
+          "DP-002": 3,
+          "DP-003": 4
+        },
+        "all": {
+          "DP-001": 4,
+          "DP-002": 4,
+          "DP-003": 5
+        }
+      },
+      "P4": [],
+      "P5": {
+        "total": 43,
+        "hits": []
+      },
+      "P6": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown": []
+        }
+      },
+      "n_elements": 3,
+      "Q5": [
+        {
+          "pattern_id": "DP-001",
+          "subproblem_id": "SP-004",
+          "name": "食事づくり・片付けと親子時間の配分調整",
+          "related": [
+            "SP-001",
+            "SP-002",
+            "SP-003"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        },
+        {
+          "pattern_id": "DP-002",
+          "subproblem_id": "SP-008",
+          "name": "納得感を守る基準と時間内完了の調整",
+          "related": [
+            "SP-005",
+            "SP-006",
+            "SP-007"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        },
+        {
+          "pattern_id": "DP-003",
+          "subproblem_id": "SP-013",
+          "name": "17〜20時の手順間の詰まりと優先順位調整",
+          "related": [
+            "SP-009",
+            "SP-010",
+            "SP-011",
+            "SP-012"
+          ],
+          "contradiction_quotes": [
+            "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+            "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+          ],
+          "problems": []
+        }
+      ],
+      "Q6": {
+        "total": 16,
+        "ng": []
+      },
+      "Q7": {
+        "total": 13,
+        "ok": 13,
+        "ng": []
+      },
+      "scope_out_with_ids_v2": 0,
+      "elements": [
+        {
+          "id": "G1",
+          "content": "子どもと関わる時間を確保する",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "30〜60分は",
+            "穏やかに"
+          ]
+        },
+        {
+          "id": "G2",
+          "content": "食事づくりを終える",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "栄養と納得感のある",
+            "無理なく"
+          ]
+        },
+        {
+          "id": "G3",
+          "content": "片付けを終える",
+          "quotes": [
+            "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+          ],
+          "conditions": [
+            "平日17〜20時に",
+            "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+            "必要最小限の",
+            "無理なく"
+          ]
+        }
+      ],
+      "models": {
+        "decomposition": "gpt-5.5",
+        "temperature": null,
+        "prompt_version": "v2",
+        "v2_flags": {
+          "c1a": true,
+          "c1b": true,
+          "c2": true,
+          "c3": true,
+          "c4": true,
+          "c5": true,
+          "c6": true
+        }
+      }
+    }
+  },
+  "judge_stats": {
+    "J1|v1": {
+      "items": 23,
+      "judged": 23,
+      "confirmed": 23,
+      "hold": 0,
+      "all3": 23,
+      "pairwise_mean": 1.0,
+      "invalid_votes": 0,
+      "evidence_total": 69,
+      "evidence_ng": 0,
+      "labels": {
+        "condition_only": 8,
+        "target": 15
+      }
+    },
+    "J1|v2": {
+      "items": 15,
+      "judged": 15,
+      "confirmed": 15,
+      "hold": 0,
+      "all3": 15,
+      "pairwise_mean": 1.0,
+      "invalid_votes": 0,
+      "evidence_total": 45,
+      "evidence_ng": 0,
+      "labels": {
+        "target": 15
+      }
+    },
+    "J2|v1": {
+      "items": 111,
+      "judged": 111,
+      "confirmed": 111,
+      "hold": 0,
+      "all3": 107,
+      "pairwise_mean": 0.975975975975976,
+      "invalid_votes": 0,
+      "evidence_total": 339,
+      "evidence_ng": 24,
+      "labels": {
+        "one_side": 109,
+        "both": 2
+      }
+    },
+    "J2|v2": {
+      "items": 50,
+      "judged": 50,
+      "confirmed": 49,
+      "hold": 1,
+      "all3": 45,
+      "pairwise_mean": 0.9266666666666667,
+      "invalid_votes": 0,
+      "evidence_total": 253,
+      "evidence_ng": 22,
+      "labels": {
+        "both": 35,
+        "one_side": 14
+      }
+    },
+    "J3|v1": {
+      "items": 162,
+      "judged": 162,
+      "confirmed": 162,
+      "hold": 0,
+      "all3": 131,
+      "pairwise_mean": 0.8724279835390947,
+      "invalid_votes": 0,
+      "evidence_total": 984,
+      "evidence_ng": 2,
+      "labels": {
+        "partial": 102,
+        "different": 60
+      }
+    },
+    "J3|v2": {
+      "items": 159,
+      "judged": 159,
+      "confirmed": 159,
+      "hold": 0,
+      "all3": 132,
+      "pairwise_mean": 0.8867924528301887,
+      "invalid_votes": 0,
+      "evidence_total": 1028,
+      "evidence_ng": 11,
+      "labels": {
+        "partial": 83,
+        "different": 70,
+        "almost_same": 6
+      }
+    },
+    "J4|v1": {
+      "items": 49,
+      "judged": 49,
+      "confirmed": 49,
+      "hold": 0,
+      "all3": 49,
+      "pairwise_mean": 1.0,
+      "invalid_votes": 0,
+      "evidence_total": 144,
+      "evidence_ng": 102,
+      "labels": {
+        "part": 48,
+        "almost_whole": 1
+      }
+    },
+    "J4|v2": {
+      "items": 49,
+      "judged": 49,
+      "confirmed": 49,
+      "hold": 0,
+      "all3": 49,
+      "pairwise_mean": 1.0,
+      "invalid_votes": 0,
+      "evidence_total": 147,
+      "evidence_ng": 121,
+      "labels": {
+        "part": 49
+      }
+    }
+  },
+  "Q1": {
+    "v1|run1": [
+      {
+        "id": "G1",
+        "content": "平日17〜20時の時間帯で成立すること",
+        "status": "confirmed",
+        "label": "condition_only",
+        "labels": [
+          "condition_only",
+          "condition_only",
+          "condition_only"
+        ],
+        "assigned": 9,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G2",
+        "content": "子どもと穏やかに関わる時間の確保",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 5,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G3",
+        "content": "栄養と納得感のある食事づくり",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G4",
+        "content": "必要最小限の片付け",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G5",
+        "content": "無理なく終えられる状態",
+        "status": "confirmed",
+        "label": "condition_only",
+        "labels": [
+          "condition_only",
+          "condition_only",
+          "condition_only"
+        ],
+        "assigned": 9,
+        "n_subproblems": 9
+      }
+    ],
+    "v1|run2": [
+      {
+        "id": "G1",
+        "content": "平日17〜20時の中で子どもと穏やかに関わる時間を確保する",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 7,
+        "n_subproblems": 12
+      },
+      {
+        "id": "G2",
+        "content": "栄養と納得感のある食事づくりを行う",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 6,
+        "n_subproblems": 12
+      },
+      {
+        "id": "G3",
+        "content": "必要最小限の片付けを行う",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 6,
+        "n_subproblems": 12
+      },
+      {
+        "id": "G4",
+        "content": "平日夕方の一連の対応を無理なく終えられる状態にする",
+        "status": "confirmed",
+        "label": "condition_only",
+        "labels": [
+          "condition_only",
+          "condition_only",
+          "condition_only"
+        ],
+        "assigned": 7,
+        "n_subproblems": 12
+      }
+    ],
+    "v1|run3": [
+      {
+        "id": "G1",
+        "content": "対象時間帯",
+        "status": "confirmed",
+        "label": "condition_only",
+        "labels": [
+          "condition_only",
+          "condition_only",
+          "condition_only"
+        ],
+        "assigned": 8,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G2",
+        "content": "子どもと穏やかに関わる時間の確保",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G3",
+        "content": "栄養と納得感のある食事づくり",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G4",
+        "content": "必要最小限の片付け",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 3,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G5",
+        "content": "無理なく終えられる状態",
+        "status": "confirmed",
+        "label": "condition_only",
+        "labels": [
+          "condition_only",
+          "condition_only",
+          "condition_only"
+        ],
+        "assigned": 8,
+        "n_subproblems": 9
+      }
+    ],
+    "v1|run4": [
+      {
+        "id": "G1",
+        "content": "子どもと穏やかに関わる時間の確保",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 6,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G2",
+        "content": "栄養と納得感のある食事づくり",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 3,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G3",
+        "content": "必要最小限の片付け",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 3,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G4",
+        "content": "無理なく終えられる状態",
+        "status": "confirmed",
+        "label": "condition_only",
+        "labels": [
+          "condition_only",
+          "condition_only",
+          "condition_only"
+        ],
+        "assigned": 9,
+        "n_subproblems": 9
+      }
+    ],
+    "v1|run5": [
+      {
+        "id": "G1",
+        "content": "平日17〜20時の時間帯に収める",
+        "status": "confirmed",
+        "label": "condition_only",
+        "labels": [
+          "condition_only",
+          "condition_only",
+          "condition_only"
+        ],
+        "assigned": 9,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G2",
+        "content": "子どもと穏やかに関わる時間を確保する",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G3",
+        "content": "栄養と納得感のある食事づくりを行う",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 5,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G4",
+        "content": "必要最小限の片付けを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G5",
+        "content": "無理なく終えられる状態にする",
+        "status": "confirmed",
+        "label": "condition_only",
+        "labels": [
+          "condition_only",
+          "condition_only",
+          "condition_only"
+        ],
+        "assigned": 8,
+        "n_subproblems": 10
+      }
+    ],
+    "v2|run1": [
+      {
+        "id": "G1",
+        "content": "子どもと関わる時間を確保する",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 6,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G2",
+        "content": "食事づくりを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 3,
+        "n_subproblems": 9
+      },
+      {
+        "id": "G3",
+        "content": "片付けを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 3,
+        "n_subproblems": 9
+      }
+    ],
+    "v2|run2": [
+      {
+        "id": "G1",
+        "content": "子どもと関わる時間を確保する",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G2",
+        "content": "食事づくりを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 5,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G3",
+        "content": "片付けを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 10
+      }
+    ],
+    "v2|run3": [
+      {
+        "id": "G1",
+        "content": "子どもと関わる時間を確保する",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 5,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G2",
+        "content": "食事づくりを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 5,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G3",
+        "content": "片付けを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 4,
+        "n_subproblems": 10
+      }
+    ],
+    "v2|run4": [
+      {
+        "id": "G1",
+        "content": "子どもと関わる時間を確保する",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 7,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G2",
+        "content": "食事づくりを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 6,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G3",
+        "content": "片付けを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 5,
+        "n_subproblems": 10
+      }
+    ],
+    "v2|run5": [
+      {
+        "id": "G1",
+        "content": "子どもと関わる時間を確保する",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 5,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G2",
+        "content": "食事づくりを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 6,
+        "n_subproblems": 10
+      },
+      {
+        "id": "G3",
+        "content": "片付けを終える",
+        "status": "confirmed",
+        "label": "target",
+        "labels": [
+          "target",
+          "target",
+          "target"
+        ],
+        "assigned": 3,
+        "n_subproblems": 10
+      }
+    ]
+  },
+  "Q2": {
+    "v1": {
+      "records": 111,
+      "partner_missing": 0,
+      "judged": 111,
+      "confirmed": 111,
+      "hold": 0,
+      "both": 2,
+      "one_side": 109,
+      "neither": 0,
+      "per_run": {
+        "run1": {
+          "records": 18,
+          "confirmed": 18,
+          "both": 0
+        },
+        "run2": {
+          "records": 36,
+          "confirmed": 36,
+          "both": 2
+        },
+        "run3": {
+          "records": 18,
+          "confirmed": 18,
+          "both": 0
+        },
+        "run4": {
+          "records": 18,
+          "confirmed": 18,
+          "both": 0
+        },
+        "run5": {
+          "records": 21,
+          "confirmed": 21,
+          "both": 0
+        }
+      }
+    },
+    "v2": {
+      "records": 50,
+      "partner_missing": 0,
+      "judged": 50,
+      "confirmed": 49,
+      "hold": 1,
+      "both": 35,
+      "one_side": 14,
+      "neither": 0,
+      "per_run": {
+        "run1": {
+          "records": 23,
+          "confirmed": 22,
+          "both": 18
+        },
+        "run2": {
+          "records": 0,
+          "confirmed": 0,
+          "both": 0
+        },
+        "run3": {
+          "records": 0,
+          "confirmed": 0,
+          "both": 0
+        },
+        "run4": {
+          "records": 0,
+          "confirmed": 0,
+          "both": 0
+        },
+        "run5": {
+          "records": 27,
+          "confirmed": 27,
+          "both": 17
+        }
+      }
+    }
+  },
+  "Q3": {
+    "v1": {
+      "subproblems": 49,
+      "with_pairs": 49,
+      "no_pairs": 0,
+      "あり": 0,
+      "なし": 49,
+      "判定不能": 0,
+      "pattern_pairs": {
+        "DP-001-DP-002": {
+          "pairs": 55,
+          "almost_same": 0
+        },
+        "DP-001-DP-003": {
+          "pairs": 52,
+          "almost_same": 0
+        },
+        "DP-002-DP-003": {
+          "pairs": 55,
+          "almost_same": 0
+        }
+      },
+      "aux": {
+        "partial": 102,
+        "different": 60
+      },
+      "pairs": 162,
+      "same_goal_pairs": 20,
+      "per_run": {
+        "run1": {
+          "あり": 0,
+          "なし": 9,
+          "判定不能": 0
+        },
+        "run2": {
+          "あり": 0,
+          "なし": 12,
+          "判定不能": 0
+        },
+        "run3": {
+          "あり": 0,
+          "なし": 9,
+          "判定不能": 0
+        },
+        "run4": {
+          "あり": 0,
+          "なし": 9,
+          "判定不能": 0
+        },
+        "run5": {
+          "あり": 0,
+          "なし": 10,
+          "判定不能": 0
+        }
+      }
+    },
+    "v2": {
+      "subproblems": 49,
+      "with_pairs": 49,
+      "no_pairs": 0,
+      "あり": 9,
+      "なし": 40,
+      "判定不能": 0,
+      "pattern_pairs": {
+        "DP-001-DP-002": {
+          "pairs": 48,
+          "almost_same": 2
+        },
+        "DP-001-DP-003": {
+          "pairs": 54,
+          "almost_same": 3
+        },
+        "DP-002-DP-003": {
+          "pairs": 57,
+          "almost_same": 1
+        }
+      },
+      "aux": {
+        "partial": 83,
+        "different": 70,
+        "almost_same": 6
+      },
+      "pairs": 159,
+      "same_goal_pairs": 25,
+      "per_run": {
+        "run1": {
+          "あり": 4,
+          "なし": 5,
+          "判定不能": 0
+        },
+        "run2": {
+          "あり": 3,
+          "なし": 7,
+          "判定不能": 0
+        },
+        "run3": {
+          "あり": 0,
+          "なし": 10,
+          "判定不能": 0
+        },
+        "run4": {
+          "あり": 0,
+          "なし": 10,
+          "判定不能": 0
+        },
+        "run5": {
+          "あり": 2,
+          "なし": 8,
+          "判定不能": 0
+        }
+      }
+    }
+  },
+  "Q3_classes": {
+    "v1|run1|SP-001": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run1|SP-004": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run1|SP-005": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run1|SP-006": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run1|SP-002": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run1|SP-003": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run1|SP-007": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run1|SP-008": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run1|SP-009": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run2|SP-001": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-005": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-006": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-007": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-008": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-002": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-003": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-004": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-009": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-010": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-011": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run2|SP-012": {
+      "class": "なし",
+      "n_pairs": 8
+    },
+    "v1|run3|SP-001": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run3|SP-004": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run3|SP-005": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run3|SP-006": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run3|SP-002": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run3|SP-003": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run3|SP-007": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run3|SP-008": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run3|SP-009": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-001": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-004": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-005": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-006": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-002": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-003": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-007": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-008": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run4|SP-009": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run5|SP-001": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v1|run5|SP-004": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run5|SP-005": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run5|SP-006": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run5|SP-007": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v1|run5|SP-002": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v1|run5|SP-003": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v1|run5|SP-008": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v1|run5|SP-009": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v1|run5|SP-010": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run1|SP-001": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run1|SP-005": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run1|SP-006": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run1|SP-007": {
+      "class": "あり",
+      "n_pairs": 6
+    },
+    "v2|run1|SP-002": {
+      "class": "あり",
+      "n_pairs": 6
+    },
+    "v2|run1|SP-003": {
+      "class": "あり",
+      "n_pairs": 6
+    },
+    "v2|run1|SP-009": {
+      "class": "あり",
+      "n_pairs": 6
+    },
+    "v2|run1|SP-010": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run1|SP-011": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run2|SP-001": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run2|SP-005": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run2|SP-006": {
+      "class": "あり",
+      "n_pairs": 7
+    },
+    "v2|run2|SP-007": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run2|SP-002": {
+      "class": "あり",
+      "n_pairs": 7
+    },
+    "v2|run2|SP-003": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run2|SP-009": {
+      "class": "あり",
+      "n_pairs": 6
+    },
+    "v2|run2|SP-010": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run2|SP-011": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run2|SP-012": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run3|SP-001": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run3|SP-005": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run3|SP-006": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run3|SP-007": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run3|SP-008": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run3|SP-002": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run3|SP-003": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run3|SP-010": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run3|SP-011": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run3|SP-012": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run4|SP-001": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run4|SP-005": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run4|SP-006": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run4|SP-007": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run4|SP-002": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run4|SP-003": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run4|SP-009": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run4|SP-010": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run4|SP-011": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run4|SP-012": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run5|SP-001": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run5|SP-005": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run5|SP-006": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run5|SP-007": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run5|SP-002": {
+      "class": "あり",
+      "n_pairs": 7
+    },
+    "v2|run5|SP-003": {
+      "class": "なし",
+      "n_pairs": 7
+    },
+    "v2|run5|SP-009": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run5|SP-010": {
+      "class": "あり",
+      "n_pairs": 6
+    },
+    "v2|run5|SP-011": {
+      "class": "なし",
+      "n_pairs": 6
+    },
+    "v2|run5|SP-012": {
+      "class": "なし",
+      "n_pairs": 6
+    }
+  },
+  "Q4": {
+    "v1|regular": {
+      "items": 49,
+      "confirmed": 49,
+      "hold": 0,
+      "almost_whole": [
+        {
+          "run": "run2",
+          "id": "SP-012",
+          "name": "週末を含む家庭全体の家事滞留と平日負荷"
+        }
+      ],
+      "per_run": {
+        "run1": 0,
+        "run2": 1,
+        "run3": 0,
+        "run4": 0,
+        "run5": 0
+      },
+      "integration_labels": null
+    },
+    "v2|regular": {
+      "items": 49,
+      "confirmed": 49,
+      "hold": 0,
+      "almost_whole": [],
+      "per_run": {
+        "run1": 0,
+        "run2": 0,
+        "run3": 0,
+        "run4": 0,
+        "run5": 0
+      },
+      "integration_labels": null
+    },
+    "v2|integration": {
+      "items": 13,
+      "confirmed": 13,
+      "hold": 0,
+      "almost_whole": [
+        {
+          "run": "run1",
+          "id": "SP-004",
+          "name": "食事・片付けの負担と親子時間の調整"
+        },
+        {
+          "run": "run2",
+          "id": "SP-004",
+          "name": "親子時間・食事づくり・片付けの配分調整"
+        },
+        {
+          "run": "run3",
+          "id": "SP-004",
+          "name": "親子時間・食事づくり・片付けの時間配分調整"
+        },
+        {
+          "run": "run4",
+          "id": "SP-004",
+          "name": "食事づくり・片付けと親子の関わり時間の調整"
+        },
+        {
+          "run": "run4",
+          "id": "SP-013",
+          "name": "価値観由来の自炊負担と夕方タスク集中の調整"
+        }
+      ],
+      "per_run": {
+        "run1": 1,
+        "run2": 1,
+        "run3": 1,
+        "run4": 2,
+        "run5": 0
+      },
+      "integration_labels": [
+        {
+          "run": "run1",
+          "id": "SP-004",
+          "name": "食事・片付けの負担と親子時間の調整",
+          "status": "confirmed",
+          "label": "almost_whole"
+        },
+        {
+          "run": "run1",
+          "id": "SP-008",
+          "name": "夕方手順間の時間配分調整",
+          "status": "confirmed",
+          "label": "part"
+        },
+        {
+          "run": "run1",
+          "id": "SP-012",
+          "name": "母親の納得感と夫婦分担・親子時間の調整",
+          "status": "confirmed",
+          "label": "part"
+        },
+        {
+          "run": "run2",
+          "id": "SP-004",
+          "name": "親子時間・食事づくり・片付けの配分調整",
+          "status": "confirmed",
+          "label": "almost_whole"
+        },
+        {
+          "run": "run2",
+          "id": "SP-008",
+          "name": "17〜20時内の手順間のしわ寄せ調整",
+          "status": "confirmed",
+          "label": "part"
+        },
+        {
+          "run": "run3",
+          "id": "SP-004",
+          "name": "親子時間・食事づくり・片付けの時間配分調整",
+          "status": "confirmed",
+          "label": "almost_whole"
+        },
+        {
+          "run": "run3",
+          "id": "SP-009",
+          "name": "17〜20時の手順間の詰まりと引き継ぎ調整",
+          "status": "confirmed",
+          "label": "part"
+        },
+        {
+          "run": "run4",
+          "id": "SP-004",
+          "name": "食事づくり・片付けと親子の関わり時間の調整",
+          "status": "confirmed",
+          "label": "almost_whole"
+        },
+        {
+          "run": "run4",
+          "id": "SP-008",
+          "name": "17〜20時の場面間での時間配分調整",
+          "status": "confirmed",
+          "label": "part"
+        },
+        {
+          "run": "run4",
+          "id": "SP-013",
+          "name": "価値観由来の自炊負担と夕方タスク集中の調整",
+          "status": "confirmed",
+          "label": "almost_whole"
+        },
+        {
+          "run": "run5",
+          "id": "SP-004",
+          "name": "食事づくり・片付けと親子時間の配分調整",
+          "status": "confirmed",
+          "label": "part"
+        },
+        {
+          "run": "run5",
+          "id": "SP-008",
+          "name": "納得感を守る基準と時間内完了の調整",
+          "status": "confirmed",
+          "label": "part"
+        },
+        {
+          "run": "run5",
+          "id": "SP-013",
+          "name": "17〜20時の手順間の詰まりと優先順位調整",
+          "status": "confirmed",
+          "label": "part"
+        }
+      ]
+    }
+  },
+  "Q8": {
+    "v1": [
+      {
+        "quotes": [
+          "必要最小限の片付け"
+        ],
+        "example": "必要最小限の片付け",
+        "runs": 5
+      },
+      {
+        "quotes": [
+          "栄養と納得感のある食事づくり"
+        ],
+        "example": "栄養と納得感のある食事づくり",
+        "runs": 5
+      },
+      {
+        "quotes": [
+          "無理なく終えられる状態"
+        ],
+        "example": "無理なく終えられる状態",
+        "runs": 5
+      },
+      {
+        "quotes": [
+          "子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+        ],
+        "example": "子どもと穏やかに関わる時間の確保",
+        "runs": 4
+      },
+      {
+        "quotes": [
+          "平日17〜20時に"
+        ],
+        "example": "平日17〜20時の時間帯で成立すること",
+        "runs": 3
+      },
+      {
+        "quotes": [
+          "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+        ],
+        "example": "平日17〜20時の中で子どもと穏やかに関わる時間を確保する",
+        "runs": 1
+      }
+    ],
+    "v2": [
+      {
+        "quotes": [
+          "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+        ],
+        "example": "子どもと関わる時間を確保する",
+        "runs": 4
+      },
+      {
+        "quotes": [
+          "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+        ],
+        "example": "食事づくりを終える",
+        "runs": 3
+      },
+      {
+        "quotes": [
+          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+          "平日17〜20時に"
+        ],
+        "example": "子どもと関わる時間を確保する",
+        "runs": 1
+      },
+      {
+        "quotes": [
+          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+          "平日17〜20時に",
+          "必要最小限の片付け",
+          "無理なく終えられる状態"
+        ],
+        "example": "片付けを終える",
+        "runs": 1
+      },
+      {
+        "quotes": [
+          "平日17〜20時に",
+          "必要最小限の片付け",
+          "無理なく終えられる状態"
+        ],
+        "example": "片付けを終える",
+        "runs": 1
+      },
+      {
+        "quotes": [
+          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+          "平日17〜20時に",
+          "栄養と納得感のある食事づくり",
+          "無理なく終えられる状態"
+        ],
+        "example": "食事づくりを終える",
+        "runs": 1
+      },
+      {
+        "quotes": [
+          "平日17〜20時に",
+          "栄養と納得感のある食事づくり",
+          "無理なく終えられる状態"
+        ],
+        "example": "食事づくりを終える",
+        "runs": 1
+      }
+    ]
+  }
+}
