@@ -8,7 +8,7 @@ divergence_module/ から実行する:
 
 各試行は main.py を同じプロセスで呼び出す（--condition C --stop-after decomposition）。
 LLM クライアントを包んで，API に送ったモデル名・API が返したモデルの識別子・呼び出しの時刻・成否を
-runs/<版>/run<N>/calls.json に（応答の本文も含む），標準出力と標準エラーを log.txt に残す。
+runs/<版>/run<N>/calls.json に（送信した system・user プロンプトの全文と応答の本文も含む），標準出力と標準エラーを log.txt に残す。
 失敗に数えるのは，例外で終わった場合（main.py のエラー終了を含む）だけ（PLAN.md の修正3）。
 検証の NG は失敗ではない。
 試行の成否は runs/trials.json に追記する。失敗した試行も残し，やり直しで置き換えない。
@@ -55,7 +55,10 @@ class RecordingClient:
                "temperature": kwargs.get("temperature", "（送らない＝API の既定値）"),
                "response_format": kwargs.get("response_format"),
                "system_chars": len(kwargs["messages"][0]["content"]),
-               "user_chars": len(kwargs["messages"][1]["content"])}
+               "user_chars": len(kwargs["messages"][1]["content"]),
+               # 送信したプロンプトの全文（2026-10-19 に追加。それ以前の runs/ の記録には無い）
+               "system": kwargs["messages"][0]["content"],
+               "user": kwargs["messages"][1]["content"]}
         try:
             resp = self._inner.chat.completions.create(**kwargs)
         except Exception as exc:  # noqa: BLE001
