@@ -273,6 +273,108 @@ class ProblemDecompositionResult:
 
 
 # --------------------------------------------------------------------------- #
+# 問題分割（第2版。problem_decomposer_v2）
+# --------------------------------------------------------------------------- #
+# 第2版の変更点（フラグ）ごとに，出力に加わる項目。無効にしたフラグの項目は to_dict() で出さない
+# （すべて無効のとき，出力スキーマが第1版と同じになるようにするため）
+V2_SUBPROBLEM_FIELDS: Dict[str, List[str]] = {
+    "c2": ["overlaps"],
+    "c4": ["subproblem_type", "related_subproblem_ids"],
+    "c5": ["contradiction_note"],
+    "c6": ["quote_sources"],
+}
+V2_PATTERN_FIELDS: Dict[str, List[str]] = {
+    "c3": ["division_basis", "difference_from_others"],
+}
+
+
+@dataclass
+class OverlapItem:
+    """第2版（C2）: 同じパターンの他の部分問題と，実際に両方で扱う内容。"""
+
+    subproblem_id: str = ""
+    content: str = ""
+
+
+@dataclass
+class QuoteSource:
+    """第2版（C6）: 1 つの引用と，その引用元の IR 項目（プログラムで照合した結果）。
+
+    location は引用が見つかった場所（"text"＝項目の本文 / "explanation"＝根拠の記述 / ""＝見つからない）。
+    status は "ok"（指定した項目で見つかった）または "ng"。also_in は指定した項目のほかに
+    同じ文字列を含む項目，found_in は指定した項目で見つからなかったときに見つかった項目。
+    """
+
+    where: str = ""
+    ir_item: str = ""
+    quote: str = ""
+    location: str = ""
+    status: str = ""
+    also_in: List[str] = field(default_factory=list)
+    found_in: List[str] = field(default_factory=list)
+
+
+@dataclass
+class SubProblemV2(SubProblem):
+    """第2版の部分問題。第1版の項目に，フラグごとの項目を加える。"""
+
+    # C4: "regular"（通常の部分問題）/ "integration"（統合課題）
+    subproblem_type: str = ""
+    # C4: 統合課題で調整が必要な通常の部分問題の ID（根拠を示すため。依存関係ではない）
+    related_subproblem_ids: List[str] = field(default_factory=list)
+    # C2: 実際に両方で扱う内容（scope_out は ID を持たない「扱わないこと」だけになる）
+    overlaps: List[OverlapItem] = field(default_factory=list)
+    # C5: contradiction の文を当てはめるための解釈（後段の処理には渡さない）
+    contradiction_note: str = ""
+    # C6: 引用ごとの引用元の IR 項目（linked_ir_items はここから導出する）
+    quote_sources: List[QuoteSource] = field(default_factory=list)
+
+    @property
+    def is_integration(self) -> bool:
+        return self.subproblem_type == "integration"
+
+
+@dataclass
+class DecompositionPatternV2(DecompositionPattern):
+    """第2版の分割パターン。"""
+
+    # C3: 分け方の基準と，他のパターンとの実質的な違い
+    division_basis: str = ""
+    difference_from_others: str = ""
+    # C6: viewpoint_evidence を {ir_item, quote} の組で持つ（viewpoint_evidence には quote だけを写す）
+    viewpoint_evidence_items: List[IREvidence] = field(default_factory=list)
+
+
+@dataclass
+class ProblemDecompositionResultV2(ProblemDecompositionResult):
+    """第2版の問題分割結果。flags（V2Flags の dict）に従って出力の項目を選ぶ。"""
+
+    flags: Dict[str, bool] = field(default_factory=dict)
+
+    def to_dict(self) -> Dict[str, Any]:
+        d = super().to_dict()
+        on = {k for k, v in self.flags.items() if v}
+        drop_sp = [f for k, fs in V2_SUBPROBLEM_FIELDS.items() if k not in on for f in fs]
+        drop_p = [f for k, fs in V2_PATTERN_FIELDS.items() if k not in on for f in fs]
+        for pattern, pd in zip(self.patterns, d["patterns"]):
+            items = pd.pop("viewpoint_evidence_items", [])
+            if "c6" in on:
+                pd["viewpoint_evidence"] = items
+            for f in drop_p:
+                pd.pop(f, None)
+            for sd in pd["subproblems"]:
+                for f in drop_sp:
+                    sd.pop(f, None)
+        # フラグはメタ情報として prompt_version の直後に置く
+        out: Dict[str, Any] = {}
+        for k, v in d.items():
+            out[k] = v
+            if k == "prompt_version":
+                out["v2_flags"] = dict(self.flags)
+        return out
+
+
+# --------------------------------------------------------------------------- #
 # 検索語
 # --------------------------------------------------------------------------- #
 @dataclass

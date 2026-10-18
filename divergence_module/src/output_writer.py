@@ -200,7 +200,14 @@ def _decomposition_to_md(decomposition: ProblemDecompositionResult) -> str:
         lines.append(decomposition.ir_analysis.get("note", ""))
         lines.append("")
         for el in elements:
-            lines.append(f"- {el.get('id', '')}: {el.get('element', '')}（引用:「{el.get('quote', '')}」）")
+            if "content" in el:
+                # 第2版（C1b）: 内容・達成条件・複数の引用
+                quotes = " / ".join(f"「{q}」" for q in el.get("quotes", [])) or "（なし）"
+                conds = " / ".join(el.get("conditions", [])) or "（なし）"
+                lines.append(f"- {el.get('id', '')}: {el.get('content', '')}"
+                             f"（達成条件: {conds}）（引用: {quotes}）")
+            else:
+                lines.append(f"- {el.get('id', '')}: {el.get('element', '')}（引用:「{el.get('quote', '')}」）")
         lines.append("")
 
     # 各分割パターンを順番にMarkdownへ変換する。
@@ -211,6 +218,11 @@ def _decomposition_to_md(decomposition: ProblemDecompositionResult) -> str:
         lines.append("")
         lines.append(f"- 分割観点: {pattern.viewpoint}")
         lines.append(f"- この分割を行う理由: {pattern.reason}")
+        # 第2版（C3）: 分け方の基準と他のパターンとの違い
+        if getattr(pattern, "division_basis", ""):
+            lines.append(f"- 分け方の基準: {pattern.division_basis}")
+        if getattr(pattern, "difference_from_others", ""):
+            lines.append(f"- 他のパターンとの違い: {pattern.difference_from_others}")
         for quote in pattern.viewpoint_evidence:
             lines.append(f"- 観点の根拠（引用）:「{quote}」")
         lines.append(f"- 部分問題数: {len(pattern.subproblems)}")
@@ -218,7 +230,8 @@ def _decomposition_to_md(decomposition: ProblemDecompositionResult) -> str:
 
         # 分割パターンに含まれる各部分問題を出力する。
         for subproblem in pattern.subproblems:
-            lines.append(f"### {subproblem.subproblem_id}: {subproblem.name}")
+            kind = "（統合課題）" if getattr(subproblem, "is_integration", False) else ""
+            lines.append(f"### {subproblem.subproblem_id}: {subproblem.name}{kind}")
             lines.append("")
             lines.append(f"- 説明: {subproblem.description}")
             lines.append(f"- 分割軸: {subproblem.decomposition_axis}")
@@ -258,6 +271,13 @@ def _decomposition_to_md(decomposition: ProblemDecompositionResult) -> str:
                 lines.append(f"- 扱わないこと: {item.content}{ids}")
             for ev in subproblem.ir_evidence:
                 lines.append(f"- 根拠（{ev.ir_item}）:「{ev.quote}」")
+            # 第2版の項目（C2・C4・C5）
+            for ov in getattr(subproblem, "overlaps", []):
+                lines.append(f"- 重なり（{ov.subproblem_id}）: {ov.content}")
+            if getattr(subproblem, "related_subproblem_ids", []):
+                lines.append(f"- 調整が必要な部分問題: {', '.join(subproblem.related_subproblem_ids)}")
+            if getattr(subproblem, "contradiction_note", ""):
+                lines.append(f"- contradiction の解釈（後段には渡さない）: {subproblem.contradiction_note}")
 
             lines.append("")
 
@@ -276,6 +296,28 @@ def _decomposition_to_md(decomposition: ProblemDecompositionResult) -> str:
             lines.append(f"- {pid} で割り当てのない目標の要素: {', '.join(cov['unassigned']) or 'なし'}")
         ids = v.get("ids", {})
         lines.append(f"- LLM 出力の部分問題 ID の重複: {', '.join(ids.get('duplicate_ids_in_llm_output', [])) or 'なし'}")
+        # 第2版の検証（有効なフラグの分だけ付く）
+        if "overlaps" in v:
+            ov = v["overlaps"]
+            lines.append(f"- overlaps の ID が同じパターン内: {ov['ok']} / {ov['total']}")
+            for ng in ov["ng"]:
+                lines.append(f"    - 不一致: {ng['where']} → {ng['subproblem_id']}「{ng['content']}」")
+        for pid, info in (v.get("integration") or {}).get("per_pattern", {}).items():
+            lines.append(f"- {pid} の統合課題: {info['count']} 件"
+                         f"{'' if info['ok_count'] else '（上限を超えている）'}"
+                         + "".join(f" / {pr['subproblem_id']}: {pr['kind']}" for pr in info["problems"]))
+        if "contradiction_sentences" in v:
+            cs = v["contradiction_sentences"]
+            lines.append(f"- contradiction の引用が原文の文と一致: {cs['ok']} / {cs['total']}")
+            for ng in cs["ng"]:
+                lines.append(f"    - 不一致: {ng['where']}「{ng['quote']}」")
+        if "quote_sources" in v:
+            qs = v["quote_sources"]
+            lines.append(f"- 引用の組が指定の項目で見つかった: {qs['ok']} / {qs['total']}"
+                         f"（根拠の記述で見つかったもの {qs['in_explanation']} 件）")
+            for ng in qs["ng"]:
+                lines.append(f"    - 不一致: {ng['where']}（{ng['ir_item']}）「{ng['quote']}」"
+                             f" 見つかった項目: {', '.join(ng['found_in']) or 'なし'}")
         lines.append("")
 
     return "\n".join(lines)

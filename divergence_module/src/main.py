@@ -70,7 +70,10 @@ from output_writer import (                           # noqa: E402
 from models import GeneratedIdeas, KeywordPlan         # noqa: E402
 from llm_client import build_client, LLMError          # noqa: E402
 from problem_decomposer import (                       # noqa: E402
-    decompose_problem, load_decomposition_json, ProblemDecompositionError,
+    decompose_problem, ProblemDecompositionError,
+)
+from problem_decomposer_v2 import (                    # noqa: E402
+    decompose_problem_v2, load_any_decomposition_json, pattern_for_downstream, V2Flags,
 )
 
 
@@ -152,9 +155,14 @@ def parse_args(argv=None) -> argparse.Namespace:
                         "P1=中心概念を先に出力 / P2=中心概念の分析と検索語生成の2段階")
     p.add_argument("--decomposition-json", default=None,
                    help="条件Cで、問題分割を実行せずに読み込む保存済みの分割結果JSON")
-    p.add_argument("--decomposition-prompt", choices=["subir", "legacy"], default="subir",
-                   help="問題分割のプロンプトの版。subir=部分問題を小さなIRとして出力（既定）/ "
-                        "legacy=2026-10-14 までのプロンプト（比較用）")
+    p.add_argument("--decomposition-prompt", choices=["subir", "legacy", "v2"], default="subir",
+                   help="問題分割のプロンプトの版。subir=第1版：部分問題を小さなIRとして出力（既定）/ "
+                        "legacy=2026-10-14 までのプロンプト（比較用）/ v2=第2版（problem_decomposer_v2）")
+    p.add_argument("--v2-disable", default="",
+                   help="第2版で無効にする変更点（カンマ区切り。C1a,C1b,C2,C3,C4,C5,C6）。既定はすべて有効")
+    p.add_argument("--include-integration", action="store_true",
+                   help="第2版の出力で、統合課題も後段（検索語の生成）へ渡す。既定は渡さない。"
+                        "第2版以外の出力には影響しない")
 
     # 外部情報源の取得方法
     p.add_argument("--fetch", choices=["csv", "cinii"], default="csv",
@@ -187,6 +195,8 @@ def parse_args(argv=None) -> argparse.Namespace:
         p.error("--pattern-id / --decomposition-json は --condition C のときだけ指定できます。")
     if args.condition == "B" and args.stop_after == "decomposition":
         p.error("--stop-after decomposition は --condition C のときだけ指定できます。")
+    if args.v2_disable and args.decomposition_prompt != "v2":
+        p.error("--v2-disable は --decomposition-prompt v2 のときだけ指定できます。")
     return args
 
 
@@ -246,8 +256,17 @@ def main(argv=None) -> int:
         # （同じ分割で後続工程を繰り返し実行できるようにするため）。
         try:
             if args.decomposition_json:
-                decomposition = load_decomposition_json(args.decomposition_json)
+                decomposition = load_any_decomposition_json(args.decomposition_json)
                 decomposition_source = args.decomposition_json
+            elif args.decomposition_prompt == "v2":
+                decomposition = decompose_problem_v2(
+                    card,
+                    client=client,
+                    config=config,
+                    num_patterns=3,
+                    flags=V2Flags.from_disabled(args.v2_disable.split(",")),
+                )
+                decomposition_source = "generated"
             else:
                 decomposition = decompose_problem(
                     card,
@@ -276,6 +295,16 @@ def main(argv=None) -> int:
             print(f"[info] 検証: 引用 {v['quotes']['ok']}/{v['quotes']['total']} 件が原文と一致"
                   f" / 部分問題数が範囲外のパターン {v['subproblem_count']['ng_patterns'] or 'なし'}"
                   f" / LLM 出力の ID の重複 {v['ids']['duplicate_ids_in_llm_output'] or 'なし'}")
+            if decomposition.prompt_version == "v2":
+                print(f"[info] 第2版のフラグ: {decomposition.flags}")
+                if "contradiction_sentences" in v:
+                    cs = v["contradiction_sentences"]
+                    print(f"[info] 検証: contradiction の引用 {cs['ok']}/{cs['total']} 件が原文の文と一致")
+                if "overlaps" in v:
+                    print(f"[info] 検証: overlaps {v['overlaps']['ok']}/{v['overlaps']['total']} 件の ID が同じパターン内")
+                if "quote_sources" in v:
+                    qs = v["quote_sources"]
+                    print(f"[info] 検証: 引用の組 {qs['ok']}/{qs['total']} 件が指定の項目で見つかった")
 
         # 3b. 問題分割結果の保存
         # 企画案とは別ファイルに残し、分割の妥当性を単独でレビューできるようにする。
@@ -300,6 +329,12 @@ def main(argv=None) -> int:
         except PatternSelectionError as exc:
             print(f"[エラー] 分割パターンの選択に失敗:\n{exc}", file=sys.stderr)
             return 1
+        # 第2版の出力では、既定で統合課題を後段へ渡さない（第2版以外の出力ではそのまま）
+        downstream = pattern_for_downstream(decomposition, pattern, args.include_integration)
+        if downstream is not pattern:
+            print(f"[info] 統合課題 {len(pattern.subproblems) - len(downstream.subproblems)} 件は"
+                  "後段へ渡しません（--include-integration で渡せます）")
+        pattern = downstream
         print(f"[info] 分割パターン選択: {pattern.pattern_id} ({pattern.pattern_name})")
 
         # CiNii 検索は先頭から --cinii-queries 語しか使わないため、
