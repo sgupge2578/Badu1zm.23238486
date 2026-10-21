@@ -17,6 +17,9 @@ problem_decomposer_v2.py
     C4  通常の部分問題と統合課題（subproblem_type）を区別する
     C5  部分問題の contradiction を，元の IR の contradiction の文の引用だけにする
     C6  linked_ir_items を LLM に書かせず，引用の組 {ir_item, quote} からプログラムで決める
+    C7  （C1a のとき）1 回目の出力の目標の要素を，箇条書きにせず JSON のまま 2 回目の入力に入れる
+        （2026-10-21 追加。1 回目の出力と 2 回目の入力で形式がそろっていなかったため。
+        引用 quotes も渡す。無効にすると，提出済みの第2版と同じ箇条書き・引用なしの入力になる）
 
 依存関係と統合の条件（dependencies・integration_conditions）は第3版で扱うので，ここには入れない。
 """
@@ -58,7 +61,7 @@ from problem_decomposer import (
 
 
 PROMPT_VERSION = "v2"
-FLAG_NAMES = ("C1a", "C1b", "C2", "C3", "C4", "C5", "C6")
+FLAG_NAMES = ("C1a", "C1b", "C2", "C3", "C4", "C5", "C6", "C7")
 # 統合課題は 1 パターンに最大 1 つ（C4）
 MAX_INTEGRATION = 1
 # C6 で linked_ir_items を並べる順（IR の項目順）
@@ -76,6 +79,7 @@ class V2Flags:
     c4: bool = True
     c5: bool = True
     c6: bool = True
+    c7: bool = True
 
     @classmethod
     def all_off(cls) -> "V2Flags":
@@ -237,9 +241,15 @@ INTEGRATION_RULES = f"""# 統合課題
 """
 
 
-def _format_goal_elements(elements: List[Dict[str, Any]], c1b: bool) -> str:
-    """C1a: 1 回目の呼び出しで取り出した目標の要素を，2 回目の入力として整形する。"""
+def _format_goal_elements(elements: List[Dict[str, Any]], c1b: bool, c7: bool = False) -> str:
+    """C1a: 1 回目の呼び出しで取り出した目標の要素を，2 回目の入力として整形する。
+
+    C7 では，1 回目の出力と同じ形の JSON（{"objective_elements": [...]}）を，項目を省かずに入れる。
+    """
     lines = ["# 目標の要素（objective から取り出したもの）"]
+    if c7:
+        lines.append(json.dumps({"objective_elements": elements}, ensure_ascii=False, indent=2))
+        return "\n".join(lines)
     for el in elements:
         if c1b:
             lines.append(f"- {el.get('id', '')}: {el.get('content', '')}")
@@ -317,10 +327,16 @@ def build_decomposition_prompt(card: ObjectiveCard, num_patterns: int, flags: V2
     if c5:
         head += "\n" + _format_contradiction_sentences(card) + "\n"
     if c1a:
-        head += "\n" + _format_goal_elements(goal_elements or [], c1b) + "\n"
+        head += "\n" + _format_goal_elements(goal_elements or [], c1b, flags.c7) + "\n"
 
     # ---- 手順 ----
-    if c1a:
+    if c1a and flags.c7:
+        fields_text = ("ID・内容・達成条件・引用（id・content・conditions・quotes）" if c1b
+                       else "ID・要素・引用（id・element・quote）")
+        step1 = ("1. 「目標の要素」は，objective から取り出したもの（JSON）です。"
+                 f"{fields_text}を変えずに使ってください。\n"
+                 "   目標の要素を足したり，まとめたり，分けたりしないでください。")
+    elif c1a:
         step1 = ("1. 「目標の要素」は，objective から取り出したものです。ID・内容・達成条件を変えずに使ってください。\n"
                  "   目標の要素を足したり，まとめたり，分けたりしないでください。")
     elif c1b:

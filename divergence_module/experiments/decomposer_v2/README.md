@@ -1,6 +1,6 @@
 # 問題分割プロンプト第1版と第2版の比較（2026-10-19）
 
-問題分割プロンプトの第1版（`--decomposition-prompt subir`）と第2版（`--decomposition-prompt v2`、変更点 C1a〜C6 をすべて有効）を、gpt-5.5・IR_1215 で 5 回ずつ実行して比べた。
+問題分割プロンプトの第1版（`--decomposition-prompt subir`）と第2版（`--decomposition-prompt v2`、変更点 C1a〜C6 をすべて有効。2026-10-21 に追加した C7 はない）を、gpt-5.5・IR_1215 で 5 回ずつ実行して比べた。
 計画は `PLAN.md`（実行の前にコミット）、結果は `results.md`。
 
 ## ファイル

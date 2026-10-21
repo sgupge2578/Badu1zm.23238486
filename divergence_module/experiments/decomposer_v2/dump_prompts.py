@@ -1,7 +1,7 @@
 """
 dump_prompts.py
 ===============
-第2版（全フラグ有効）のプロンプトの全文（2 回分）を，IR_1215 に当てて prompt_v2_full.md に書き出す。
+第2版（C1a〜C6 を有効，C7 は無効＝run1 を実行したときの版）のプロンプトの全文（2 回分）を，IR_1215 に当てて prompt_v2_full.md に書き出す。
 2 回目のプロンプトは 1 回目の出力で変わるため，runs/v2/run1 の目標の要素（1 回目の出力）を入れたものを示す。
 あわせて，run1 で実際に送ったプロンプトと文字数が一致するかを calls.json で確かめる（一致しなければ書き出さない）。
 divergence_module/ から実行する:
@@ -28,7 +28,8 @@ def main() -> int:
     with open(os.path.join(run1, "problem_decomposition.json"), encoding="utf-8") as f:
         data = json.load(f)
     elements = data["ir_analysis"]["objective_elements"]
-    flags = V2Flags()
+    # run1 は C7 の追加（2026-10-21）より前に実行したので，C7 を無効にして再構成する
+    flags = V2Flags(c7=False)
     s1, u1 = build_goal_prompt(card, flags)
     s2, u2 = build_decomposition_prompt(card, 3, flags, elements)
     with open(os.path.join(run1, "calls.json"), encoding="utf-8") as f:

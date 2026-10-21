@@ -159,7 +159,7 @@ def parse_args(argv=None) -> argparse.Namespace:
                    help="問題分割のプロンプトの版。subir=第1版：部分問題を小さなIRとして出力（既定）/ "
                         "legacy=2026-10-14 までのプロンプト（比較用）/ v2=第2版（problem_decomposer_v2）")
     p.add_argument("--v2-disable", default="",
-                   help="第2版で無効にする変更点（カンマ区切り。C1a,C1b,C2,C3,C4,C5,C6）。既定はすべて有効")
+                   help="第2版で無効にする変更点（カンマ区切り。C1a,C1b,C2,C3,C4,C5,C6,C7）。既定はすべて有効")
     p.add_argument("--include-integration", action="store_true",
                    help="第2版の出力で、統合課題も後段（検索語の生成）へ渡す。既定は渡さない。"
                         "第2版以外の出力には影響しない")
