@@ -13,6 +13,11 @@ LLM は呼ばない。2 回目の入力IR には，runs/run1 の 1 回目の呼�
 divergence_module/ から実行する:
 
     .venv/bin/python experiments/decomposer_irw/appendix/dump_prompts_irw.py
+
+注意: このスクリプトと prompt_irw.md は，contradiction の文の一覧を IR に入れる変更（2026-10-26）より前の
+IRW のもの。その変更の後のコードでは呼び出し 2 のプロンプトが run1 と一致しないので，書き出さずに止まる。
+作り直すときは，この資料を作ったコミット（0156440）のコードで実行する。変更後のプロンプトの資料は
+../contradiction_sentences/prompt_irw.md にある。
 """
 
 import difflib

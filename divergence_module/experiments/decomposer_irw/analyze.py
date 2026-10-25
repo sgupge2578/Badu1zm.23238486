@@ -5,7 +5,10 @@ IRW の 5 回の実行（runs/）を集計し，analysis.json（記録する項�
 results.md には PLAN.md の「報告する値」だけを書き，分割の質については判断しない。
 LLM は呼ばない。divergence_module/ から実行する:
 
-    .venv/bin/python experiments/decomposer_irw/analyze.py
+    .venv/bin/python experiments/decomposer_irw/analyze.py                          # runs/ を集計
+    .venv/bin/python experiments/decomposer_irw/analyze.py contradiction_sentences  # そのディレクトリを集計
+
+引数のディレクトリに TITLE.txt があれば，results.md の見出しの後ろに付ける。
 """
 
 import collections
@@ -139,10 +142,10 @@ def analyze_run(run_dir: str, trial: Dict[str, Any]) -> Dict[str, Any]:
     return rec
 
 
-def build_results(runs: List[Dict[str, Any]]) -> str:
+def build_results(runs: List[Dict[str, Any]], suffix: str = "") -> str:
     lines: List[str] = []
     a = lines.append
-    a("# 結果：問題分割第2版の IRW（案B）の動作確認")
+    a("# 結果：問題分割第2版の IRW（案B）の動作確認" + suffix)
     a("")
     a("計画は `PLAN.md`。ここには PLAN.md の「報告する値」だけを書く（分割の質についての判断はしない）。"
       "回ごとの記録は `analysis.json` と `runs/` にある。")
@@ -242,12 +245,21 @@ def build_results(runs: List[Dict[str, Any]]) -> str:
 
 
 def main() -> int:
+    global RUNS, HERE
+    suffix = ""
+    if len(sys.argv) > 1:
+        HERE = os.path.join(HERE, sys.argv[1])
+        RUNS = os.path.join(HERE, "runs")
+        title = os.path.join(HERE, "TITLE.txt")
+        if os.path.exists(title):
+            with open(title, encoding="utf-8") as f:
+                suffix = f.read().strip()
     trials = _load(os.path.join(RUNS, "trials.json")) or []
     runs = [analyze_run(os.path.join(RUNS, f"run{t['run']}"), t) for t in sorted(trials, key=lambda t: t["run"])]
     with open(os.path.join(HERE, "analysis.json"), "w", encoding="utf-8") as f:
         json.dump({"runs": runs}, f, ensure_ascii=False, indent=2)
     with open(os.path.join(HERE, "results.md"), "w", encoding="utf-8") as f:
-        f.write(build_results(runs))
+        f.write(build_results(runs, suffix))
     print(f"[完了] {len(runs)} 回分を集計: analysis.json, results.md")
     return 0
 

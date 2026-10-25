@@ -4,7 +4,8 @@ run.py
 問題分割第2版の IRW（案B）を，IR_1215 で 5 回順に実行する（PLAN.md の「手順」）。
 divergence_module/ から実行する:
 
-    .venv/bin/python experiments/decomposer_irw/run.py
+    .venv/bin/python experiments/decomposer_irw/run.py                          # runs/ に書く
+    .venv/bin/python experiments/decomposer_irw/run.py contradiction_sentences  # contradiction_sentences/runs/ に書く
 
 各回は main.py を同じプロセスで呼び出す（--condition C --stop-after decomposition --decomposition-prompt v2）。
 LLM クライアントは experiments/decomposer_v2/run.py の RecordingClient で包み，送ったプロンプトと応答を
@@ -98,6 +99,10 @@ def run_trial(n: int) -> dict:
 
 
 def main() -> int:
+    global RUNS
+    # 引数があれば，HERE の下のそのディレクトリの runs/ に書く（条件ごとに分けるため）
+    if len(sys.argv) > 1:
+        RUNS = os.path.join(HERE, sys.argv[1], "runs")
     os.chdir(ROOT)
     os.environ.update(ENV)
     trials_path = os.path.join(RUNS, "trials.json")
