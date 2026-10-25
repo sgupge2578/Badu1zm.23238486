@@ -24,7 +24,9 @@ problem_decomposer_v2.py
         （設計の中心となる考え方 15，案B，2026-10-26 決定）。呼び出し 1 は objective_card に
         objective_elements を，呼び出し 2 は最上位に problem_decomposition を追加する。
         出力が受け取った IR を一字一句写しているかをコードで照合し（ir_passthrough），
-        一致しなければ再試行し，それでも一致しなければエラーで終了する。後処理の結果も
+        一致しなければ再試行し，それでも一致しなければエラーで終了する。C5 の contradiction の文の一覧は，
+        呼び出し 1 の後にコードが objective_card.contradiction_sentences として IR に追加してから
+        呼び出し 2 に渡す（LLM の入力は IR だけとする。2026-10-26 改訂）。後処理の結果も
         problem_decomposition に入れ，divergence_log に記録する。C7 はこの方式に吸収する
         （IRW が有効なときは C7 を使わない。目標の要素は IR の中で渡るため）。
         提出済みの第2版を再現するには IRW と C7 を無効にする（--v2-disable IRW,C7）
@@ -88,6 +90,9 @@ PROCESS_GOALS = "problem_decomposition/goal_elements"
 PROCESS_DECOMPOSITION = "problem_decomposition/decomposition"
 PROCESS_POSTPROCESS = "problem_decomposition/postprocess"
 OBJECTIVE_ELEMENTS_PATH = "objective_card.objective_elements"
+# IRW: C5 の文の一覧の場所（呼び出し 2 の前にコードが追加する）
+PROCESS_SENTENCES = "problem_decomposition/contradiction_sentences"
+SENTENCES_PATH = "objective_card.contradiction_sentences"
 
 
 @dataclass
@@ -395,7 +400,8 @@ def build_decomposition_prompt(card: ObjectiveCard, num_patterns: int, flags: V2
 
     # ---- 入力 ----
     head = f"# 入力IR\n{_format_ir_json(ir_record) if irw else _format_ir(card)}\n"
-    if c5:
+    if c5 and not irw:
+        # IRW では，文の一覧は入力IRの objective_card.contradiction_sentences にある
         head += "\n" + _format_contradiction_sentences(card) + "\n"
     if c1a and not irw:
         head += "\n" + _format_goal_elements(goal_elements or [], c1b, flags.c7) + "\n"
@@ -475,8 +481,9 @@ IRの内容に合うものを選び，複数の分割パターンが同じ構造
     if c5:
         items += [
             "- contradiction: 元のIRの contradiction のうち，この部分問題に関わる文（quotes だけを書きます）。",
-            "  「contradiction の文」の一覧から，関係する文を1文ずつ，そのまま選んで quotes に入れてください。"
-            "文の途中を切り取らないでください。",
+            (f"  入力IRの {SENTENCES_PATH} から，関係する文を1文ずつ，そのまま選んで quotes に入れてください。"
+             if irw else "  「contradiction の文」の一覧から，関係する文を1文ずつ，そのまま選んで quotes に入れてください。")
+            + "文の途中を切り取らないでください。",
             "  関わる文がなければ，quotes を空配列にしてください。content は書きません（選んだ文をそのまま使います）。",
             "- contradiction_note: 選んだ文をこの部分問題に当てはめるのに解釈が必要な場合だけ，その解釈を書いてください"
             "（なければ空文字）。",
@@ -530,7 +537,9 @@ IRの内容に合うものを選び，複数の分割パターンが同じ構造
         f"- 引用（{'，'.join(quote_targets)}）は，",
         "  IRの原文から一字一句そのまま抜き出してください。要約・言い換え・省略記号（…）は使わないでください。",
     ]
-    if c5:
+    if c5 and irw:
+        rules.append(f"- contradiction の quotes には，{SENTENCES_PATH} の文を，句読点も含めてそのまま書いてください。")
+    elif c5:
         rules.append("- contradiction の quotes には，「contradiction の文」の文を，句読点も含めてそのまま書いてください"
                      "（「文1」などの番号は書きません）。")
     if c6:
@@ -638,9 +647,6 @@ IRの内容に合うものを選び，複数の分割パターンが同じ構造
         howto = ["# 出力の作り方", IR_COPY_RULE,
                  "- そのうえで，最上位に problem_decomposition を追加し，分割の結果をその中に書いてください。"
                  "追加するのはこの項目だけです。"]
-        if c5:
-            howto.append("- 「contradiction の文」は手順のための補助の一覧で，入力IRの一部ではありません。"
-                         "出力には含めないでください。")
 
     sections = [head, steps, viewpoints]
     if c1b and not c1a:
@@ -855,7 +861,8 @@ def derive_linked_ir_items(result: ProblemDecompositionResult, card: ObjectiveCa
 # 検証
 # --------------------------------------------------------------------------- #
 def validate_decomposition_v2(result: ProblemDecompositionResult, card: ObjectiveCard,
-                              num_patterns: int, flags: V2Flags) -> Dict[str, Any]:
+                              num_patterns: int, flags: V2Flags,
+                              contradiction_sentences: Optional[List[str]] = None) -> Dict[str, Any]:
     """出力をプログラムで検証する。フラグがすべて無効なら，第1版の validate_decomposition と同じ結果になる。
 
     加わる検証（フラグが有効なときだけ）:
@@ -864,7 +871,9 @@ def validate_decomposition_v2(result: ProblemDecompositionResult, card: Objectiv
       * C4: 統合課題の数（1 パターンに最大 1），related_subproblem_ids が同じパターンの
         通常の部分問題か（2 つ以上），contradiction の引用があるか。
         部分問題数と目標の要素の割り当ては，通常の部分問題だけで数える
-      * C5: contradiction の quotes が，元の IR の contradiction の文と完全に一致するか
+      * C5: contradiction の quotes が，元の IR の contradiction の文と完全に一致するか。
+        IRW では contradiction_sentences（IR の objective_card.contradiction_sentences）で照合し，
+        一覧そのものは書かずに場所（sentences_path）を書く
       * C6: 引用の組の照合結果（quote_sources）の集計。ir_evidence と viewpoint_evidence は，
         指定された項目（本文と根拠の記述）で照合する（項目名が不明なら不一致）
     """
@@ -981,7 +990,9 @@ def validate_decomposition_v2(result: ProblemDecompositionResult, card: Objectiv
         v["integration"] = {"max_per_pattern": MAX_INTEGRATION, "per_pattern": per}
 
     if flags.c5:
-        sentences = {_sentence_key(s) for s in split_sentences(card.contradiction)}
+        listed = (contradiction_sentences if contradiction_sentences is not None
+                  else split_sentences(card.contradiction))
+        sentences = {_sentence_key(s) for s in listed}
         ng_c: List[Dict[str, str]] = []
         total = 0
         for pattern in result.patterns:
@@ -991,8 +1002,9 @@ def validate_decomposition_v2(result: ProblemDecompositionResult, card: Objectiv
                     if _sentence_key(q) not in sentences:
                         ng_c.append({"where": f"{pattern.pattern_id}/{sp.subproblem_id}/contradiction[{i}]",
                                      "quote": q})
-        v["contradiction_sentences"] = {"sentences": split_sentences(card.contradiction),
-                                        "total": total, "ok": total - len(ng_c), "ng": ng_c}
+        where = ({"sentences_path": SENTENCES_PATH} if contradiction_sentences is not None
+                 else {"sentences": listed})
+        v["contradiction_sentences"] = dict(where, total=total, ok=total - len(ng_c), ng=ng_c)
 
     if flags.c6:
         srcs = [s for p in result.patterns for sp in p.subproblems for s in getattr(sp, "quote_sources", [])]
@@ -1029,7 +1041,8 @@ def extract_goal_elements(card: ObjectiveCard, client, config: AppConfig,
 
 
 def _postprocess(result: ProblemDecompositionResultV2, card: ObjectiveCard, config: AppConfig,
-                 num_patterns: int, flags: V2Flags) -> None:
+                 num_patterns: int, flags: V2Flags,
+                 contradiction_sentences: Optional[List[str]] = None) -> None:
     """分割の出力を正規化したあとの後処理（手順 3〜6）。IRW の有無で同じ処理をする。"""
     result.model = config.model
     result.temperature = config.temperature
@@ -1041,7 +1054,7 @@ def _postprocess(result: ProblemDecompositionResultV2, card: ObjectiveCard, conf
         apply_contradiction_quotes(result)
     if flags.c6:
         derive_linked_ir_items(result, card)
-    validation = validate_decomposition_v2(result, card, num_patterns, flags)
+    validation = validate_decomposition_v2(result, card, num_patterns, flags, contradiction_sentences)
     validation["ids"] = id_report
     result.validation = validation
 
@@ -1100,6 +1113,7 @@ def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], cli
         1. IR（v0）: ir_record をそのまま（複製して）使う
         2. 呼び出し 1: IR 全体に objective_card.objective_elements を追加して出力させる
         3. 照合 → IR（v1）。一致しなければ再試行し，上限で止める
+           （C5）コードが objective_card.contradiction_sentences を追加する
         4. 呼び出し 2: IR（v1）全体に problem_decomposition を追加して出力させる
         5. 照合
         6. 後処理（IRW なしと同じ）の結果を problem_decomposition に入れ，divergence_log に記録する
@@ -1115,10 +1129,11 @@ def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], cli
     card_dict = v0.get("objective_card")
     if not isinstance(card_dict, dict):
         raise ProblemDecompositionError("IRW では，最上位に objective_card がある IR だけを扱います。")
-    if "objective_elements" in card_dict or "problem_decomposition" in v0:
+    if any(k in card_dict for k in ("objective_elements", "contradiction_sentences")) \
+            or "problem_decomposition" in v0:
         raise ProblemDecompositionError(
-            "この IR には，問題分割で追加する項目（objective_elements または problem_decomposition）が"
-            "すでにあります。問題分割の前の IR を入力にしてください。")
+            "この IR には，問題分割で追加する項目（objective_elements・contradiction_sentences・"
+            "problem_decomposition）がすでにあります。問題分割の前の IR を入力にしてください。")
     # 目標の要素は IR の中で渡るので，C7（目標の要素の節を JSON にする）は使わない
     flags = replace(flags, c7=False)
     if copy_check is None:
@@ -1137,6 +1152,16 @@ def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], cli
     if not goal_elements:
         raise ProblemDecompositionError("目標の要素の取り出しの出力に objective_elements がありません。")
 
+    # C5: 文の一覧を，コードが IR に追加してから呼び出し 2 に渡す（LLM の入力は IR だけにする）
+    sentences: Optional[List[str]] = None
+    log_entries = [divergence_log_entry(PROCESS_GOALS, "llm", [OBJECTIVE_ELEMENTS_PATH], call1)]
+    if flags.c5:
+        started = now()
+        sentences = split_sentences(v1["objective_card"].get("contradiction", ""))
+        v1 = with_contradiction_sentences(v1, sentences)
+        log_entries.append(divergence_log_entry(PROCESS_SENTENCES, "code", [SENTENCES_PATH],
+                                                started_at=started, finished_at=now()))
+
     system, user = build_decomposition_prompt(card, num_patterns, flags, goal_elements, ir_record=v1)
     try:
         v2 = run_ir_call(client, config, system, user, v1, [("problem_decomposition",)],
@@ -1148,18 +1173,31 @@ def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], cli
     post_started = now()
     raw_pd = v2["problem_decomposition"]
     result = _parse_decomposition_v2(raw_pd, flags, generator_mode="llm", goal_elements=goal_elements)
-    _postprocess(result, card, config, num_patterns, flags)
+    _postprocess(result, card, config, num_patterns, flags, sentences)
     v2["problem_decomposition"] = problem_decomposition_for_ir(result)
     added, modified, removed = _diff_llm_output(raw_pd, v2["problem_decomposition"])
     post = divergence_log_entry(PROCESS_POSTPROCESS, "code", added, started_at=post_started,
                                 finished_at=now(), modified=modified, removed=removed)
-    append_divergence_log(v2, [
-        divergence_log_entry(PROCESS_GOALS, "llm", [OBJECTIVE_ELEMENTS_PATH], call1),
+    append_divergence_log(v2, log_entries + [
         divergence_log_entry(PROCESS_DECOMPOSITION, "llm", ["problem_decomposition"], call2),
         post,
     ])
     result.ir_record = v2
     return result
+
+
+def with_contradiction_sentences(ir: Dict[str, Any], sentences: List[str]) -> Dict[str, Any]:
+    """IR の objective_card の contradiction の直後に contradiction_sentences を入れた複製を返す。"""
+    out = copy.deepcopy(ir)
+    card: Dict[str, Any] = {}
+    for k, v in out["objective_card"].items():
+        card[k] = v
+        if k == "contradiction":
+            card["contradiction_sentences"] = list(sentences)
+    if "contradiction_sentences" not in card:
+        card["contradiction_sentences"] = list(sentences)
+    out["objective_card"] = card
+    return out
 
 
 def _diff_llm_output(raw: Any, final: Any) -> Tuple[List[str], List[str], List[str]]:

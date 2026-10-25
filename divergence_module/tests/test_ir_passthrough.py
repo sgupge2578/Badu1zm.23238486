@@ -14,6 +14,7 @@ LLM の応答は決まった JSON（または文字列）を返す偽のクラ�
   2. 呼び出し 1・2 の流れ: 照合・再試行・上限でのエラー・記録（生の出力・finish_reason）
   3. プロンプト: 入力IR が JSON のまま入る・出力スキーマの外側・IR_1215 の語が入らない
   4. 後処理: ID の振り直し・linked_ir_items・validation・divergence_log。既存の項目を変えない
+     C5 の文の一覧は，呼び出し 2 の前にコードが objective_card.contradiction_sentences として IR に入れる
   5. 保存: IR（v2）・照合の記録・md。元の IR ファイルを変えない。IR（v2）を読み込める
   6. IRW を無効にすれば，提出済みの第2版・C7 の実行と同じプロンプトになる
   7. 設定 IR_COPY_MAX_RETRIES
@@ -115,8 +116,13 @@ def decomposition_output():
         for i in (1, 2, 3)]}
 
 
+def with_sentences(v1):
+    """呼び出し 2 に渡す IR（呼び出し 1 の出力に，コードが文の一覧を足したもの）。"""
+    return v2.with_contradiction_sentences(v1, [S1, S2])
+
+
 def v2_of(v1):
-    out = copy.deepcopy(v1)
+    out = with_sentences(v1)
     out["problem_decomposition"] = decomposition_output()
     return out
 
@@ -380,17 +386,24 @@ class Prompts(unittest.TestCase):
         ir, (u1, u2) = self._users()
         j1 = u1.split("# 入力IR\n", 1)[1].split("\n\n# 手順", 1)[0]
         self.assertEqual(json.loads(j1), ir)
-        j2 = u2.split("# 入力IR\n", 1)[1].split("\n\n# contradiction の文", 1)[0]
-        self.assertEqual(json.loads(j2), v1_of(ir))
+        j2 = u2.split("# 入力IR\n", 1)[1].split("\n\n# 手順", 1)[0]
+        self.assertEqual(json.loads(j2), with_sentences(v1_of(ir)))
+        # 文の一覧は contradiction の直後に入る
+        keys = list(json.loads(j2)["objective_card"])
+        self.assertEqual(keys[keys.index("contradiction") + 1], "contradiction_sentences")
+        self.assertEqual(json.loads(j2)["objective_card"]["contradiction_sentences"], [S1, S2])
         self.assertNotIn("## explanations", u1 + u2)  # 箇条書きの形式ではない
 
     def test_sections_of_second_call(self):
         _, (_, u2) = self._users()
-        self.assertIn("# contradiction の文\n- 文1: " + S1, u2)
+        # 文の一覧はプロンプトの補助の節ではなく，入力IRの中にある
+        self.assertNotIn("# contradiction の文", u2)
+        self.assertIn("入力IRの objective_card.contradiction_sentences から，関係する文を1文ずつ", u2)
+        self.assertIn("contradiction の quotes には，objective_card.contradiction_sentences の文を", u2)
         self.assertNotIn("# 目標の要素（objective から取り出したもの）", u2)
         self.assertIn("入力IRの objective_card.objective_elements は", u2)
         self.assertIn("# 出力の作り方", u2)
-        self.assertIn("「contradiction の文」は手順のための補助の一覧", u2)
+        self.assertNotIn("補助の一覧", u2)
         self.assertIn("- 部分問題には target_user・value・background を書かないでください", u2)
 
     def test_schema_outer_part_has_names_and_types_only(self):
@@ -437,6 +450,7 @@ class PostProcess(unittest.TestCase):
             self.assertEqual(self.out[key], self.ir[key])
         card = dict(self.out["objective_card"])
         del card["objective_elements"]
+        self.assertEqual(card.pop("contradiction_sentences"), [S1, S2])
         self.assertEqual(card, self.ir["objective_card"])
 
     def test_problem_decomposition_has_code_results(self):
@@ -451,6 +465,11 @@ class PostProcess(unittest.TestCase):
         self.assertEqual(pd["validation"]["quotes"]["ng"], [])
         self.assertEqual(pd["ir_analysis"]["objective_elements_path"], "objective_card.objective_elements")
         self.assertNotIn("objective_elements", pd["ir_analysis"])
+        # 検証は IR の文の一覧を参照し，一覧そのものは書かない
+        cs = pd["validation"]["contradiction_sentences"]
+        self.assertEqual(cs["sentences_path"], "objective_card.contradiction_sentences")
+        self.assertNotIn("sentences", cs)
+        self.assertEqual((cs["ok"], cs["total"]), (6, 6))
         self.assertEqual((pd["v2_flags"]["irw"], pd["v2_flags"]["c7"]), (True, False))
 
     def test_llm_output_itself_is_in_copy_check(self):
@@ -460,15 +479,18 @@ class PostProcess(unittest.TestCase):
     def test_divergence_log(self):
         log = self.out["divergence_log"]
         self.assertEqual([e["process"] for e in log],
-                         [v2.PROCESS_GOALS, v2.PROCESS_DECOMPOSITION, v2.PROCESS_POSTPROCESS])
-        self.assertEqual([e["by"] for e in log], ["llm", "llm", "code"])
+                         [v2.PROCESS_GOALS, v2.PROCESS_SENTENCES, v2.PROCESS_DECOMPOSITION,
+                          v2.PROCESS_POSTPROCESS])
+        self.assertEqual([e["by"] for e in log], ["llm", "code", "llm", "code"])
         self.assertEqual(log[0]["added"], ["objective_card.objective_elements"])
-        self.assertEqual(log[1]["added"], ["problem_decomposition"])
-        for e in log[:2]:
+        self.assertEqual(log[1]["added"], ["objective_card.contradiction_sentences"])
+        self.assertNotIn("model", log[1])
+        self.assertEqual(log[2]["added"], ["problem_decomposition"])
+        for e in (log[0], log[2]):
             self.assertEqual(e["model"], {"requested": "fake-model", "response": "fake-model-2026"})
             self.assertEqual((e["attempts"], e["success_attempt"]), (1, 1))
             self.assertTrue(e["started_at"] and e["finished_at"])
-        post = log[2]
+        post = log[3]
         self.assertNotIn("model", post)
         self.assertIn("problem_decomposition.validation", post["added"])
         self.assertIn("problem_decomposition.patterns[*].subproblems[*].linked_ir_items", post["added"])
@@ -524,7 +546,7 @@ class SaveAndLoad(unittest.TestCase):
         with open(os.path.join(out, "ir_decomposed.json"), encoding="utf-8") as f:
             ir_v2 = json.load(f)
         self.assertEqual(ir_v2["session_id"], "session-test-01")
-        self.assertEqual(len(ir_v2["divergence_log"]), 3)
+        self.assertEqual(len(ir_v2["divergence_log"]), 4)
 
         # md は IR（v2）から作ったもので，分割結果から作ったものと同じ
         result, _, _ = _decompose(_ok_responses())
@@ -564,7 +586,21 @@ class SaveAndLoad(unittest.TestCase):
 
 # --------------------------------------------------------------------------- #
 # 6. IRW を無効にすれば，提出済みの第2版・C7 の実行と同じプロンプト
+#    （あわせて，文の一覧を IR に入れる変更で呼び出し 1 が変わっていないこと）
 # --------------------------------------------------------------------------- #
+class GoalPromptUnchanged(unittest.TestCase):
+
+    def test_first_call_is_same_as_first_irw_runs(self):
+        """呼び出し 1 は，文の一覧を IR に入れる前の IRW の run1 で送ったものと一字一句同じ。"""
+        path = os.path.join(ROOT, "experiments", "decomposer_irw", "runs", "run1", "calls.json")
+        if not os.path.exists(path):
+            self.skipTest(f"{path} がない")
+        with open(path, encoding="utf-8") as f:
+            sent = json.load(f)["calls"][0]
+        record = load_and_select(os.path.join(ROOT, "data", "IR_1215.jsonl"))
+        system, user = v2.build_goal_prompt(record.objective_card, V2Flags(), record.raw)
+        self.assertEqual((system, user), (sent["system"], sent["user"]))
+
 class ReproduceSubmitted(unittest.TestCase):
 
     def _check(self, run_dir, flags):
