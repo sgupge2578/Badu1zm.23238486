@@ -1,0 +1,72 @@
+[
+  {
+    "run": 1,
+    "ok": true,
+    "exit_code": 0,
+    "started_at": "2026-10-26T00:38:23+09:00",
+    "finished_at": "2026-10-26T00:40:56+09:00",
+    "n_api_calls": 3,
+    "response_models": [
+      "gpt-5.5-2026-04-23"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_unchanged": true
+  },
+  {
+    "run": 2,
+    "ok": true,
+    "exit_code": 0,
+    "started_at": "2026-10-26T00:40:56+09:00",
+    "finished_at": "2026-10-26T00:43:07+09:00",
+    "n_api_calls": 2,
+    "response_models": [
+      "gpt-5.5-2026-04-23"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_unchanged": true
+  },
+  {
+    "run": 3,
+    "ok": true,
+    "exit_code": 0,
+    "started_at": "2026-10-26T00:43:07+09:00",
+    "finished_at": "2026-10-26T00:45:18+09:00",
+    "n_api_calls": 2,
+    "response_models": [
+      "gpt-5.5-2026-04-23"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_unchanged": true
+  },
+  {
+    "run": 4,
+    "ok": true,
+    "exit_code": 0,
+    "started_at": "2026-10-26T00:45:18+09:00",
+    "finished_at": "2026-10-26T00:47:24+09:00",
+    "n_api_calls": 2,
+    "response_models": [
+      "gpt-5.5-2026-04-23"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_unchanged": true
+  },
+  {
+    "run": 5,
+    "ok": true,
+    "exit_code": 0,
+    "started_at": "2026-10-26T00:47:24+09:00",
+    "finished_at": "2026-10-26T00:49:34+09:00",
+    "n_api_calls": 2,
+    "response_models": [
+      "gpt-5.5-2026-04-23"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_unchanged": true
+  }
+]
