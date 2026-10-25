@@ -44,6 +44,7 @@ from ir_passthrough import (
     IRCopyError,
     append_divergence_log,
     divergence_log_entry,
+    json_kind,
     new_copy_check,
     now,
     run_ir_call,
@@ -1149,15 +1150,9 @@ def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], cli
     result = _parse_decomposition_v2(raw_pd, flags, generator_mode="llm", goal_elements=goal_elements)
     _postprocess(result, card, config, num_patterns, flags)
     v2["problem_decomposition"] = problem_decomposition_for_ir(result)
-    added, removed = _key_path_changes(raw_pd, v2["problem_decomposition"])
-    # ID の振り直しで値が変わった項目（対応は validation.ids.renumbered にある）
-    id_paths = {"pattern": "problem_decomposition.patterns[*].pattern_id",
-                "subproblem": "problem_decomposition.patterns[*].subproblems[*].subproblem_id"}
-    changed = sorted({id_paths[c["kind"]] for c in result.validation["ids"]["renumbered"]})
+    added, modified, removed = _diff_llm_output(raw_pd, v2["problem_decomposition"])
     post = divergence_log_entry(PROCESS_POSTPROCESS, "code", added, started_at=post_started,
-                                finished_at=now(), changed=changed)
-    if removed:
-        post["removed"] = removed
+                                finished_at=now(), modified=modified, removed=removed)
     append_divergence_log(v2, [
         divergence_log_entry(PROCESS_GOALS, "llm", [OBJECTIVE_ELEMENTS_PATH], call1),
         divergence_log_entry(PROCESS_DECOMPOSITION, "llm", ["problem_decomposition"], call2),
@@ -1167,29 +1162,42 @@ def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], cli
     return result
 
 
-def _key_paths(value: Any, prefix: str) -> set:
-    """値に含まれるキーの場所の集合（配列の要素は [*] でまとめる）。"""
-    out = set()
-    if isinstance(value, dict):
-        for k, v in value.items():
-            p = f"{prefix}.{k}"
-            out.add(p)
-            out |= _key_paths(v, p)
-    elif isinstance(value, list):
-        for v in value:
-            out |= _key_paths(v, prefix + "[*]")
-    return out
+def _diff_llm_output(raw: Any, final: Any) -> Tuple[List[str], List[str], List[str]]:
+    """LLM の出力（raw）と後処理の後（final）を比べ，(added, modified, removed) を返す。
 
+    * added: コードが追加した項目の場所。配列の要素は [*] でまとめ，追加した項目の中は数えない
+      （例: problem_decomposition.patterns[*].subproblems[*].linked_ir_items）
+    * modified: LLM が書いた値をコードが書き換えた場所。要素ごとに記録する
+      （ID の振り直し，scope_out の文字列をオブジェクトにする正規化，前後の空白の除去など。
+      例: problem_decomposition.patterns[1].subproblems[0].subproblem_id）
+    * removed: LLM が書いたが，正規化で除いた場所（要素ごと）
+    配列は位置で対応させる（正規化で無効な要素を除いた場合は，その後ろの要素がずれて記録される）。
+    書き換える前の値は，ir_copy_check.json の生の出力にある。
+    """
+    added: set = set()
+    modified: List[str] = []
+    removed: List[str] = []
 
-def _key_path_changes(raw: Any, final: Any) -> Tuple[List[str], List[str]]:
-    """後処理で増えた項目と，正規化で除かれた項目の場所（どちらも，親が同じ側にあるものは省く）。"""
-    before = _key_paths(raw, "problem_decomposition")
-    after = _key_paths(final, "problem_decomposition")
+    def walk(r: Any, f: Any, path: str, wild: str) -> None:
+        if isinstance(r, dict) and isinstance(f, dict):
+            for k, v in f.items():
+                if k in r:
+                    walk(r[k], v, f"{path}.{k}", f"{wild}.{k}")
+                else:
+                    added.add(f"{wild}.{k}")
+            removed.extend(f"{path}.{k}" for k in r if k not in f)
+        elif isinstance(r, list) and isinstance(f, list):
+            for i, v in enumerate(f):
+                if i < len(r):
+                    walk(r[i], v, f"{path}[{i}]", f"{wild}[*]")
+                else:
+                    added.add(f"{wild}[*]")
+            removed.extend(f"{path}[{i}]" for i in range(len(f), len(r)))
+        elif json_kind(r) != json_kind(f) or r != f:
+            modified.append(path)
 
-    def top(paths: set) -> List[str]:
-        return sorted(p for p in paths
-                      if not any(p != q and (p.startswith(q + ".") or p.startswith(q + "[")) for q in paths))
-    return top(after - before), top(before - after)
+    walk(raw, final, "problem_decomposition", "problem_decomposition")
+    return sorted(added), modified, removed
 
 
 def problem_decomposition_for_ir(result: ProblemDecompositionResultV2) -> Dict[str, Any]:

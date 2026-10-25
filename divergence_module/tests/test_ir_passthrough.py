@@ -100,7 +100,7 @@ def _sp(sid, goals):
             "objective": {"content": "c", "quotes": ["蔵書の所在が正しく記録され"]},
             "contradiction": {"quotes": [S1]}, "contradiction_note": "",
             "goal_elements": goals, "related_subproblem_ids": [], "scope_in": ["x"],
-            "scope_out": [], "overlaps": [],
+            "scope_out": ["扱わないこと"], "overlaps": [],
             "ir_evidence": [{"ir_item": "problem", "quote": "閉館後の作業が長引いている"}],
             "search_intent": "s", "constraints": [], "decomposition_axis": "ax"}
 
@@ -473,7 +473,18 @@ class PostProcess(unittest.TestCase):
         self.assertIn("problem_decomposition.validation", post["added"])
         self.assertIn("problem_decomposition.patterns[*].subproblems[*].linked_ir_items", post["added"])
         self.assertIn("problem_decomposition.patterns[*].subproblems[*].contradiction.content", post["added"])
-        self.assertEqual(post["changed"], ["problem_decomposition.patterns[*].subproblems[*].subproblem_id"])
+        # 追加と書き換えを分ける。scope_out の正規化（文字列 → オブジェクト）は追加ではなく書き換え
+        self.assertFalse([a for a in post["added"] if "scope_out" in a])
+        sp = "problem_decomposition.patterns[{}].subproblems[{}]"
+        ids = [sp.format(p, s) + ".subproblem_id" for p in (1, 2) for s in (0, 1)]
+        scope = [sp.format(p, s) + ".scope_out[0]" for p in (0, 1, 2) for s in (0, 1)]
+        self.assertEqual(sorted(post["modified"]), sorted(ids + scope))
+        self.assertEqual(post["removed"], [])
+        # 書き換える前の値は ir_copy_check.json の生の出力にある
+        raw = json.loads(self.check["calls"][1]["attempts"][0]["json_tries"][0]["raw"])
+        self.assertEqual(raw["problem_decomposition"]["patterns"][1]["subproblems"][0]["subproblem_id"], "SP-001")
+        self.assertEqual(self.out["problem_decomposition"]["patterns"][1]["subproblems"][0]["subproblem_id"],
+                         "SP-003")
 
 
 # --------------------------------------------------------------------------- #

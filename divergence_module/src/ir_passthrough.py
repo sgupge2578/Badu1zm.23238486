@@ -108,7 +108,7 @@ def format_path(path: Sequence[Any]) -> str:
     return out or "（全体）"
 
 
-def _kind(value: Any) -> str:
+def json_kind(value: Any) -> str:
     """JSON の型の名前。Python では 1 == 1.0 == True になるので，型を分けて比べるために使う。"""
     if value is None:
         return "null"
@@ -155,7 +155,7 @@ def compare_ir(expected: Any, actual: Any,
         mismatches.append({"path": format_path(path), "kind": kind, "expected": exp, "actual": act})
 
     def walk(exp: Any, act: Any, path: Path) -> None:
-        if _kind(exp) != _kind(act):
+        if json_kind(exp) != json_kind(act):
             add(path, "type", exp, act)
             return
         if isinstance(exp, dict):
@@ -285,14 +285,19 @@ def new_copy_check(config: AppConfig) -> Dict[str, Any]:
 def divergence_log_entry(process: str, by: str, added: List[str],
                          call_record: Optional[Dict[str, Any]] = None,
                          started_at: str = "", finished_at: str = "",
-                         changed: Optional[List[str]] = None) -> Dict[str, Any]:
+                         modified: Optional[List[str]] = None,
+                         removed: Optional[List[str]] = None) -> Dict[str, Any]:
     """divergence_log の 1 件。LLM の呼び出しなら call_record（run_ir_call の記録）から埋める。
 
     項目: 処理名・誰が追加したか（llm / code）・追加した項目の場所・モデル・試行回数・時刻。
+    コードの後処理では，追加（added）と分けて，LLM の出力を書き換えた場所（modified）と，
+    正規化で除いた場所（removed）も記録する（None なら項目を作らない）。
     """
     entry: Dict[str, Any] = {"process": process, "by": by, "added": added}
-    if changed:
-        entry["changed"] = changed
+    if modified is not None:
+        entry["modified"] = modified
+    if removed is not None:
+        entry["removed"] = removed
     if call_record is not None:
         response_models = [t.get("response_model") for a in call_record["attempts"]
                            for t in a["json_tries"] if t.get("response_model")]
