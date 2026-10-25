@@ -1,0 +1,14 @@
+[
+  {
+    "version": "v2c7",
+    "run": 1,
+    "ok": true,
+    "exit_code": 0,
+    "started_at": "2026-10-22T15:56:31+09:00",
+    "finished_at": "2026-10-22T15:58:38+09:00",
+    "n_api_calls": 2,
+    "response_models": [
+      "gpt-5.5-2026-04-23"
+    ]
+  }
+]
