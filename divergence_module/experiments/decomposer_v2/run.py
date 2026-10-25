@@ -32,7 +32,8 @@ N_TRIALS = 5
 VERSIONS = [
     # (版, main.py に渡す引数)
     ("v1", ["--decomposition-prompt", "subir"]),
-    ("v2", ["--decomposition-prompt", "v2"]),
+    # 提出済みの第2版（2026-10-19）は C7・IRW の追加より前に実行したので，再現には両方を無効にする
+    ("v2", ["--decomposition-prompt", "v2", "--v2-disable", "IRW,C7"]),
 ]
 ENV = {"DECOMPOSITION_MODEL": "gpt-5.5", "DECOMPOSITION_TEMPERATURE": "default"}
 

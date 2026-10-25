@@ -28,8 +28,8 @@ def main() -> int:
     with open(os.path.join(run1, "problem_decomposition.json"), encoding="utf-8") as f:
         data = json.load(f)
     elements = data["ir_analysis"]["objective_elements"]
-    # run1 は C7 の追加（2026-10-21）より前に実行したので，C7 を無効にして再構成する
-    flags = V2Flags(c7=False)
+    # run1 は C7（2026-10-21）・IRW（2026-10-26）の追加より前に実行したので，両方を無効にして再構成する
+    flags = V2Flags(c7=False, irw=False)
     s1, u1 = build_goal_prompt(card, flags)
     s2, u2 = build_decomposition_prompt(card, 3, flags, elements)
     with open(os.path.join(run1, "calls.json"), encoding="utf-8") as f:

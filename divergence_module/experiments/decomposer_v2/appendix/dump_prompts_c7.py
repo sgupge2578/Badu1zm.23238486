@@ -63,12 +63,12 @@ def main() -> int:
     with open(os.path.join(run1, "calls.json"), encoding="utf-8") as f:
         calls = json.load(f)["calls"]
     first_output = json.loads(calls[0]["content"])
-    flags = V2Flags()
+    flags = V2Flags(irw=False)
     elements = _parse_elements(first_output.get("objective_elements"), flags.c1b)
 
     s1, u1 = build_goal_prompt(card, flags)
     s2, u2 = build_decomposition_prompt(card, 3, flags, elements)
-    old_flags = V2Flags(c7=False)
+    old_flags = V2Flags(c7=False, irw=False)
     s1_old, u1_old = build_goal_prompt(card, old_flags)
     s2_old, u2_old = build_decomposition_prompt(card, 3, old_flags, elements)
 

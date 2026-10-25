@@ -24,7 +24,8 @@ run.RUNS = os.path.join(HERE, "runs_c7")
 def main() -> int:
     os.chdir(run.ROOT)
     os.environ.update(run.ENV)
-    trial = run.run_trial("v2c7", ["--decomposition-prompt", "v2"], 1)
+    # 10-22 の実行は IRW の追加より前なので，再現には IRW を無効にする
+    trial = run.run_trial("v2c7", ["--decomposition-prompt", "v2", "--v2-disable", "IRW"], 1)
     if trial:
         os.makedirs(run.RUNS, exist_ok=True)
         with open(os.path.join(run.RUNS, "trials.json"), "w", encoding="utf-8") as f:
