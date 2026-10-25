@@ -46,11 +46,13 @@ IR を入力として、**利用者の問題意識との整合性を保ちなが
       1. IR（v0）: IR ファイルのレコードを JSON のまま、加工せずに渡す（箇条書きへの変換はやめる）。
       2. 呼び出し 1（LLM）: IR 全体を出力する。objective_card の中に objective_elements を追加する。
       3. 照合（コード）→ IR（v1）
+         - 補助情報の追加（コード、2026-10-26 追記）: objective_card に contradiction_sentences を追加する
       4. 呼び出し 2（LLM）: IR 全体を出力する。最上位に problem_decomposition を追加する。中身は、現在 LLM が出力している項目だけとする。
       5. 照合（コード）
       6. 後処理（コード）: ID の振り直し、linked_ir_items、引用の照合結果など、現在コードが行っている処理の結果を problem_decomposition に追加する。divergence_log に記録する。
       7. 保存: IR（v2）の JSON と、現在と同じ形式の problem_decomposition.md（IR（v2）からコードで作る）。
-    - **入力:** 呼び出し 1・2 とも、IR のレコード全体（session_id・revision・stage・objective_card・log・refs）を JSON で渡す。contradiction の文の一覧（C5）は IR に入れず、プロンプトの補助として渡す（IR から機械的に作るもので、新しい情報ではないため）。
+    - **入力:** 呼び出し 1・2 とも、IR のレコード全体（session_id・revision・stage・objective_card・log・refs）を JSON で渡す。contradiction の文の一覧（C5）は、呼び出し 1 の照合の後、呼び出し 2 の前にコードが objective_card.contradiction_sentences（contradiction の横）として IR に追加してから渡す。値は contradiction を句点で区切った文の配列。呼び出し 2 のプロンプトの「# contradiction の文」の節はなくし、contradiction の quotes はこの一覧から 1 文ずつそのまま選ばせる。呼び出し 2 の照合の期待値は、一覧を追加した後の IR とする。この追加は divergence_log にコードによる追加として記録し、後処理の検証はこの一覧を参照する（同じ一覧を 2 か所で別々に作らない）。（2026-10-26 改訂。当初は IR に入れずプロンプトの補助として渡していた。その方式での 5 回の実行の記録は `divergence_module/experiments/decomposer_irw/runs/`）
+    - **原則（2026-10-26 追記）:** LLM 呼び出しの入力は IR だけとする。IR から機械的に作る補助情報も、コードが IR に追加してから渡す。後の工程は前の工程が出力した IR を入力にするため、情報が IR の外に分かれると、後の工程に渡す情報が複雑になるため。
     - **照合:** 出力を JSON として読み込み、受け取った IR の全項目が一字一句一致するかを確かめる。正規化はしない。配列は順番も一致すること。追加してよい項目（呼び出し 1 は objective_card.objective_elements、呼び出し 2 は problem_decomposition）以外の項目の増減は不一致とする。
     - **不一致のとき:** 決まった回数だけ再試行し、それでも一致しなければエラーで終了する。元の値での上書きや、食い違ったままの使用はしない。再試行の回数は、JSON 生成の再試行（`LLM_MAX_JSON_RETRIES`）とは別に設定する。
     - **記録:** 全試行の生の出力、食い違った項目（場所・元の値・出力された値）、何回目に成功したか、finish_reason を保存する。「IR を写せたか」と「目標の要素・分割の質」を分けて記録する。
