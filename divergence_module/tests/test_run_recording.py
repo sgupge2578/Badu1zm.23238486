@@ -111,7 +111,7 @@ class RunTrialTest(unittest.TestCase):
         self.tmp.cleanup()
 
     def test_calls_json_has_full_prompts(self):
-        trial = run.run_trial("v2", ["--decomposition-prompt", "v2"], 1)
+        trial = run.run_trial("v2", ["--decomposition-prompt", "v2", "--v2-disable", "IRW"], 1)
         self.assertTrue(trial["ok"], trial)
         with open(os.path.join(self.tmp.name, "v2", "run1", "calls.json"), encoding="utf-8") as f:
             calls = json.load(f)["calls"]

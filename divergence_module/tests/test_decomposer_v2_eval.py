@@ -119,7 +119,7 @@ def _cfg():
 def make_runs(tmp):
     """合成の分割結果を runs/v1/run1, runs/v2/run1 に保存し，失敗した試行 v2/run2 も作る。"""
     r1 = v1.decompose_problem(CARD, FakeClient([V1_RESP]), _cfg(), 2, "subir")
-    r2 = v2.decompose_problem_v2(CARD, FakeClient([V2_GOALS, V2_RESP]), _cfg(), 2, v2.V2Flags())
+    r2 = v2.decompose_problem_v2(CARD, FakeClient([V2_GOALS, V2_RESP]), _cfg(), 2, v2.V2Flags(irw=False))
     runs = os.path.join(tmp, "runs")
     for ver, r in (("v1", r1), ("v2", r2)):
         d = os.path.join(runs, ver, "run1")

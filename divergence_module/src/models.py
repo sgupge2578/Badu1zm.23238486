@@ -350,6 +350,8 @@ class ProblemDecompositionResultV2(ProblemDecompositionResult):
     """第2版の問題分割結果。flags（V2Flags の dict）に従って出力の項目を選ぶ。"""
 
     flags: Dict[str, bool] = field(default_factory=dict)
+    # IRW: 問題分割の後の IR（v2。ir_decomposed.json に保存するもの）。to_dict には含めない
+    ir_record: Dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> Dict[str, Any]:
         d = super().to_dict()

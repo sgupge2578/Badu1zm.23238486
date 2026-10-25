@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import json
 import os
-from typing import List, Optional
+from typing import Any, List, Optional
 
 from models import (
     DecompositionPattern,
@@ -336,6 +336,15 @@ def write_decomposition_markdown(
 
     with open(path, "w", encoding="utf-8") as f:
         f.write(_decomposition_to_md(decomposition))
+
+
+def write_json_file(data: Any, path: str) -> None:
+    """dict などをそのまま JSON で保存する（IRW の IR（v2）と照合の記録に使う）。"""
+
+    _ensure_dir(path)
+
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
 
 
 def write_decomposition(

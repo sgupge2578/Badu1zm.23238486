@@ -65,7 +65,8 @@ from pattern_selector import select_pattern, PatternSelectionError  # noqa: E402
 from idea_seed_extractor import extract_idea_seeds    # noqa: E402
 from idea_generator import generate_ideas             # noqa: E402
 from output_writer import (                           # noqa: E402
-    write_outputs, write_decomposition, write_keyword_plan,
+    write_outputs, write_decomposition, write_decomposition_markdown, write_json_file,
+    write_keyword_plan,
 )
 from models import GeneratedIdeas, KeywordPlan         # noqa: E402
 from llm_client import build_client, LLMError          # noqa: E402
@@ -73,7 +74,8 @@ from problem_decomposer import (                       # noqa: E402
     decompose_problem, ProblemDecompositionError,
 )
 from problem_decomposer_v2 import (                    # noqa: E402
-    decompose_problem_v2, load_any_decomposition_json, pattern_for_downstream, V2Flags,
+    decompose_problem_v2, decomposition_from_ir, load_any_decomposition_json,
+    pattern_for_downstream, V2Flags,
 )
 
 
@@ -85,6 +87,8 @@ _OUTPUT_FILES = {
     "out_md": "generated_ideas.md",
     "out_decomposition_json": "problem_decomposition.json",
     "out_decomposition_md": "problem_decomposition.md",
+    "out_ir_json": "ir_decomposed.json",
+    "out_ir_copy_check": "ir_copy_check.json",
     "out_keywords_json": "keyword_plan.json",
     "out_keywords_md": "keyword_plan.md",
 }
@@ -134,6 +138,12 @@ def parse_args(argv=None) -> argparse.Namespace:
                    help="問題分割結果のJSON出力先（既定: <out-dir>/problem_decomposition.json）")
     p.add_argument("--out-decomposition-md", default=None,
                    help="問題分割結果のMarkdown出力先（既定: <out-dir>/problem_decomposition.md）")
+    # 第2版の IRW（案B）では，問題分割の結果を IR（v2）として保存する（problem_decomposition.json は書かない）
+    p.add_argument("--out-ir-json", default=None,
+                   help="IRW で問題分割の後の IR（v2）の出力先（既定: <out-dir>/ir_decomposed.json）")
+    p.add_argument("--out-ir-copy-check", default=None,
+                   help="IRW で照合の記録（全試行の生の出力と照合の結果）の出力先"
+                        "（既定: <out-dir>/ir_copy_check.json）")
     p.add_argument("--out-keywords-json", default=None,
                    help="検索語生成結果のJSON出力先（既定: <out-dir>/keyword_plan.json）")
     p.add_argument("--out-keywords-md", default=None,
@@ -159,7 +169,8 @@ def parse_args(argv=None) -> argparse.Namespace:
                    help="問題分割のプロンプトの版。subir=第1版：部分問題を小さなIRとして出力（既定）/ "
                         "legacy=2026-10-14 までのプロンプト（比較用）/ v2=第2版（problem_decomposer_v2）")
     p.add_argument("--v2-disable", default="",
-                   help="第2版で無効にする変更点（カンマ区切り。C1a,C1b,C2,C3,C4,C5,C6,C7）。既定はすべて有効")
+                   help="第2版で無効にする変更点（カンマ区切り。C1a,C1b,C2,C3,C4,C5,C6,C7,IRW）。"
+                        "既定はすべて有効。提出済みの第2版の再現は IRW,C7")
     p.add_argument("--include-integration", action="store_true",
                    help="第2版の出力で、統合課題も後段（検索語の生成）へ渡す。既定は渡さない。"
                         "第2版以外の出力には影響しない")
@@ -248,6 +259,8 @@ def main(argv=None) -> int:
     # どちらも KeywordPlan にまとめ、検索語と部分問題の対応を保存する。
     decomposition = None
     pattern = None
+    # IRW の照合の記録（IRW のときだけ使う。失敗しても保存する）
+    copy_check = None
     if args.condition == "C":
         # 3. 問題分割
         # 検索語をいきなり作らず、まず IR を複数パターンの部分問題へ分割する。
@@ -259,12 +272,17 @@ def main(argv=None) -> int:
                 decomposition = load_any_decomposition_json(args.decomposition_json)
                 decomposition_source = args.decomposition_json
             elif args.decomposition_prompt == "v2":
+                flags = V2Flags.from_disabled(args.v2_disable.split(","))
+                if flags.irw:
+                    copy_check = {}
                 decomposition = decompose_problem_v2(
                     card,
                     client=client,
                     config=config,
                     num_patterns=3,
-                    flags=V2Flags.from_disabled(args.v2_disable.split(",")),
+                    flags=flags,
+                    ir_record=ir.raw if flags.irw else None,
+                    copy_check=copy_check,
                 )
                 decomposition_source = "generated"
             else:
@@ -278,6 +296,9 @@ def main(argv=None) -> int:
                 decomposition_source = "generated"
         except ProblemDecompositionError as exc:
             print(f"[エラー] 問題分割失敗:\n{exc}", file=sys.stderr)
+            if copy_check:
+                write_json_file(copy_check, args.out_ir_copy_check)
+                print(f"[info] 照合の記録を保存: {args.out_ir_copy_check}", file=sys.stderr)
             return 1
 
         print(
@@ -305,19 +326,33 @@ def main(argv=None) -> int:
                 if "quote_sources" in v:
                     qs = v["quote_sources"]
                     print(f"[info] 検証: 引用の組 {qs['ok']}/{qs['total']} 件が指定の項目で見つかった")
+                for call in (copy_check or {}).get("calls", []):
+                    print(f"[info] IR の写し（{call['process']}）: {call['success_attempt']} 回目で一致"
+                          f"（{call['model']}）")
 
         # 3b. 問題分割結果の保存
         # 企画案とは別ファイルに残し、分割の妥当性を単独でレビューできるようにする。
         # 読み込んだ場合も、この実行で使った分割として outputs/ に残す。
-        write_decomposition(
-            decomposition,
-            json_path=args.out_decomposition_json,
-            md_path=args.out_decomposition_md,
-        )
-        print(
-            f"[info] 問題分割結果を保存: "
-            f"{args.out_decomposition_json}, {args.out_decomposition_md}"
-        )
+        if copy_check is not None:
+            # IRW: IR（v2）と照合の記録を保存し，md は IR（v2）から作る
+            write_json_file(decomposition.ir_record, args.out_ir_json)
+            write_json_file(copy_check, args.out_ir_copy_check)
+            write_decomposition_markdown(decomposition_from_ir(decomposition.ir_record),
+                                         args.out_decomposition_md)
+            print(
+                f"[info] 問題分割の後の IR を保存: {args.out_ir_json}, {args.out_decomposition_md}"
+                f"（照合の記録: {args.out_ir_copy_check}）"
+            )
+        else:
+            write_decomposition(
+                decomposition,
+                json_path=args.out_decomposition_json,
+                md_path=args.out_decomposition_md,
+            )
+            print(
+                f"[info] 問題分割結果を保存: "
+                f"{args.out_decomposition_json}, {args.out_decomposition_md}"
+            )
 
         if args.stop_after == "decomposition":
             print("[完了] --stop-after decomposition のため、問題分割の保存までで終了します。")

@@ -395,7 +395,8 @@ class FlagSwitches(unittest.TestCase):
                          contradiction={"quotes": [S2]}),
                  ]}]
         client = FakeClient([{"objective_elements": EL_V2}, _resp(pats)])
-        r = v2.decompose_problem_v2(card, client, _config(), 1, V2Flags())
+        # IRW より前の全フラグ有効（IRW は tests/test_ir_passthrough.py で確かめる）
+        r = v2.decompose_problem_v2(card, client, _config(), 1, V2Flags(irw=False))
         self.assertEqual(len(client.calls), 2)
         with tempfile.TemporaryDirectory() as tmp:
             jp = os.path.join(tmp, "d.json")
@@ -421,7 +422,8 @@ class NoIRTermsInPrompt(unittest.TestCase):
 
     def test_v2_prompts_do_not_contain_ir_1215_terms(self):
         card = _neutral_card()
-        variants = [V2Flags()] + [_only(n.lower()) for n in v2.FLAG_NAMES]
+        # IRW のプロンプトは tests/test_ir_passthrough.py で確かめる（IR のレコード全体が要るため）
+        variants = [V2Flags(irw=False)] + [_only(n.lower()) for n in v2.FLAG_NAMES if n != "IRW"]
         for flags in variants:
             texts = list(v2.build_goal_prompt(card, flags))
             texts += list(v2.build_decomposition_prompt(card, 3, flags,

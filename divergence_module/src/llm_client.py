@@ -14,7 +14,8 @@ from __future__ import annotations
 
 import json
 import re
-from typing import Any, List, Optional
+from dataclasses import dataclass
+from typing import Any, Callable, Dict, List, Optional
 
 from config import AppConfig
 
@@ -46,6 +47,16 @@ def build_client(config: AppConfig):
     return OpenAI(**kwargs)
 
 
+@dataclass
+class ChatResult:
+    """1 往復のチャット補完の結果。本文のほか，出力が途中で切れたかを確かめるための情報を持つ。"""
+
+    content: str
+    finish_reason: Optional[str] = None
+    model: Optional[str] = None
+    usage: Optional[Dict[str, Any]] = None
+
+
 def chat(client, config: AppConfig, system: str, user: str,
          force_json: bool = False) -> str:
     """1 往復のチャット補完を行い、本文テキストを返す。
@@ -54,6 +65,12 @@ def chat(client, config: AppConfig, system: str, user: str,
     互換 API がこのパラメータに未対応の場合は例外になる。その場合は
     response_format を外して自動的に再試行する（互換性の確保）。
     """
+    return chat_with_meta(client, config, system, user, force_json).content
+
+
+def chat_with_meta(client, config: AppConfig, system: str, user: str,
+                   force_json: bool = False) -> ChatResult:
+    """chat() と同じ呼び出しを行い、本文に加えて finish_reason・応答のモデル・usage を返す。"""
     if client is None:
         raise LLMError("LLM クライアントが None です（API キー未設定）。")
 
@@ -84,7 +101,14 @@ def chat(client, config: AppConfig, system: str, user: str,
             raise LLMError(_describe_call_error(exc2, config)) from exc2
 
     # content が None で返るモデルもあるため空文字に正規化する
-    return resp.choices[0].message.content or ""
+    choice = resp.choices[0]
+    usage = getattr(resp, "usage", None)
+    return ChatResult(
+        content=choice.message.content or "",
+        finish_reason=getattr(choice, "finish_reason", None),
+        model=getattr(resp, "model", None),
+        usage=usage.model_dump() if hasattr(usage, "model_dump") else None,
+    )
 
 
 def _describe_call_error(exc: Exception, config: AppConfig) -> str:
@@ -137,7 +161,7 @@ def _extract_outermost(text: str, open_ch: str, close_ch: str) -> Optional[str]:
     return None
 
 
-def parse_json(text: str) -> Any:
+def parse_json(text: str, object_pairs_hook: Optional[Callable[[List[Any]], Any]] = None) -> Any:
     """LLM 出力テキストから JSON をできる限り頑健に取り出してパースする。
 
     アルゴリズム（3 段階で緩やかに救済する）:
@@ -145,28 +169,37 @@ def parse_json(text: str) -> Any:
         2. 失敗したら最外のオブジェクト {...} を切り出して再試行する
         3. それも失敗したら最外の配列 [...] を切り出して再試行する
     いずれも失敗した場合のみ LLMError を送出する（呼び出し側が再試行できる）。
+    object_pairs_hook は json.loads にそのまま渡す（重複したキーを見つけたい場合など）。
     """
     cleaned = _strip_fences(text)
     # 1) そのまま
     try:
-        return json.loads(cleaned)
+        return json.loads(cleaned, object_pairs_hook=object_pairs_hook)
     except json.JSONDecodeError:
         pass
     # 2) 最外のオブジェクト {...}
     obj = _extract_outermost(cleaned, "{", "}")
     if obj:
         try:
-            return json.loads(obj)
+            return json.loads(obj, object_pairs_hook=object_pairs_hook)
         except json.JSONDecodeError:
             pass
     # 3) 最外の配列 [...]
     arr = _extract_outermost(cleaned, "[", "]")
     if arr:
         try:
-            return json.loads(arr)
+            return json.loads(arr, object_pairs_hook=object_pairs_hook)
         except json.JSONDecodeError:
             pass
     raise LLMError("LLM 出力から有効な JSON を抽出できませんでした。")
+
+
+# JSON として読めなかったときに user プロンプトへ足す文
+JSON_RETRY_NOTE = (
+    "\n\n# 重要\n直前の出力は有効な JSON として解析できませんでした。"
+    "前置き・後置き・コードフェンス・説明文を一切付けず、"
+    "指定スキーマに厳密一致する JSON オブジェクトのみを出力してください。"
+)
 
 
 def chat_json(client, config: AppConfig, system: str, user: str) -> Any:
@@ -186,10 +219,5 @@ def chat_json(client, config: AppConfig, system: str, user: str) -> Any:
         except LLMError as exc:
             last_err = exc
             # 再試行時は「JSON のみで返す」よう強く促す
-            cur_user = (
-                user
-                + "\n\n# 重要\n直前の出力は有効な JSON として解析できませんでした。"
-                + "前置き・後置き・コードフェンス・説明文を一切付けず、"
-                + "指定スキーマに厳密一致する JSON オブジェクトのみを出力してください。"
-            )
+            cur_user = user + JSON_RETRY_NOTE
     raise LLMError(f"JSON 生成に {attempts} 回失敗しました: {last_err}")

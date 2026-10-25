@@ -15,6 +15,9 @@ OpenAI 互換 API を想定しているため、以下を環境変数で受け�
     DECOMPOSITION_MODEL / DECOMPOSITION_TEMPERATURE :
                        問題分割だけに使うモデル名と温度（省略時 OPENAI_MODEL / LLM_TEMPERATURE）。
                        温度の "default" の扱いは KEYWORD_TEMPERATURE と同じ
+    LLM_MAX_JSON_RETRIES : JSON として読めなかったときの再試行回数（省略時 2）
+    IR_COPY_MAX_RETRIES  : 問題分割の IRW で，出力が入力の IR を一字一句写せていなかったときの
+                       再試行回数（省略時 2）。LLM_MAX_JSON_RETRIES とは別に数える
 
 API キーが無くてもパイプライン自体は通せるよう、use_llm フラグで分岐する。
 """
@@ -62,6 +65,8 @@ class AppConfig:
     decomposition_temperature_is_default: bool = False
     # JSON 生成失敗時の再試行回数
     max_json_retries: int = 2
+    # IRW で，出力が入力の IR を写せていなかったときの再試行回数（JSON の再試行とは別）
+    ir_copy_max_retries: int = 2
     # CiNii Research OpenSearch API のアプリケーションID（自動検索モードで必須）
     cinii_app_id: Optional[str] = None
 
@@ -145,6 +150,11 @@ def load_config() -> AppConfig:
     except ValueError:
         max_json_retries = 2
 
+    try:
+        ir_copy_max_retries = int(os.getenv("IR_COPY_MAX_RETRIES") or "2")
+    except ValueError:
+        ir_copy_max_retries = 2
+
     # 工程別の温度: 未設定なら全体の温度、"default" なら API の既定値、数値ならその値
     keyword_temperature, keyword_temperature_is_default = _read_stage_temperature(
         "KEYWORD_TEMPERATURE")
@@ -163,5 +173,6 @@ def load_config() -> AppConfig:
         decomposition_temperature=decomposition_temperature,
         decomposition_temperature_is_default=decomposition_temperature_is_default,
         max_json_retries=max_json_retries,
+        ir_copy_max_retries=ir_copy_max_retries,
         cinii_app_id=os.getenv("CINII_APP_ID") or None,
     )

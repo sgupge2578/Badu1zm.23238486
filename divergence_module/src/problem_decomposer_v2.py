@@ -20,6 +20,14 @@ problem_decomposer_v2.py
     C7  （C1a のとき）1 回目の出力の目標の要素を，箇条書きにせず JSON のまま 2 回目の入力に入れる
         （2026-10-21 追加。1 回目の出力と 2 回目の入力で形式がそろっていなかったため。
         引用 quotes も渡す。無効にすると，提出済みの第2版と同じ箇条書き・引用なしの入力になる）
+    IRW （C1a のとき）IR のレコード全体を JSON のまま渡し，情報を追加した IR 全体を出力させる
+        （設計の中心となる考え方 15，案B，2026-10-26 決定）。呼び出し 1 は objective_card に
+        objective_elements を，呼び出し 2 は最上位に problem_decomposition を追加する。
+        出力が受け取った IR を一字一句写しているかをコードで照合し（ir_passthrough），
+        一致しなければ再試行し，それでも一致しなければエラーで終了する。後処理の結果も
+        problem_decomposition に入れ，divergence_log に記録する。C7 はこの方式に吸収する
+        （IRW が有効なときは C7 を使わない。目標の要素は IR の中で渡るため）。
+        提出済みの第2版を再現するには IRW と C7 を無効にする（--v2-disable IRW,C7）
 
 依存関係と統合の条件（dependencies・integration_conditions）は第3版で扱うので，ここには入れない。
 """
@@ -28,10 +36,18 @@ from __future__ import annotations
 
 import copy
 import json
-from dataclasses import asdict, dataclass, fields
+from dataclasses import asdict, dataclass, fields, replace
 from typing import Any, Dict, List, Optional, Tuple
 
 from config import AppConfig
+from ir_passthrough import (
+    IRCopyError,
+    append_divergence_log,
+    divergence_log_entry,
+    new_copy_check,
+    now,
+    run_ir_call,
+)
 from llm_client import LLMError, chat_json
 from models import (
     IR_ANALYSIS_NOTE,
@@ -61,11 +77,16 @@ from problem_decomposer import (
 
 
 PROMPT_VERSION = "v2"
-FLAG_NAMES = ("C1a", "C1b", "C2", "C3", "C4", "C5", "C6", "C7")
+FLAG_NAMES = ("C1a", "C1b", "C2", "C3", "C4", "C5", "C6", "C7", "IRW")
 # 統合課題は 1 パターンに最大 1 つ（C4）
 MAX_INTEGRATION = 1
 # C6 で linked_ir_items を並べる順（IR の項目順）
 IR_ITEM_ORDER = ("target_user", "problem", "contradiction", "objective", "value", "background", "extras")
+# IRW: divergence_log の処理名と，IR(v2) の problem_decomposition.ir_analysis に書く目標の要素の場所
+PROCESS_GOALS = "problem_decomposition/goal_elements"
+PROCESS_DECOMPOSITION = "problem_decomposition/decomposition"
+PROCESS_POSTPROCESS = "problem_decomposition/postprocess"
+OBJECTIVE_ELEMENTS_PATH = "objective_card.objective_elements"
 
 
 @dataclass
@@ -80,6 +101,7 @@ class V2Flags:
     c5: bool = True
     c6: bool = True
     c7: bool = True
+    irw: bool = True
 
     @classmethod
     def all_off(cls) -> "V2Flags":
@@ -268,6 +290,22 @@ def _format_contradiction_sentences(card: ObjectiveCard) -> str:
     return "\n".join(lines)
 
 
+def _format_ir_json(ir_record: Dict[str, Any]) -> str:
+    """IRW: IR のレコード全体を，加工せずに JSON の文字列にする。"""
+    return json.dumps(ir_record, ensure_ascii=False, indent=2)
+
+
+def _require_ir_record(flags: V2Flags, ir_record: Optional[Dict[str, Any]]) -> None:
+    if flags.irw and ir_record is None:
+        raise ProblemDecompositionError(
+            "IRW では IR のレコード全体（ir_record）が必要です。"
+            "IRW を使わない場合は --v2-disable IRW を指定してください。")
+
+
+IR_COPY_RULE = ("- 入力IRの JSON を，一字一句変えずにすべて出力してください。"
+                "値の書き換え・項目の削除・並べ替え・要約はしないでください。")
+
+
 def _element_schema(c1b: bool) -> str:
     if c1b:
         return ('{"id": "G1", "content": "目標の要素の内容", "conditions": ["達成条件"], '
@@ -275,16 +313,23 @@ def _element_schema(c1b: bool) -> str:
     return '{"id": "G1", "element": "目標の要素", "quote": "objective からの引用"}'
 
 
-def build_goal_prompt(card: ObjectiveCard, flags: V2Flags) -> Tuple[str, str]:
-    """C1a: 1 回目の呼び出し（目標の要素の取り出し）の system / user プロンプト。"""
+def build_goal_prompt(card: ObjectiveCard, flags: V2Flags,
+                      ir_record: Optional[Dict[str, Any]] = None) -> Tuple[str, str]:
+    """C1a: 1 回目の呼び出し（目標の要素の取り出し）の system / user プロンプト。
+
+    IRW では，入力IR を ir_record（レコード全体）の JSON にし，IR 全体に objective_elements を
+    追加して出力させる。IRW が無効なら ir_record は使わない（文字列は IRW 追加前と同じ）。
+    """
+    _require_ir_record(flags, ir_record)
     if flags.c1b:
         step = ("1. objective を読み，目標の要素に分けてください。分け方は「目標の要素の定義」に従ってください。")
     else:
         step = ("1. objective を読み，並列に書かれている要素（達成したい状態の要素）に分けてください。\n"
                 "   各要素に ID（G1, G2, …）を付け，objective の原文から該当する部分をそのまま引用してください。")
     quote_name = "quotes" if flags.c1b else "quote"
+    ir_text = _format_ir_json(ir_record) if flags.irw else _format_ir(card)
     parts = [
-        f"# 入力IR\n{_format_ir(card)}\n",
+        f"# 入力IR\n{ir_text}\n",
         "# 手順\n"
         f"{step}\n"
         "2. この依頼では，部分問題への分割は行いません。目標の要素の取り出しだけを行ってください。\n",
@@ -297,40 +342,71 @@ def build_goal_prompt(card: ObjectiveCard, flags: V2Flags) -> Tuple[str, str]:
         "要約・言い換え・省略記号（…）は使わないでください。\n"
         "- 企画案・アプリ案・解決策（特定の手段・製品・機能）を書かないでください。\n"
     )
-    parts.append(
-        "# 出力JSONスキーマ\n"
-        "{\n"
-        '  "objective_elements": [\n'
-        f"    {_element_schema(flags.c1b)}\n"
-        "  ]\n"
-        "}\n"
-    )
+    if flags.irw:
+        parts.append(
+            "# 出力の作り方\n"
+            f"{IR_COPY_RULE}\n"
+            "- そのうえで，objective_card の中に objective_elements を追加してください。"
+            "追加するのはこの項目だけです。\n"
+        )
+        parts.append(
+            "# 出力JSONスキーマ\n"
+            "{\n"
+            '  "（入力IRの最上位の項目）": "（入力IRと同じ値）",\n'
+            '  "objective_card": {\n'
+            '    "（入力IRの objective_card の項目）": "（入力IRと同じ値）",\n'
+            '    "objective_elements": [\n'
+            f"      {_element_schema(flags.c1b)}\n"
+            "    ]\n"
+            "  }\n"
+            "}\n"
+        )
+    else:
+        parts.append(
+            "# 出力JSONスキーマ\n"
+            "{\n"
+            '  "objective_elements": [\n'
+            f"    {_element_schema(flags.c1b)}\n"
+            "  ]\n"
+            "}\n"
+        )
     parts.append("# 出力\n上記スキーマに従うJSONオブジェクトのみを出力してください。\n")
     return SYSTEM_GOALS, "\n".join(parts)
 
 
 def build_decomposition_prompt(card: ObjectiveCard, num_patterns: int, flags: V2Flags,
-                               goal_elements: Optional[List[Dict[str, Any]]] = None
+                               goal_elements: Optional[List[Dict[str, Any]]] = None,
+                               ir_record: Optional[Dict[str, Any]] = None
                                ) -> Tuple[str, str]:
     """問題分割の呼び出しの system / user プロンプト。
 
     すべてのフラグを無効にすると，第1版（problem_decomposer._build_prompt_subir）と
     同じ文字列になる。C1a が有効なときは，goal_elements（1 回目の出力）を入力に加える。
+    IRW では，入力IR を ir_record（1 回目の出力の IR。objective_elements を含む）の JSON にし，
+    「目標の要素」の節は入れない。IR 全体に problem_decomposition を追加して出力させる。
     """
+    _require_ir_record(flags, ir_record)
+    irw = flags.irw
     c1a, c1b, c2, c3, c4, c5, c6 = (flags.c1a, flags.c1b, flags.c2, flags.c3,
                                     flags.c4, flags.c5, flags.c6)
     if c1a and goal_elements is None:
         raise ProblemDecompositionError("C1a では目標の要素（1 回目の出力）が必要です。")
 
     # ---- 入力 ----
-    head = f"# 入力IR\n{_format_ir(card)}\n"
+    head = f"# 入力IR\n{_format_ir_json(ir_record) if irw else _format_ir(card)}\n"
     if c5:
         head += "\n" + _format_contradiction_sentences(card) + "\n"
-    if c1a:
+    if c1a and not irw:
         head += "\n" + _format_goal_elements(goal_elements or [], c1b, flags.c7) + "\n"
 
     # ---- 手順 ----
-    if c1a and flags.c7:
+    if c1a and irw:
+        fields_text = ("ID・内容・達成条件・引用（id・content・conditions・quotes）" if c1b
+                       else "ID・要素・引用（id・element・quote）")
+        step1 = (f"1. 入力IRの {OBJECTIVE_ELEMENTS_PATH} は，objective から取り出した目標の要素です。"
+                 f"{fields_text}を変えずに使ってください。\n"
+                 "   目標の要素を足したり，まとめたり，分けたりしないでください。")
+    elif c1a and flags.c7:
         fields_text = ("ID・内容・達成条件・引用（id・content・conditions・quotes）" if c1b
                        else "ID・要素・引用（id・element・quote）")
         step1 = ("1. 「目標の要素」は，objective から取り出したもの（JSON）です。"
@@ -378,6 +454,10 @@ IRの内容に合うものを選び，複数の分割パターンが同じ構造
 - 問題が起きる場面・時間・手順の違い
 - problem や explanations に書かれた原因・背景の違い
 """
+    if irw:
+        # JSON の入力には「explanations」という名前の節がないため，根拠の記述と言い換える
+        viewpoints = viewpoints.replace("- problem や explanations に",
+                                        "- problem や根拠の記述（各項目の explanation）に")
 
     # ---- 部分問題の項目 ----
     items: List[str] = ["# 部分問題の項目"]
@@ -456,11 +536,14 @@ IRの内容に合うものを選び，複数の分割パターンが同じ構造
         rules += [
             "- ir_evidence と viewpoint_evidence の ir_item には，引用した記述が書かれているIRの項目名"
             "（target_user・problem・contradiction・objective・value・background のいずれか）を書いてください。",
-            "  explanations から引用した場合は，その記述が属する項目名を書いてください。",
+            ("  根拠の記述（objective_card の各項目の explanation）から引用した場合は，"
+             "その記述が属する項目名を書いてください。" if irw
+             else "  explanations から引用した場合は，その記述が属する項目名を書いてください。"),
             "- linked_ir_items は書かないでください（引用からプログラムで決めます）。",
         ]
     rules += [
-        "- target_user・value・background は書かないでください（元のIRの値をそのまま使います）。",
+        ("- 部分問題には target_user・value・background を書かないでください（元のIRの値をそのまま使います）。"
+         if irw else "- target_user・value・background は書かないでください（元のIRの値をそのまま使います）。"),
         "- pattern_id は DP-001 から，subproblem_id は全パターンを通して SP-001 から連番にしてください。",
     ]
     rules_text = "\n".join(rules) + "\n"
@@ -541,7 +624,22 @@ IRの内容に合うものを選び，複数の分割パターンが同じ構造
         "  ]",
         "}",
     ]
+    if irw:
+        # IR の写しの外側は項目名と型だけ。patterns の中身は IRW 前と同じ（2026-10-26 決定 A）
+        body = ["  " + line for line in s[2:-1]]
+        s = [s[0], "{",
+             '  "（入力IRの最上位の項目）": "（入力IRと同じ値）",',
+             '  "problem_decomposition": {'] + body + ["  }", "}"]
     schema_text = "\n".join(s) + "\n"
+
+    howto: List[str] = []
+    if irw:
+        howto = ["# 出力の作り方", IR_COPY_RULE,
+                 "- そのうえで，最上位に problem_decomposition を追加し，分割の結果をその中に書いてください。"
+                 "追加するのはこの項目だけです。"]
+        if c5:
+            howto.append("- 「contradiction の文」は手順のための補助の一覧で，入力IRの一部ではありません。"
+                         "出力には含めないでください。")
 
     sections = [head, steps, viewpoints]
     if c1b and not c1a:
@@ -550,7 +648,10 @@ IRの内容に合うものを選び，複数の分割パターンが同じ構造
         sections.append(PATTERN_DIFFERENCE)
     if c4:
         sections.append(INTEGRATION_RULES)
-    sections += [items_text, rules_text, schema_text,
+    sections += [items_text, rules_text]
+    if howto:
+        sections.append("\n".join(howto) + "\n")
+    sections += [schema_text,
                  "# 出力\n上記スキーマに従うJSONオブジェクトのみを出力してください。\n"]
     return SYSTEM_V1, "\n".join(sections)
 
@@ -926,39 +1027,9 @@ def extract_goal_elements(card: ObjectiveCard, client, config: AppConfig,
     return elements
 
 
-def decompose_problem_v2(card: ObjectiveCard, client, config: AppConfig,
-                         num_patterns: int = 3,
-                         flags: Optional[V2Flags] = None) -> ProblemDecompositionResultV2:
-    """第2版のプロンプトで IR を分割する。
-
-    処理の流れ（第1版の decompose_problem と同じ順。C1a では 1 の前に目標の要素の取り出しが入る）:
-        0. （C1a）目標の要素を取り出す（1 回目の呼び出し）
-        1. プロンプトを組み立てて問い合わせる
-        2. 出力を正規化する
-        3. ID を振り直す（overlaps・related_subproblem_ids も付け替える）
-        4. 元の IR から変わらない項目を写す
-        5. （C5）contradiction の内容を選んだ文から作る（C6）linked_ir_items を引用から決める
-        6. 検証して記録する
-    """
-    flags = flags or V2Flags()
-    if client is None or config is None or not config.use_llm:
-        raise ProblemDecompositionError(
-            "問題分割AIエージェントを実行できません。"
-            "OPENAI_API_KEY を設定し，LLMを利用できる状態にしてください。"
-        )
-    if num_patterns < 1:
-        raise ProblemDecompositionError("num_patterns は1以上を指定してください。")
-
-    config = config.for_decomposition()
-    goal_elements = extract_goal_elements(card, client, config, flags) if flags.c1a else None
-
-    system, user = build_decomposition_prompt(card, num_patterns, flags, goal_elements)
-    try:
-        data = chat_json(client, config, system, user)
-    except LLMError as exc:
-        raise ProblemDecompositionError(f"問題分割AIエージェントの実行に失敗しました: {exc}") from exc
-
-    result = _parse_decomposition_v2(data, flags, generator_mode="llm", goal_elements=goal_elements)
+def _postprocess(result: ProblemDecompositionResultV2, card: ObjectiveCard, config: AppConfig,
+                 num_patterns: int, flags: V2Flags) -> None:
+    """分割の出力を正規化したあとの後処理（手順 3〜6）。IRW の有無で同じ処理をする。"""
     result.model = config.model
     result.temperature = config.temperature
     result.prompt_version = PROMPT_VERSION
@@ -972,20 +1043,206 @@ def decompose_problem_v2(card: ObjectiveCard, client, config: AppConfig,
     validation = validate_decomposition_v2(result, card, num_patterns, flags)
     validation["ids"] = id_report
     result.validation = validation
+
+
+def decompose_problem_v2(card: ObjectiveCard, client, config: AppConfig,
+                         num_patterns: int = 3,
+                         flags: Optional[V2Flags] = None,
+                         ir_record: Optional[Dict[str, Any]] = None,
+                         copy_check: Optional[Dict[str, Any]] = None) -> ProblemDecompositionResultV2:
+    """第2版のプロンプトで IR を分割する。
+
+    処理の流れ（第1版の decompose_problem と同じ順。C1a では 1 の前に目標の要素の取り出しが入る）:
+        0. （C1a）目標の要素を取り出す（1 回目の呼び出し）
+        1. プロンプトを組み立てて問い合わせる
+        2. 出力を正規化する
+        3. ID を振り直す（overlaps・related_subproblem_ids も付け替える）
+        4. 元の IR から変わらない項目を写す
+        5. （C5）contradiction の内容を選んだ文から作る（C6）linked_ir_items を引用から決める
+        6. 検証して記録する
+    IRW では ir_record（IR のレコード全体）を使い，_decompose_irw で処理する。
+    照合の記録は copy_check（ir_copy_check.json の中身）に書き足していく。
+    """
+    flags = flags or V2Flags()
+    if client is None or config is None or not config.use_llm:
+        raise ProblemDecompositionError(
+            "問題分割AIエージェントを実行できません。"
+            "OPENAI_API_KEY を設定し，LLMを利用できる状態にしてください。"
+        )
+    if num_patterns < 1:
+        raise ProblemDecompositionError("num_patterns は1以上を指定してください。")
+
+    config = config.for_decomposition()
+    if flags.irw:
+        return _decompose_irw(card, ir_record, client, config, num_patterns, flags, copy_check)
+    goal_elements = extract_goal_elements(card, client, config, flags) if flags.c1a else None
+
+    system, user = build_decomposition_prompt(card, num_patterns, flags, goal_elements)
+    try:
+        data = chat_json(client, config, system, user)
+    except LLMError as exc:
+        raise ProblemDecompositionError(f"問題分割AIエージェントの実行に失敗しました: {exc}") from exc
+
+    result = _parse_decomposition_v2(data, flags, generator_mode="llm", goal_elements=goal_elements)
+    _postprocess(result, card, config, num_patterns, flags)
+    return result
+
+
+# --------------------------------------------------------------------------- #
+# IRW（案B）: IR 全体を受け取り，情報を追加した IR 全体を出力させる
+# --------------------------------------------------------------------------- #
+def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], client,
+                   config: AppConfig, num_patterns: int, flags: V2Flags,
+                   copy_check: Optional[Dict[str, Any]]) -> ProblemDecompositionResultV2:
+    """IRW の処理の流れ（設計の中心となる考え方 15）。
+
+        1. IR（v0）: ir_record をそのまま（複製して）使う
+        2. 呼び出し 1: IR 全体に objective_card.objective_elements を追加して出力させる
+        3. 照合 → IR（v1）。一致しなければ再試行し，上限で止める
+        4. 呼び出し 2: IR（v1）全体に problem_decomposition を追加して出力させる
+        5. 照合
+        6. 後処理（IRW なしと同じ）の結果を problem_decomposition に入れ，divergence_log に記録する
+    card は ir_record から作った ObjectiveCard（C5・C6・項目の写しに使う。中身は照合で v1 と一致する）。
+    戻り値の ir_record に IR（v2）を入れる。
+    """
+    if not flags.c1a:
+        raise ProblemDecompositionError(
+            "IRW は C1a（目標の要素の取り出しを別の呼び出しにする）が有効なときだけ使えます。"
+            "C1a を無効にする場合は IRW も無効にしてください（--v2-disable C1a,IRW）。")
+    _require_ir_record(flags, ir_record)
+    v0 = copy.deepcopy(ir_record)
+    card_dict = v0.get("objective_card")
+    if not isinstance(card_dict, dict):
+        raise ProblemDecompositionError("IRW では，最上位に objective_card がある IR だけを扱います。")
+    if "objective_elements" in card_dict or "problem_decomposition" in v0:
+        raise ProblemDecompositionError(
+            "この IR には，問題分割で追加する項目（objective_elements または problem_decomposition）が"
+            "すでにあります。問題分割の前の IR を入力にしてください。")
+    # 目標の要素は IR の中で渡るので，C7（目標の要素の節を JSON にする）は使わない
+    flags = replace(flags, c7=False)
+    if copy_check is None:
+        copy_check = new_copy_check(config)
+    else:
+        copy_check.update({k: v for k, v in new_copy_check(config).items() if k not in copy_check})
+
+    system, user = build_goal_prompt(card, flags, v0)
+    try:
+        v1 = run_ir_call(client, config, system, user, v0, [("objective_card", "objective_elements")],
+                         PROCESS_GOALS, copy_check)
+    except IRCopyError as exc:
+        raise ProblemDecompositionError(f"目標の要素の取り出しに失敗しました: {exc}") from exc
+    call1 = copy_check["calls"][-1]
+    goal_elements = _parse_elements(v1["objective_card"].get("objective_elements"), flags.c1b)
+    if not goal_elements:
+        raise ProblemDecompositionError("目標の要素の取り出しの出力に objective_elements がありません。")
+
+    system, user = build_decomposition_prompt(card, num_patterns, flags, goal_elements, ir_record=v1)
+    try:
+        v2 = run_ir_call(client, config, system, user, v1, [("problem_decomposition",)],
+                         PROCESS_DECOMPOSITION, copy_check)
+    except IRCopyError as exc:
+        raise ProblemDecompositionError(f"問題分割AIエージェントの実行に失敗しました: {exc}") from exc
+    call2 = copy_check["calls"][-1]
+
+    post_started = now()
+    raw_pd = v2["problem_decomposition"]
+    result = _parse_decomposition_v2(raw_pd, flags, generator_mode="llm", goal_elements=goal_elements)
+    _postprocess(result, card, config, num_patterns, flags)
+    v2["problem_decomposition"] = problem_decomposition_for_ir(result)
+    added, removed = _key_path_changes(raw_pd, v2["problem_decomposition"])
+    # ID の振り直しで値が変わった項目（対応は validation.ids.renumbered にある）
+    id_paths = {"pattern": "problem_decomposition.patterns[*].pattern_id",
+                "subproblem": "problem_decomposition.patterns[*].subproblems[*].subproblem_id"}
+    changed = sorted({id_paths[c["kind"]] for c in result.validation["ids"]["renumbered"]})
+    post = divergence_log_entry(PROCESS_POSTPROCESS, "code", added, started_at=post_started,
+                                finished_at=now(), changed=changed)
+    if removed:
+        post["removed"] = removed
+    append_divergence_log(v2, [
+        divergence_log_entry(PROCESS_GOALS, "llm", [OBJECTIVE_ELEMENTS_PATH], call1),
+        divergence_log_entry(PROCESS_DECOMPOSITION, "llm", ["problem_decomposition"], call2),
+        post,
+    ])
+    result.ir_record = v2
+    return result
+
+
+def _key_paths(value: Any, prefix: str) -> set:
+    """値に含まれるキーの場所の集合（配列の要素は [*] でまとめる）。"""
+    out = set()
+    if isinstance(value, dict):
+        for k, v in value.items():
+            p = f"{prefix}.{k}"
+            out.add(p)
+            out |= _key_paths(v, p)
+    elif isinstance(value, list):
+        for v in value:
+            out |= _key_paths(v, prefix + "[*]")
+    return out
+
+
+def _key_path_changes(raw: Any, final: Any) -> Tuple[List[str], List[str]]:
+    """後処理で増えた項目と，正規化で除かれた項目の場所（どちらも，親が同じ側にあるものは省く）。"""
+    before = _key_paths(raw, "problem_decomposition")
+    after = _key_paths(final, "problem_decomposition")
+
+    def top(paths: set) -> List[str]:
+        return sorted(p for p in paths
+                      if not any(p != q and (p.startswith(q + ".") or p.startswith(q + "[")) for q in paths))
+    return top(after - before), top(before - after)
+
+
+def problem_decomposition_for_ir(result: ProblemDecompositionResultV2) -> Dict[str, Any]:
+    """IR（v2）の problem_decomposition。後処理まで済んだ分割結果（problem_decomposition.json と同じ形）。
+
+    目標の要素は objective_card.objective_elements にあるので，ir_analysis には注記と場所だけを書く。
+    """
+    d = result.to_dict()
+    if "ir_analysis" in d:
+        d["ir_analysis"] = {"note": IR_ANALYSIS_NOTE, "objective_elements_path": OBJECTIVE_ELEMENTS_PATH}
+    return d
+
+
+def is_ir_with_decomposition(data: Any) -> bool:
+    """IRW で保存した IR（v2。ir_decomposed.json）か。"""
+    return (isinstance(data, dict) and isinstance(data.get("problem_decomposition"), dict)
+            and isinstance(data.get("objective_card"), dict))
+
+
+def decomposition_from_ir(ir: Dict[str, Any]) -> ProblemDecompositionResultV2:
+    """IR（v2）から分割結果を作る（md の作成と，--decomposition-json での読み込みに使う）。
+
+    problem_decomposition に，objective_card.objective_elements を ir_analysis として戻して読む。
+    """
+    data = copy.deepcopy(ir["problem_decomposition"])
+    if isinstance(data.get("ir_analysis"), dict):
+        data["ir_analysis"] = {"note": IR_ANALYSIS_NOTE,
+                               "objective_elements": ir["objective_card"].get("objective_elements")}
+    result = _load_v2_dict(data)
+    result.ir_record = copy.deepcopy(ir)
     return result
 
 
 def load_any_decomposition_json(path: str) -> ProblemDecompositionResult:
-    """保存済みの分割結果を読み込む。prompt_version が v2 なら第2版として，それ以外は第1版の関数で読む。"""
+    """保存済みの分割結果を読み込む。prompt_version が v2 なら第2版として，それ以外は第1版の関数で読む。
+
+    IRW で保存した IR（v2。ir_decomposed.json）も受け付ける（decomposition_from_ir）。
+    """
     try:
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
     except (OSError, ValueError) as exc:
         raise ProblemDecompositionError(
             f"問題分割結果の JSON を読み込めません: {path}\n  → {exc}") from exc
+    if is_ir_with_decomposition(data):
+        return decomposition_from_ir(data)
     if not (isinstance(data, dict) and data.get("prompt_version") == PROMPT_VERSION):
         return load_decomposition_json(path)
+    return _load_v2_dict(data)
 
+
+def _load_v2_dict(data: Dict[str, Any]) -> ProblemDecompositionResultV2:
+    """第2版の分割結果（problem_decomposition.json の中身）を読む。"""
     raw_flags = data.get("v2_flags") or {}
     flags = V2Flags(**{f.name: bool(raw_flags.get(f.name, False)) for f in fields(V2Flags)})
     elements = None
