@@ -1,0 +1,609 @@
+{
+  "runs": [
+    {
+      "run": 1,
+      "ok": true,
+      "exit_code": 0,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ],
+      "ir_unchanged": true,
+      "calls": [
+        {
+          "process": "problem_decomposition/goal_elements",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 21.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 2731,
+                  "reasoning_tokens": 460,
+                  "seconds": 21.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": null
+          }
+        },
+        {
+          "process": "problem_decomposition/decomposition",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 118.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 15981,
+                  "reasoning_tokens": 1100,
+                  "seconds": 118.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": 3,
+            "per_pattern": [
+              {
+                "pattern_id": "DP-001",
+                "regular": 3,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-002",
+                "regular": 3,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-003",
+                "regular": 4,
+                "integration": 1
+              }
+            ]
+          }
+        }
+      ],
+      "end": "成功",
+      "outputs": {
+        "objective_elements": 3,
+        "patterns": 3,
+        "per_pattern": [
+          {
+            "pattern_id": "DP-001",
+            "regular": 3,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-002",
+            "regular": 3,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-003",
+            "regular": 4,
+            "integration": 1
+          }
+        ]
+      },
+      "validation": {
+        "quotes": "100/102",
+        "contradiction_sentences": "19/19",
+        "overlaps": "0/0",
+        "quote_sources": "89/91"
+      },
+      "n_api_calls": 2
+    },
+    {
+      "run": 2,
+      "ok": true,
+      "exit_code": 0,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ],
+      "ir_unchanged": true,
+      "calls": [
+        {
+          "process": "problem_decomposition/goal_elements",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 19.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 2783,
+                  "reasoning_tokens": 512,
+                  "seconds": 19.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": null
+          }
+        },
+        {
+          "process": "problem_decomposition/decomposition",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 109.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 14683,
+                  "reasoning_tokens": 1024,
+                  "seconds": 109.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": 3,
+            "per_pattern": [
+              {
+                "pattern_id": "DP-001",
+                "regular": 3,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-002",
+                "regular": 4,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-003",
+                "regular": 4,
+                "integration": 1
+              }
+            ]
+          }
+        }
+      ],
+      "end": "成功",
+      "outputs": {
+        "objective_elements": 3,
+        "patterns": 3,
+        "per_pattern": [
+          {
+            "pattern_id": "DP-001",
+            "regular": 3,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-002",
+            "regular": 4,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-003",
+            "regular": 4,
+            "integration": 1
+          }
+        ]
+      },
+      "validation": {
+        "quotes": "90/90",
+        "contradiction_sentences": "18/18",
+        "overlaps": "0/0",
+        "quote_sources": "80/80"
+      },
+      "n_api_calls": 2
+    },
+    {
+      "run": 3,
+      "ok": true,
+      "exit_code": 0,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ],
+      "ir_unchanged": true,
+      "calls": [
+        {
+          "process": "problem_decomposition/goal_elements",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 20.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 2867,
+                  "reasoning_tokens": 512,
+                  "seconds": 20.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": null
+          }
+        },
+        {
+          "process": "problem_decomposition/decomposition",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 102.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 13819,
+                  "reasoning_tokens": 1024,
+                  "seconds": 102.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": 3,
+            "per_pattern": [
+              {
+                "pattern_id": "DP-001",
+                "regular": 3,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-002",
+                "regular": 3,
+                "integration": 0
+              },
+              {
+                "pattern_id": "DP-003",
+                "regular": 4,
+                "integration": 0
+              }
+            ]
+          }
+        }
+      ],
+      "end": "成功",
+      "outputs": {
+        "objective_elements": 3,
+        "patterns": 3,
+        "per_pattern": [
+          {
+            "pattern_id": "DP-001",
+            "regular": 3,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-002",
+            "regular": 3,
+            "integration": 0
+          },
+          {
+            "pattern_id": "DP-003",
+            "regular": 4,
+            "integration": 0
+          }
+        ]
+      },
+      "validation": {
+        "quotes": "101/101",
+        "contradiction_sentences": "16/16",
+        "overlaps": "2/2",
+        "quote_sources": "86/86"
+      },
+      "n_api_calls": 2
+    },
+    {
+      "run": 4,
+      "ok": true,
+      "exit_code": 0,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ],
+      "ir_unchanged": true,
+      "calls": [
+        {
+          "process": "problem_decomposition/goal_elements",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 19.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 2757,
+                  "reasoning_tokens": 512,
+                  "seconds": 19.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": null
+          }
+        },
+        {
+          "process": "problem_decomposition/decomposition",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 123.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 17011,
+                  "reasoning_tokens": 1199,
+                  "seconds": 123.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": 3,
+            "per_pattern": [
+              {
+                "pattern_id": "DP-001",
+                "regular": 3,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-002",
+                "regular": 4,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-003",
+                "regular": 4,
+                "integration": 1
+              }
+            ]
+          }
+        }
+      ],
+      "end": "成功",
+      "outputs": {
+        "objective_elements": 3,
+        "patterns": 3,
+        "per_pattern": [
+          {
+            "pattern_id": "DP-001",
+            "regular": 3,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-002",
+            "regular": 4,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-003",
+            "regular": 4,
+            "integration": 1
+          }
+        ]
+      },
+      "validation": {
+        "quotes": "108/108",
+        "contradiction_sentences": "19/19",
+        "overlaps": "16/16",
+        "quote_sources": "97/97"
+      },
+      "n_api_calls": 2
+    },
+    {
+      "run": 5,
+      "ok": true,
+      "exit_code": 0,
+      "response_models": [
+        "gpt-5.5-2026-04-23"
+      ],
+      "ir_unchanged": true,
+      "calls": [
+        {
+          "process": "problem_decomposition/goal_elements",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 20.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 2867,
+                  "reasoning_tokens": 512,
+                  "seconds": 20.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": null
+          }
+        },
+        {
+          "process": "problem_decomposition/decomposition",
+          "ok": true,
+          "n_attempts": 1,
+          "success_attempt": 1,
+          "first_attempt_ok": true,
+          "seconds": 109.0,
+          "attempts": [
+            {
+              "attempt": 1,
+              "copy_ok": true,
+              "mismatches": [],
+              "n_mismatches": 0,
+              "key_order_changed": [],
+              "json_tries": [
+                {
+                  "json_ok": true,
+                  "finish_reason": "stop",
+                  "response_model": "gpt-5.5-2026-04-23",
+                  "completion_tokens": 14912,
+                  "reasoning_tokens": 1024,
+                  "seconds": 109.0,
+                  "error": null
+                }
+              ]
+            }
+          ],
+          "last_output": {
+            "objective_elements": 3,
+            "patterns": 3,
+            "per_pattern": [
+              {
+                "pattern_id": "DP-001",
+                "regular": 3,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-002",
+                "regular": 4,
+                "integration": 1
+              },
+              {
+                "pattern_id": "DP-003",
+                "regular": 3,
+                "integration": 1
+              }
+            ]
+          }
+        }
+      ],
+      "end": "成功",
+      "outputs": {
+        "objective_elements": 3,
+        "patterns": 3,
+        "per_pattern": [
+          {
+            "pattern_id": "DP-001",
+            "regular": 3,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-002",
+            "regular": 4,
+            "integration": 1
+          },
+          {
+            "pattern_id": "DP-003",
+            "regular": 3,
+            "integration": 1
+          }
+        ]
+      },
+      "validation": {
+        "quotes": "97/98",
+        "contradiction_sentences": "19/19",
+        "overlaps": "0/0",
+        "quote_sources": "82/83"
+      },
+      "n_api_calls": 2
+    }
+  ]
+}
