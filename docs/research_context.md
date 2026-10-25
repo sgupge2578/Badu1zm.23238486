@@ -66,6 +66,11 @@ IR を入力として、**利用者の問題意識との整合性を保ちなが
       - problem_decomposition と divergence_log を最上位に新設すること（仮にこの形で進める）
       - 写し間違いのときにエラーで止めること（仮にこの形で進める）
       - 発散の工程の stage の値（未定）
+    - **実装の細部（2026-10-26 決定）:**
+      - 出力スキーマを項目名と型だけにするのは、外側（IR の写しの部分）に限る。problem_decomposition の patterns の中身のスキーマは今のまま残す（分割の指示そのものを変えると、この方式の効果と区別できなくなるため）。
+      - キーの順番の違いは不一致にせず、key_order_changed として記録だけ残す（JSON のオブジェクトのキーには順序がないため）。
+      - IR（v2）には振り直した後の ID を置き、LLM の出力そのものは ir_copy_check.json に残す。
+      - 名前: フラグは IRW（`--v2-disable IRW` で無効にする）。保存するファイルは ir_decomposed.json（IR（v2））と ir_copy_check.json（全試行の生の出力と照合の結果）。
 
 ## IR の主な項目と発散モジュールでの使い方
 
@@ -105,7 +110,7 @@ IR を入力として、**利用者の問題意識との整合性を保ちなが
 - **内容:** 第2版（`src/problem_decomposer_v2.py`）に変更点 C7 を加えた。呼び出し 1（目標の要素の取り出し）が出力した `objective_elements` の JSON を、箇条書きに変換せず、id・content・conditions・quotes をすべて含めたまま、呼び出し 2（問題分割）の「# 目標の要素」の節に入れる。呼び出し 2 の手順 1 の説明文だけを、JSON を受け取ること（quotes も変えずに使う）に合わせて直した。呼び出し 1 と、元の IR の部分の形式は変えていない。
 - **理由:** 修正前は、呼び出し 1 の出力（JSON。引用を含む）と呼び出し 2 の入力（箇条書き。引用なし）で形式がそろっていなかったため。
 - **切り替え:** `V2Flags` のフラグ C7（既定は有効）。`--v2-disable C7` で無効にすると、提出済みの第2版と同じプロンプトになる。
-- **注意:** 提出済みの第2版の結果（`divergence_module/experiments/decomposer_v2/runs/v2/` と報告書の数値）は、C7 なしで得たものである。修正後の処理は、まだ LLM での実行もテストもしていない。修正後のプロンプト全文（run1 の呼び出し 1 の出力を入れたもの）は `divergence_module/experiments/decomposer_v2/appendix/prompt_v2_c7.md`。
+- **注意:** 提出済みの第2版の結果（`divergence_module/experiments/decomposer_v2/runs/v2/` と報告書の数値）は、C7 なしで得たものである。修正後の処理は、10-22 に動作確認として 1 回実行した（`divergence_module/experiments/decomposer_v2/runs_c7/`）。比較には使わない。修正後のプロンプト全文（run1 の呼び出し 1 の出力を入れたもの）は `divergence_module/experiments/decomposer_v2/appendix/prompt_v2_c7.md`。
 - **今後:** C7 は案B（設計の中心となる考え方 15）に吸収する予定。
 
 ### 第3版の検討事項: 目標間の関係の区別
