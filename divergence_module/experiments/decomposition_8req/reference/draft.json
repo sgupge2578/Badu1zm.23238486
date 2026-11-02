@@ -1,0 +1,65 @@
+{
+  "note": "基準 O・C・E・V の下書き（未確定）。IR_1215 の objective_card の原文だけから、reference/rules.md の規則に従って Claude Code が作った。確認者が確認するまで評価に使わない。",
+  "ir": {"path": "data/IR_1215.jsonl", "session_id": "session-001", "stage": "evidence"},
+  "O": [
+    {"id": "O1", "phrase": "子どもと関わる時間を確保する", "span": "子どもと30〜60分は穏やかに関わる時間を確保",
+     "conditions": [{"text": "平日17〜20時に", "kind": "値（時間帯）", "shared": true},
+                    {"text": "30〜60分は", "kind": "値（量）"},
+                    {"text": "穏やかに", "kind": "程度・様子"}]},
+    {"id": "O2", "phrase": "食事づくりを終える", "span": "栄養と納得感のある食事づくり",
+     "conditions": [{"text": "平日17〜20時に", "kind": "値（時間帯）", "shared": true},
+                    {"text": "栄養と納得感のある", "kind": "修飾（守りたい価値を含む）"},
+                    {"text": "無理なく終えられる", "kind": "程度・様子", "shared": true}]},
+    {"id": "O3", "phrase": "片付けを終える", "span": "必要最小限の片付け",
+     "conditions": [{"text": "平日17〜20時に", "kind": "値（時間帯）", "shared": true},
+                    {"text": "必要最小限の", "kind": "程度・様子"},
+                    {"text": "無理なく終えられる", "kind": "程度・様子", "shared": true}]}
+  ],
+  "O_relations": [
+    {"id": "OR1", "kind": "両立（〜しつつ）", "between": ["O1", ["O2", "O3"]], "span": "確保しつつ"}
+  ],
+  "C": [
+    {"id": "C1", "sentence": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+     "parts": [
+       {"id": "C1-A", "role": "側A", "span": "手作り・栄養への納得感を守りたい"},
+       {"id": "C1-B", "role": "側B", "span": "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない"}]},
+    {"id": "C2", "sentence": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+     "parts": [
+       {"id": "C2-cond", "role": "条件（側Bへの対応）", "span": "家事を減らすと", "restates": "C1-B"},
+       {"id": "C2-r1", "role": "結果（側Aが損なわれる）", "span": "納得度が下がり", "restates": "C1-A"},
+       {"id": "C2-r2", "role": "矛盾の結果", "span": "子どもとの情緒的な関わりも増えにくい"}]}
+  ],
+  "E": [
+    {"id": "E1", "constraint": "仕事後の時間が限られている", "spans": [
+       {"item": "contradiction", "span": "仕事後の限られた時間"},
+       {"item": "background", "span": "夕方の可処分時間は慢性的に不足"}]},
+    {"id": "E2", "constraint": "フルタイム勤務", "spans": [
+       {"item": "background", "span": "フルタイム勤務"}]},
+    {"id": "E3", "constraint": "持ち帰り業務がある", "spans": [
+       {"item": "background", "span": "持ち帰り業務もあり"},
+       {"item": "extras", "span": "夜に持ち帰り仕事あり"}]},
+    {"id": "E4", "constraint": "17時に退社して保育園へ迎えに行く", "spans": [
+       {"item": "background", "span": "17時に退社して保育園へ迎え"},
+       {"item": "extras", "span": "平日17時退社→保育園迎え"}]},
+    {"id": "E5", "constraint": "18時から夕食準備を始める", "spans": [
+       {"item": "background", "span": "18時から夕食準備を開始"},
+       {"item": "extras", "span": "18時調理開始"}]},
+    {"id": "E6", "constraint": "夫と家事を分担している", "spans": [
+       {"item": "background", "span": "夫と分担しつつも"}]},
+    {"id": "E7", "constraint": "送迎・調理・片付けをこなさねばならない", "spans": [
+       {"item": "contradiction", "span": "送迎・調理・片付けをこなさねばならない"}]},
+    {"id": "E8", "constraint": "土日は片方が家族外出、片方は家事", "spans": [
+       {"item": "extras", "span": "土日は片方が家族外出、片方は家事"}]}
+  ],
+  "V": [
+    {"id": "V1", "value": "手作り・栄養への納得感", "spans": [
+       {"item": "contradiction", "span": "手作り・栄養への納得感を守りたい"},
+       {"item": "extras", "span": "手作り志向"}]},
+    {"id": "V2", "value": "外食や総菜を避けたい", "spans": [
+       {"item": "problem", "span": "外食や総菜を避けたい思い"},
+       {"item": "background", "span": "外食を避けたい価値観"},
+       {"item": "extras", "span": "外食は極力回避"}]},
+    {"id": "V3", "value": "休息と納得の両立", "spans": [
+       {"item": "background", "span": "休息と納得の両立"}]}
+  ]
+}
