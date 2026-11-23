@@ -69,7 +69,7 @@ from output_writer import (                           # noqa: E402
     write_keyword_plan,
 )
 from models import GeneratedIdeas, KeywordPlan         # noqa: E402
-from llm_client import build_client, LLMError          # noqa: E402
+from llm_client import build_client, LLMError, response_models  # noqa: E402
 from problem_decomposer import (                       # noqa: E402
     decompose_problem, ProblemDecompositionError,
 )
@@ -487,6 +487,7 @@ def main(argv=None) -> int:
         keywords=keywords,
         used_source_type=used_source_type,
         generator_mode=mode,
+        llm_response_models=response_models(),
     )
 
     # 9. 出力

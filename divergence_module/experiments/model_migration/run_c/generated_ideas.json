@@ -1,0 +1,1550 @@
+{
+  "session_id": "session-001",
+  "generated_at": "2026-11-23 00:31:11",
+  "trial_id": "",
+  "condition": "C",
+  "generator_mode": "llm",
+  "llm_response_models": {
+    "gpt-5.5": [
+      "gpt-5.5-2026-04-23"
+    ],
+    "gpt-6-luna": [
+      "gpt-6-luna"
+    ]
+  },
+  "used_source_type": "CiNii",
+  "keywords": {
+    "ja": [
+      "手作り料理",
+      "外食",
+      "時短調理",
+      "心理的抵抗",
+      "段取り",
+      "手作り感",
+      "栄養バランス",
+      "受容",
+      "調理支援",
+      "安心",
+      "手作り",
+      "半調理",
+      "調理時間短縮",
+      "中食",
+      "下ごしらえ",
+      "抵抗感",
+      "バランス食",
+      "献立支援",
+      "利用意向",
+      "自炊",
+      "安全",
+      "効率化",
+      "仕上げ調理",
+      "作り置き",
+      "総菜",
+      "栄養管理",
+      "罪悪感",
+      "レシピ推薦",
+      "家庭料理",
+      "購買意図",
+      "簡便調理",
+      "健康志向",
+      "ミールプレップ",
+      "食事設計",
+      "惣菜",
+      "調理器具",
+      "ためらい",
+      "ホームメイド",
+      "省力化",
+      "態度変容",
+      "同時調理",
+      "献立計画",
+      "レシピ提案",
+      "キッチン家電",
+      "デリカ",
+      "手料理",
+      "後ろめたさ",
+      "短時間調理",
+      "内食",
+      "ワンポット調理",
+      "ナッジ",
+      "健康的な食事",
+      "品質知覚",
+      "調理装置",
+      "食材準備",
+      "調理済み食品",
+      "消費者不安",
+      "料理への関与",
+      "フレーミング",
+      "原材料表示",
+      "個別化",
+      "テイクアウト",
+      "認知的不協和",
+      "真正性",
+      "情報提示",
+      "トレーサビリティ",
+      "パーソナライズ",
+      "宅配食",
+      "心理的リアクタンス",
+      "本物感",
+      "ストーリーテリング",
+      "透明性",
+      "体験設計",
+      "ミールキット",
+      "アンビバレンス",
+      "納得感",
+      "カスタマイゼーション"
+    ],
+    "en": [
+      "homemade cooking",
+      "eating out",
+      "time-saving cooking",
+      "psychological resistance",
+      "mise en place",
+      "homemade",
+      "nutritional balance",
+      "acceptance",
+      "cooking support",
+      "trust",
+      "home cooking",
+      "semi-prepared food",
+      "reduced cooking time",
+      "dining out",
+      "advance preparation",
+      "reluctance",
+      "balanced diet",
+      "meal planning support",
+      "adoption",
+      "scratch cooking",
+      "safety",
+      "cooking efficiency",
+      "finishing cooking",
+      "meal prep",
+      "prepared meals",
+      "nutrition management",
+      "guilt",
+      "recipe recommendation",
+      "home-cooked meal",
+      "from-scratch cooking",
+      "usage intention",
+      "quick preparation",
+      "health consciousness",
+      "batch preparation",
+      "convenience cooking",
+      "meal planning",
+      "ready-to-eat meals",
+      "cooking utensil",
+      "consumer guilt",
+      "home-prepared meals",
+      "cooking involvement",
+      "labor-saving cooking",
+      "purchase intention",
+      "parallel cooking",
+      "healthy meals",
+      "kitchen appliance",
+      "ready meals",
+      "simple cooking",
+      "hesitation",
+      "one-pot cooking",
+      "consumer involvement",
+      "dietary quality",
+      "attitude change",
+      "cooking device",
+      "perceived quality",
+      "ingredient preparation",
+      "cooking assistance",
+      "deli foods",
+      "consumer anxiety",
+      "authenticity",
+      "nudge",
+      "ingredient labeling",
+      "personalization",
+      "takeout",
+      "cognitive dissonance",
+      "perceived authenticity",
+      "framing",
+      "traceability",
+      "customized meal",
+      "takeaway",
+      "psychological reactance",
+      "perceived homemade",
+      "information disclosure",
+      "transparency",
+      "experience design",
+      "meal delivery",
+      "ambivalence",
+      "self-preparation",
+      "storytelling",
+      "meal kit",
+      "customization"
+    ]
+  },
+  "keyword_plan": {
+    "condition": "C",
+    "model": "gpt-5.5",
+    "temperature": null,
+    "pattern_id": "DP-002",
+    "decomposition_source": "data/decompositions/IR_1215_decomposition_1005.json",
+    "prompt_fields": [
+      "description",
+      "decomposition_axis",
+      "linked_ir_items",
+      "search_intent",
+      "constraints"
+    ],
+    "prompt_variant": "base",
+    "ir_keywords": {},
+    "subproblem_keywords": [
+      {
+        "pattern_id": "DP-002",
+        "subproblem_id": "SP-003",
+        "subproblem_name": "手作りの納得感を維持するための工夫",
+        "ja": [
+          "手作り料理",
+          "時短調理",
+          "段取り",
+          "栄養バランス",
+          "調理支援",
+          "手作り",
+          "調理時間短縮",
+          "下ごしらえ",
+          "バランス食",
+          "献立支援",
+          "自炊",
+          "効率化",
+          "作り置き",
+          "栄養管理",
+          "レシピ推薦",
+          "家庭料理",
+          "簡便調理",
+          "ミールプレップ",
+          "食事設計",
+          "調理器具",
+          "ホームメイド",
+          "省力化",
+          "同時調理",
+          "献立計画",
+          "キッチン家電",
+          "手料理",
+          "短時間調理",
+          "ワンポット調理",
+          "健康的な食事",
+          "調理装置",
+          "食材準備"
+        ],
+        "en": [
+          "homemade cooking",
+          "time-saving cooking",
+          "mise en place",
+          "nutritional balance",
+          "cooking support",
+          "home cooking",
+          "reduced cooking time",
+          "advance preparation",
+          "balanced diet",
+          "meal planning support",
+          "scratch cooking",
+          "cooking efficiency",
+          "meal prep",
+          "nutrition management",
+          "recipe recommendation",
+          "from-scratch cooking",
+          "quick preparation",
+          "batch preparation",
+          "meal planning",
+          "cooking utensil",
+          "home-prepared meals",
+          "labor-saving cooking",
+          "parallel cooking",
+          "healthy meals",
+          "kitchen appliance",
+          "simple cooking",
+          "one-pot cooking",
+          "dietary quality",
+          "cooking device",
+          "ingredient preparation"
+        ],
+        "generator_mode": "llm",
+        "facets": [
+          {
+            "facet": "手作り・家庭調理の志向",
+            "ja": [
+              "手作り料理",
+              "手作り",
+              "自炊",
+              "家庭料理",
+              "ホームメイド",
+              "手料理"
+            ],
+            "en": [
+              "homemade cooking",
+              "home cooking",
+              "scratch cooking",
+              "from-scratch cooking",
+              "home-prepared meals"
+            ]
+          },
+          {
+            "facet": "効率化・時短",
+            "ja": [
+              "時短調理",
+              "調理時間短縮",
+              "効率化",
+              "簡便調理",
+              "省力化",
+              "短時間調理"
+            ],
+            "en": [
+              "time-saving cooking",
+              "reduced cooking time",
+              "cooking efficiency",
+              "quick preparation",
+              "labor-saving cooking",
+              "simple cooking"
+            ]
+          },
+          {
+            "facet": "調理プロセスの工夫",
+            "ja": [
+              "段取り",
+              "下ごしらえ",
+              "作り置き",
+              "ミールプレップ",
+              "同時調理",
+              "ワンポット調理",
+              "食材準備"
+            ],
+            "en": [
+              "mise en place",
+              "advance preparation",
+              "meal prep",
+              "batch preparation",
+              "parallel cooking",
+              "one-pot cooking",
+              "ingredient preparation"
+            ]
+          },
+          {
+            "facet": "栄養バランス・献立設計",
+            "ja": [
+              "栄養バランス",
+              "バランス食",
+              "栄養管理",
+              "食事設計",
+              "献立計画",
+              "健康的な食事"
+            ],
+            "en": [
+              "nutritional balance",
+              "balanced diet",
+              "nutrition management",
+              "meal planning",
+              "healthy meals",
+              "dietary quality"
+            ]
+          },
+          {
+            "facet": "調理支援・道具・システム",
+            "ja": [
+              "調理支援",
+              "献立支援",
+              "レシピ推薦",
+              "調理器具",
+              "キッチン家電",
+              "調理装置"
+            ],
+            "en": [
+              "cooking support",
+              "meal planning support",
+              "recipe recommendation",
+              "cooking utensil",
+              "kitchen appliance",
+              "cooking device"
+            ]
+          }
+        ],
+        "queries": [
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "家政学・栄養学・食生活研究の方向から探す",
+            "query": "(手作り料理 OR 自炊 OR 家庭料理 OR ホームメイド OR 手料理) AND (時短調理 OR 調理時間短縮 OR 効率化 OR 簡便調理 OR 短時間調理) AND (栄養バランス OR バランス食 OR 献立計画 OR 食事設計 OR 健康的な食事)",
+            "aim": "手作り志向を保ちながら短時間で栄養バランスのよい食事を作る方法や実践例を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "home economics, nutrition, and dietary behavior research",
+            "query": "(homemade cooking OR home cooking OR scratch cooking OR from-scratch cooking OR home-prepared meals) AND (time-saving cooking OR reduced cooking time OR cooking efficiency OR quick preparation OR simple cooking) AND (nutritional balance OR balanced diet OR meal planning OR dietary quality OR healthy meals)",
+            "aim": "Find studies on nutritionally balanced, time-saving methods for homemade or home-prepared meals"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "調理科学・作業分析・調理工程改善の方向から探す",
+            "query": "(家庭料理 OR 自炊 OR 手作り料理) AND (段取り OR 下ごしらえ OR 作り置き OR ミールプレップ OR 同時調理 OR ワンポット調理) AND (効率化 OR 時短調理 OR 調理時間短縮 OR 省力化) AND (栄養バランス OR 栄養管理 OR 食事設計)",
+            "aim": "調理工程、下ごしらえ、同時調理などによって手作り料理を効率化する具体的な工夫を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "cooking science, workflow optimization, and food preparation research",
+            "query": "(home cooking OR homemade cooking OR scratch cooking) AND (mise en place OR advance preparation OR meal prep OR batch preparation OR parallel cooking OR one-pot cooking) AND (cooking efficiency OR time-saving cooking OR reduced cooking time OR labor-saving cooking) AND (nutritional balance OR nutrition management OR meal planning)",
+            "aim": "Find workflow and preparation strategies that improve efficiency while preserving homemade cooking and nutritional quality"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "調理器具・キッチン家電・調理支援システムの技術分野から探す",
+            "query": "(手作り OR 自炊 OR 家庭料理 OR 手料理) AND (調理支援 OR 献立支援 OR レシピ推薦 OR 調理器具 OR キッチン家電 OR 調理装置) AND (時短 OR 省力化 OR 効率化 OR 簡便) AND (栄養バランス OR 栄養管理 OR 献立計画)",
+            "aim": "手作り調理を支援し、時短と栄養管理を両立する装置・システム・ソフトウェア技術を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "kitchen appliances, cooking devices, and cooking assistance systems",
+            "query": "(homemade OR home cooking OR home-prepared OR scratch cooking) AND (cooking support OR meal planning support OR recipe recommendation OR kitchen appliance OR cooking device OR cooking system) AND (time-saving OR labor-saving OR efficiency OR simple) AND (nutritional balance OR nutrition management OR meal planning)",
+            "aim": "Find patented devices or systems that support efficient homemade cooking with nutritional balance"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "食材準備・保存容器・加熱方法・調理方法の技術分野から探す",
+            "query": "(下ごしらえ OR 作り置き OR ミールプレップ OR 食材準備) AND (保存 OR 加熱 OR 調理方法 OR 容器 OR 包装) AND (時短 OR 簡便 OR 省力 OR 効率化) AND (栄養 OR 栄養保持 OR 品質保持)",
+            "aim": "事前準備や保存、加熱方法によって手作り料理の負担を減らし、栄養や品質を保つ技術を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "ingredient preparation, storage containers, heating methods, and cooking processes",
+            "query": "(advance preparation OR meal prep OR ingredient preparation OR batch preparation) AND (storage OR heating OR cooking method OR container OR packaging) AND (time-saving OR simple OR labor-saving OR efficiency) AND (nutrition OR nutrient retention OR quality retention)",
+            "aim": "Find technologies for preparation, storage, and cooking processes that reduce effort while maintaining nutrition and handmade quality"
+          }
+        ],
+        "related_terms": {
+          "ja": [
+            "半調理",
+            "プレクック",
+            "冷凍ストック",
+            "常備菜",
+            "一汁三菜",
+            "家庭内食事管理",
+            "食行動",
+            "調理負担",
+            "調理スキル",
+            "食品ロス削減",
+            "買い物計画",
+            "食材使い回し",
+            "レシピ最適化",
+            "パーソナライズ献立",
+            "スマートキッチン",
+            "IoT調理",
+            "栄養素保持",
+            "鮮度保持",
+            "味の再現性",
+            "手間削減"
+          ],
+          "en": [
+            "semi-prepared food",
+            "pre-cooked ingredients",
+            "freezer meals",
+            "make-ahead meals",
+            "home meal management",
+            "dietary behavior",
+            "cooking burden",
+            "cooking skills",
+            "food waste reduction",
+            "grocery planning",
+            "ingredient reuse",
+            "recipe optimization",
+            "personalized meal planning",
+            "smart kitchen",
+            "IoT cooking",
+            "nutrient preservation",
+            "freshness retention",
+            "taste consistency",
+            "effort reduction"
+          ]
+        },
+        "central_concept": {}
+      },
+      {
+        "pattern_id": "DP-002",
+        "subproblem_id": "SP-004",
+        "subproblem_name": "外食や総菜利用に対する心理的障壁",
+        "ja": [
+          "外食",
+          "心理的抵抗",
+          "手作り感",
+          "受容",
+          "安心",
+          "半調理",
+          "中食",
+          "抵抗感",
+          "手作り",
+          "利用意向",
+          "安全",
+          "仕上げ調理",
+          "総菜",
+          "罪悪感",
+          "家庭料理",
+          "購買意図",
+          "健康志向",
+          "簡便調理",
+          "惣菜",
+          "ためらい",
+          "自炊",
+          "態度変容",
+          "栄養バランス",
+          "レシピ提案",
+          "デリカ",
+          "後ろめたさ",
+          "内食",
+          "ナッジ",
+          "品質知覚",
+          "調理支援",
+          "調理済み食品",
+          "消費者不安",
+          "料理への関与",
+          "フレーミング",
+          "原材料表示",
+          "個別化",
+          "テイクアウト",
+          "認知的不協和",
+          "真正性",
+          "情報提示",
+          "トレーサビリティ",
+          "パーソナライズ",
+          "宅配食",
+          "心理的リアクタンス",
+          "本物感",
+          "ストーリーテリング",
+          "透明性",
+          "体験設計",
+          "ミールキット",
+          "アンビバレンス",
+          "納得感",
+          "カスタマイゼーション"
+        ],
+        "en": [
+          "eating out",
+          "psychological resistance",
+          "homemade",
+          "acceptance",
+          "trust",
+          "semi-prepared food",
+          "dining out",
+          "reluctance",
+          "home cooking",
+          "adoption",
+          "safety",
+          "finishing cooking",
+          "prepared meals",
+          "guilt",
+          "home-cooked meal",
+          "usage intention",
+          "health consciousness",
+          "convenience cooking",
+          "ready-to-eat meals",
+          "consumer guilt",
+          "cooking involvement",
+          "purchase intention",
+          "nutritional balance",
+          "recipe recommendation",
+          "ready meals",
+          "hesitation",
+          "consumer involvement",
+          "attitude change",
+          "perceived quality",
+          "cooking assistance",
+          "deli foods",
+          "consumer anxiety",
+          "authenticity",
+          "nudge",
+          "ingredient labeling",
+          "personalization",
+          "takeout",
+          "cognitive dissonance",
+          "perceived authenticity",
+          "framing",
+          "traceability",
+          "customized meal",
+          "takeaway",
+          "psychological reactance",
+          "perceived homemade",
+          "information disclosure",
+          "transparency",
+          "experience design",
+          "meal delivery",
+          "ambivalence",
+          "self-preparation",
+          "storytelling",
+          "meal kit",
+          "customization"
+        ],
+        "generator_mode": "llm",
+        "facets": [
+          {
+            "facet": "利用対象・食事形態",
+            "ja": [
+              "外食",
+              "中食",
+              "総菜",
+              "惣菜",
+              "デリカ",
+              "調理済み食品",
+              "テイクアウト",
+              "宅配食",
+              "ミールキット"
+            ],
+            "en": [
+              "eating out",
+              "dining out",
+              "prepared meals",
+              "ready-to-eat meals",
+              "ready meals",
+              "deli foods",
+              "takeout",
+              "takeaway",
+              "meal delivery",
+              "meal kit"
+            ]
+          },
+          {
+            "facet": "心理的抵抗・葛藤",
+            "ja": [
+              "心理的抵抗",
+              "抵抗感",
+              "罪悪感",
+              "ためらい",
+              "後ろめたさ",
+              "消費者不安",
+              "認知的不協和",
+              "心理的リアクタンス",
+              "アンビバレンス"
+            ],
+            "en": [
+              "psychological resistance",
+              "reluctance",
+              "guilt",
+              "consumer guilt",
+              "hesitation",
+              "consumer anxiety",
+              "cognitive dissonance",
+              "psychological reactance",
+              "ambivalence"
+            ]
+          },
+          {
+            "facet": "価値観・手作りの納得感",
+            "ja": [
+              "手作り感",
+              "手作り",
+              "家庭料理",
+              "自炊",
+              "内食",
+              "料理への関与",
+              "真正性",
+              "本物感",
+              "納得感"
+            ],
+            "en": [
+              "homemade",
+              "home cooking",
+              "home-cooked meal",
+              "cooking involvement",
+              "consumer involvement",
+              "authenticity",
+              "perceived authenticity",
+              "perceived homemade",
+              "self-preparation"
+            ]
+          },
+          {
+            "facet": "受容促進・心理的介入",
+            "ja": [
+              "受容",
+              "利用意向",
+              "購買意図",
+              "態度変容",
+              "ナッジ",
+              "フレーミング",
+              "情報提示",
+              "ストーリーテリング",
+              "カスタマイゼーション"
+            ],
+            "en": [
+              "acceptance",
+              "adoption",
+              "usage intention",
+              "purchase intention",
+              "attitude change",
+              "nudge",
+              "framing",
+              "information disclosure",
+              "storytelling",
+              "customization"
+            ]
+          },
+          {
+            "facet": "安心・健康・品質価値",
+            "ja": [
+              "安心",
+              "安全",
+              "健康志向",
+              "栄養バランス",
+              "品質知覚",
+              "原材料表示",
+              "トレーサビリティ",
+              "透明性"
+            ],
+            "en": [
+              "trust",
+              "safety",
+              "health consciousness",
+              "nutritional balance",
+              "perceived quality",
+              "ingredient labeling",
+              "traceability",
+              "transparency"
+            ]
+          },
+          {
+            "facet": "製品・サービス設計",
+            "ja": [
+              "半調理",
+              "仕上げ調理",
+              "簡便調理",
+              "レシピ提案",
+              "調理支援",
+              "個別化",
+              "パーソナライズ",
+              "体験設計"
+            ],
+            "en": [
+              "semi-prepared food",
+              "finishing cooking",
+              "convenience cooking",
+              "recipe recommendation",
+              "cooking assistance",
+              "personalization",
+              "customized meal",
+              "experience design"
+            ]
+          }
+        ],
+        "queries": [
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "消費者心理・マーケティング研究の方向",
+            "query": "(外食 OR 中食 OR 総菜 OR 惣菜 OR 調理済み食品 OR テイクアウト OR 宅配食) AND (心理的抵抗 OR 抵抗感 OR 罪悪感 OR ためらい OR 後ろめたさ OR 認知的不協和 OR アンビバレンス) AND (受容 OR 利用意向 OR 購買意図 OR 態度変容 OR ナッジ OR フレーミング)",
+            "aim": "外食や総菜利用に対する抵抗感・罪悪感の要因と、それを和らげる心理的介入を見つける。"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "食文化・家庭料理・家事研究の方向",
+            "query": "(中食 OR 総菜 OR 惣菜 OR 調理済み食品 OR ミールキット) AND (手作り感 OR 手作り OR 家庭料理 OR 自炊 OR 内食 OR 料理への関与) AND (納得感 OR 真正性 OR 本物感 OR 受容 OR 満足)",
+            "aim": "手作りの納得感や家庭料理らしさを保ちながら外部調理食品を利用するための要因を見つける。"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "健康行動・食品情報表示研究の方向",
+            "query": "(外食 OR 中食 OR 総菜 OR 惣菜 OR 調理済み食品 OR 宅配食) AND (安心 OR 安全 OR 健康志向 OR 栄養バランス OR 品質知覚) AND (情報提示 OR 原材料表示 OR トレーサビリティ OR 透明性) AND (利用意向 OR 購買意図 OR 受容)",
+            "aim": "健康・安全・品質に関する情報提示が心理的抵抗を低減し利用受容を高めるかを調べる。"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "consumer psychology and food marketing",
+            "query": "(eating out OR dining out OR prepared meals OR ready-to-eat meals OR ready meals OR takeout OR takeaway OR meal delivery) AND (psychological resistance OR reluctance OR consumer guilt OR guilt OR cognitive dissonance OR ambivalence OR consumer anxiety) AND (acceptance OR adoption OR usage intention OR purchase intention OR attitude change OR nudge OR framing)",
+            "aim": "Find studies on psychological barriers, guilt, and interventions that increase acceptance of eating out or prepared meals."
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "home cooking, food culture, and meal practice studies",
+            "query": "(prepared meals OR ready meals OR deli foods OR meal kit OR takeout OR meal delivery) AND (homemade OR home cooking OR home-cooked meal OR cooking involvement OR self-preparation OR perceived homemade) AND (authenticity OR perceived authenticity OR acceptance OR satisfaction)",
+            "aim": "Find research on preserving a sense of homemade authenticity or involvement when using externally prepared food."
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "health communication and food labeling research",
+            "query": "(prepared meals OR ready-to-eat meals OR dining out OR takeout OR meal delivery) AND (trust OR safety OR health consciousness OR nutritional balance OR perceived quality) AND (information disclosure OR ingredient labeling OR traceability OR transparency) AND (acceptance OR usage intention OR purchase intention)",
+            "aim": "Find evidence on whether transparency, labeling, and quality information reduce concerns and improve adoption."
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "食品・ミールキット・調理支援技術の方向",
+            "query": "(総菜 OR 惣菜 OR 調理済み食品 OR 半調理 OR ミールキット OR 宅配食) AND (手作り感 OR 家庭料理 OR 仕上げ調理 OR 簡便調理 OR 料理への関与) AND (レシピ提案 OR 調理支援 OR 個別化 OR パーソナライズ OR カスタマイゼーション)",
+            "aim": "利用者が一部調理に関与でき、手作り感や納得感を得やすい食品・サービス技術を見つける。"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "食品表示・情報提示・購買支援システムの方向",
+            "query": "(外食 OR 中食 OR 総菜 OR 惣菜 OR 調理済み食品 OR テイクアウト OR 宅配食) AND (安心 OR 安全 OR 健康志向 OR 栄養バランス OR 品質知覚 OR トレーサビリティ) AND (情報提示 OR 原材料表示 OR 透明性 OR 推薦 OR 購買支援)",
+            "aim": "原材料・栄養・由来などの情報提示により不安や抵抗感を軽減する表示・推薦・購買支援技術を見つける。"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "外食・中食サービスの体験設計の方向",
+            "query": "(外食 OR 中食 OR テイクアウト OR 宅配食 OR 調理済み食品) AND (利用意向 OR 購買意図 OR 満足 OR 受容 OR 態度変容) AND (ナッジ OR フレーミング OR ストーリーテリング OR 体験設計 OR パーソナライズ)",
+            "aim": "心理的な抵抗を下げ、外食・中食利用を肯定しやすくするサービス設計やUI技術を見つける。"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "food products, meal kits, and cooking assistance technologies",
+            "query": "(prepared meals OR ready-to-eat meals OR ready meals OR semi-prepared food OR meal kit OR meal delivery) AND (homemade OR home cooking OR finishing cooking OR convenience cooking OR cooking involvement OR perceived homemade) AND (recipe recommendation OR cooking assistance OR personalization OR customized meal OR customization)",
+            "aim": "Find technologies that let users participate in final cooking or customization to preserve a homemade feeling."
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "food information display and purchase support systems",
+            "query": "(dining out OR prepared meals OR ready-to-eat meals OR takeout OR takeaway OR meal delivery) AND (trust OR safety OR health consciousness OR nutritional balance OR perceived quality OR traceability) AND (information disclosure OR ingredient labeling OR transparency OR recommendation OR purchase support)",
+            "aim": "Find information presentation, labeling, traceability, or recommendation systems that reduce concern and support acceptance."
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "restaurant, takeout, and prepared-meal service experience design",
+            "query": "(eating out OR dining out OR takeout OR takeaway OR meal delivery OR prepared meals) AND (acceptance OR adoption OR usage intention OR purchase intention OR satisfaction OR attitude change) AND (nudge OR framing OR storytelling OR experience design OR personalization)",
+            "aim": "Find service or interface designs that make use of eating out or prepared meals feel more acceptable and value-consistent."
+          }
+        ],
+        "related_terms": {
+          "ja": [
+            "家事負担感",
+            "時短志向",
+            "便利さの正当化",
+            "良い母親規範",
+            "食卓規範",
+            "食育",
+            "内食回帰",
+            "共食",
+            "家族への配慮",
+            "料理アイデンティティ",
+            "セルフライセンシング",
+            "道徳的消費",
+            "生活満足",
+            "ウェルビーイング",
+            "感情価値",
+            "プロセス価値",
+            "参加型消費",
+            "共同創造",
+            "罪悪感マーケティング",
+            "ヘルシーメニュー"
+          ],
+          "en": [
+            "domestic labor burden",
+            "time-saving orientation",
+            "convenience justification",
+            "good mother norm",
+            "food norms",
+            "family care",
+            "commensality",
+            "cooking identity",
+            "self-licensing",
+            "moral consumption",
+            "emotional value",
+            "process value",
+            "participatory consumption",
+            "co-creation",
+            "well-being",
+            "meal planning",
+            "food choice motives",
+            "convenience food",
+            "healthy menu",
+            "value congruence"
+          ]
+        },
+        "central_concept": {}
+      }
+    ],
+    "downstream_keywords": {
+      "ja": [
+        "手作り料理",
+        "外食",
+        "時短調理",
+        "心理的抵抗",
+        "段取り",
+        "手作り感",
+        "栄養バランス",
+        "受容",
+        "調理支援",
+        "安心",
+        "手作り",
+        "半調理",
+        "調理時間短縮",
+        "中食",
+        "下ごしらえ",
+        "抵抗感",
+        "バランス食",
+        "献立支援",
+        "利用意向",
+        "自炊",
+        "安全",
+        "効率化",
+        "仕上げ調理",
+        "作り置き",
+        "総菜",
+        "栄養管理",
+        "罪悪感",
+        "レシピ推薦",
+        "家庭料理",
+        "購買意図",
+        "簡便調理",
+        "健康志向",
+        "ミールプレップ",
+        "食事設計",
+        "惣菜",
+        "調理器具",
+        "ためらい",
+        "ホームメイド",
+        "省力化",
+        "態度変容",
+        "同時調理",
+        "献立計画",
+        "レシピ提案",
+        "キッチン家電",
+        "デリカ",
+        "手料理",
+        "後ろめたさ",
+        "短時間調理",
+        "内食",
+        "ワンポット調理",
+        "ナッジ",
+        "健康的な食事",
+        "品質知覚",
+        "調理装置",
+        "食材準備",
+        "調理済み食品",
+        "消費者不安",
+        "料理への関与",
+        "フレーミング",
+        "原材料表示",
+        "個別化",
+        "テイクアウト",
+        "認知的不協和",
+        "真正性",
+        "情報提示",
+        "トレーサビリティ",
+        "パーソナライズ",
+        "宅配食",
+        "心理的リアクタンス",
+        "本物感",
+        "ストーリーテリング",
+        "透明性",
+        "体験設計",
+        "ミールキット",
+        "アンビバレンス",
+        "納得感",
+        "カスタマイゼーション"
+      ],
+      "en": [
+        "homemade cooking",
+        "eating out",
+        "time-saving cooking",
+        "psychological resistance",
+        "mise en place",
+        "homemade",
+        "nutritional balance",
+        "acceptance",
+        "cooking support",
+        "trust",
+        "home cooking",
+        "semi-prepared food",
+        "reduced cooking time",
+        "dining out",
+        "advance preparation",
+        "reluctance",
+        "balanced diet",
+        "meal planning support",
+        "adoption",
+        "scratch cooking",
+        "safety",
+        "cooking efficiency",
+        "finishing cooking",
+        "meal prep",
+        "prepared meals",
+        "nutrition management",
+        "guilt",
+        "recipe recommendation",
+        "home-cooked meal",
+        "from-scratch cooking",
+        "usage intention",
+        "quick preparation",
+        "health consciousness",
+        "batch preparation",
+        "convenience cooking",
+        "meal planning",
+        "ready-to-eat meals",
+        "cooking utensil",
+        "consumer guilt",
+        "home-prepared meals",
+        "cooking involvement",
+        "labor-saving cooking",
+        "purchase intention",
+        "parallel cooking",
+        "healthy meals",
+        "kitchen appliance",
+        "ready meals",
+        "simple cooking",
+        "hesitation",
+        "one-pot cooking",
+        "consumer involvement",
+        "dietary quality",
+        "attitude change",
+        "cooking device",
+        "perceived quality",
+        "ingredient preparation",
+        "cooking assistance",
+        "deli foods",
+        "consumer anxiety",
+        "authenticity",
+        "nudge",
+        "ingredient labeling",
+        "personalization",
+        "takeout",
+        "cognitive dissonance",
+        "perceived authenticity",
+        "framing",
+        "traceability",
+        "customized meal",
+        "takeaway",
+        "psychological reactance",
+        "perceived homemade",
+        "information disclosure",
+        "transparency",
+        "experience design",
+        "meal delivery",
+        "ambivalence",
+        "self-preparation",
+        "storytelling",
+        "meal kit",
+        "customization"
+      ]
+    },
+    "downstream_keywords_note": "後続工程（文献検索・アイデアの種抽出・企画案生成）に渡した検索語。条件 C では ir_keywords は使わず空になる。subproblem_keywords の各部分問題のja / en を，部分問題をまたいで 1 語ずつ交互に並べたもの（CiNii 検索は先頭から --cinii-queries 語だけを使うため）。"
+  },
+  "input_ir_summary": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "problem": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+    "contradiction": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+    "objective": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。"
+  },
+  "decomposition": {
+    "generator_mode": "llm",
+    "model": "",
+    "temperature": null,
+    "prompt_version": "",
+    "patterns": [
+      {
+        "pattern_id": "DP-001",
+        "pattern_name": "時間制約中心の分割",
+        "viewpoint": "時間に関連する問題を中心に分割した。",
+        "reason": "時間の制約が家事の負担や子どもとの関わりに直接影響を与えているため、具体的な時間帯での問題を明確にすることが重要である。",
+        "subproblems": [
+          {
+            "subproblem_id": "SP-001",
+            "name": "夕方の時間管理の最適化",
+            "description": "平日17時から20時の時間帯における家事と子どもとの時間の配分を最適化する方法を探る。",
+            "decomposition_axis": "time_constraint",
+            "linked_ir_items": [
+              "problem",
+              "objective"
+            ],
+            "search_intent": "時間管理に関する文献や効率的な家事の方法について調査する。",
+            "constraints": [
+              "平日17時に退社",
+              "保育園迎えの時間が固定"
+            ],
+            "target_user": "",
+            "value": "",
+            "background": "",
+            "problem": {
+              "content": "",
+              "quotes": []
+            },
+            "objective": {
+              "content": "",
+              "quotes": []
+            },
+            "contradiction": {
+              "content": "",
+              "quotes": []
+            },
+            "goal_elements": [],
+            "scope_in": [],
+            "scope_out": [],
+            "ir_evidence": []
+          },
+          {
+            "subproblem_id": "SP-002",
+            "name": "料理にかかる時間の短縮",
+            "description": "夕食準備にかかる時間を短縮するための具体的な方法や便利な調理器具について調査する。",
+            "decomposition_axis": "time_constraint",
+            "linked_ir_items": [
+              "problem",
+              "objective"
+            ],
+            "search_intent": "料理効率化に関する文献や時短レシピについて探す。",
+            "constraints": [
+              "自炊を優先する価値観",
+              "夕食準備が18時から"
+            ],
+            "target_user": "",
+            "value": "",
+            "background": "",
+            "problem": {
+              "content": "",
+              "quotes": []
+            },
+            "objective": {
+              "content": "",
+              "quotes": []
+            },
+            "contradiction": {
+              "content": "",
+              "quotes": []
+            },
+            "goal_elements": [],
+            "scope_in": [],
+            "scope_out": [],
+            "ir_evidence": []
+          }
+        ],
+        "viewpoint_evidence": []
+      },
+      {
+        "pattern_id": "DP-002",
+        "pattern_name": "矛盾・トレードオフ中心の分割",
+        "viewpoint": "手作り志向と時間的制約の矛盾を中心に分割した。",
+        "reason": "手作りの納得感と時間の制約との間でどのように折り合いをつけるかが重要なポイントであるため。",
+        "subproblems": [
+          {
+            "subproblem_id": "SP-003",
+            "name": "手作りの納得感を維持するための工夫",
+            "description": "手作り志向を維持しながらも、効率的に料理をするための工夫や方法を探る。",
+            "decomposition_axis": "contradiction",
+            "linked_ir_items": [
+              "contradiction",
+              "objective"
+            ],
+            "search_intent": "手作り料理の工夫や時短レシピに関する情報を探す。",
+            "constraints": [
+              "栄養バランスを重視",
+              "手作りにこだわる"
+            ],
+            "target_user": "",
+            "value": "",
+            "background": "",
+            "problem": {
+              "content": "",
+              "quotes": []
+            },
+            "objective": {
+              "content": "",
+              "quotes": []
+            },
+            "contradiction": {
+              "content": "",
+              "quotes": []
+            },
+            "goal_elements": [],
+            "scope_in": [],
+            "scope_out": [],
+            "ir_evidence": []
+          },
+          {
+            "subproblem_id": "SP-004",
+            "name": "外食や総菜利用に対する心理的障壁",
+            "description": "外食や総菜を利用することに対する心理的な抵抗を軽減する方法を探る。",
+            "decomposition_axis": "contradiction",
+            "linked_ir_items": [
+              "contradiction",
+              "value"
+            ],
+            "search_intent": "外食や総菜の利用に関する心理的要因や改善策について調査する。",
+            "constraints": [
+              "外食を避けたい価値観",
+              "手作りの納得感を保持"
+            ],
+            "target_user": "",
+            "value": "",
+            "background": "",
+            "problem": {
+              "content": "",
+              "quotes": []
+            },
+            "objective": {
+              "content": "",
+              "quotes": []
+            },
+            "contradiction": {
+              "content": "",
+              "quotes": []
+            },
+            "goal_elements": [],
+            "scope_in": [],
+            "scope_out": [],
+            "ir_evidence": []
+          }
+        ],
+        "viewpoint_evidence": []
+      },
+      {
+        "pattern_id": "DP-003",
+        "pattern_name": "心理的負担中心の分割",
+        "viewpoint": "心理的な負担に関連する問題を中心に分割した。",
+        "reason": "心理的な負担が子どもとの関わりや仕事のパフォーマンスに影響を与えるため、心理的側面を明確にすることが重要である。",
+        "subproblems": [
+          {
+            "subproblem_id": "SP-005",
+            "name": "家事による心理的ストレスの軽減",
+            "description": "家事に対する心理的負担を軽減するための方法やアイデアを探る。",
+            "decomposition_axis": "psychological_burden",
+            "linked_ir_items": [
+              "problem",
+              "value"
+            ],
+            "search_intent": "家事の心理的負担を軽減するための方法や研究を探す。",
+            "constraints": [
+              "フルタイム勤務のストレス",
+              "夕方の家事集中"
+            ],
+            "target_user": "",
+            "value": "",
+            "background": "",
+            "problem": {
+              "content": "",
+              "quotes": []
+            },
+            "objective": {
+              "content": "",
+              "quotes": []
+            },
+            "contradiction": {
+              "content": "",
+              "quotes": []
+            },
+            "goal_elements": [],
+            "scope_in": [],
+            "scope_out": [],
+            "ir_evidence": []
+          },
+          {
+            "subproblem_id": "SP-006",
+            "name": "子どもとの情緒的な関わりを増やす方法",
+            "description": "子どもとの関わりを増やすための具体的な方法や環境作りについて調査する。",
+            "decomposition_axis": "psychological_burden",
+            "linked_ir_items": [
+              "objective",
+              "value"
+            ],
+            "search_intent": "親子関係の向上に関する文献や実践例を探す。",
+            "constraints": [
+              "平日夕方の短い時間",
+              "情緒的なつながりを重視"
+            ],
+            "target_user": "",
+            "value": "",
+            "background": "",
+            "problem": {
+              "content": "",
+              "quotes": []
+            },
+            "objective": {
+              "content": "",
+              "quotes": []
+            },
+            "contradiction": {
+              "content": "",
+              "quotes": []
+            },
+            "goal_elements": [],
+            "scope_in": [],
+            "scope_out": [],
+            "ir_evidence": []
+          }
+        ],
+        "viewpoint_evidence": []
+      }
+    ]
+  },
+  "seeds": [],
+  "ideas": [
+    {
+      "idea_id": "IDEA-001",
+      "concept_name": "18:30夕食・19:45片付けから逆算する親子時間確保タイムライン",
+      "concept_summary": "平日17〜20時の送迎・調理・食事・片付けを、目標の18:30〜40食事開始と19:45の片付け目途から逆算して並べる。子どもと穏やかに関わる30〜60分を先に予定に置き、食事の栄養・手作り納得感と必要最小限の片付けも同じ時間軸で調整する。",
+      "target_user": "平日17時に退社して保育園へ迎えに行き、18時から夕食準備を始める、夫と保育園児2人を育てるフルタイム勤務の母親。",
+      "main_features": [
+        "17時退社・保育園迎え・18時調理開始を起点に、食事開始と片付け目標から工程を逆算する",
+        "子どもと関わる30〜60分を予定に確保し、調理や片付けの工程と重なる場合は短縮候補を提示する",
+        "主食・主菜・副菜・汁物と野菜量、調理時間、洗い物見込みを併記して当日の献立を選べる",
+        "段取りの切り替え時だけ、18:30食事開始・19:45片付け目途に向けた具体的なリマインドを出す"
+      ],
+      "solved_problem": "迎えから調理・片付けまでが連続し、子どもと落ち着いて話したり遊んだりする時間が食卓の15〜30分程度に限られやすい課題を扱う。",
+      "handled_contradiction": "時短のために工程や品数を減らすと手作り・栄養面の納得感が損なわれやすい一方、調理に時間をかけると親子時間や片付けの余裕が減るトレードオフを、親子時間を先に確保した工程調整で緩和する。",
+      "provided_value": "夕方の段取りを考える負荷と焦りを減らし、栄養と納得感のある食事、最小限の片付け、親子で穏やかに過ごす時間を両立しやすくする。",
+      "source_type": "CiNii",
+      "source_ids": [
+        "S001",
+        "S003"
+      ],
+      "source_titles": [
+        "共働き世帯における夕食準備の時間負担と家事分担に関する調査",
+        "家庭内タスクの可視化とリマインドが家事遂行に与える影響"
+      ],
+      "idea_seed": "S001の「夕食準備の担当と時間を可視化し、親子時間を確保する」知見を、17〜20時の個別工程と親子時間を同じタイムライン上で調整する機能に変換する。S003のタスク可視化・リマインドの知見は、目標時刻から逆算した段取り通知に変換する。",
+      "seed_ids": [],
+      "covered_subproblem_ids": [],
+      "combination_reason": "",
+      "linked_ir_items": [
+        {
+          "ir_key": "problem",
+          "ir_text": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+          "reflection": "17〜20時の予定に親子時間を明示し、調理工程に埋もれないよう先に確保する。"
+        },
+        {
+          "ir_key": "objective",
+          "ir_text": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+          "reflection": "30〜60分の関わり時間、食事開始、片付け目標を一つの逆算スケジュールで扱う。"
+        },
+        {
+          "ir_key": "contradiction",
+          "ir_text": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+          "reflection": "献立の栄養・手作り要件を表示したまま、親子時間と片付け目標に合わせて工程の順序や所要時間を調整する。"
+        }
+      ],
+      "trace_reason": "時間不足と親子時間の不足はIRの中心課題であり、18:30〜40の食事開始、19:45の片付け目途、30〜60分の親子時間という具体条件に沿って機能を構成している。",
+      "novelty_reason": "一般的な予定表のように家事項目を並べるだけでなく、S001・S003の知見を、食事・片付けの目標時刻と親子時間の確保を同時に扱う夕方専用の逆算設計にした点が異なる。",
+      "feasibility_note": "卒研プロトタイプでは、時刻・家事工程・所要時間を入力し、固定ルールでタイムラインとリマインドを生成する機能に絞れる。献立は登録済みの少数例を使えば実装可能。",
+      "risks": [
+        "子どものぐずりや残業など、予定外の出来事で時間割どおりに進まない場合がある。",
+        "親子時間を予定に置くことが、実際の穏やかな関わりの質を保証するものではない。"
+      ],
+      "perspective": "技術活用型"
+    },
+    {
+      "idea_id": "IDEA-002",
+      "concept_name": "週末下味冷凍から18時仕上げへつなぐ手作り時短献立ナビ",
+      "concept_summary": "週末に下味や食材準備を行い、平日はオーブンなどで短く仕上げる献立を提案する。主食・主菜・副菜・汁物の栄養構成と手作り実感を保ちつつ、18時調理開始でも子どもと30〜60分関わる時間、18:30〜40の食事開始、必要最小限の洗い物を目指す。",
+      "target_user": "外食や総菜を極力避け、自分の味付けや栄養バランスに納得できる食事を作りたい一方、平日夕方の調理負担が大きいフルタイム勤務の母親。",
+      "main_features": [
+        "週末にできる下味・食材準備と、平日の仕上げ工程を分けて表示する",
+        "18時からの調理で食事開始目標に間に合う候補を、栄養構成と実調理時間で絞り込む",
+        "洗い物の目安や使用器具を示し、オーブン・一鍋など片付け負担の少ない手順を優先する",
+        "調味や仕上げを利用者が行う工程を表示し、どこを自分で作ったか分かる手作り実感を残す"
+      ],
+      "solved_problem": "平日に一から調理すると食事準備と片付けが長引き、子どもとの会話や遊びの時間が削られる課題を扱う。",
+      "handled_contradiction": "平日の負担を軽くする簡便化と、手作り・栄養への納得感を対立させず、週末の準備と平日の仕上げ調理に分けることで両立を図る。",
+      "provided_value": "平日の調理時間と洗い物を抑え、食事への納得感を維持しながら、親子時間と心身の余裕を確保しやすくする。",
+      "source_type": "CiNii",
+      "source_ids": [
+        "S002",
+        "S004"
+      ],
+      "source_titles": [
+        "作り置き・下味冷凍を活用した平日調理の負荷軽減効果",
+        "栄養バランスと簡便性を両立する献立推薦に関する研究"
+      ],
+      "idea_seed": "S002の「週末の下味冷凍と平日のオーブン調理で平日の調理時間・洗い物を減らす」知見を、週末準備から平日の仕上げまで連続して案内する献立機能に変換する。S004の栄養バランスと許容する簡便化を考慮する知見を、手作り工程・調理時間・栄養構成を選択条件にする機能へ変換する。",
+      "seed_ids": [],
+      "covered_subproblem_ids": [],
+      "combination_reason": "",
+      "linked_ir_items": [
+        {
+          "ir_key": "contradiction",
+          "ir_text": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+          "reflection": "週末準備と平日の仕上げを分け、栄養構成と自分で仕上げる工程を明示する。"
+        },
+        {
+          "ir_key": "objective",
+          "ir_text": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+          "reflection": "18時調理開始から食事開始までの所要時間と洗い物の目安を示し、親子時間を確保できる献立候補を提示する。"
+        },
+        {
+          "ir_key": "value",
+          "ir_text": "可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+          "reflection": "平日の調理・片付け負担を下げ、夕方の余裕や週末の仕込み負担も確認できる設計にする。"
+        }
+      ],
+      "trace_reason": "下味冷凍がない週に負荷が増え、親子時間と納得感が損なわれるというIRの根拠に対し、仕込みから平日の食卓までを具体的に接続している。",
+      "novelty_reason": "一般的な献立提案と異なり、S002の仕込み・仕上げ調理の知見を取り込み、S004が指摘する簡便化への許容度を「自分で仕上げる工程」「栄養構成」「調理時間」で扱う。",
+      "feasibility_note": "卒研プロトタイプは、下味冷凍を含む少数の献立データ、準備日・所要時間・栄養カテゴリ・使用器具の登録と条件検索で実装できる。栄養評価は厳密な医療助言ではなく、主食・主菜・副菜等のカテゴリ表示に限定する。",
+      "risks": [
+        "週末に仕込み時間が取れない家庭では、提案を利用できない場合がある。",
+        "冷凍・解凍や加熱時間は食材や調理器具で変わるため、表示時間と実際の時間に差が出る可能性がある。"
+      ],
+      "perspective": "矛盾解消型"
+    },
+    {
+      "idea_id": "IDEA-003",
+      "concept_name": "夫婦の帰宅時刻に合わせて夕方を組み替える役割引き継ぎボード",
+      "concept_summary": "夫婦それぞれの帰宅可能時刻と当日の家事状況をもとに、送迎後から20時までの調理・子ども対応・片付けを再配分する。18:30〜40の食事開始と19:45〜20:00の片付け目途を意識しながら、一方に負担が集中する日でも子どもとの30〜60分の関わり時間を守りやすくする。",
+      "target_user": "夫と分担しているものの、夕方の送迎・調理・入浴・片付けが集中し、持ち帰り仕事もあるフルタイム勤務の母親とその家族。",
+      "main_features": [
+        "夫婦の帰宅見込みと当日の送迎担当を入力し、17〜20時の作業候補を担当者別に表示する",
+        "調理中の子ども対応、配膳、入浴準備、食後の片付けを引き継ぐための短い確認欄を設ける",
+        "18:30〜40の食事開始や19:45〜20:00の片付け目途に遅れが出そうな場合、分担の入れ替え候補を示す",
+        "子どもと関わる時間を30〜60分確保するため、調理中または食後の担当交代を可視化する"
+      ],
+      "solved_problem": "家事を分担していても夕方のタスクが一方に集中し、調理や子ども対応の重なりで焦りと疲労が生じる課題を扱う。",
+      "handled_contradiction": "親が自分で納得できる食事を作りたい一方、調理中は子どもの対応も必要になる矛盾を、家族内で担当と引き継ぎ時刻を具体化して緩和する。",
+      "provided_value": "誰が何をいつ担うかの曖昧さを減らし、親子時間を家事の残り時間にせず、食事と片付けを無理なく終えやすくする。",
+      "source_type": "CiNii",
+      "source_ids": [
+        "S001",
+        "S003"
+      ],
+      "source_titles": [
+        "共働き世帯における夕食準備の時間負担と家事分担に関する調査",
+        "家庭内タスクの可視化とリマインドが家事遂行に与える影響"
+      ],
+      "idea_seed": "S001の役割分担と段取りの可視化が負担感軽減に寄与する可能性を、帰宅時刻に応じた担当割り当てと引き継ぎボードに変換する。S003のリマインド知見は、家事の切り替えと担当確認を促す具体的な合図に変換する。",
+      "seed_ids": [],
+      "covered_subproblem_ids": [],
+      "combination_reason": "",
+      "linked_ir_items": [
+        {
+          "ir_key": "background",
+          "ir_text": "夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+          "reflection": "夕方の担当と引き継ぎ時刻を夫婦で共有し、タスク集中を調整する。"
+        },
+        {
+          "ir_key": "objective",
+          "ir_text": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+          "reflection": "親子時間、食事、片付けの担当を夕方の時間軸に置いて、夫婦の作業を組み替える。"
+        },
+        {
+          "ir_key": "problem",
+          "ir_text": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+          "reflection": "調理を担う人が子ども対応や片付けも同時に抱えないよう、分担候補を表示する。"
+        }
+      ],
+      "trace_reason": "IRにある夫婦分担、夕方タスクの集中、持ち帰り仕事と親子時間不足に対応し、家族内の協働を具体的な担当と時刻に落とし込んでいる。",
+      "novelty_reason": "一般的な家族共有カレンダーと異なり、S001の夕食準備に関する役割分担知見を、保育園迎え後の調理・子ども対応・片付けの引き継ぎに特化した設計へ変換している。",
+      "feasibility_note": "卒研では、夫婦の帰宅見込み・固定担当・当日の作業を入力し、ルールベースで担当表と引き継ぎ時刻を表示するWebプロトタイプとして実装できる。",
+      "risks": [
+        "実際の帰宅時刻が変わると、担当案の更新が必要になる。",
+        "アプリ上の分担表示が、家族間の納得や公平感を自動的に解決するわけではない。"
+      ],
+      "perspective": "共有・協働型"
+    },
+    {
+      "idea_id": "IDEA-004",
+      "concept_name": "手作り感の残し方を選べる20分栄養バランス夕食組み立て器",
+      "concept_summary": "利用者が「自分で調味する」「野菜を切る」など残したい手作り工程と、短縮したい工程を選ぶと、18時調理開始から20分程度で食卓に出せる夕食の組み合わせを提示する。栄養バランスと片付け負担も併せて示し、親子の30〜60分と18:30〜40の食事開始を目指す。",
+      "target_user": "手料理の実感や野菜量を大切にし、外食・総菜には心理的抵抗がある一方、平日の調理時間を短くしたい母親。",
+      "main_features": [
+        "手作り実感として残したい工程と、省力化してよい工程を利用者が選ぶ",
+        "主食・主菜・副菜・汁物の構成と野菜量の目安を組み合わせ、短時間で作れる候補を提示する",
+        "各候補に調理時間、使用器具、洗い物の目安と「自分で仕上げる工程」を表示する",
+        "当日の残り時間に応じて、品数を保つ案と一鍋などの簡便案を比較できるようにする"
+      ],
+      "solved_problem": "手作り・栄養へのこだわりから自炊の負担が増え、夕方の余裕や子どもと関わる時間が減る課題を扱う。",
+      "handled_contradiction": "簡便化すると「ちゃんと作れなかった」という気持ちが残りやすい一方、すべて手作りすると時間が不足する矛盾を、利用者が納得する工程だけを残す選択で緩和する。",
+      "provided_value": "「どこを簡便化しても納得できるか」を自分で選び、栄養・手作り実感・時間・片付けのバランスを取りやすくする。",
+      "source_type": "CiNii",
+      "source_ids": [
+        "S004",
+        "S002"
+      ],
+      "source_titles": [
+        "栄養バランスと簡便性を両立する献立推薦に関する研究",
+        "作り置き・下味冷凍を活用した平日調理の負荷軽減効果"
+      ],
+      "idea_seed": "S004の栄養バランスと利用者が許容する簡便化を考慮した推薦の知見を、「残す手作り工程」と調理時間を選ぶ献立組み立てに変換する。S002の仕込みや平日仕上げの知見は、短時間候補の工程設計に取り込む。",
+      "seed_ids": [],
+      "covered_subproblem_ids": [],
+      "combination_reason": "",
+      "linked_ir_items": [
+        {
+          "ir_key": "contradiction",
+          "ir_text": "ワンパンや品数削減で回避する場面でも「ちゃんと作れなかった」という感情が残りやすい。",
+          "reflection": "簡便化の有無だけでなく、本人が手作りとして残したい工程を選べるようにする。"
+        },
+        {
+          "ir_key": "problem",
+          "ir_text": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+          "reflection": "外食・総菜を前提にせず、栄養構成と調理時間を両立する自炊候補を提示する。"
+        },
+        {
+          "ir_key": "objective",
+          "ir_text": "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+          "reflection": "栄養カテゴリ、手作り工程、調理時間、洗い物を同じ候補画面で比較できるようにする。"
+        }
+      ],
+      "trace_reason": "IRで明示された手作り感・野菜量・品数へのこだわりと、短時間調理や片付けの必要性を、利用者自身が選ぶ具体的な献立条件に反映している。",
+      "novelty_reason": "一般的な献立推薦のように料理名を提案するだけでなく、S004の簡便化許容度を「残したい手作り工程」として操作可能にし、S002の仕込み・仕上げ知見も候補の条件に加えている。",
+      "feasibility_note": "卒研では、主食・主菜・副菜・汁物のカテゴリ、所要時間、洗い物目安、手作り工程を登録した献立データから、利用者条件に合う候補をルールベースで表示できる。",
+      "risks": [
+        "栄養バランスの簡易表示は、個人の健康状態や必要栄養量を保証するものではない。",
+        "「手作り実感」は個人差が大きく、初期設定だけでは利用者の納得感を捉えきれない可能性がある。"
+      ],
+      "perspective": "外部知識活用型"
+    },
+    {
+      "idea_id": "IDEA-005",
+      "concept_name": "疲れ具合で親子時間を守る平日17〜20時の三段階夕食切り替えプラン",
+      "concept_summary": "帰宅後に時間と疲れ具合を選ぶと、同じ手作り方針のまま「通常」「時短」「最小負担」の夕食プランを切り替える。食事の栄養構成と自分で仕上げる工程を残しながら、子どもと30〜60分関わる時間、18:30〜40の食事開始、必要最小限の片付けをその日の余力に合わせて目指す。",
+      "target_user": "夜に持ち帰り仕事があり、仕込みの有無や仕事の状況によって平日の夕方の余力が変わる、フルタイム勤務の母親。",
+      "main_features": [
+        "帰宅後に残り時間と疲れ具合を簡単に選び、通常・時短・最小負担のプランを表示する",
+        "各プランで主食・主菜・野菜等の構成と、利用者が自分で行う仕上げ工程を示す",
+        "プランごとの調理時間・洗い物目安を比較し、親子時間を30〜60分確保しやすい選択肢を示す",
+        "食後に「時間・疲れ・納得感」を短く記録し、次回の候補表示に反映する"
+      ],
+      "solved_problem": "仕込みがない日や仕事の負荷が高い日に一から調理することで、子どもとの時間が削られ、罪悪感と疲労が残る課題を扱う。",
+      "handled_contradiction": "手作りと栄養への納得感を維持したい一方、日によって調理に使える時間や気力が異なる矛盾に対し、手作りの条件を保ったまま作業量を段階的に切り替える。",
+      "provided_value": "疲れた日に「ちゃんと作れなかった」と感じる負担を和らげ、無理のない食事と親子の情緒的な関わり、夜の仕事に向けた気力を守りやすくする。",
+      "source_type": "CiNii",
+      "source_ids": [
+        "S004",
+        "S003"
+      ],
+      "source_titles": [
+        "栄養バランスと簡便性を両立する献立推薦に関する研究",
+        "家庭内タスクの可視化とリマインドが家事遂行に与える影響"
+      ],
+      "idea_seed": "S004の「利用者が許容する簡便化の範囲を考慮した献立推薦」を、当日の残り時間と疲れ具合で選ぶ三段階プランに変換する。S003のリマインド・習慣化の知見は、当日の選択と食後の短い振り返りに適用する。",
+      "seed_ids": [],
+      "covered_subproblem_ids": [],
+      "combination_reason": "",
+      "linked_ir_items": [
+        {
+          "ir_key": "background",
+          "ir_text": "フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。",
+          "reflection": "残り時間と疲れ具合に応じて、同じ利用者でも日ごとに夕食プランを切り替えられるようにする。"
+        },
+        {
+          "ir_key": "value",
+          "ir_text": "親子の情緒が安定し、罪悪感や疲労感が軽減する。",
+          "reflection": "時短案を失敗ではなく当日の余力に応じた選択肢として提示し、親子時間と疲労の記録を扱う。"
+        },
+        {
+          "ir_key": "objective",
+          "ir_text": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+          "reflection": "各プランで親子時間、食事の栄養構成、手作り工程、調理・片付けの目安を比較する。"
+        }
+      ],
+      "trace_reason": "IRには仕込みゼロ週の負担、持ち帰り仕事、納得感のある食事へのこだわりが記されているため、当日の余力に応じて夕食を切り替える設計が課題・目的に合致する。",
+      "novelty_reason": "一般的な時短献立提案と異なり、S004の簡便化への許容度を当日の疲れ具合・残り時間で調整し、手作り実感を保つ工程もプランに含める。S003の知見は、利用後の振り返りによる選択の定着に用いる。",
+      "feasibility_note": "卒研プロトタイプは、三段階に分類した献立データと簡単な条件分岐、食後の短い記録画面で構成できる。推薦精度を示す場合は少人数の利用評価に限定する。",
+      "risks": [
+        "疲れ具合の自己評価は主観的で、プラン選択が実際の負担と一致しない場合がある。",
+        "記録や振り返りの入力自体が、疲れている利用者には追加負担になる可能性がある。"
+      ],
+      "perspective": "行動支援型"
+    }
+  ],
+  "evaluations": []
+}

@@ -10,7 +10,7 @@
 | `PLAN.md` | 条件・指標・判定プロンプトの全文・人による確認の抽出方法（実行前の修正を含む） |
 | `run.py` | 生成（第1版と第2版を交互に 5 回ずつ）。`runs/<v1|v2>/run<N>/` に出力・`log.txt`・`calls.json`（モデルの識別子・時刻・応答の本文。2026-10-19 の修正後は送信したプロンプトの全文も）を残す |
 | `evalcommon.py` | 判定と集計の共通の処理（判定の項目の作成、版の情報を除いた入力、多数決） |
-| `judge.py` | gpt-4.1 による判定（J1〜J4、各 3 回）。記録は `judgments/<判定>.jsonl` |
+| `judge.py` | gpt-4.1 による判定（J1〜J4、各 3 回）。記録は `judgments/<判定>.jsonl`。gpt-4.1 は 2027-01-14 に提供終了のため、それ以降は再実行できない（記録として残す） |
 | `analyze.py` | 集計。`analysis.md`（表）と `analysis.json` |
 | `sample_human.py` | 人による確認用の抽出。`human_check.csv`（判定を伏せたもの）と `human_check_key.csv` |
 | `kappa.py` | `human_check.csv` の記入後に、人と LLM の一致率・κ 係数・混同行列を `human_check_results.md` に書く |

@@ -6,8 +6,9 @@ config.py
 OpenAI 互換 API を想定しているため、以下を環境変数で受け取る:
     OPENAI_API_KEY   : API キー（必須。無い場合はルールベースにフォールバック）
     OPENAI_BASE_URL  : 互換 API のエンドポイント（省略可。OpenAI 本家なら不要）
-    OPENAI_MODEL     : 使用モデル名（省略時 gpt-4o-mini）
-    LLM_TEMPERATURE  : 生成温度（省略時 0.7）
+    OPENAI_MODEL     : 使用モデル名（省略時 gpt-6-luna。2026-11-23 に gpt-4o-mini から変更）
+    LLM_TEMPERATURE  : 生成温度（省略時または "default" なら temperature を送らず API の既定値を使う。
+                       gpt-6-luna・gpt-5.5 は既定値以外の温度を受け付けないため）
     KEYWORD_MODEL    : 検索語生成（条件 B・C）だけに使うモデル名（省略時 OPENAI_MODEL）
     KEYWORD_TEMPERATURE : 検索語生成の温度（省略時 LLM_TEMPERATURE）。
                        "default" と書くと temperature を送らず API の既定値を使う
@@ -15,6 +16,9 @@ OpenAI 互換 API を想定しているため、以下を環境変数で受け�
     DECOMPOSITION_MODEL / DECOMPOSITION_TEMPERATURE :
                        問題分割だけに使うモデル名と温度（省略時 OPENAI_MODEL / LLM_TEMPERATURE）。
                        温度の "default" の扱いは KEYWORD_TEMPERATURE と同じ
+    FILTER_MODEL / FILTER_TEMPERATURE :
+                       問題分割のフィルター（8要件）の LLM 判定だけに使うモデル名と温度
+                       （省略時 OPENAI_MODEL / LLM_TEMPERATURE）。温度の "default" の扱いは同じ
     LLM_MAX_JSON_RETRIES : JSON として読めなかったときの再試行回数（省略時 2）
     IR_COPY_MAX_RETRIES  : 問題分割の IRW で，出力が入力の IR を一字一句写せていなかったときの
                        再試行回数（省略時 2）。LLM_MAX_JSON_RETRIES とは別に数える
@@ -52,9 +56,9 @@ class AppConfig:
 
     api_key: Optional[str] = None
     base_url: Optional[str] = None
-    model: str = "gpt-4o-mini"
+    model: str = "gpt-6-luna"
     # None のときは temperature を送らず API の既定値を使う
-    temperature: Optional[float] = 0.7
+    temperature: Optional[float] = None
     # 検索語生成だけに使うモデルと温度（None なら model / temperature と同じ）
     keyword_model: Optional[str] = None
     keyword_temperature: Optional[float] = None
@@ -63,6 +67,10 @@ class AppConfig:
     decomposition_model: Optional[str] = None
     decomposition_temperature: Optional[float] = None
     decomposition_temperature_is_default: bool = False
+    # フィルター（8要件）の LLM 判定だけに使うモデルと温度（None なら model / temperature と同じ）
+    filter_model: Optional[str] = None
+    filter_temperature: Optional[float] = None
+    filter_temperature_is_default: bool = False
     # JSON 生成失敗時の再試行回数
     max_json_retries: int = 2
     # IRW で，出力が入力の IR を写せていなかったときの再試行回数（JSON の再試行とは別）
@@ -105,6 +113,18 @@ class AppConfig:
         return replace(self, model=self.decomposition_model or self.model,
                        temperature=temperature)
 
+    def for_filter(self) -> "AppConfig":
+        """問題分割のフィルター（8要件）の LLM 判定用の設定を返す。
+
+        判定のモデルを生成のモデルと別に設定できるようにするため、フィルターの処理で使う。
+        """
+        temperature = self.temperature
+        if self.filter_temperature_is_default:
+            temperature = None
+        elif self.filter_temperature is not None:
+            temperature = self.filter_temperature
+        return replace(self, model=self.filter_model or self.model, temperature=temperature)
+
 
 def _read_stage_temperature(name: str) -> Tuple[Optional[float], bool]:
     """工程別の温度の環境変数を読む。(温度, API の既定値を使うか) を返す。
@@ -137,13 +157,12 @@ def load_config() -> AppConfig:
     # 文字列項目: 空文字は None に落として「未設定」と同じ扱いにする
     api_key = os.getenv("OPENAI_API_KEY") or None
     base_url = os.getenv("OPENAI_BASE_URL") or None
-    model = os.getenv("OPENAI_MODEL") or "gpt-4o-mini"
+    model = os.getenv("OPENAI_MODEL") or "gpt-6-luna"
+
+    # 全体の温度: 未設定・"default"・数値でない値は None（temperature を送らない）
+    temperature, _ = _read_stage_temperature("LLM_TEMPERATURE")
 
     # 数値項目: .env の記述ミス（数値でない値）でも例外を出さず既定値に戻す
-    try:
-        temperature = float(os.getenv("LLM_TEMPERATURE", "0.7"))
-    except ValueError:
-        temperature = 0.7
 
     try:
         max_json_retries = int(os.getenv("LLM_MAX_JSON_RETRIES", "2"))
@@ -160,6 +179,8 @@ def load_config() -> AppConfig:
         "KEYWORD_TEMPERATURE")
     decomposition_temperature, decomposition_temperature_is_default = _read_stage_temperature(
         "DECOMPOSITION_TEMPERATURE")
+    filter_temperature, filter_temperature_is_default = _read_stage_temperature(
+        "FILTER_TEMPERATURE")
 
     return AppConfig(
         api_key=api_key,
@@ -172,6 +193,9 @@ def load_config() -> AppConfig:
         decomposition_model=os.getenv("DECOMPOSITION_MODEL") or None,
         decomposition_temperature=decomposition_temperature,
         decomposition_temperature_is_default=decomposition_temperature_is_default,
+        filter_model=os.getenv("FILTER_MODEL") or None,
+        filter_temperature=filter_temperature,
+        filter_temperature_is_default=filter_temperature_is_default,
         max_json_retries=max_json_retries,
         ir_copy_max_retries=ir_copy_max_retries,
         cinii_app_id=os.getenv("CINII_APP_ID") or None,

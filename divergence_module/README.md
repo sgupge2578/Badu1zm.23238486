@@ -50,8 +50,11 @@ CiNii・Scopus・特許DB 等から得た外部情報源（文献・特許）を
   AND/OR の検索式（対象＝文献/特許、言語、検索の方向、狙い付き）、関連語です。
 - 検索式は保存するだけで、まだ検索には使いません（CiNii は 1 語ずつ検索します）。
 - 検索語生成のモデルは `.env` の `KEYWORD_MODEL` で他の工程と別に指定できます。
-  gpt-5 系・o 系のように既定値以外の temperature を受け付けないモデルでは、
+  gpt-6-luna・gpt-5.5 など gpt-5 系以降・o 系のように既定値以外の temperature を受け付けないモデルでは、
   `KEYWORD_TEMPERATURE=default` も設定してください。
+
+既定のモデルは gpt-6-luna です（2026-11-23 に gpt-4o-mini から変更。gpt-4o-mini は 2027-01-14 に提供終了）。
+全体の温度 `LLM_TEMPERATURE` は、未設定なら temperature を送らず API の既定値を使います。
 後続工程（CiNii 検索・種抽出・企画案生成）へは、部分問題をまたいで 1 語ずつ交互に並べた
 検索語を渡します（CiNii 検索は先頭から `--cinii-queries` 語だけを使うため）。
 

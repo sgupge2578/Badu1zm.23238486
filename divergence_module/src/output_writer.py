@@ -121,6 +121,8 @@ def write_markdown(generated: GeneratedIdeas, path: str) -> None:
     lines.append(f"- generated_at: {generated.generated_at}")
     lines.append(f"- condition: {generated.condition or '（指定なし）'}")
     lines.append(f"- generator_mode: `{generated.generator_mode}`")
+    for requested, actual in generated.llm_response_models.items():
+        lines.append(f"- LLM のモデル: {requested}（応答の識別子: {', '.join(actual)}）")
     lines.append(f"- used_source_type: {generated.used_source_type or '（指定なし）'}")
     lines.append("")
 

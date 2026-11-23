@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-11-23T00:27:48",
+  "models": {
+    "gpt-6-luna": {
+      "listed": true,
+      "snapshots": [],
+      "calls": {
+        "temp_0.7_json": {
+          "ok": false,
+          "seconds": 1.5,
+          "error": "Error code: 400 - {'error': {'message': \"Unsupported value: 'temperature' does not support 0.7 with this model. Only the default (1) value is supported.\", 'type': 'invalid_request_error', 'param': 'temperature', 'code': 'unsupported_value'}}"
+        },
+        "temp_0_json": {
+          "ok": false,
+          "seconds": 0.9,
+          "error": "Error code: 400 - {'error': {'message': \"Unsupported value: 'temperature' does not support 0.0 with this model. Only the default (1) value is supported.\", 'type': 'invalid_request_error', 'param': 'temperature', 'code': 'unsupported_value'}}"
+        },
+        "temp_default_json": {
+          "ok": true,
+          "seconds": 2.3,
+          "response_model": "gpt-6-luna",
+          "finish_reason": "stop",
+          "is_json": true,
+          "content_head": "{\"terms\":[\"家事\",\"食事の準備\",\"家庭生活\"]}"
+        }
+      }
+    },
+    "gpt-5.5": {
+      "listed": true,
+      "snapshots": [
+        "gpt-5.5-2026-04-23"
+      ],
+      "calls": {
+        "temp_0.7_json": {
+          "ok": false,
+          "seconds": 0.9,
+          "error": "Error code: 400 - {'error': {'message': \"Unsupported value: 'temperature' does not support 0.7 with this model. Only the default (1) value is supported.\", 'type': 'invalid_request_error', 'param': 'temperature', 'code': 'unsupported_value'}}"
+        },
+        "temp_0_json": {
+          "ok": false,
+          "seconds": 0.5,
+          "error": "Error code: 400 - {'error': {'message': \"Unsupported value: 'temperature' does not support 0.0 with this model. Only the default (1) value is supported.\", 'type': 'invalid_request_error', 'param': 'temperature', 'code': 'unsupported_value'}}"
+        },
+        "temp_default_json": {
+          "ok": true,
+          "seconds": 2.5,
+          "response_model": "gpt-5.5-2026-04-23",
+          "finish_reason": "stop",
+          "is_json": true,
+          "content_head": "{\"terms\":[\"家事\",\"料理\",\"家庭生活\"]}"
+        }
+      }
+    },
+    "gpt-6.1-sol": {
+      "listed": true,
+      "snapshots": [],
+      "calls": {
+        "temp_0.7_json": {
+          "ok": false,
+          "seconds": 0.2,
+          "error": "Error code: 400 - {'error': {'message': \"Unsupported value: 'temperature' does not support 0.7 with this model. Only the default (1) value is supported.\", 'type': 'invalid_request_error', 'param': 'temperature', 'code': 'unsupported_value'}}"
+        },
+        "temp_0_json": {
+          "ok": false,
+          "seconds": 0.6,
+          "error": "Error code: 400 - {'error': {'message': \"Unsupported value: 'temperature' does not support 0.0 with this model. Only the default (1) value is supported.\", 'type': 'invalid_request_error', 'param': 'temperature', 'code': 'unsupported_value'}}"
+        },
+        "temp_default_json": {
+          "ok": true,
+          "seconds": 2.3,
+          "response_model": "gpt-6.1-sol",
+          "finish_reason": "stop",
+          "is_json": true,
+          "content_head": "{\"terms\":[\"家庭での食事づくり\",\"家事\",\"生活活動\"]}"
+        }
+      }
+    }
+  },
+  "current_models_listed": {
+    "gpt-4o-mini": true,
+    "gpt-4.1": true
+  }
+}

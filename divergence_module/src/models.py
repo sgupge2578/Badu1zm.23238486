@@ -695,6 +695,8 @@ class GeneratedIdeas:
     keywords: Dict[str, List[str]] = field(default_factory=dict)
     used_source_type: str = ""
     generator_mode: str = ""  # "llm" / "rule-based"
+    # 指定したモデル名 → API の応答に入っていた実際のモデルの識別子（LLM を使わなければ空）
+    llm_response_models: Dict[str, List[str]] = field(default_factory=dict)
 
     def to_dict(self) -> Dict[str, Any]:
         """成果物全体を出力 JSON のスキーマどおりの dict に変換する。
@@ -709,6 +711,7 @@ class GeneratedIdeas:
             "trial_id": self.trial_id,
             "condition": self.condition,
             "generator_mode": self.generator_mode,
+            "llm_response_models": self.llm_response_models,
             "used_source_type": self.used_source_type,
             "keywords": self.keywords,
             "keyword_plan": self.keyword_plan,

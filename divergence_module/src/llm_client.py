@@ -47,6 +47,15 @@ def build_client(config: AppConfig):
     return OpenAI(**kwargs)
 
 
+# 実行中に指定したモデル名 → 応答に入っていた実際のモデルの識別子（どのモデルで得た結果かの記録用）
+_RESPONSE_MODELS: Dict[str, List[str]] = {}
+
+
+def response_models() -> Dict[str, List[str]]:
+    """この実行で LLM を呼んだときの、指定したモデル名と実際のモデルの識別子の対応を返す。"""
+    return {k: list(v) for k, v in _RESPONSE_MODELS.items()}
+
+
 @dataclass
 class ChatResult:
     """1 往復のチャット補完の結果。本文のほか，出力が途中で切れたかを確かめるための情報を持つ。"""
@@ -103,10 +112,15 @@ def chat_with_meta(client, config: AppConfig, system: str, user: str,
     # content が None で返るモデルもあるため空文字に正規化する
     choice = resp.choices[0]
     usage = getattr(resp, "usage", None)
+    response_model = getattr(resp, "model", None)
+    if response_model:
+        seen = _RESPONSE_MODELS.setdefault(config.model, [])
+        if response_model not in seen:
+            seen.append(response_model)
     return ChatResult(
         content=choice.message.content or "",
         finish_reason=getattr(choice, "finish_reason", None),
-        model=getattr(resp, "model", None),
+        model=response_model,
         usage=usage.model_dump() if hasattr(usage, "model_dump") else None,
     )
 
@@ -116,7 +130,8 @@ def _describe_call_error(exc: Exception, config: AppConfig) -> str:
     msg = f"LLM 呼び出しに失敗しました（model={config.model}）: {exc}"
     if "temperature" in str(exc):
         msg += ("\n  → このモデルは既定値以外の temperature を受け付けない可能性があります。"
-                "検索語生成なら .env に KEYWORD_TEMPERATURE=default を設定してください。")
+                ".env の LLM_TEMPERATURE（工程別なら KEYWORD_TEMPERATURE・DECOMPOSITION_TEMPERATURE・"
+                "FILTER_TEMPERATURE）を default にするか、未設定にしてください。")
     return msg
 
 
