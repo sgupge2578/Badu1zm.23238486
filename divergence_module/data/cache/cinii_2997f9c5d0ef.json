@@ -1,0 +1,485 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E9%96%93%E7%A2%BA%E4%BF%9D&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 時間確保 10 1 4 ja json",
+  "description": "CiNii Research articles - 時間確保 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E9%96%93%E7%A2%BA%E4%BF%9D&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-06T23:28:20.973+09:00",
+  "opensearch:totalResults": 218,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523388080474436096",
+      "@type": "item",
+      "title": "移行期の新課題と\"子供と向き合う\"時間確保の焦点",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388080474436096"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388080474436096.json"
+      },
+      "dc:publisher": "東京 : 明治図書出版",
+      "dc:type": "Article",
+      "prism:publicationName": "学校マネジメント",
+      "prism:volume": "47",
+      "prism:number": "7",
+      "prism:startingPage": "24",
+      "prism:endingPage": "35",
+      "prism:publicationDate": "2008-05",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "9471196"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/9471196"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I9471196"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40015989316"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/9471196"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I9471196"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523388079786365440",
+      "@type": "item",
+      "title": "特集 \"子供と向き合う\"時間確保の経営方略",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388079786365440"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388079786365440.json"
+      },
+      "dc:publisher": "東京 : 明治図書出版",
+      "dc:type": "Article",
+      "prism:publicationName": "学校マネジメント",
+      "prism:volume": "47",
+      "prism:number": "7",
+      "prism:startingPage": "7",
+      "prism:endingPage": "63",
+      "prism:publicationDate": "2008-05",
+      "description": "記事種別: 特集",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "9471182"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/9471182"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I9471182"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40015989313"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/9471182"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I9471182"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523951029626198144",
+      "@type": "item",
+      "title": "指導時間確保が業務委託感を左右 : 日本教育学会第78回大会(下)",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951029626198144"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951029626198144.json"
+      },
+      "dc:publisher": "東京 : 時事通信社",
+      "dc:type": "Article",
+      "prism:publicationName": "内外教育",
+      "prism:number": "6776",
+      "prism:startingPage": "8",
+      "prism:endingPage": "9",
+      "prism:publicationDate": "2019-09-17",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "029946429"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/029946429"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I029946429"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021996465"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/029946429"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I029946429"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520025098948492928",
+      "@type": "item",
+      "title": "医療保険制度改革 十分な時間確保を : 後期広域連合の要望書",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520025098948492928"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520025098948492928.json"
+      },
+      "dc:publisher": "東京 : 社会保険実務研究所",
+      "dc:type": "Article",
+      "prism:publicationName": "週刊国保実務",
+      "prism:issn": "18827918",
+      "prism:number": "3486",
+      "prism:startingPage": "28",
+      "prism:endingPage": "30",
+      "prism:publicationDate": "2025-12-08",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "034458896"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/034458896"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I034458896"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/034458896"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I034458896"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523669555162945152",
+      "@type": "item",
+      "title": "法科大学院雑記帳(その58)教員の研究時間確保--法学研究所を望む",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669555162945152"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669555162945152.json"
+      },
+      "dc:creator": [
+        "米倉 明"
+      ],
+      "dc:publisher": "東京 : 日本加除出版",
+      "dc:type": "Article",
+      "prism:publicationName": "戸籍時報",
+      "prism:issn": "09121579",
+      "prism:number": "649",
+      "prism:startingPage": "56",
+      "prism:endingPage": "66",
+      "prism:publicationDate": "2009-12",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10490050"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10490050"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10490050"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40016882765"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10490050"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10490050"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1524232505221682944",
+      "@type": "item",
+      "title": "いま改めて「生活時間確保」とは?",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1524232505221682944"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1524232505221682944.json"
+      },
+      "dc:creator": [
+        "龍井 葉二"
+      ],
+      "dc:publisher": "東京 : 旬報社",
+      "dc:type": "Article",
+      "prism:publicationName": "労働法律旬報",
+      "prism:number": "1884",
+      "prism:startingPage": "19",
+      "prism:endingPage": "22",
+      "prism:publicationDate": "2017-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "028070809"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/028070809"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I028070809"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021143735"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/028070809"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I028070809"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520854804959043456",
+      "@type": "item",
+      "title": "生徒と向き合う時間確保 : 教員の多忙化改善へ取り組み方針 : 山梨県教委",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854804959043456"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854804959043456.json"
+      },
+      "dc:publisher": "東京 : 時事通信社",
+      "dc:type": "Article",
+      "prism:publicationName": "内外教育",
+      "prism:number": "6579",
+      "prism:startingPage": "8",
+      "prism:endingPage": "9",
+      "prism:publicationDate": "2017-04-28",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "028132115"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/028132115"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I028132115"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021172725"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/028132115"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I028132115"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1050001338958248832",
+      "@type": "item",
+      "title": "司書教諭の活動時間の確保と学校司書の配置が学校図書館利活用に与える効果",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1050001338958248832"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1050001338958248832.json"
+      },
+      "dc:creator": [
+        "松本, 美智子"
+      ],
+      "dc:publisher": "三田図書館・情報学会",
+      "dc:type": "Article",
+      "prism:publicationName": "Library and information science",
+      "prism:issn": "0373-4447",
+      "prism:volume": "77",
+      "prism:startingPage": "1",
+      "prism:endingPage": "26",
+      "prism:publicationDate": "2017",
+      "description": "type:text",
+      "dc:identifier": [
+        {
+          "@type": "cir:URI",
+          "@value": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00003152-00000077-0001"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "028385064"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/028385064"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I028385064"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021265888"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "120006492504"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00003152-00000077-0001"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/bib/028385064"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I028385064"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522262180888864640",
+      "@type": "item",
+      "title": "学力調査結果を指導に生かす時間確保を : カリキュラム学会が公開シンポ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262180888864640"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262180888864640.json"
+      },
+      "dc:publisher": "東京 : 教育公論社",
+      "dc:type": "Article",
+      "prism:publicationName": "週刊教育資料 = Educational public opinion / 日本教育新聞社 編",
+      "prism:number": "990",
+      "prism:startingPage": "8",
+      "prism:publicationDate": "2007-07-16",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "024144852"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/024144852"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I024144852"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019520361"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/024144852"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I024144852"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520299086515946624",
+      "@type": "item",
+      "title": "安全運転のための睡眠時間確保対策 : 資料出所:国土交通省",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520299086515946624"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520299086515946624.json"
+      },
+      "dc:publisher": "東京 : 日本人事労務研究所",
+      "dc:type": "Article",
+      "prism:publicationName": "月刊人事労務",
+      "prism:volume": "36",
+      "prism:number": "1",
+      "prism:startingPage": "24",
+      "prism:endingPage": "25",
+      "prism:publicationDate": "2024-01",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "033264875"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/033264875"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I033264875"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/033264875"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I033264875"
+        }
+      ]
+    }
+  ]
+}

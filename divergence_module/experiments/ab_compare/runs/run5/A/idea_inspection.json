@@ -1,0 +1,3202 @@
+[
+  {
+    "candidate_id": "IDEA-001",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "○",
+      "G2": "○",
+      "G3": "△",
+      "C1": "○",
+      "C2": "○"
+    },
+    "counts": {
+      "○": 4,
+      "△": 1,
+      "×": 0
+    },
+    "route": "search",
+    "confidence": 0.8,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。／18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する",
+            "reason": "平日17〜20時内に30分を子どもとの食事・会話に充てて家事を中断する手立てがあり、穏やかに関わる時間を確保する方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:23+09:00",
+                "finished_at": "2026-12-07T00:30:26+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。／18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する\",\"reason\":\"平日17〜20時内に30分を子どもとの食事・会話に充てて家事を中断する手立てがあり、穏やかに関わる時間を確保する方法として一般的に妥当である。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 404,
+                  "prompt_tokens": 1518,
+                  "total_tokens": 1922,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 244,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1515
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。",
+            "reason": "調理や片付けを中断して子どもとの会話に充てることで30分の関わる時間を確保し、家事を離れて会話する方法は穏やかに関わるための手立てとして一般的に妥当と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:26+09:00",
+                "finished_at": "2026-12-07T00:30:30+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。\",\"reason\":\"調理や片付けを中断して子どもとの会話に充てることで30分の関わる時間を確保し、家事を離れて会話する方法は穏やかに関わるための手立てとして一般的に妥当と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 347,
+                  "prompt_tokens": 1518,
+                  "total_tokens": 1865,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 218,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1515,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。／18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する／子どもと30分の穏やかな時間を確保しながら",
+            "reason": "家事を中断して平日17〜20時内に30分の子どもとの食事・会話時間を確保する手立てが示されており、穏やかに関わる時間を設ける方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:30+09:00",
+                "finished_at": "2026-12-07T00:30:33+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。／18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する／子どもと30分の穏やかな時間を確保しながら\",\"reason\":\"家事を中断して平日17〜20時内に30分の子どもとの食事・会話時間を確保する手立てが示されており、穏やかに関わる時間を設ける方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 350,
+                  "prompt_tokens": 1518,
+                  "total_tokens": 1868,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 166,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1515,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "調理に余裕がない平日だけ、主菜購入品または簡便なミールキットを使う段取りに切り替える」「ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する」「20時までに主食・主菜・野菜を含む食事を整えるための完了チェックを設ける",
+            "reason": "主菜の外部活用で負担を抑えつつ、自宅で主食・汁物・野菜を用意し、平日17〜20時に食事を整える手立てが示されているため。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:33+09:00",
+                "finished_at": "2026-12-07T00:30:35+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"調理に余裕がない平日だけ、主菜購入品または簡便なミールキットを使う段取りに切り替える」「ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する」「20時までに主食・主菜・野菜を含む食事を整えるための完了チェックを設ける\",\"reason\":\"主菜の外部活用で負担を抑えつつ、自宅で主食・汁物・野菜を用意し、平日17〜20時に食事を整える手立てが示されているため。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 287,
+                  "prompt_tokens": 1523,
+                  "total_tokens": 1810,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 112,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1520
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "平日の17〜20時に限定し、主菜の購入品または簡便なミールキットを使う日には、ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。／調理に余裕がない平日だけ、主菜購入品または簡便なミールキットを使う段取りに切り替える／20時までに主食・主菜・野菜を含む食事を整えるための完了チェックを設ける",
+            "reason": "時間から逆算した段取りと主菜の外部活用で無理を抑え、20時までに主食・主菜・野菜を含む食事を用意する手立てが書かれている。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:35+09:00",
+                "finished_at": "2026-12-07T00:30:37+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"平日の17〜20時に限定し、主菜の購入品または簡便なミールキットを使う日には、ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。／調理に余裕がない平日だけ、主菜購入品または簡便なミールキットを使う段取りに切り替える／20時までに主食・主菜・野菜を含む食事を整えるための完了チェックを設ける\",\"reason\":\"時間から逆算した段取りと主菜の外部活用で無理を抑え、20時までに主食・主菜・野菜を含む食事を用意する手立てが書かれている。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 323,
+                  "prompt_tokens": 1523,
+                  "total_tokens": 1846,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 102,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1520,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "平日の17〜20時に限定し、主菜の購入品または簡便なミールキットを使う日には、ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。／調理に余裕がない平日だけ、主菜購入品または簡便なミールキットを使う段取りに切り替える／20時までに主食・主菜・野菜を含む食事を整えるための完了チェックを設ける",
+            "reason": "平日17〜20時の段取りと20時までの食事完成に加え、主菜の外部活用や自宅での主食・汁物・野菜の用意が、栄養や納得感、負担を抑えることに向けた一般的に妥当な手立てとして書かれている。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:37+09:00",
+                "finished_at": "2026-12-07T00:30:40+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"平日の17〜20時に限定し、主菜の購入品または簡便なミールキットを使う日には、ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。／調理に余裕がない平日だけ、主菜購入品または簡便なミールキットを使う段取りに切り替える／20時までに主食・主菜・野菜を含む食事を整えるための完了チェックを設ける\",\"reason\":\"平日17〜20時の段取りと20時までの食事完成に加え、主菜の外部活用や自宅での主食・汁物・野菜の用意が、栄養や納得感、負担を抑えることに向けた一般的に妥当な手立てとして書かれている。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 389,
+                  "prompt_tokens": 1523,
+                  "total_tokens": 1912,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 140,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1520,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "×",
+          "△",
+          "△"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "食事の段取りや片付けを中断・再開する時刻は示されていますが、必要最小限の片付けを終えるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:40+09:00",
+                "finished_at": "2026-12-07T00:30:43+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"食事の段取りや片付けを中断・再開する時刻は示されていますが、必要最小限の片付けを終えるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 240,
+                  "prompt_tokens": 1519,
+                  "total_tokens": 1759,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 164,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1516
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。／18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する",
+            "reason": "片付けを中断した後に再開する時刻を示す手立てはありますが、必要最小限にする方法や無理なく終えるための方法は書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:43+09:00",
+                "finished_at": "2026-12-07T00:30:47+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。／18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する\",\"reason\":\"片付けを中断した後に再開する時刻を示す手立てはありますが、必要最小限にする方法や無理なく終えるための方法は書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 659,
+                  "prompt_tokens": 1519,
+                  "total_tokens": 2178,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 512,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1516,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。／18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する",
+            "reason": "片付けを中断後に再開する段取りは示されているが、必要最小限の片付けを無理なく終えるための具体的な手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:47+09:00",
+                "finished_at": "2026-12-07T00:30:52+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。／18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する\",\"reason\":\"片付けを中断後に再開する段取りは示されているが、必要最小限の片付けを無理なく終えるための具体的な手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 760,
+                  "prompt_tokens": 1519,
+                  "total_tokens": 2279,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 605,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1516,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜の購入品または簡便なミールキットを使う日には、ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。",
+            "reason": "主菜を外部から調達して時間を減らしつつ、ご飯・汁物・野菜を自宅で用意する手立てがあり、時間と手作り・栄養への納得感の両方に向けた一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:52+09:00",
+                "finished_at": "2026-12-07T00:30:55+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜の購入品または簡便なミールキットを使う日には、ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。\",\"reason\":\"主菜を外部から調達して時間を減らしつつ、ご飯・汁物・野菜を自宅で用意する手立てがあり、時間と手作り・栄養への納得感の両方に向けた一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 246,
+                  "prompt_tokens": 1538,
+                  "total_tokens": 1784,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 84,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1535
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。",
+            "reason": "主菜の外部活用で調理時間を減らしながら、主食・汁物・野菜は自宅で用意する手立てが示されており、両側に向けた方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:55+09:00",
+                "finished_at": "2026-12-07T00:30:57+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。\",\"reason\":\"主菜の外部活用で調理時間を減らしながら、主食・汁物・野菜は自宅で用意する手立てが示されており、両側に向けた方法として一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 311,
+                  "prompt_tokens": 1538,
+                  "total_tokens": 1849,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 162,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1535,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。",
+            "reason": "主菜の外部活用で調理時間を減らしながら自宅で主食・汁物・野菜を用意する手立てがあり、時間の制約と手作り・栄養への納得感の両方に向けた一般的に妥当な方法だからです。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:57+09:00",
+                "finished_at": "2026-12-07T00:30:59+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。\",\"reason\":\"主菜の外部活用で調理時間を減らしながら自宅で主食・汁物・野菜を用意する手立てがあり、時間の制約と手作り・栄養への納得感の両方に向けた一般的に妥当な方法だからです。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 263,
+                  "prompt_tokens": 1538,
+                  "total_tokens": 1801,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 101,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1535,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。」「18時30分〜19時を子どもとの食事・会話時間として確保し",
+            "reason": "主菜の外部活用で家事を減らしながら手作り・栄養への納得感を保つ手立てと、子どもとの食事・会話時間を確保する手立てが書かれており、いずれも日常的な方法として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:59+09:00",
+                "finished_at": "2026-12-07T00:31:02+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。」「18時30分〜19時を子どもとの食事・会話時間として確保し\",\"reason\":\"主菜の外部活用で家事を減らしながら手作り・栄養への納得感を保つ手立てと、子どもとの食事・会話時間を確保する手立てが書かれており、いずれも日常的な方法として妥当です。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 328,
+                  "prompt_tokens": 1514,
+                  "total_tokens": 1842,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 142,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1511
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。」「18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。",
+            "reason": "主菜だけを外部活用しつつ手作りの要素を残す手立てと、調理・片付けを中断して子どもとの会話時間を確保する手立てが書かれており、いずれも一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:02+09:00",
+                "finished_at": "2026-12-07T00:31:04+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。」「18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。\",\"reason\":\"主菜だけを外部活用しつつ手作りの要素を残す手立てと、調理・片付けを中断して子どもとの会話時間を確保する手立てが書かれており、いずれも一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 317,
+                  "prompt_tokens": 1514,
+                  "total_tokens": 1831,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 125,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1511,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。",
+            "reason": "主菜の外部活用で家事を減らしつつ自宅で用意する品目を残して納得感に配慮し、食事中の会話時間を確保する手立てはいずれも一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:04+09:00",
+                "finished_at": "2026-12-07T00:31:07+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。\",\"reason\":\"主菜の外部活用で家事を減らしつつ自宅で用意する品目を残して納得感に配慮し、食事中の会話時間を確保する手立てはいずれも一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 339,
+                  "prompt_tokens": 1514,
+                  "total_tokens": 1853,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 169,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1511,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:30:23+09:00",
+    "finished_at": "2026-12-07T00:31:07+09:00",
+    "solution_text": "18時半の食卓から逆算する「主菜だけ外部活用」段取りナビ：平日の17〜20時に限定し、主菜の購入品または簡便なミールキットを使う日には、ご飯・自分で味を調える汁物・野菜の小鉢を自宅で用意する段取りを18時30分の食事開始から逆算して提示する。18時30分〜19時は調理や片付けを中断して子どもとの会話に充てる設計にする。\n・帰宅・迎え後の開始時刻を入力すると、18時30分の食事開始に向けたご飯・汁物・野菜小鉢の順序と所要時間を表示する\n・調理に余裕がない平日だけ、主菜購入品または簡便なミールキットを使う段取りに切り替える\n・18時30分〜19時を子どもとの食事・会話時間として確保し、家事の再開時刻を分けて表示する\n・20時までに主食・主菜・野菜を含む食事を整えるための完了チェックを設ける\n迎え後の調理に追われて子どもと落ち着いて関わる時間が削られ、自炊負担で心身の余裕が低下する課題を扱う。\n主菜だけ外部から調達して調理時間を減らしつつ、ご飯・汁物・野菜の小鉢は自宅で用意することで、時短と手作り・栄養への納得感を両立する。\n平日17〜20時の段取りを具体化し、子どもと30分の穏やかな時間を確保しながら、20時までに納得感のある食事を整える助けとなる。"
+  },
+  {
+    "candidate_id": "IDEA-002",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "△",
+      "G2": "○",
+      "G3": "×",
+      "C1": "○",
+      "C2": "×"
+    },
+    "counts": {
+      "○": 2,
+      "△": 1,
+      "×": 2
+    },
+    "route": "split",
+    "confidence": 0.4,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "△",
+          "×",
+          "△"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18時30分〜19時の食事・会話時間を記録できる",
+            "reason": "夕方の会話時間を記録する手立ては書かれているが、穏やかに関わるための手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:23+09:00",
+                "finished_at": "2026-12-07T00:30:29+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18時30分〜19時の食事・会話時間を記録できる\",\"reason\":\"夕方の会話時間を記録する手立ては書かれているが、穏やかに関わるための手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 709,
+                  "prompt_tokens": 1497,
+                  "total_tokens": 2206,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 614,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1494
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "18時30分〜19時の食事・会話時間を記録できる",
+            "reason": "食事・会話時間の記録には触れているが、子どもと穏やかに関わるための手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:29+09:00",
+                "finished_at": "2026-12-07T00:30:32+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"18時30分〜19時の食事・会話時間を記録できる\",\"reason\":\"食事・会話時間の記録には触れているが、子どもと穏やかに関わるための手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 483,
+                  "prompt_tokens": 1497,
+                  "total_tokens": 1980,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 394,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1494,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18時30分〜19時の食事・会話時間を記録できる",
+            "reason": "子どもとの会話時間を記録する手立ては書かれているが、穏やかに関わるための手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:32+09:00",
+                "finished_at": "2026-12-07T00:30:35+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18時30分〜19時の食事・会話時間を記録できる\",\"reason\":\"子どもとの会話時間を記録する手立ては書かれているが、穏やかに関わるための手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 462,
+                  "prompt_tokens": 1497,
+                  "total_tokens": 1959,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 372,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1494,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる／調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる／主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる／手作りと栄養への納得感を保ちながら調理負担を減らす。",
+            "reason": "主菜の購入と自宅での副食づくりで栄養・納得感を保ち、調理負担を抑えて平日18時30分〜19時に食事を整える手立てが書かれており、いずれも一般的な方法として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:35+09:00",
+                "finished_at": "2026-12-07T00:30:38+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる／調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる／主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる／手作りと栄養への納得感を保ちながら調理負担を減らす。\",\"reason\":\"主菜の購入と自宅での副食づくりで栄養・納得感を保ち、調理負担を抑えて平日18時30分〜19時に食事を整える手立てが書かれており、いずれも一般的な方法として妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 399,
+                  "prompt_tokens": 1502,
+                  "total_tokens": 1901,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 164,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1499
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる／調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる／主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる",
+            "reason": "主菜の外部調達と自宅での副食づくりで調理負担を抑えつつ、栄養・納得感のある食事を整え、17〜20時内の食事時間も設定しているためです。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:38+09:00",
+                "finished_at": "2026-12-07T00:30:42+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる／調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる／主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる\",\"reason\":\"主菜の外部調達と自宅での副食づくりで調理負担を抑えつつ、栄養・納得感のある食事を整え、17〜20時内の食事時間も設定しているためです。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 453,
+                  "prompt_tokens": 1502,
+                  "total_tokens": 1955,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 257,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1499,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる／主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる／手作りと栄養への納得感を保ちながら調理負担を減らす。",
+            "reason": "主菜の外部調達で調理負担を減らしつつ、自宅で用意する副食や食材の確認で栄養・納得感を保ち、平日夕方の食事づくりを終える手立てとして一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:42+09:00",
+                "finished_at": "2026-12-07T00:30:44+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる／主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる／手作りと栄養への納得感を保ちながら調理負担を減らす。\",\"reason\":\"主菜の外部調達で調理負担を減らしつつ、自宅で用意する副食や食材の確認で栄養・納得感を保ち、平日夕方の食事づくりを終える手立てとして一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 355,
+                  "prompt_tokens": 1502,
+                  "total_tokens": 1857,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 157,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1499,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "主菜の外部調達で調理負担を減らす手立ては書かれていますが、片付けを終えるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:44+09:00",
+                "finished_at": "2026-12-07T00:30:47+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"主菜の外部調達で調理負担を減らす手立ては書かれていますが、片付けを終えるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 262,
+                  "prompt_tokens": 1498,
+                  "total_tokens": 1760,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 188,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1495
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "片付け負担を抑えたい課題には触れていますが、片付けを終えるための手立ては案に書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:47+09:00",
+                "finished_at": "2026-12-07T00:30:49+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"片付け負担を抑えたい課題には触れていますが、片付けを終えるための手立ては案に書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 212,
+                  "prompt_tokens": 1498,
+                  "total_tokens": 1710,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 144,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1495,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "主菜の外部調達による調理負担の軽減は書かれていますが、片付けを終えるための手立ては案に書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:49+09:00",
+                "finished_at": "2026-12-07T00:30:51+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"主菜の外部調達による調理負担の軽減は書かれていますが、片付けを終えるための手立ては案に書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 234,
+                  "prompt_tokens": 1498,
+                  "total_tokens": 1732,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 161,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1495,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる；調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる；外部調達を主菜に限定し、手作りと栄養への納得感を保ちながら調理負担を減らす。",
+            "reason": "主菜の外部調達で調理負担を減らしつつ、自宅でご飯や副食を用意して手作り・栄養への納得感を保つ方法は、一般的な知識で妥当と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:51+09:00",
+                "finished_at": "2026-12-07T00:30:56+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる；調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる；外部調達を主菜に限定し、手作りと栄養への納得感を保ちながら調理負担を減らす。\",\"reason\":\"主菜の外部調達で調理負担を減らしつつ、自宅でご飯や副食を用意して手作り・栄養への納得感を保つ方法は、一般的な知識で妥当と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 821,
+                  "prompt_tokens": 1517,
+                  "total_tokens": 2338,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 624,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1514
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "外部調達を主菜に限定し、手作りと栄養への納得感を保ちながら調理負担を減らす。",
+            "reason": "主菜のみの外部調達で調理負担を減らしつつ、自宅で用意するご飯・汁物・野菜小鉢や原材料等の確認で手作り感と栄養への納得感を保つ手立てが示されており、一般的にも妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:56+09:00",
+                "finished_at": "2026-12-07T00:31:00+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"外部調達を主菜に限定し、手作りと栄養への納得感を保ちながら調理負担を減らす。\",\"reason\":\"主菜のみの外部調達で調理負担を減らしつつ、自宅で用意するご飯・汁物・野菜小鉢や原材料等の確認で手作り感と栄養への納得感を保つ手立てが示されており、一般的にも妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 444,
+                  "prompt_tokens": 1517,
+                  "total_tokens": 1961,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 301,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1514,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる\n調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる\n外食・総菜を全面的に使うのではなく、主菜の原材料・味付け・容器を自分で確認したうえで限定利用し、自宅で作る副食による納得感を残す。",
+            "reason": "主菜の外部調達で調理負担を減らしつつ、原材料などを確認した主菜と自宅で作る副食で手作り・栄養への納得感を保つ方法が示されており、一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:00+09:00",
+                "finished_at": "2026-12-07T00:31:02+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる\\n調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる\\n外食・総菜を全面的に使うのではなく、主菜の原材料・味付け・容器を自分で確認したうえで限定利用し、自宅で作る副食による納得感を残す。\",\"reason\":\"主菜の外部調達で調理負担を減らしつつ、原材料などを確認した主菜と自宅で作る副食で手作り・栄養への納得感を保つ方法が示されており、一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 424,
+                  "prompt_tokens": 1517,
+                  "total_tokens": 1941,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 206,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1514,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる",
+            "reason": "納得感を保ちながら家事を減らす手立てはあるが、食事・会話時間の記録だけでは子どもとの情緒的な関わりを増やす手立てが書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:02+09:00",
+                "finished_at": "2026-12-07T00:31:10+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる\",\"reason\":\"納得感を保ちながら家事を減らす手立てはあるが、食事・会話時間の記録だけでは子どもとの情緒的な関わりを増やす手立てが書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 1099,
+                  "prompt_tokens": 1493,
+                  "total_tokens": 2592,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 965,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1490
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる",
+            "reason": "手作り感や栄養への納得感を保つ手立てはある一方、子どもとの情緒的な関わりを増やすための手立ては明確に書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:10+09:00",
+                "finished_at": "2026-12-07T00:31:14+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる\",\"reason\":\"手作り感や栄養への納得感を保つ手立てはある一方、子どもとの情緒的な関わりを増やすための手立ては明確に書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 478,
+                  "prompt_tokens": 1493,
+                  "total_tokens": 1971,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 354,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1490,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる",
+            "reason": "手作り感や栄養への納得感を保ちながら家事を減らす手立てはあるが、子どもとの情緒的な関わりを増やす手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:14+09:00",
+                "finished_at": "2026-12-07T00:31:18+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる\",\"reason\":\"手作り感や栄養への納得感を保ちながら家事を減らす手立てはあるが、子どもとの情緒的な関わりを増やす手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 524,
+                  "prompt_tokens": 1493,
+                  "total_tokens": 2017,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 398,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1490,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:30:23+09:00",
+    "finished_at": "2026-12-07T00:31:18+09:00",
+    "solution_text": "原材料・味付け・容器で選ぶ平日主菜購入チェック：主菜購入品やミールキットを使う平日に、原材料・味付け・容器の多さを利用者自身が確認して記録し、家で炊いたご飯、自分で味を調えた汁物、野菜小鉢を添える運用を支える。外部調達を主菜に限定し、手作りと栄養への納得感を保ちながら調理負担を減らす。\n・主菜候補ごとに原材料・味付け・容器の確認結果を本人が記録できる\n・主菜のみ外部調達し、ご飯・汁物・野菜小鉢を自宅で用意する組合せを登録できる\n・調理に余裕のない平日に限って使う候補として、利用者自身が登録した主菜を呼び出せる\n・主食・主菜・野菜の組合せがそろったかを確認し、18時30分〜19時の食事・会話時間を記録できる\n自炊にかかる時間と片付け負担を抑えたい一方、購入品の味や原材料、容器への不安が外部活用をためらわせる課題を扱う。\n外食・総菜を全面的に使うのではなく、主菜の原材料・味付け・容器を自分で確認したうえで限定利用し、自宅で作る副食による納得感を残す。\n本人が納得して選んだ主菜を、忙しい日の時短手段として再利用でき、手作り感・栄養への納得感と夕方の余裕を両立しやすくする。"
+  },
+  {
+    "candidate_id": "IDEA-003",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "△",
+      "G2": "○",
+      "G3": "○",
+      "C1": "○",
+      "C2": "○"
+    },
+    "counts": {
+      "○": 4,
+      "△": 1,
+      "×": 0
+    },
+    "route": "search",
+    "confidence": 0.8,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "△",
+          "△",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する",
+            "reason": "親子の時間を確保する手立ては書かれているが、穏やかに関わるための手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:23+09:00",
+                "finished_at": "2026-12-07T00:30:26+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する\",\"reason\":\"親子の時間を確保する手立ては書かれているが、穏やかに関わるための手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 233,
+                  "prompt_tokens": 1517,
+                  "total_tokens": 1750,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 132,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1514
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する",
+            "reason": "平日17〜20時内に30分の親子時間を確保する手立ては書かれていますが、「穏やかに」関わるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:26+09:00",
+                "finished_at": "2026-12-07T00:30:29+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する\",\"reason\":\"平日17〜20時内に30分の親子時間を確保する手立ては書かれていますが、「穏やかに」関わるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 377,
+                  "prompt_tokens": 1517,
+                  "total_tokens": 1894,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 265,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1514,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する",
+            "reason": "平日17〜20時内に30分の親子時間を設定し、家事を重ねないことで落ち着いて関わる時間を確保する手立てが示されている。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:29+09:00",
+                "finished_at": "2026-12-07T00:30:33+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する\",\"reason\":\"平日17〜20時内に30分の親子時間を設定し、家事を重ねないことで落ち着いて関わる時間を確保する手立てが示されている。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 587,
+                  "prompt_tokens": 1517,
+                  "total_tokens": 2104,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 478,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1514,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。／食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。",
+            "reason": "平日17〜20時の食事準備と片付けを分担し、主菜や副食の用意と夫の片付けによって栄養への納得感と負担軽減を図る方法が書かれており、一般的に妥当と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:33+09:00",
+                "finished_at": "2026-12-07T00:30:37+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。／食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。\",\"reason\":\"平日17〜20時の食事準備と片付けを分担し、主菜や副食の用意と夫の片付けによって栄養への納得感と負担軽減を図る方法が書かれており、一般的に妥当と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 437,
+                  "prompt_tokens": 1522,
+                  "total_tokens": 1959,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 204,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1519
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。",
+            "reason": "主菜や副食を用意する手立てが栄養と納得感に向けて書かれ、夫婦で役割を分担する手立てが無理なく食事づくりを終えることに向けられている。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:37+09:00",
+                "finished_at": "2026-12-07T00:30:39+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。\",\"reason\":\"主菜や副食を用意する手立てが栄養と納得感に向けて書かれ、夫婦で役割を分担する手立てが無理なく食事づくりを終えることに向けられている。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 303,
+                  "prompt_tokens": 1522,
+                  "total_tokens": 1825,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 152,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1519,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。／食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。",
+            "reason": "食事の準備内容と分担、手作り・栄養への納得感を保つ工夫、片付けの引き受けによる負担軽減が書かれており、いずれも日常的な方法として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:39+09:00",
+                "finished_at": "2026-12-07T00:30:42+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。／食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。\",\"reason\":\"食事の準備内容と分担、手作り・栄養への納得感を保つ工夫、片付けの引き受けによる負担軽減が書かれており、いずれも日常的な方法として妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 423,
+                  "prompt_tokens": 1522,
+                  "total_tokens": 1945,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 195,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1519,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食器をシンクへ運ぶ作業を家族の担当として割り当てる／19時45分からの片付け担当を確認し、20時までにシンクをほぼ空にするための分担を表示する／家族内の役割と引き継ぎが明確になり、18時30分〜19時の親子時間と、19時45分から10分以内を目安とする片付けを実現しやすくする。",
+            "reason": "片付けの分担と時間・完了範囲を示し、担当共有によって無理なく必要最小限の片付けを終えるための手立てが書かれており、一般的にも妥当と言えるため。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:42+09:00",
+                "finished_at": "2026-12-07T00:30:45+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食器をシンクへ運ぶ作業を家族の担当として割り当てる／19時45分からの片付け担当を確認し、20時までにシンクをほぼ空にするための分担を表示する／家族内の役割と引き継ぎが明確になり、18時30分〜19時の親子時間と、19時45分から10分以内を目安とする片付けを実現しやすくする。\",\"reason\":\"片付けの分担と時間・完了範囲を示し、担当共有によって無理なく必要最小限の片付けを終えるための手立てが書かれており、一般的にも妥当と言えるため。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 372,
+                  "prompt_tokens": 1518,
+                  "total_tokens": 1890,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 172,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1515
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食器をシンクへ運ぶなどの役割を割り当てる／19時45分からの片付け担当を確認し、20時までにシンクをほぼ空にするための分担を表示する／19時45分から10分以内を目安とする片付け",
+            "reason": "平日17〜20時の片付けについて、家族で役割を分担し、短時間でシンクをほぼ空にする手立てが示されており、負担を分ける方法も一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:45+09:00",
+                "finished_at": "2026-12-07T00:30:48+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食器をシンクへ運ぶなどの役割を割り当てる／19時45分からの片付け担当を確認し、20時までにシンクをほぼ空にするための分担を表示する／19時45分から10分以内を目安とする片付け\",\"reason\":\"平日17〜20時の片付けについて、家族で役割を分担し、短時間でシンクをほぼ空にする手立てが示されており、負担を分ける方法も一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 325,
+                  "prompt_tokens": 1518,
+                  "total_tokens": 1843,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 167,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1515,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食器をシンクへ運ぶなどの役割を割り当てる／19時45分からの片付け担当を確認し、20時までにシンクをほぼ空にするための分担を表示する／19時45分から10分以内を目安とする片付け",
+            "reason": "片付けの分担と20時までにシンクをほぼ空にする目標を示し、時間を区切った分担によって平日17〜20時の必要最小限の片付けを無理なく進める手立てとして一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:48+09:00",
+                "finished_at": "2026-12-07T00:30:51+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食器をシンクへ運ぶなどの役割を割り当てる／19時45分からの片付け担当を確認し、20時までにシンクをほぼ空にするための分担を表示する／19時45分から10分以内を目安とする片付け\",\"reason\":\"片付けの分担と20時までにシンクをほぼ空にする目標を示し、時間を区切った分担によって平日17〜20時の必要最小限の片付けを無理なく進める手立てとして一般的に妥当です。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 433,
+                  "prompt_tokens": 1518,
+                  "total_tokens": 1951,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 266,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1515,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる",
+            "reason": "主菜の購入品やミールキットを使いつつ自宅で副食を用意し、夫婦で片付けなどを分担する手立てが明記されており、一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:51+09:00",
+                "finished_at": "2026-12-07T00:30:54+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる\",\"reason\":\"主菜の購入品やミールキットを使いつつ自宅で副食を用意し、夫婦で片付けなどを分担する手立てが明記されており、一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 426,
+                  "prompt_tokens": 1537,
+                  "total_tokens": 1963,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 279,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1534
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。」「食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。",
+            "reason": "自宅で副食を用意して手作り・栄養への納得感を保ちつつ、夫が片付けを担う役割分担が明記されており、一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:54+09:00",
+                "finished_at": "2026-12-07T00:30:57+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。」「食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。\",\"reason\":\"自宅で副食を用意して手作り・栄養への納得感を保ちつつ、夫が片付けを担う役割分担が明記されており、一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 493,
+                  "prompt_tokens": 1537,
+                  "total_tokens": 2030,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 271,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1534,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。",
+            "reason": "自宅で副食を用意して手作り・栄養への納得感を保ちつつ、夫が片付けを分担する手立てが書かれており、一般的な家事分担として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:57+09:00",
+                "finished_at": "2026-12-07T00:31:00+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。\",\"reason\":\"自宅で副食を用意して手作り・栄養への納得感を保ちつつ、夫が片付けを分担する手立てが書かれており、一般的な家事分担として妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 324,
+                  "prompt_tokens": 1537,
+                  "total_tokens": 1861,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 163,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1534,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。」「18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する",
+            "reason": "納得感を保ちながら片付けを夫が引き受ける手立てと、親子の会話・食事時間を確保する手立てが明記されており、いずれも一般的な方法として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:00+09:00",
+                "finished_at": "2026-12-07T00:31:02+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。」「18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する\",\"reason\":\"納得感を保ちながら片付けを夫が引き受ける手立てと、親子の会話・食事時間を確保する手立てが明記されており、いずれも一般的な方法として妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 309,
+                  "prompt_tokens": 1513,
+                  "total_tokens": 1822,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 110,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1510
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。」「18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する",
+            "reason": "副食を自宅で用意して食事への納得感を保ちつつ、片付けを夫婦で分担し、親子の会話・食事時間を確保する手立てが示されており、一般的な家事分担や時間設定として妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:02+09:00",
+                "finished_at": "2026-12-07T00:31:05+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。」「18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する\",\"reason\":\"副食を自宅で用意して食事への納得感を保ちつつ、片付けを夫婦で分担し、親子の会話・食事時間を確保する手立てが示されており、一般的な家事分担や時間設定として妥当である。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 396,
+                  "prompt_tokens": 1513,
+                  "total_tokens": 1909,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 187,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1510,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。」「18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する",
+            "reason": "自宅で副食を用意して食事への納得感を保ちつつ、夫の片付け担当と親子時間の確保によって子どもとの関わりを支える手立てが書かれており、一般的な分担・時間調整として妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:05+09:00",
+                "finished_at": "2026-12-07T00:31:08+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。」「18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する\",\"reason\":\"自宅で副食を用意して食事への納得感を保ちつつ、夫の片付け担当と親子時間の確保によって子どもとの関わりを支える手立てが書かれており、一般的な分担・時間調整として妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 377,
+                  "prompt_tokens": 1513,
+                  "total_tokens": 1890,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 168,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1510,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:30:23+09:00",
+    "finished_at": "2026-12-07T00:31:08+09:00",
+    "solution_text": "帰宅時刻に合わせた夫婦の夕食・片付け引き継ぎボード：母親と夫が平日17〜20時の担当を共有し、母親が主菜の購入品またはミールキット、ご飯・汁物・野菜小鉢を用意する日には、夫の帰宅時刻に応じて食器をシンクへ運ぶなどの役割を割り当てる。18時30分〜19時の親子時間を家事担当の重複や抜けで削られにくくする。\n・夫婦が当日の帰宅時刻と、主菜購入・ミールキット利用の有無を共有する\n・食事準備、子ども対応、食器をシンクへ運ぶ作業を家族の担当として割り当てる\n・18時30分〜19時を親子の会話・食事時間として共有し、その時間帯に重ねない家事担当を表示する\n・19時45分からの片付け担当を確認し、20時までにシンクをほぼ空にするための分担を表示する\n夕方のタスク集中と、家事分担をしていても生じる母親側の負担によって、子どもとの時間や休息の余裕が不足する課題を扱う。\n食事の手作り・栄養への納得感を保つため母親が自宅で副食を用意する場合も、夫が可能な片付けを引き受けることで、母親が準備・片付けを抱え込むトレードオフを緩和する。\n家族内の役割と引き継ぎが明確になり、18時30分〜19時の親子時間と、19時45分から10分以内を目安とする片付けを実現しやすくする。"
+  },
+  {
+    "candidate_id": "IDEA-004",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "×",
+      "G2": "△",
+      "G3": "○",
+      "C1": "○",
+      "C2": "△"
+    },
+    "counts": {
+      "○": 2,
+      "△": 2,
+      "×": 1
+    },
+    "route": "split",
+    "confidence": 0.4,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "片付けの時短や親子時間との両立の振り返りは書かれていますが、子どもと関わる時間を実際に確保し、穏やかに関わるための手立ては示されていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:23+09:00",
+                "finished_at": "2026-12-07T00:30:29+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"片付けの時短や親子時間との両立の振り返りは書かれていますが、子どもと関わる時間を実際に確保し、穏やかに関わるための手立ては示されていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 852,
+                  "prompt_tokens": 1478,
+                  "total_tokens": 2330,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 754,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1475
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "19時45分から片付けを始め、10分以内に洗い物を終えるか食洗機に入れるタイマーを設ける\n・20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る",
+            "reason": "片付けを親子時間後に行う時間設定は17〜20時の30分間の親子時間を確保する手立てですが、穏やかに関わるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "△",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:29+09:00",
+                "finished_at": "2026-12-07T00:30:34+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"19時45分から片付けを始め、10分以内に洗い物を終えるか食洗機に入れるタイマーを設ける\\n・20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る\",\"reason\":\"片付けを親子時間後に行う時間設定は17〜20時の30分間の親子時間を確保する手立てですが、穏やかに関わるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 795,
+                  "prompt_tokens": 1478,
+                  "total_tokens": 2273,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 627,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1475,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "片付けを時間内に終える手立ては書かれていますが、子どもと穏やかに関わる時間を確保するための具体的な手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:34+09:00",
+                "finished_at": "2026-12-07T00:30:37+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"片付けを時間内に終える手立ては書かれていますが、子どもと穏やかに関わる時間を確保するための具体的な手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 407,
+                  "prompt_tokens": 1478,
+                  "total_tokens": 1885,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 326,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1475,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "○",
+          "△",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に",
+            "reason": "主菜を購入品やミールキットにして自宅でご飯・汁物・野菜小鉢を用意する手立てがあり、平日の食事づくりの負担を抑えつつ栄養と納得感を保つ方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:37+09:00",
+                "finished_at": "2026-12-07T00:30:40+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に\",\"reason\":\"主菜を購入品やミールキットにして自宅でご飯・汁物・野菜小鉢を用意する手立てがあり、平日の食事づくりの負担を抑えつつ栄養と納得感を保つ方法として一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 449,
+                  "prompt_tokens": 1483,
+                  "total_tokens": 1932,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 313,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1480
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意",
+            "reason": "主菜の購入品やミールキットを使って食事を用意する手立ては書かれていますが、食事づくりを17〜20時に終えるための手立てが明示されていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:40+09:00",
+                "finished_at": "2026-12-07T00:30:47+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意\",\"reason\":\"主菜の購入品やミールキットを使って食事を用意する手立ては書かれていますが、食事づくりを17〜20時に終えるための手立てが明示されていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 1020,
+                  "prompt_tokens": 1483,
+                  "total_tokens": 2503,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 898,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1480,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に／19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。／食事の納得感を保つため自宅でご飯・汁物・野菜小鉢を用意しながら、容器選びと家族の食器運び、時間を区切った片付けで負担を抑える。",
+            "reason": "主菜購入品やミールキットと自宅での簡単な副菜づくり、時間を区切った片付けが、食事の納得感を保ちながら平日17〜20時に無理なく食事づくりを終える手立てとして示されている。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "○",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:47+09:00",
+                "finished_at": "2026-12-07T00:30:54+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に／19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。／食事の納得感を保つため自宅でご飯・汁物・野菜小鉢を用意しながら、容器選びと家族の食器運び、時間を区切った片付けで負担を抑える。\",\"reason\":\"主菜購入品やミールキットと自宅での簡単な副菜づくり、時間を区切った片付けが、食事の納得感を保ちながら平日17〜20時に無理なく食事づくりを終える手立てとして示されている。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 1053,
+                  "prompt_tokens": 1483,
+                  "total_tokens": 2536,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 814,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1480,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食後に家族が食器をシンクへ運ぶ手順を表示する／19時45分に片付けを始め、10分以内に洗い物を終えるか食洗機に入れるタイマーを設ける／20時時点でシンクがほぼ空かを簡単に記録",
+            "reason": "家族の食器運びと10分に区切った洗浄・食洗機の利用で、平日20時までに必要最小限の片付けを終える手立てが示されており、負担を区切る方法も一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:54+09:00",
+                "finished_at": "2026-12-07T00:30:57+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食後に家族が食器をシンクへ運ぶ手順を表示する／19時45分に片付けを始め、10分以内に洗い物を終えるか食洗機に入れるタイマーを設ける／20時時点でシンクがほぼ空かを簡単に記録\",\"reason\":\"家族の食器運びと10分に区切った洗浄・食洗機の利用で、平日20時までに必要最小限の片付けを終える手立てが示されており、負担を区切る方法も一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 334,
+                  "prompt_tokens": 1479,
+                  "total_tokens": 1813,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 162,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1476
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜購入品・ミールキットの容器を増やしすぎない選択をしたか記録する／食後に家族が食器をシンクへ運ぶ手順を表示する／19時45分に片付けを始め、10分以内に洗い物を終えるか食洗機に入れるタイマーを設ける／20時時点でシンクがほぼ空かを簡単に記録",
+            "reason": "容器を増やしすぎない工夫や家族の食器運びで片付けを抑え、19時45分から20時までの手順で終える方法が示されており、無理なく取り組むための負担軽減策としても一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:57+09:00",
+                "finished_at": "2026-12-07T00:31:00+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜購入品・ミールキットの容器を増やしすぎない選択をしたか記録する／食後に家族が食器をシンクへ運ぶ手順を表示する／19時45分に片付けを始め、10分以内に洗い物を終えるか食洗機に入れるタイマーを設ける／20時時点でシンクがほぼ空かを簡単に記録\",\"reason\":\"容器を増やしすぎない工夫や家族の食器運びで片付けを抑え、19時45分から20時までの手順で終える方法が示されており、無理なく取り組むための負担軽減策としても一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 420,
+                  "prompt_tokens": 1479,
+                  "total_tokens": 1899,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 215,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1476,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。・主菜購入品・ミールキットの容器を増やしすぎない選択をしたか記録する",
+            "reason": "平日17〜20時に家族の食器運びや容器を増やさない工夫、時間を区切った片付けで必要最小限かつ無理のない片付けを目指す手立てがあり、いずれも一般的な方法として妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:00+09:00",
+                "finished_at": "2026-12-07T00:31:03+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。・主菜購入品・ミールキットの容器を増やしすぎない選択をしたか記録する\",\"reason\":\"平日17〜20時に家族の食器運びや容器を増やさない工夫、時間を区切った片付けで必要最小限かつ無理のない片付けを目指す手立てがあり、いずれも一般的な方法として妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 373,
+                  "prompt_tokens": 1479,
+                  "total_tokens": 1852,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 183,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1476,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。",
+            "reason": "主菜の購入品やミールキットと自宅で用意する副菜等を組み合わせて食事の納得感に配慮し、食器運びと時間を区切った片付けで仕事後の負担を抑える手立てがあり、いずれも一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:03+09:00",
+                "finished_at": "2026-12-07T00:31:07+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。\",\"reason\":\"主菜の購入品やミールキットと自宅で用意する副菜等を組み合わせて食事の納得感に配慮し、食器運びと時間を区切った片付けで仕事後の負担を抑える手立てがあり、いずれも一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 581,
+                  "prompt_tokens": 1498,
+                  "total_tokens": 2079,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 378,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1495
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。",
+            "reason": "主菜の購入品等で調理の負担を抑えつつ自宅でご飯・汁物・野菜小鉢を用意し、家族の食器運びと時間を区切った片付けで手作り・栄養への納得感と時間的負担の両方に向けた手立てが示されており、一般的に妥当な方法だからです。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:07+09:00",
+                "finished_at": "2026-12-07T00:31:10+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。\",\"reason\":\"主菜の購入品等で調理の負担を抑えつつ自宅でご飯・汁物・野菜小鉢を用意し、家族の食器運びと時間を区切った片付けで手作り・栄養への納得感と時間的負担の両方に向けた手立てが示されており、一般的に妥当な方法だからです。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 425,
+                  "prompt_tokens": 1498,
+                  "total_tokens": 1923,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 204,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1495,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。",
+            "reason": "主菜の購入品やミールキットで調理の負担を抑えつつ自宅でご飯・汁物・野菜小鉢を用意し、片付けを時間内に終える手立てがあり、両側に向けた方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:10+09:00",
+                "finished_at": "2026-12-07T00:31:14+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。\",\"reason\":\"主菜の購入品やミールキットで調理の負担を抑えつつ自宅でご飯・汁物・野菜小鉢を用意し、片付けを時間内に終える手立てがあり、両側に向けた方法として一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 493,
+                  "prompt_tokens": 1498,
+                  "total_tokens": 1991,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 298,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1495,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "△",
+        "judgment_marks": [
+          "○",
+          "×",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食事の納得感を保つため自宅でご飯・汁物・野菜小鉢を用意しながら、容器選びと家族の食器運び、時間を区切った片付けで負担を抑える。・20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る",
+            "reason": "自宅で食事を用意して納得感を保ち、親子時間との両立を振り返る手立てがあり、食後の片付けを区切る方法も一般的に妥当だからです。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:14+09:00",
+                "finished_at": "2026-12-07T00:31:19+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食事の納得感を保つため自宅でご飯・汁物・野菜小鉢を用意しながら、容器選びと家族の食器運び、時間を区切った片付けで負担を抑える。・20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る\",\"reason\":\"自宅で食事を用意して納得感を保ち、親子時間との両立を振り返る手立てがあり、食後の片付けを区切る方法も一般的に妥当だからです。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 779,
+                  "prompt_tokens": 1474,
+                  "total_tokens": 2253,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 587,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1471
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る",
+            "reason": "食事の納得感を保つ手立てはある一方、子どもとの情緒的な関わりを増やす具体的な手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:19+09:00",
+                "finished_at": "2026-12-07T00:31:23+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る\",\"reason\":\"食事の納得感を保つ手立てはある一方、子どもとの情緒的な関わりを増やす具体的な手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 485,
+                  "prompt_tokens": 1474,
+                  "total_tokens": 1959,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 369,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1471,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食事の納得感を保つため自宅でご飯・汁物・野菜小鉢を用意しながら、容器選びと家族の食器運び、時間を区切った片付けで負担を抑える。・20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る",
+            "reason": "食事の納得感を保つ食事の用意と、親子時間を確保しながら片付けを区切る手立ての両方が書かれており、一般的な方法として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:23+09:00",
+                "finished_at": "2026-12-07T00:31:27+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食事の納得感を保つため自宅でご飯・汁物・野菜小鉢を用意しながら、容器選びと家族の食器運び、時間を区切った片付けで負担を抑える。・20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る\",\"reason\":\"食事の納得感を保つ食事の用意と、親子時間を確保しながら片付けを区切る手立ての両方が書かれており、一般的な方法として妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 503,
+                  "prompt_tokens": 1474,
+                  "total_tokens": 1977,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 315,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1471,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:30:23+09:00",
+    "finished_at": "2026-12-07T00:31:27+09:00",
+    "solution_text": "19時45分から10分でシンクを空にする後片付けタイマー：主菜の購入品またはミールキットを使い、自宅でご飯・汁物・野菜小鉢を用意した平日に、家族が食器をシンクへ運ぶところから片付けを開始する。19時45分から10分以内に洗うか食洗機に入れ、20時までにシンクをほぼ空にする手順を支える。\n・主菜購入品・ミールキットの容器を増やしすぎない選択をしたか記録する\n・食後に家族が食器をシンクへ運ぶ手順を表示する\n・19時45分に片付けを始め、10分以内に洗い物を終えるか食洗機に入れるタイマーを設ける\n・20時時点でシンクがほぼ空かを簡単に記録し、18時30分〜19時の親子時間との両立を振り返る\n夕食後の片付けが長引き、子どもとの時間や夜の仕事に向けた気力が削られる課題を扱う。\n食事の納得感を保つため自宅でご飯・汁物・野菜小鉢を用意しながら、容器選びと家族の食器運び、時間を区切った片付けで負担を抑える。\n夕食後の片付けを必要最小限にし、20時までに台所の目処をつけて、親子の情緒的な関わりと母親の休息・夜の仕事に向けた余裕を守る助けとなる。"
+  },
+  {
+    "candidate_id": "IDEA-005",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "○",
+      "G2": "△",
+      "G3": "×",
+      "C1": "○",
+      "C2": "○"
+    },
+    "counts": {
+      "○": 3,
+      "△": 1,
+      "×": 1
+    },
+    "route": "split",
+    "confidence": 0.6,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す / 18時30分〜19時の親子時間 / 親子時間と心身の余裕を確保しやすくする",
+            "reason": "主菜を外部活用し、達成条件の時間帯内に30分の親子時間を設ける手立てがあり、負担を減らして心身の余裕をつくることは穏やかに関わることにも一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:23+09:00",
+                "finished_at": "2026-12-07T00:30:27+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す / 18時30分〜19時の親子時間 / 親子時間と心身の余裕を確保しやすくする\",\"reason\":\"主菜を外部活用し、達成条件の時間帯内に30分の親子時間を設ける手立てがあり、負担を減らして心身の余裕をつくることは穏やかに関わることにも一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 520,
+                  "prompt_tokens": 1520,
+                  "total_tokens": 2040,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 358,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1517
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す／18時30分〜19時の親子時間、食事の納得感、19時45分からの片付け状況を日ごとに振り返る／余裕に応じた平日の選択肢として扱い、親子時間と心身の余裕を確保しやすくする。",
+            "reason": "平日に主菜の外部活用で余裕をつくり、18時30分〜19時の30分間の親子時間と心身の余裕を確保する手立てが明記されているため、内容と達成条件に向けた方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:27+09:00",
+                "finished_at": "2026-12-07T00:30:31+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す／18時30分〜19時の親子時間、食事の納得感、19時45分からの片付け状況を日ごとに振り返る／余裕に応じた平日の選択肢として扱い、親子時間と心身の余裕を確保しやすくする。\",\"reason\":\"平日に主菜の外部活用で余裕をつくり、18時30分〜19時の30分間の親子時間と心身の余裕を確保する手立てが明記されているため、内容と達成条件に向けた方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 518,
+                  "prompt_tokens": 1520,
+                  "total_tokens": 2038,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 309,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1517,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す；18時30分〜19時の親子時間、食事の納得感、19時45分からの片付け状況を日ごとに振り返る；外部活用を例外的な失敗ではなく、余裕に応じた平日の選択肢として扱い、親子時間と心身の余裕を確保しやすくする。",
+            "reason": "平日18時30分〜19時の30分間の親子時間を設定し、主菜の外部活用で余裕を作る手立ては、穏やかに関わるための方法としても一般的に妥当と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:31+09:00",
+                "finished_at": "2026-12-07T00:30:35+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す；18時30分〜19時の親子時間、食事の納得感、19時45分からの片付け状況を日ごとに振り返る；外部活用を例外的な失敗ではなく、余裕に応じた平日の選択肢として扱い、親子時間と心身の余裕を確保しやすくする。\",\"reason\":\"平日18時30分〜19時の30分間の親子時間を設定し、主菜の外部活用で余裕を作る手立ては、穏やかに関わるための方法としても一般的に妥当と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 556,
+                  "prompt_tokens": 1520,
+                  "total_tokens": 2076,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 345,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1517,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "○",
+          "○",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す / ご飯・汁物・野菜小鉢を自宅で用意し、20時までに主食・主菜・野菜を整える構成を記録する / 毎日同じ水準の手作りを求めず、余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。",
+            "reason": "主菜の外部活用と自宅での主食・汁物・野菜の準備を20時までに行う手立てがあり、余裕に応じて負担を調整しつつ栄養と納得感を保つ方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:35+09:00",
+                "finished_at": "2026-12-07T00:30:38+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す / ご飯・汁物・野菜小鉢を自宅で用意し、20時までに主食・主菜・野菜を整える構成を記録する / 毎日同じ水準の手作りを求めず、余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。\",\"reason\":\"主菜の外部活用と自宅での主食・汁物・野菜の準備を20時までに行う手立てがあり、余裕に応じて負担を調整しつつ栄養と納得感を保つ方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 384,
+                  "prompt_tokens": 1525,
+                  "total_tokens": 1909,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 142,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1522
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "平日の調理前に、その日の時間的・気力的な余裕を簡単に選択する\n・余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す\n・ご飯・汁物・野菜小鉢を自宅で用意し、20時までに主食・主菜・野菜を整える構成を記録する\n毎日同じ水準の手作りを求めず、余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。",
+            "reason": "余裕に応じて主菜を外部活用しつつ自宅でご飯・汁物・野菜を用意して20時までに整える手立てがあり、時間・栄養・納得感・無理のなさに向けた一般的に妥当な方法が示されている。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:38+09:00",
+                "finished_at": "2026-12-07T00:30:41+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"平日の調理前に、その日の時間的・気力的な余裕を簡単に選択する\\n・余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す\\n・ご飯・汁物・野菜小鉢を自宅で用意し、20時までに主食・主菜・野菜を整える構成を記録する\\n毎日同じ水準の手作りを求めず、余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。\",\"reason\":\"余裕に応じて主菜を外部活用しつつ自宅でご飯・汁物・野菜を用意して20時までに整える手立てがあり、時間・栄養・納得感・無理のなさに向けた一般的に妥当な方法が示されている。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 384,
+                  "prompt_tokens": 1525,
+                  "total_tokens": 1909,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 111,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1522,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕がない日は主菜購入品または簡便なミールキットを使い、ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。／20時までに主食・主菜・野菜を整える構成を記録する／自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。",
+            "reason": "余裕に応じて主菜を外部活用しつつ自宅で主食・汁物・野菜を用意して20時までに整える手立てがあり、負担を抑えながら栄養と納得感を保つ方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "○",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:41+09:00",
+                "finished_at": "2026-12-07T00:30:44+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕がない日は主菜購入品または簡便なミールキットを使い、ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。／20時までに主食・主菜・野菜を整える構成を記録する／自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。\",\"reason\":\"余裕に応じて主菜を外部活用しつつ自宅で主食・汁物・野菜を用意して20時までに整える手立てがあり、負担を抑えながら栄養と納得感を保つ方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 378,
+                  "prompt_tokens": 1525,
+                  "total_tokens": 1903,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 162,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1522,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "片付けの負担や状況を記録・振り返ることは書かれていますが，平日17〜20時に必要最小限の片付けを無理なく終えるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:44+09:00",
+                "finished_at": "2026-12-07T00:30:46+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"片付けの負担や状況を記録・振り返ることは書かれていますが，平日17〜20時に必要最小限の片付けを無理なく終えるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 333,
+                  "prompt_tokens": 1521,
+                  "total_tokens": 1854,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 245,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1518
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "片付けについては負担や状況を記録・振り返ることのみで，片付けを終えるために何をするかは書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:46+09:00",
+                "finished_at": "2026-12-07T00:30:50+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"片付けについては負担や状況を記録・振り返ることのみで，片付けを終えるために何をするかは書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 459,
+                  "prompt_tokens": 1521,
+                  "total_tokens": 1980,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 388,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1518,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "片付けについては負担や状況を記録して振り返るとあるだけで、必要最小限の片付けを終えるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:50+09:00",
+                "finished_at": "2026-12-07T00:30:53+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"片付けについては負担や状況を記録して振り返るとあるだけで、必要最小限の片付けを終えるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 281,
+                  "prompt_tokens": 1521,
+                  "total_tokens": 1802,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 205,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1518,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕のない日は主菜購入品または簡便なミールキットを使い、ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。",
+            "reason": "主菜の外部活用で調理負担を減らしつつ自宅で用意する品を残す手立てが明記されており、両立の方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:53+09:00",
+                "finished_at": "2026-12-07T00:30:55+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕のない日は主菜購入品または簡便なミールキットを使い、ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。\",\"reason\":\"主菜の外部活用で調理負担を減らしつつ自宅で用意する品を残す手立てが明記されており、両立の方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 301,
+                  "prompt_tokens": 1540,
+                  "total_tokens": 1841,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 163,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1537
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。",
+            "reason": "主菜を外部活用して調理負担を抑えつつ、自宅で用意する品を残して手作り実感と栄養への納得感を保つ手立てが書かれており、一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:55+09:00",
+                "finished_at": "2026-12-07T00:30:57+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。\",\"reason\":\"主菜を外部活用して調理負担を抑えつつ、自宅で用意する品を残して手作り実感と栄養への納得感を保つ手立てが書かれており、一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 274,
+                  "prompt_tokens": 1540,
+                  "total_tokens": 1814,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 127,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1537,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕のない日は主菜購入品または簡便なミールキットを使い、ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。",
+            "reason": "余裕のない日に主菜の調理を外部活用しつつ自宅でご飯・汁物・野菜小鉢を用意するため、時間的負担を抑えながら手作り実感と栄養への納得感を保つ方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:30:57+09:00",
+                "finished_at": "2026-12-07T00:31:02+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕のない日は主菜購入品または簡便なミールキットを使い、ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。\",\"reason\":\"余裕のない日に主菜の調理を外部活用しつつ自宅でご飯・汁物・野菜小鉢を用意するため、時間的負担を抑えながら手作り実感と栄養への納得感を保つ方法として一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 770,
+                  "prompt_tokens": 1540,
+                  "total_tokens": 2310,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 605,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1537,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。切替後に18時30分〜19時の親子時間、食事の納得感、片付けの負担を記録し",
+            "reason": "自宅で用意する品を残して食事の納得感を保ち、親子時間を設けて記録する手立てがあり、どちらも一般的に妥当な方法と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:02+09:00",
+                "finished_at": "2026-12-07T00:31:07+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。切替後に18時30分〜19時の親子時間、食事の納得感、片付けの負担を記録し\",\"reason\":\"自宅で用意する品を残して食事の納得感を保ち、親子時間を設けて記録する手立てがあり、どちらも一般的に妥当な方法と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 852,
+                  "prompt_tokens": 1516,
+                  "total_tokens": 2368,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 700,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1513
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。",
+            "reason": "主菜を外部活用しつつ手作りの要素を残して食事の納得感を守り、親子時間を確保する手立ても案に書かれており、いずれも一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:07+09:00",
+                "finished_at": "2026-12-07T00:31:11+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。\",\"reason\":\"主菜を外部活用しつつ手作りの要素を残して食事の納得感を守り、親子時間を確保する手立ても案に書かれており、いずれも一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 487,
+                  "prompt_tokens": 1516,
+                  "total_tokens": 2003,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 343,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1513,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "ご飯・汁物・野菜小鉢を自宅で用意し、20時までに主食・主菜・野菜を整える構成を記録する／18時30分〜19時の親子時間、食事の納得感、19時45分からの片付け状況を日ごとに振り返る／外部活用を例外的な失敗ではなく、余裕に応じた平日の選択肢として扱い、親子時間と心身の余裕を確保しやすくする。",
+            "reason": "自宅で用意する品を残して食事への納得感を支え、親子時間を確保する手立ても書かれており、いずれも日常的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:31:11+09:00",
+                "finished_at": "2026-12-07T00:31:16+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"ご飯・汁物・野菜小鉢を自宅で用意し、20時までに主食・主菜・野菜を整える構成を記録する／18時30分〜19時の親子時間、食事の納得感、19時45分からの片付け状況を日ごとに振り返る／外部活用を例外的な失敗ではなく、余裕に応じた平日の選択肢として扱い、親子時間と心身の余裕を確保しやすくする。\",\"reason\":\"自宅で用意する品を残して食事への納得感を支え、親子時間を確保する手立ても書かれており、いずれも日常的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 621,
+                  "prompt_tokens": 1516,
+                  "total_tokens": 2137,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 410,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1513,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:30:23+09:00",
+    "finished_at": "2026-12-07T00:31:16+09:00",
+    "solution_text": "疲れ具合で選ぶ「今日は主菜だけ外部活用」平日切替ログ：平日の調理前に余裕の有無を選び、余裕のない日は主菜購入品または簡便なミールキットを使い、ご飯・自分で味を調える汁物・野菜小鉢は自宅で用意する運用へ切り替える。切替後に18時30分〜19時の親子時間、食事の納得感、片付けの負担を記録し、無理のない利用パターンを振り返る。\n・平日の調理前に、その日の時間的・気力的な余裕を簡単に選択する\n・余裕がない日には主菜のみの購入品または簡便なミールキットを使う選択肢を示す\n・ご飯・汁物・野菜小鉢を自宅で用意し、20時までに主食・主菜・野菜を整える構成を記録する\n・18時30分〜19時の親子時間、食事の納得感、19時45分からの片付け状況を日ごとに振り返る\n仕込みがない週や仕事後の疲労が強い日に一から調理し、子どもとの時間が削られて罪悪感や疲労が残る課題を扱う。\n毎日同じ水準の手作りを求めず、余裕のない日に主菜だけ外部活用する一方、自宅で用意するご飯・汁物・野菜小鉢を残して手作り実感と栄養への納得感を守る。\n外部活用を例外的な失敗ではなく、余裕に応じた平日の選択肢として扱い、親子時間と心身の余裕を確保しやすくする。"
+  }
+]

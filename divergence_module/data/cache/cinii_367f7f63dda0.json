@@ -1,0 +1,474 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%89%8B%E4%BD%9C%E3%82%8A&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 手作り 10 1 4 ja json",
+  "description": "CiNii Research articles - 手作り 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%89%8B%E4%BD%9C%E3%82%8A&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-06T23:58:52.456+09:00",
+  "opensearch:totalResults": 3149,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522825130478894080",
+      "@type": "item",
+      "title": "手作り一年生 私の手作りコーナー",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825130478894080"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825130478894080.json"
+      },
+      "dc:publisher": "東京 : 婦人之友社",
+      "dc:type": "Article",
+      "prism:publicationName": "婦人之友",
+      "prism:volume": "94",
+      "prism:number": "9",
+      "prism:startingPage": "97",
+      "prism:endingPage": "101",
+      "prism:publicationDate": "2000-08",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "5455466"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/5455466"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I5455466"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40003333836"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/5455466"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I5455466"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522262179858484352",
+      "@type": "item",
+      "title": "手作りの人形劇",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262179858484352"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262179858484352.json"
+      },
+      "dc:publisher": "東京 : 福音館書店",
+      "dc:type": "Article",
+      "prism:publicationName": "母の友",
+      "prism:number": "634",
+      "prism:startingPage": "67",
+      "prism:endingPage": "71",
+      "prism:publicationDate": "2006-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "7825002"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/7825002"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I7825002"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40007144740"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/7825002"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I7825002"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520305499937690752",
+      "@type": "item",
+      "title": "手作りおもちゃ 五感に響き、働かせる手作りおもちゃ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520305499937690752"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520305499937690752.json"
+      },
+      "dc:creator": [
+        "武田 彩音"
+      ],
+      "dc:publisher": "東京 : 東京都公立保育園研究会",
+      "dc:type": "Article",
+      "prism:publicationName": "東京都公立保育園研究会の広報",
+      "prism:volume": "2025年度",
+      "prism:number": "1",
+      "prism:startingPage": "84",
+      "prism:endingPage": "86",
+      "prism:publicationDate": "2025-07",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "034290008"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/034290008"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I034290008"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/034290008"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I034290008"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523106604955172224",
+      "@type": "item",
+      "title": "手作りのコサージュ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523106604955172224"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523106604955172224.json"
+      },
+      "dc:publisher": "東京 : 暮しの手帖社",
+      "dc:type": "Article",
+      "prism:publicationName": "暮しの手帖. 第4世紀",
+      "prism:number": "63",
+      "prism:startingPage": "52",
+      "prism:endingPage": "59",
+      "prism:publicationDate": "2013",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "024439288"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/024439288"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I024439288"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019638333"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/024439288"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I024439288"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520854804909774976",
+      "@type": "item",
+      "title": "大好き手作り市",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854804909774976"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854804909774976.json"
+      },
+      "dc:publisher": "東京 : 日本共産党中央委員会 ; 1979-",
+      "dc:type": "Article",
+      "prism:publicationName": "女性のひろば",
+      "prism:issn": "03879429",
+      "prism:number": "416",
+      "prism:startingPage": "97",
+      "prism:endingPage": "109",
+      "prism:publicationDate": "2013-10",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "024855775"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/024855775"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I024855775"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019792842"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/024855775"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I024855775"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520290883712860160",
+      "@type": "item",
+      "title": "愛犬の不調が気になったら、手作り食を試してみませんか? 犬の手作りごはん",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290883712860160"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290883712860160.json"
+      },
+      "dc:publisher": "東京 : 女子栄養大学出版部",
+      "dc:type": "Article",
+      "prism:publicationName": "栄養と料理",
+      "prism:volume": "86",
+      "prism:number": "10",
+      "prism:startingPage": "57",
+      "prism:endingPage": "61",
+      "prism:publicationDate": "2020-10",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "030657928"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/030657928"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I030657928"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40022358657"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/030657928"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I030657928"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520010381347881216",
+      "@type": "item",
+      "title": "手作りおもちゃ 0・1歳向け手作りおもちゃ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010381347881216"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010381347881216.json"
+      },
+      "dc:creator": [
+        "山岡 友美香",
+        "江口 早紀"
+      ],
+      "dc:publisher": "東京 : 東京都公立保育園研究会",
+      "dc:type": "Article",
+      "prism:publicationName": "東京都公立保育園研究会の広報",
+      "prism:volume": "2021年度",
+      "prism:number": "4",
+      "prism:startingPage": "88",
+      "prism:endingPage": "90",
+      "prism:publicationDate": "2022-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "032086126"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/032086126"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032086126"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/032086126"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032086126"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522825130106279424",
+      "@type": "item",
+      "title": "手作りほうき商店",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825130106279424"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825130106279424.json"
+      },
+      "dc:creator": [
+        "裴 昭"
+      ],
+      "dc:publisher": "東京 : 福音館書店",
+      "dc:type": "Article",
+      "prism:publicationName": "母の友",
+      "prism:number": "674",
+      "prism:startingPage": "48",
+      "prism:endingPage": "53",
+      "prism:publicationDate": "2009-07",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10324003"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10324003"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10324003"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40016698158"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10324003"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10324003"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522543655536068480",
+      "@type": "item",
+      "title": "手作りスローとストール",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522543655536068480"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522543655536068480.json"
+      },
+      "dc:publisher": "東京 : 暮しの手帖社",
+      "dc:type": "Article",
+      "prism:publicationName": "暮しの手帖. 第4世紀",
+      "prism:number": "80",
+      "prism:startingPage": "46",
+      "prism:endingPage": "52",
+      "prism:publicationDate": "2016",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "027077046"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/027077046"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I027077046"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40020720328"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/027077046"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I027077046"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520573330989758848",
+      "@type": "item",
+      "title": "特集 手作り志向の時代",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520573330989758848"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520573330989758848.json"
+      },
+      "dc:publisher": "東京 : TKC",
+      "dc:type": "Article",
+      "prism:publicationName": "戦略経営者 / TKC [編]",
+      "prism:volume": "28",
+      "prism:number": "8",
+      "prism:startingPage": "8",
+      "prism:endingPage": "20",
+      "prism:publicationDate": "2013-08",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "024795191"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/024795191"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I024795191"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019762223"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/024795191"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I024795191"
+        }
+      ]
+    }
+  ]
+}

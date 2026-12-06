@@ -12,6 +12,9 @@ IR を直接解く段階（S1）。2026-12-06 から試行中の流れ（直接�
     * 出力は候補の JSON だけ（IR 全体は出力させない。IRW は問題分割の呼び出しだけが対象）。
     * 直接解いた解決策は，検索語の生成や問題分割には渡さず，記録にだけ残す（考え方 3）。
 
+検索の段階（S2）の解き直しでは，同じプロンプトに文献から得たアイデアの種の節を加える
+（seeds。IR に項目を追加する呼び出しではないので，種はプロンプトの節として渡す）。
+
 点検（solution_inspector）に渡す案の文は solution_text() で作り，項目の ID は含めない
 （解決策が自分で書いた「どの項目に応えるか」に，点検が引っぱられないようにするため）。
 """
@@ -19,7 +22,7 @@ IR を直接解く段階（S1）。2026-12-06 から試行中の流れ（直接�
 from __future__ import annotations
 
 import json
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 from config import AppConfig
 from ir_passthrough import chat_json_recorded, now
@@ -39,12 +42,40 @@ SYSTEM_SOLVE = (
 )
 
 
-def build_solve_prompt(ir: Dict[str, Any], max_candidates: int = MAX_CANDIDATES) -> Dict[str, str]:
-    """S1 の system / user プロンプト。入力は IR の JSON 全体だけ。"""
+def _format_seeds(seeds: List[Dict[str, Any]]) -> str:
+    """解き直しに渡すアイデアの種の節。どの項目の検索で得た文献かを添える。"""
+    lines = []
+    for sd in seeds:
+        lines.append(f"- source_id: {sd['source_id']}（項目 {sd['item_id']} の検索で得た文献）\n"
+                     f"  文献名: {sd.get('source_title', '')}\n"
+                     f"  アイデアの種: {sd['idea_seed']}")
+    return "\n".join(lines)
+
+
+def build_solve_prompt(ir: Dict[str, Any], max_candidates: int = MAX_CANDIDATES,
+                       seeds: Optional[List[Dict[str, Any]]] = None) -> Dict[str, str]:
+    """S1 の system / user プロンプト。入力は IR の JSON 全体だけ。
+
+    seeds（S2 の解き直し）を渡すと，文献から得たアイデアの種の節と，その使い方の指示を加え，
+    出力スキーマに used_source_ids を足す。seeds が None なら S1 と同じ文字列。
+    """
     ir_text = json.dumps(ir, ensure_ascii=False, indent=2)
+    seed_section = ""
+    seed_rule = ""
+    seed_schema = ""
+    if seeds is not None:
+        seed_section = f"""
+# 文献から得たアイデアの種
+入力IRの項目ごとに文献データベースを検索し，得た文献から作ったアイデアの種です。
+{_format_seeds(seeds) if seeds else "（なし）"}
+"""
+        seed_rule = ("- アイデアの種は発想の材料として使い，そのまま写さないでください。"
+                     "使った種の source_id を，候補ごとに used_source_ids に入れてください。\n"
+                     "- アイデアの種が IR の内容と食い違うときは，IR を優先してください。\n")
+        seed_schema = '\n   "used_source_ids": ["使った種の source_id"],'
     user = f"""# 入力IR
 {ir_text}
-
+{seed_section}
 # 依頼
 入力IRの利用者の問題に対する解決策の候補を，{max_candidates}件まで考えてください。
 候補どうしは，解決の方向性が異なるものにしてください。
@@ -62,11 +93,11 @@ def build_solve_prompt(ir: Dict[str, Any], max_candidates: int = MAX_CANDIDATES)
 - 達成条件に数値や時間帯があるときは，それを満たすことが分かるように書いてください。
 - IR に書かれた利用者の価値観や避けたいことに反する手立ては書かないでください。
 - 手立ての文は，その項目に向けた内容だけで読めるように書いてください（ほかの項目の手立てを参照しない）。
-
+{seed_rule}
 # 出力JSONスキーマ
 {{"candidates": [
   {{"candidate_id": "S1",
-   "direction": "解決の方向性（1〜3文）",
+   "direction": "解決の方向性（1〜3文）",{seed_schema}
    "measures": [
      {{"item_id": "G1", "measure": "この項目に向けた手立て"}},
      {{"item_id": "C1", "measure": "この項目に向けた手立て"}}
@@ -109,6 +140,8 @@ def _parse_candidates(data: Any, item_ids: List[str],
             "direction": str(raw.get("direction") or "").strip(),
             "measures": [{"item_id": iid, "measure": by_id.get(iid, "")} for iid in item_ids],
             "missing_item_ids": [iid for iid in item_ids if not by_id.get(iid)],
+            "used_source_ids": [str(x).strip() for x in raw.get("used_source_ids") or []
+                                if str(x).strip()],
             "extra_measures": extra,
         })
         if len(candidates) >= max_candidates:
@@ -126,9 +159,13 @@ def solution_text(candidate: Dict[str, Any]) -> str:
 
 
 def solve_directly(client, config: AppConfig, ir: Dict[str, Any], item_ids: List[str],
-                   max_candidates: int = MAX_CANDIDATES) -> Dict[str, Any]:
-    """S1: IR を直接解き，候補を返す。config は呼び出し側で for_solve() を通したものを渡す。"""
-    prompt = build_solve_prompt(ir, max_candidates)
+                   max_candidates: int = MAX_CANDIDATES,
+                   seeds: Optional[List[Dict[str, Any]]] = None) -> Dict[str, Any]:
+    """S1: IR を直接解き，候補を返す。config は呼び出し側で for_solve() を通したものを渡す。
+
+    seeds を渡すと S2 の解き直しになる（build_solve_prompt）。
+    """
+    prompt = build_solve_prompt(ir, max_candidates, seeds)
     started = now()
     data, tries = chat_json_recorded(client, config, prompt["system"], prompt["user"])
     if data is None:

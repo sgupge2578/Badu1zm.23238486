@@ -1,0 +1,420 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%B4%8D%E5%BE%97%E6%84%9F&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 納得感 10 1 4 ja json",
+  "description": "CiNii Research articles - 納得感 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%B4%8D%E5%BE%97%E6%84%9F&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-06T23:31:34.56+09:00",
+  "opensearch:totalResults": 310,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520301763617182976",
+      "@type": "item",
+      "title": "保険料負担の納得感が最大課題 : 出産等検討会",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520301763617182976"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520301763617182976.json"
+      },
+      "dc:publisher": "東京 : 健康保険組合連合会",
+      "dc:type": "Article",
+      "prism:publicationName": "健保ニュース",
+      "prism:issn": "0022989X",
+      "prism:number": "2375",
+      "prism:startingPage": "3",
+      "prism:endingPage": "4",
+      "prism:publicationDate": "2024-09",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "033720206"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/033720206"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I033720206"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/033720206"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I033720206"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520020984021486848",
+      "@type": "item",
+      "title": "人の「納得感」の落としどころとは : 内村薫風『ボートと鏡』",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520020984021486848"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520020984021486848.json"
+      },
+      "dc:creator": [
+        "マライ メントライン"
+      ],
+      "dc:publisher": "東京 : 新潮社",
+      "dc:type": "Article",
+      "prism:publicationName": "波",
+      "prism:volume": "58",
+      "prism:number": "12",
+      "prism:startingPage": "80",
+      "prism:endingPage": "81",
+      "prism:publicationDate": "2024-12",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "033817706"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/033817706"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I033817706"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/033817706"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I033817706"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520290884454704768",
+      "@type": "item",
+      "title": "特集 どうする? 中小企業の賃金 : 「金額」よりも「納得感」",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290884454704768"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290884454704768.json"
+      },
+      "dc:creator": [
+        "中沢 康彦",
+        "小野田 鶴"
+      ],
+      "dc:publisher": "東京 : 日経BP",
+      "dc:type": "Article",
+      "prism:publicationName": "日経トップリーダー = Nikkei top leader",
+      "prism:issn": "24354198",
+      "prism:number": "355",
+      "prism:publicationDate": "2014-04",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "025428624"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/025428624"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I025428624"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40020051401"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/025428624"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I025428624"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522543655030864768",
+      "@type": "item",
+      "title": "ADEKAが食品部門の2013年新製品を発表 おししさ,安心感,納得感で価格訴求に貢献",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522543655030864768"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522543655030864768.json"
+      },
+      "dc:publisher": "東京 : 幸書房",
+      "dc:type": "Article",
+      "prism:publicationName": "油脂",
+      "prism:issn": "09125396",
+      "prism:volume": "66",
+      "prism:number": "5",
+      "prism:startingPage": "44",
+      "prism:endingPage": "46",
+      "prism:publicationDate": "2013-05",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "024652528"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/024652528"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I024652528"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019682240"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/024652528"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I024652528"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520577818295797760",
+      "@type": "item",
+      "title": "評価の納得感を高める運用方法",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520577818295797760"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520577818295797760.json"
+      },
+      "dc:publisher": "東京 : 日刊工業新聞社",
+      "dc:type": "Article",
+      "prism:publicationName": "工場管理 / 日刊工業新聞社 [編]",
+      "prism:issn": "00232777",
+      "prism:volume": "69",
+      "prism:number": "6",
+      "prism:startingPage": "66",
+      "prism:endingPage": "69",
+      "prism:publicationDate": "2023-05",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "032837502"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/032837502"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032837502"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/032837502"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032837502"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390565134838335104",
+      "@type": "item",
+      "title": "就職を希望する普通科高校生のキャリア選択に対する納得感（2）",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390565134838335104"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390565134838335104.json"
+      },
+      "dc:creator": [
+        "山本 奬",
+        "大谷 哲弘"
+      ],
+      "dc:publisher": "一般社団法人 日本教育心理学会",
+      "dc:type": "Article",
+      "prism:publicationName": "日本教育心理学会総会発表論文集",
+      "prism:issn": "2189-5538",
+      "prism:volume": "61",
+      "prism:number": "0",
+      "prism:startingPage": "529",
+      "prism:publicationDate": "2019",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.20587/pamjaep.61.0_529"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "130007814044"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1521417755396386048",
+      "@type": "item",
+      "title": "M&Aストーリー 新興市場M&Aの現実と成功戦略(第21回)わかり易さと納得感",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1521417755396386048"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1521417755396386048.json"
+      },
+      "dc:creator": [
+        "神山 友佑"
+      ],
+      "dc:publisher": "東京 : レコフデータ",
+      "dc:type": "Article",
+      "prism:publicationName": "MARR : Mergers & acquisitions research report",
+      "prism:number": "267",
+      "prism:startingPage": "55",
+      "prism:endingPage": "59",
+      "prism:publicationDate": "2017-01",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "027805683"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/027805683"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I027805683"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021039544"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/027805683"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I027805683"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1521980706169067008",
+      "@type": "item",
+      "title": "「納得感」なき入管行政 SNS時代の外国人レジスタンス",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1521980706169067008"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1521980706169067008.json"
+      },
+      "dc:creator": [
+        "木下 洋一"
+      ],
+      "dc:publisher": "東京 : 朝日新聞社ジャーナリスト学校 ; 2008-2023",
+      "dc:type": "Article",
+      "prism:publicationName": "Journalism",
+      "prism:issn": "18832628",
+      "prism:number": "378",
+      "prism:startingPage": "16",
+      "prism:endingPage": "21",
+      "prism:publicationDate": "2021-11",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "031819892"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/031819892"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I031819892"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40022743697"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/031819892"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I031819892"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1010000781828321300",
+      "@type": "item",
+      "title": "日本企業における人事評価への納得感",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1010000781828321300"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1010000781828321300.json"
+      },
+      "dc:creator": [
+        "江夏 幾多郎"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "労働経済春秋",
+      "prism:volume": "11巻",
+      "prism:startingPage": "25",
+      "prism:endingPage": "31",
+      "prism:publicationDate": "2016"
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390307579408325376",
+      "@type": "item",
+      "title": "潮流 社会保障国民会議が初会合全世代が納得感得られる社会保障制度に",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390307579408325376"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390307579408325376.json"
+      },
+      "dc:publisher": "社会保険研究所",
+      "dc:type": "Article",
+      "prism:publicationName": "社会保険旬報",
+      "prism:issn": "1343-5728",
+      "prism:volume": "26",
+      "prism:number": "2993",
+      "prism:startingPage": "35",
+      "prism:endingPage": "35",
+      "prism:publicationDate": "2026-03-11",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.57527/junpo2993012"
+        }
+      ]
+    }
+  ]
+}

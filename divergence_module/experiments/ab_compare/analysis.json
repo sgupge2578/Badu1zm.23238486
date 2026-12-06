@@ -1,0 +1,80 @@
+{
+  "run2_A": {
+    "ideas": 5,
+    "all_ok": 0,
+    "marks": {
+      "×": 6,
+      "△": 14,
+      "○": 5
+    },
+    "cited": 0,
+    "fake_ids": 0,
+    "perspectives": 5,
+    "mean_bigram_jaccard": 0.161
+  },
+  "run2_B": {
+    "ideas": 5,
+    "all_ok": 1,
+    "marks": {
+      "○": 15,
+      "△": 7,
+      "×": 3
+    },
+    "cited": 5,
+    "fake_ids": 0,
+    "perspectives": 5,
+    "mean_bigram_jaccard": 0.143
+  },
+  "run4_A": {
+    "ideas": 5,
+    "all_ok": 0,
+    "marks": {
+      "○": 8,
+      "△": 10,
+      "×": 7
+    },
+    "cited": 0,
+    "fake_ids": 0,
+    "perspectives": 5,
+    "mean_bigram_jaccard": 0.162
+  },
+  "run4_B": {
+    "ideas": 5,
+    "all_ok": 0,
+    "marks": {
+      "○": 8,
+      "△": 9,
+      "×": 8
+    },
+    "cited": 5,
+    "fake_ids": 0,
+    "perspectives": 5,
+    "mean_bigram_jaccard": 0.109
+  },
+  "run5_A": {
+    "ideas": 5,
+    "all_ok": 0,
+    "marks": {
+      "○": 15,
+      "△": 6,
+      "×": 4
+    },
+    "cited": 0,
+    "fake_ids": 0,
+    "perspectives": 5,
+    "mean_bigram_jaccard": 0.212
+  },
+  "run5_B": {
+    "ideas": 5,
+    "all_ok": 0,
+    "marks": {
+      "○": 9,
+      "△": 8,
+      "×": 8
+    },
+    "cited": 5,
+    "fake_ids": 0,
+    "perspectives": 5,
+    "mean_bigram_jaccard": 0.124
+  }
+}

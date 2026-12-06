@@ -1,0 +1,389 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%A6%AA%E5%AD%90%E9%96%A2%E4%BF%82&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 親子関係 10 1 4 ja json",
+  "description": "CiNii Research articles - 親子関係 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%A6%AA%E5%AD%90%E9%96%A2%E4%BF%82&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-06T23:28:19.771+09:00",
+  "opensearch:totalResults": 4441,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1574231874488339840",
+      "@type": "item",
+      "title": "幼児期の親子関係",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1574231874488339840"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1574231874488339840.json"
+      },
+      "dc:creator": [
+        "久世妙子"
+      ],
+      "dc:publisher": "金子書房",
+      "dc:type": "Article",
+      "prism:publicationName": "親子関係心理",
+      "prism:startingPage": "37",
+      "prism:endingPage": "41",
+      "prism:publicationDate": "1978",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10009552823"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573668924361424128",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573668924361424128"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573668924361424128.json"
+      },
+      "dc:creator": [
+        "奏安雄"
+      ],
+      "dc:publisher": "金子書房",
+      "dc:type": "Article",
+      "prism:publicationName": "親子関係の心理-心身障害児の親子関係-",
+      "prism:startingPage": "190",
+      "prism:endingPage": "203",
+      "prism:publicationDate": "1963",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10007698241"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1572543025118463104",
+      "@type": "item",
+      "title": "非行と乳幼児の親子関係",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1572543025118463104"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1572543025118463104.json"
+      },
+      "dc:creator": [
+        "澤田敬"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "非行と乳幼児期の親子関係",
+      "prism:volume": "32",
+      "prism:startingPage": "616",
+      "prism:endingPage": "620",
+      "prism:publicationDate": "2002",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10016462993"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573387449146216960",
+      "@type": "item",
+      "title": "親子関係と家族集団",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573387449146216960"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573387449146216960.json"
+      },
+      "dc:creator": [
+        "三輪弘道"
+      ],
+      "dc:publisher": "有斐閣",
+      "dc:type": "Article",
+      "prism:publicationName": "親子関係の心理",
+      "prism:startingPage": "152",
+      "prism:endingPage": "157",
+      "prism:publicationDate": "1978",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10005063805"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1571698599509197696",
+      "@type": "item",
+      "title": "親子関係と家族集団",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1571698599509197696"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1571698599509197696.json"
+      },
+      "dc:creator": [
+        "三輪弘道"
+      ],
+      "dc:publisher": "有斐閣新書",
+      "dc:type": "Article",
+      "prism:publicationName": "親子関係の心理",
+      "prism:startingPage": "151",
+      "prism:endingPage": "1179",
+      "prism:publicationDate": "1978",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10007745309"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520853833043885184",
+      "@type": "item",
+      "title": "親子関係と生活習慣の関連--中学生における親子関係診断検査から",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520853833043885184"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520853833043885184.json"
+      },
+      "dc:creator": [
+        "古川 照美",
+        "西沢 義子"
+      ],
+      "dc:publisher": "東京 : 日本小児保健協会",
+      "dc:type": "Article",
+      "prism:publicationName": "小児保健研究 = The journal of child health",
+      "prism:issn": "00374113",
+      "prism:volume": "70",
+      "prism:number": "2",
+      "prism:startingPage": "262",
+      "prism:endingPage": "269",
+      "prism:publicationDate": "2011-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "11028821"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/11028821"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I11028821"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "10029065713"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/2011188028"
+        }
+      ],
+      "dc:subject": [
+        "親子関係",
+        "親子関係診断検査",
+        "生活習慣",
+        "中学生",
+        "parent-child relationship",
+        "family diagnostic test",
+        "lifestyle",
+        "junior high school students"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/11028821"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I11028821"
+        },
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/2011188028"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520291855061825280",
+      "@type": "item",
+      "title": "家族法--民法を学ぶ(9)実親子関係--親子関係をめぐる基本的な枠組み",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855061825280"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855061825280.json"
+      },
+      "dc:creator": [
+        "窪田 充見"
+      ],
+      "dc:publisher": "東京 : 有斐閣",
+      "dc:type": "Article",
+      "prism:publicationName": "法学教室",
+      "prism:issn": "03892220",
+      "prism:number": "339",
+      "prism:startingPage": "9",
+      "prism:endingPage": "23",
+      "prism:publicationDate": "2008-12",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "9704945"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/9704945"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I9704945"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40016331305"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/9704945"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I9704945"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573950400445714048",
+      "@type": "item",
+      "title": "子どもの発達段階と親子関係",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573950400445714048"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573950400445714048.json"
+      },
+      "dc:creator": [
+        "平井誠也"
+      ],
+      "dc:publisher": "金子書房",
+      "dc:type": "Article",
+      "prism:publicationName": "親子関係ハンドブック",
+      "prism:publicationDate": "1994",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10024567918"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1521699230794567424",
+      "@type": "item",
+      "title": "実親子関係とDNA鑑定・序説",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1521699230794567424"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1521699230794567424.json"
+      },
+      "dc:creator": [
+        "椿 寿夫"
+      ],
+      "dc:publisher": "東京 : 有斐閣",
+      "dc:type": "Article",
+      "prism:publicationName": "ジュリスト = Monthly jurist / 有斐閣 [編]",
+      "prism:issn": "04480791",
+      "prism:number": "1099",
+      "prism:startingPage": "29",
+      "prism:endingPage": "35",
+      "prism:publicationDate": "1996-10-15",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "4040664"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/4040664"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I4040664"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40001759779"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/4040664"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I4040664"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520010379885441792",
+      "@type": "item",
+      "title": "親子関係",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010379885441792"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010379885441792.json"
+      },
+      "dc:publisher": "東京 : 日本更生保護協会",
+      "dc:type": "Article",
+      "prism:publicationName": "更生保護 / 日本更生保護協会 編",
+      "prism:issn": "13435078",
+      "prism:volume": "62",
+      "prism:number": "5",
+      "prism:startingPage": "6",
+      "prism:endingPage": "50",
+      "prism:publicationDate": "2011-05",
+      "description": "記事種別: 特集",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "11072775"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/11072775"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I11072775"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40018791281"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/11072775"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I11072775"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E5%85%B1%E5%83%8D%E3%81%8D%E5%AE%B6%E5%BA%AD&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 共働き家庭 10 1 4 ja json",
+  "description": "CiNii Research articles - 共働き家庭 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E5%85%B1%E5%83%8D%E3%81%8D%E5%AE%B6%E5%BA%AD&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-06T23:30:46.47+09:00",
+  "opensearch:totalResults": 198,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520009409923010816",
+      "@type": "item",
+      "title": "共働き家庭の職業・保育意識(山口市における共働き家庭の保育形態-2-)",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520009409923010816"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520009409923010816.json"
+      },
+      "dc:creator": [
+        "上野 勝代",
+        "北村 君"
+      ],
+      "dc:publisher": "奈良 : 奈良女子大学家政学会",
+      "dc:type": "Article",
+      "prism:publicationName": "家政学研究 = Research journal of living science / 奈良女子大学家政学会 編",
+      "prism:issn": "02867036",
+      "prism:volume": "20",
+      "prism:number": "2",
+      "prism:startingPage": "85",
+      "prism:endingPage": "90",
+      "prism:publicationDate": "1973-12",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "413989"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/413989"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I413989"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110008464762"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/413989"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I413989"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520853832337301760",
+      "@type": "item",
+      "title": "共働き家庭と非共働き家庭の夫妻の生活時間構造の推移-2-家事的生活時間について",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520853832337301760"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520853832337301760.json"
+      },
+      "dc:creator": [
+        "桑田 百代",
+        "伊藤 セツ",
+        "大竹 美登利"
+      ],
+      "dc:publisher": "東京 : 日本家政学会",
+      "dc:type": "Article",
+      "prism:publicationName": "家政学雑誌 = Journal of home economics of Japan / 日本家政学会 編",
+      "prism:issn": "04499069",
+      "prism:volume": "28",
+      "prism:number": "6",
+      "prism:startingPage": "p429",
+      "prism:endingPage": "435",
+      "prism:publicationDate": "1977-09",
+      "description": "記事分類: 社会・労働--生活",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "1780274"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/1780274"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I1780274"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40000473159"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/1780274"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I1780274"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520290882332369792",
+      "@type": "item",
+      "title": "共働き家庭と非共働き家庭の夫妻の生活時間構造の推移-1-1975年調査と過去4回の調査の比較",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290882332369792"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290882332369792.json"
+      },
+      "dc:creator": [
+        "桑田 百代",
+        "伊藤 セツ",
+        "大竹 美登利"
+      ],
+      "dc:publisher": "東京 : 日本家政学会",
+      "dc:type": "Article",
+      "prism:publicationName": "家政学雑誌 = Journal of home economics of Japan / 日本家政学会 編",
+      "prism:issn": "04499069",
+      "prism:volume": "28",
+      "prism:number": "6",
+      "prism:startingPage": "p422",
+      "prism:endingPage": "428",
+      "prism:publicationDate": "1977-09",
+      "description": "記事分類: 社会・労働--生活",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "1780273"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/1780273"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I1780273"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40000473158"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/1780273"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I1780273"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1050001202936425472",
+      "@type": "item",
+      "title": "共働き家庭のための住空間. その3 : 共働き家庭の生活と空間の特徴",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1050001202936425472"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1050001202936425472.json"
+      },
+      "dc:creator": [
+        "中島, 喜代子"
+      ],
+      "dc:publisher": "三重大学教育学部",
+      "dc:type": "Article",
+      "prism:publicationName": "三重大学教育学部研究紀要. 社会科学",
+      "prism:issn": "0389-925X",
+      "prism:volume": "32",
+      "prism:startingPage": "95",
+      "prism:endingPage": "116",
+      "prism:publicationDate": "1981-02-01",
+      "description": "application/pdf",
+      "dc:identifier": [
+        {
+          "@type": "cir:HDL",
+          "@value": "http://hdl.handle.net/10076/10227"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://mie-u.repo.nii.ac.jp/records/3670"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "https://mie-u.repo.nii.ac.jp/records/3670"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390856439632524160",
+      "@type": "item",
+      "title": "特集 共働き家庭のための出産準備アップデート  共働き家庭が知っておきたい妊娠･出産･育児に関する制度とお金の話",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390856439632524160"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390856439632524160.json"
+      },
+      "dc:creator": [
+        "井戸 美枝"
+      ],
+      "dc:publisher": "株式会社医学書院",
+      "dc:type": "Article",
+      "prism:publicationName": "助産雑誌",
+      "prism:issn": "1347-8168",
+      "prism:volume": "76",
+      "prism:number": "5",
+      "prism:startingPage": "510",
+      "prism:endingPage": "519",
+      "prism:publicationDate": "2022-10-25",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.11477/mf.1665202061"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/2023047729"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/2023047729"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1521417754704470272",
+      "@type": "item",
+      "title": "忙しい人のためのポイント家事 共働き家庭の実例",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1521417754704470272"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1521417754704470272.json"
+      },
+      "dc:publisher": "東京 : 婦人之友社",
+      "dc:type": "Article",
+      "prism:publicationName": "婦人之友",
+      "prism:volume": "93",
+      "prism:number": "12",
+      "prism:startingPage": "119",
+      "prism:endingPage": "127",
+      "prism:publicationDate": "1999-11",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "4865421"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/4865421"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I4865421"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40003333503"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/4865421"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I4865421"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520572359878480000",
+      "@type": "item",
+      "title": "共働き家庭における育児について",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572359878480000"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572359878480000.json"
+      },
+      "dc:creator": [
+        "三谷 道子"
+      ],
+      "dc:publisher": "奈良 : 奈良女子大学家政学会",
+      "dc:type": "Article",
+      "prism:publicationName": "家政学研究 = Research journal of living science / 奈良女子大学家政学会 編",
+      "prism:issn": "02867036",
+      "prism:volume": "10",
+      "prism:number": "1",
+      "prism:startingPage": "????",
+      "prism:publicationDate": "1963-06",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "754701"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/754701"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I754701"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110008462661"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/1973069713"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/754701"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I754701"
+        },
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/1973069713"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520573331006700288",
+      "@type": "item",
+      "title": "特集 どうしていますか 共働き家庭の子どもの夏休み",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520573331006700288"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520573331006700288.json"
+      },
+      "dc:publisher": "東京 : 婦人之友社",
+      "dc:type": "Article",
+      "prism:publicationName": "婦人之友",
+      "prism:volume": "99",
+      "prism:number": "7",
+      "prism:startingPage": "138",
+      "prism:endingPage": "149",
+      "prism:publicationDate": "2005-07",
+      "description": "記事種別: 特集",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "7389267"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/7389267"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I7389267"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40006804788"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/7389267"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I7389267"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523669555341773696",
+      "@type": "item",
+      "title": "共働き家庭の育児支援を考える",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669555341773696"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669555341773696.json"
+      },
+      "dc:publisher": "東京 : 住友生命総合研究所研究本部",
+      "dc:type": "Article",
+      "prism:publicationName": "スミセイエコノミックレビュー / 住友生命総合研究所研究本部 編",
+      "prism:issn": "13435396",
+      "prism:volume": "11",
+      "prism:number": "10",
+      "prism:startingPage": "3",
+      "prism:endingPage": "5",
+      "prism:publicationDate": "2002-02",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6023163"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6023163"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6023163"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40004925122"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6023163"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6023163"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520023186226228480",
+      "@type": "item",
+      "title": "保育の窓から(新連載)「共育て」が支える共働き家庭",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520023186226228480"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520023186226228480.json"
+      },
+      "dc:creator": [
+        "牧 裕子"
+      ],
+      "dc:publisher": "東京 : 現代書館",
+      "dc:type": "Article",
+      "prism:publicationName": "福祉労働",
+      "prism:issn": "03874044",
+      "prism:number": "177",
+      "prism:startingPage": "152",
+      "prism:endingPage": "155",
+      "prism:publicationDate": "2025",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "034149523"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/034149523"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I034149523"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/034149523"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I034149523"
+        }
+      ]
+    }
+  ]
+}

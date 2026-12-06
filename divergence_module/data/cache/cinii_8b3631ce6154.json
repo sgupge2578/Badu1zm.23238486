@@ -1,0 +1,501 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%B4%8D%E5%BE%97%E5%BA%A6&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 納得度 10 1 4 ja json",
+  "description": "CiNii Research articles - 納得度 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%B4%8D%E5%BE%97%E5%BA%A6&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-07T00:34:54.124+09:00",
+  "opensearch:totalResults": 104,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522825129778281728",
+      "@type": "item",
+      "title": "都道府県別 葬儀社350社納得度ランキング",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825129778281728"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825129778281728.json"
+      },
+      "dc:publisher": "[東京] : [ダイヤモンド社]",
+      "dc:type": "Article",
+      "prism:publicationName": "Diamond weekly = 週刊ダイヤモンド",
+      "prism:volume": "99",
+      "prism:number": "8",
+      "prism:startingPage": "56",
+      "prism:endingPage": "69",
+      "prism:publicationDate": "2011-02-19",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10966585"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10966585"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10966585"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40017661287"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10966585"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10966585"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520290882702616320",
+      "@type": "item",
+      "title": "人事評価制度の納得度を決定する要因--職場目標への納得度と職務配分の公正さ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290882702616320"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290882702616320.json"
+      },
+      "dc:creator": [
+        "中嶋 哲夫"
+      ],
+      "dc:publisher": "神戸 : 日本労務学会",
+      "dc:type": "Article",
+      "prism:publicationName": "日本労務学会誌 = Japan journal of personnel and labor research",
+      "prism:issn": "18813828",
+      "prism:volume": "9",
+      "prism:number": "1",
+      "prism:startingPage": "68",
+      "prism:endingPage": "80",
+      "prism:publicationDate": "2007-04",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "8887315"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/8887315"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I8887315"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40015564803"
+        }
+      ],
+      "dc:subject": [
+        "人事マイクロデータ",
+        "人事評価制度",
+        "手続き的公正さ",
+        "職場目標",
+        "職務配分"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/8887315"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I8887315"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520010380011015040",
+      "@type": "item",
+      "title": "全国350葬儀社納得度ランキング",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010380011015040"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010380011015040.json"
+      },
+      "dc:publisher": "[東京] : [ダイヤモンド社]",
+      "dc:type": "Article",
+      "prism:publicationName": "Diamond weekly = 週刊ダイヤモンド",
+      "prism:volume": "99",
+      "prism:number": "8",
+      "prism:startingPage": "54",
+      "prism:endingPage": "69",
+      "prism:publicationDate": "2011-02-19",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10966576"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10966576"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10966576"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40017661285"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10966576"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10966576"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523388080463143168",
+      "@type": "item",
+      "title": "特集 自治体の「地デジ中継局ロードマップ」納得度",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388080463143168"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388080463143168.json"
+      },
+      "dc:publisher": "東京 : ニューメディア",
+      "dc:type": "Article",
+      "prism:publicationName": "New media = 月刊ニューメディア",
+      "prism:volume": "24",
+      "prism:number": "3",
+      "prism:startingPage": "49",
+      "prism:endingPage": "58",
+      "prism:publicationDate": "2006-03",
+      "description": "記事種別: 特集",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "7819268"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/7819268"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I7819268"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40007139545"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/7819268"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I7819268"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520291855285068544",
+      "@type": "item",
+      "title": "賃金データで人事を診断(第7回)人事評価制度の納得度",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855285068544"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855285068544.json"
+      },
+      "dc:creator": [
+        "中嶋 哲夫"
+      ],
+      "dc:publisher": "東京 : 産労総合研究所",
+      "dc:type": "Article",
+      "prism:publicationName": "賃金事情",
+      "prism:issn": "03856631",
+      "prism:number": "2677",
+      "prism:startingPage": "62",
+      "prism:endingPage": "64",
+      "prism:publicationDate": "2014-07-05",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "025542665"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/025542665"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I025542665"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40020103161"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/025542665"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I025542665"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1050564287946257024",
+      "@type": "item",
+      "title": "教員評価制度における成果報酬に連動 した勤務評価に関する調査研究 一被評価者の「納得度」を中心として一",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1050564287946257024"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1050564287946257024.json"
+      },
+      "dc:creator": [
+        "諏訪, 英広",
+        "高谷, 哲也",
+        "湯藤, 定宗",
+        "林, 孝"
+      ],
+      "dc:publisher": "兵庫教育大学",
+      "dc:type": "Article",
+      "prism:publicationName": "兵庫教育大学研究紀要 : 人間発達教育専攻 特別支援教育専攻 教育内容・方法開発専攻 教育実践高度化専攻 附属学校園",
+      "prism:issn": "24326437",
+      "prism:volume": "54",
+      "prism:startingPage": "173",
+      "prism:endingPage": "185",
+      "prism:publicationDate": "2019-02",
+      "dc:identifier": [
+        {
+          "@type": "cir:HDL",
+          "@value": "http://hdl.handle.net/10132/17758"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://hyogo-u.repo.nii.ac.jp/records/1443"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "120006576899"
+        }
+      ],
+      "dc:subject": [
+        "教員評価",
+        "成果報酬",
+        "納得度",
+        "teacher evaluation",
+        "outcome compensation",
+        "degree of consent"
+      ],
+      "dc:source": [
+        {
+          "@id": "https://hyogo-u.repo.nii.ac.jp/records/1443"
+        },
+        {
+          "@id": "http://hdl.handle.net/10132/17758"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520010380819758848",
+      "@type": "item",
+      "title": "わが市を語る 草加市(埼玉県) 「協働」そして「納得度一〇〇パーセント」のまちへ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010380819758848"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010380819758848.json"
+      },
+      "dc:creator": [
+        "木下 博信"
+      ],
+      "dc:publisher": "東京 : 全国市長会館",
+      "dc:type": "Article",
+      "prism:publicationName": "市政 / 全国市長会 [編]",
+      "prism:issn": "04886801",
+      "prism:volume": "53",
+      "prism:number": "3",
+      "prism:startingPage": "90",
+      "prism:endingPage": "93",
+      "prism:publicationDate": "2004-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6878233"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6878233"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6878233"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40006208394"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6878233"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6878233"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390282681068425600",
+      "@type": "item",
+      "title": "体育評価の生徒の納得度と評価の観点",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390282681068425600"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390282681068425600.json"
+      },
+      "dc:creator": [
+        "新田 真木",
+        "木村 一彦"
+      ],
+      "dc:publisher": "一般社団法人 日本体育学会",
+      "dc:type": "Article",
+      "prism:publicationName": "日本体育学会大会号",
+      "prism:issn": "2433-0183",
+      "prism:volume": "48",
+      "prism:number": "0",
+      "prism:startingPage": "616",
+      "prism:publicationDate": "1997",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.20693/jspeconf.48.0_616"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110001903260"
+        }
+      ],
+      "dc:subject": [
+        "評価",
+        "評価基準",
+        "納得度"
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523388079687337856",
+      "@type": "item",
+      "title": "「挑戦」自治体(24)「市民の納得度100%」を目指し、市政の透明性を高める--埼玉県草加市",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388079687337856"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388079687337856.json"
+      },
+      "dc:creator": [
+        "安藤 裕"
+      ],
+      "dc:publisher": "東京 : ぎょうせい",
+      "dc:type": "Article",
+      "prism:publicationName": "ガバナンス / ぎょうせい 編",
+      "prism:issn": "13464248",
+      "prism:number": "25",
+      "prism:startingPage": "102",
+      "prism:endingPage": "105",
+      "prism:publicationDate": "2003-05",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6571845"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6571845"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6571845"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40005812509"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6571845"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6571845"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523388080419454336",
+      "@type": "item",
+      "title": "葬儀社163社 納得度ランキング 消費者目線で実力を精査",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388080419454336"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388080419454336.json"
+      },
+      "dc:publisher": "[東京] : [ダイヤモンド社]",
+      "dc:type": "Article",
+      "prism:publicationName": "Diamond weekly = 週刊ダイヤモンド",
+      "prism:volume": "99",
+      "prism:number": "32",
+      "prism:startingPage": "64",
+      "prism:endingPage": "73",
+      "prism:publicationDate": "2011-08-07",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "11236799"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/11236799"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I11236799"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40018986728"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/11236799"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I11236799"
+        }
+      ]
+    }
+  ]
+}

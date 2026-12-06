@@ -1,0 +1,482 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E9%A3%9F%E4%BA%8B%E3%81%A5%E3%81%8F%E3%82%8A&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 食事づくり 10 1 4 ja json",
+  "description": "CiNii Research articles - 食事づくり 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E9%A3%9F%E4%BA%8B%E3%81%A5%E3%81%8F%E3%82%8A&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-06T23:29:07.845+09:00",
+  "opensearch:totalResults": 173,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520028680765730560",
+      "@type": "item",
+      "title": "学生の食事づくり効力感が食事づくり行動に及ぼす影響について",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520028680765730560"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520028680765730560.json"
+      },
+      "dc:creator": [
+        "鎌田 久子",
+        "相川 りゑ子"
+      ],
+      "dc:publisher": "東京 : 日本健康体力栄養学会",
+      "dc:type": "Article",
+      "prism:publicationName": "日本健康体力栄養学会誌 = Japanese journal of health fitness and nutrition",
+      "prism:volume": "18",
+      "prism:number": "1",
+      "prism:startingPage": "6",
+      "prism:endingPage": "11",
+      "prism:publicationDate": "2013-12",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "034992346"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/034992346"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I034992346"
+        }
+      ],
+      "dc:subject": [
+        "Meal-making self-efficacy(食事づくり効力感)",
+        "Meal-making behavior(食事づくり行動)",
+        "Past eating experiences(食事経験)",
+        "Meal information(食情報)"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/034992346"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I034992346"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1050845763330645376",
+      "@type": "item",
+      "title": "食事づくり効力感尺度の開発の試み",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1050845763330645376"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1050845763330645376.json"
+      },
+      "dc:creator": [
+        "鎌田, 久子",
+        "相川, りゑ子"
+      ],
+      "dc:publisher": "東京 : 大妻女子大学",
+      "dc:type": "Article",
+      "prism:publicationName": "大妻女子大学家政系研究紀要",
+      "prism:issn": "1346860X",
+      "prism:volume": "48",
+      "prism:startingPage": "87",
+      "prism:endingPage": "94",
+      "prism:publicationDate": "2012-03-03",
+      "description": "type:P(論文)",
+      "dc:identifier": [
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.nii.ac.jp/1114/00001810/"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "023622628"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/023622628"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I023622628"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110009395761"
+        }
+      ],
+      "dc:subject": [
+        "食事づくり効力感",
+        "調理スキル",
+        "食事調整力",
+        "食事づくり行動",
+        "女子学生"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.nii.ac.jp/1114/00001810/"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/bib/023622628"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I023622628"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573105974049196928",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573105974049196928"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573105974049196928.json"
+      },
+      "dc:publisher": "晶文社",
+      "dc:type": "Article",
+      "prism:publicationName": "老人と生きる食事づくり",
+      "prism:publicationDate": "1989",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10004246295"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522543654728374016",
+      "@type": "item",
+      "title": "Part1 ヘルパーが行う\"食事づくり\"とは",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522543654728374016"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522543654728374016.json"
+      },
+      "dc:creator": [
+        "柴田 範子"
+      ],
+      "dc:publisher": "東京 : 中央法規出版",
+      "dc:type": "Article",
+      "prism:publicationName": "Every / 中央法規出版株式会社 編",
+      "prism:volume": "6",
+      "prism:number": "4",
+      "prism:startingPage": "10",
+      "prism:endingPage": "13",
+      "prism:publicationDate": "2002",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6323265"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6323265"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6323265"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40005575943"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6323265"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6323265"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520009408221647744",
+      "@type": "item",
+      "title": "男の食事づくり--なぜ夫と男の子どもは食事づくりに参加しないか",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520009408221647744"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520009408221647744.json"
+      },
+      "dc:creator": [
+        "奥田 和子",
+        "小酒 有理",
+        "小林 由季"
+      ],
+      "dc:publisher": "神戸 : 甲南女子大学家政学研究会",
+      "dc:type": "Article",
+      "prism:publicationName": "甲南家政",
+      "prism:issn": "02890291",
+      "prism:number": "34",
+      "prism:startingPage": "25",
+      "prism:endingPage": "42",
+      "prism:publicationDate": "1999",
+      "description": "資料形態 : テキストデータ プレーンテキスト",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "4681403"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/4681403"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I4681403"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40001238710"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/4681403"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I4681403"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523951029785586304",
+      "@type": "item",
+      "title": "Part2 食事づくりワンランクアップへ大切な視点のポイント",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951029785586304"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951029785586304.json"
+      },
+      "dc:publisher": "東京 : 中央法規出版",
+      "dc:type": "Article",
+      "prism:publicationName": "Every / 中央法規出版株式会社 編",
+      "prism:volume": "6",
+      "prism:number": "4",
+      "prism:startingPage": "14",
+      "prism:endingPage": "27",
+      "prism:publicationDate": "2002",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6323269"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6323269"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6323269"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40005575944"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6323269"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6323269"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522262179789892224",
+      "@type": "item",
+      "title": "特集 おいしい!と言われたい 食事づくりワンランクアップ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262179789892224"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262179789892224.json"
+      },
+      "dc:publisher": "東京 : 中央法規出版",
+      "dc:type": "Article",
+      "prism:publicationName": "Every / 中央法規出版株式会社 編",
+      "prism:volume": "6",
+      "prism:number": "4",
+      "prism:startingPage": "10",
+      "prism:endingPage": "27",
+      "prism:publicationDate": "2002",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6323255"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6323255"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6323255"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40005575942"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6323255"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6323255"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520865408953452416",
+      "@type": "item",
+      "title": "所有する調理器具からみた家庭の食事づくりの現状",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520865408953452416"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520865408953452416.json"
+      },
+      "dc:creator": [
+        "阪野 朋子",
+        "加藤 志都",
+        "間宮 貴代子",
+        "清水 彩子"
+      ],
+      "dc:publisher": "大阪 : 食生活研究会",
+      "dc:type": "Article",
+      "prism:publicationName": "食生活研究",
+      "prism:issn": "02880806",
+      "prism:volume": "44",
+      "prism:number": "7",
+      "prism:startingPage": "485",
+      "prism:endingPage": "495",
+      "prism:publicationDate": "2024",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "033821525"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/033821525"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I033821525"
+        }
+      ],
+      "dc:subject": [
+        "調理器具",
+        "食事づくり",
+        "家庭",
+        "調理",
+        "Cookware",
+        "Meal Preparation",
+        "Home",
+        "Cooking"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/033821525"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I033821525"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573105974581480448",
+      "@type": "item",
+      "title": "知的障害者の食事づくり",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573105974581480448"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573105974581480448.json"
+      },
+      "dc:creator": [
+        "中野博"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "かながわ共同会紀要",
+      "prism:volume": "1999",
+      "prism:startingPage": "63",
+      "prism:endingPage": "66",
+      "prism:publicationDate": "1999",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10009552335"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520854805992220160",
+      "@type": "item",
+      "title": "食事づくりに関して、利用者の情報をどこまでアセスメントできていますか?",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854805992220160"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854805992220160.json"
+      },
+      "dc:creator": [
+        "柴田 範子"
+      ],
+      "dc:publisher": "東京 : 中央法規出版",
+      "dc:type": "Article",
+      "prism:publicationName": "Every / 中央法規出版株式会社 編",
+      "prism:volume": "6",
+      "prism:number": "4",
+      "prism:startingPage": "14",
+      "prism:endingPage": "16",
+      "prism:publicationDate": "2002",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6323278"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6323278"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6323278"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40005575945"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6323278"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6323278"
+        }
+      ]
+    }
+  ]
+}

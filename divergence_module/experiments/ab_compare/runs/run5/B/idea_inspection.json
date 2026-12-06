@@ -1,0 +1,3202 @@
+[
+  {
+    "candidate_id": "IDEA-001",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "○",
+      "G2": "○",
+      "G3": "△",
+      "C1": "○",
+      "C2": "○"
+    },
+    "counts": {
+      "○": 4,
+      "△": 1,
+      "×": 0
+    },
+    "route": "search",
+    "confidence": 0.8,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する",
+            "reason": "平日17〜20時のうち30分を親子の時間として確保し、調理と重ならないようにする手立ては、穏やかに関わる時間を持つ方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:04+09:00",
+                "finished_at": "2026-12-07T00:38:08+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する\",\"reason\":\"平日17〜20時のうち30分を親子の時間として確保し、調理と重ならないようにする手立ては、穏やかに関わる時間を持つ方法として一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 409,
+                  "prompt_tokens": 1563,
+                  "total_tokens": 1972,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 288,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1560
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する / 調理と片付けの負担が減り、仕事後の疲労や焦りを抑えることを目指す。",
+            "reason": "親子の時間を平日17〜20時に30分確保し、調理を重ねず疲労や焦りを抑える手立てが書かれているため、穏やかに関わるための方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:08+09:00",
+                "finished_at": "2026-12-07T00:38:11+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する / 調理と片付けの負担が減り、仕事後の疲労や焦りを抑えることを目指す。\",\"reason\":\"親子の時間を平日17〜20時に30分確保し、調理を重ねず疲労や焦りを抑える手立てが書かれているため、穏やかに関わるための方法として一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 462,
+                  "prompt_tokens": 1563,
+                  "total_tokens": 2025,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 300,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1560,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する",
+            "reason": "平日17〜20時の範囲で30分の親子時間を確保し、調理を重ねない段取りにすることは、穏やかに関わる時間を設ける手立てとして一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:11+09:00",
+                "finished_at": "2026-12-07T00:38:14+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する\",\"reason\":\"平日17〜20時の範囲で30分の親子時間を確保し、調理を重ねない段取りにすることは、穏やかに関わる時間を設ける手立てとして一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 370,
+                  "prompt_tokens": 1563,
+                  "total_tokens": 1933,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 246,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1560,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画\n・送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する\n・主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄\n下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "週末の仕込みと17〜20時の工程表で食事づくりを終える手立てがあり、栄養・納得感を確認するチェックや調理負担を減らす工夫も記されているため、達成条件に向けた一般的に妥当な方法と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:14+09:00",
+                "finished_at": "2026-12-07T00:38:17+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画\\n・送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する\\n・主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄\\n下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"週末の仕込みと17〜20時の工程表で食事づくりを終える手立てがあり、栄養・納得感を確認するチェックや調理負担を減らす工夫も記されているため、達成条件に向けた一般的に妥当な方法と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 382,
+                  "prompt_tokens": 1568,
+                  "total_tokens": 1950,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 114,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1565
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画／送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "週末の仕込みと17〜20時の工程表で食事づくりを進め、献立の確認や調理時間の短縮によって栄養・納得感と無理のなさに向けた手立ても示されているため、一般的な方法として妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:17+09:00",
+                "finished_at": "2026-12-07T00:38:20+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画／送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"週末の仕込みと17〜20時の工程表で食事づくりを進め、献立の確認や調理時間の短縮によって栄養・納得感と無理のなさに向けた手立ても示されているため、一般的な方法として妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 368,
+                  "prompt_tokens": 1568,
+                  "total_tokens": 1936,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 104,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1565,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画／送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "週末の仕込みと平日17〜20時の工程表で調理を進め、栄養のチェックや家庭で味を整える工夫をしつつ、調理時間と負担を減らす手立てが示されており、一般的に妥当だから。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:20+09:00",
+                "finished_at": "2026-12-07T00:38:22+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画／送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"週末の仕込みと平日17〜20時の工程表で調理を進め、栄養のチェックや家庭で味を整える工夫をしつつ、調理時間と負担を減らす手立てが示されており、一般的に妥当だから。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 365,
+                  "prompt_tokens": 1568,
+                  "total_tokens": 1933,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 105,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1565,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "×",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "平日17〜20時の工程表を作成する／食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する",
+            "reason": "平日17〜20時の工程表と食器を食洗機に入れるか水につけるまでの目標が示され、片付けを必要最小限にし、段取りを見通して無理なく終えるための手立てとして一般的に妥当だからです。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "○",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:22+09:00",
+                "finished_at": "2026-12-07T00:38:25+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"平日17〜20時の工程表を作成する／食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する\",\"reason\":\"平日17〜20時の工程表と食器を食洗機に入れるか水につけるまでの目標が示され、片付けを必要最小限にし、段取りを見通して無理なく終えるための手立てとして一般的に妥当だからです。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 268,
+                  "prompt_tokens": 1564,
+                  "total_tokens": 1832,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 125,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1561
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食後の必要最小限の片付けをひと続きの計画として提示する。・食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する",
+            "reason": "食後の片付けを食洗機に入れるか水につけるまでに限定し、段取り表で示す手立てがあるため、平日17〜20時に必要最小限の片付けを無理なく終える方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:25+09:00",
+                "finished_at": "2026-12-07T00:38:27+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食後の必要最小限の片付けをひと続きの計画として提示する。・食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する\",\"reason\":\"食後の片付けを食洗機に入れるか水につけるまでに限定し、段取り表で示す手立てがあるため、平日17〜20時に必要最小限の片付けを無理なく終える方法として一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 242,
+                  "prompt_tokens": 1564,
+                  "total_tokens": 1806,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 91,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1561,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する",
+            "reason": "17〜20時の工程表と食器を食洗機に入れる、または水につけるという必要最小限の片付け手順が示されており、片付けを無理なく終える方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:27+09:00",
+                "finished_at": "2026-12-07T00:38:30+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する\",\"reason\":\"17〜20時の工程表と食器を食洗機に入れる、または水につけるという必要最小限の片付け手順が示されており、片付けを無理なく終える方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 327,
+                  "prompt_tokens": 1564,
+                  "total_tokens": 1891,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 172,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1561,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画／送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "週末の仕込みや工程表、食後の片付け目標で限られた時間に対応し、家庭で味を整え野菜を含む献立を選ぶ手立ても示されており、いずれも一般的な方法として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:30+09:00",
+                "finished_at": "2026-12-07T00:38:32+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画／送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"週末の仕込みや工程表、食後の片付け目標で限られた時間に対応し、家庭で味を整え野菜を含む献立を選ぶ手立ても示されており、いずれも一般的な方法として妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 344,
+                  "prompt_tokens": 1583,
+                  "total_tokens": 1927,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 87,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1580
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画\n・送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する\n・主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄\n・食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する\n下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "週末の仕込みや送迎後の工程表、片付け目標で限られた時間に対応し、家庭で味を整え野菜を含む献立を確認する手立てもあり、どちらも一般的に妥当な方法です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:32+09:00",
+                "finished_at": "2026-12-07T00:38:35+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画\\n・送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する\\n・主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄\\n・食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する\\n下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"週末の仕込みや送迎後の工程表、片付け目標で限られた時間に対応し、家庭で味を整え野菜を含む献立を確認する手立てもあり、どちらも一般的に妥当な方法です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 380,
+                  "prompt_tokens": 1583,
+                  "total_tokens": 1963,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 93,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1580,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画／送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "週末の仕込みや工程表で限られた時間の調理・片付けに対応し、家庭で味を整え野菜を含む献立を確認する手立てもあり、両側に向けた方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:35+09:00",
+                "finished_at": "2026-12-07T00:38:38+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画／送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"週末の仕込みや工程表で限られた時間の調理・片付けに対応し、家庭で味を整え野菜を含む献立を確認する手立てもあり、両側に向けた方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 369,
+                  "prompt_tokens": 1583,
+                  "total_tokens": 1952,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 114,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1580,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "親子の食事時間を確保する手立てと、手作り感や栄養への納得感を保つ手立ての両方が書かれており、いずれも一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:38+09:00",
+                "finished_at": "2026-12-07T00:38:41+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する／下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"親子の食事時間を確保する手立てと、手作り感や栄養への納得感を保つ手立ての両方が書かれており、いずれも一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 291,
+                  "prompt_tokens": 1559,
+                  "total_tokens": 1850,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 110,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1556
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "親子の食事時間を確保する手立てと、家庭の基準や味付け・野菜で納得感を保つ手立てが書かれており、いずれも一般的な方法として妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:41+09:00",
+                "finished_at": "2026-12-07T00:38:43+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"親子の食事時間を確保する手立てと、家庭の基準や味付け・野菜で納得感を保つ手立てが書かれており、いずれも一般的な方法として妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 293,
+                  "prompt_tokens": 1559,
+                  "total_tokens": 1852,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 107,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1556,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。",
+            "reason": "親子で食卓を囲む時間を確保する手立てと、家庭の基準や手作り感・栄養への納得感を保つ手立ての両方が書かれており、いずれも一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:43+09:00",
+                "finished_at": "2026-12-07T00:38:47+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する／主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄／家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\",\"reason\":\"親子で食卓を囲む時間を確保する手立てと、家庭の基準や手作り感・栄養への納得感を保つ手立ての両方が書かれており、いずれも一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 381,
+                  "prompt_tokens": 1559,
+                  "total_tokens": 1940,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 188,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1556,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:38:04+09:00",
+    "finished_at": "2026-12-07T00:38:47+09:00",
+    "solution_text": "週末仕込みから18:30食卓までを逆算する平日夕食段取り表：週末に決めた下味冷凍・野菜の下処理・献立をもとに、平日17〜20時の送迎後の段取りを組み立てる。18:30までの食事準備、18:30〜19:00の親子の食卓時間、食後の必要最小限の片付けをひと続きの計画として提示する。\n・週末に主菜の下味冷凍、野菜の切り分け、平日献立を登録する仕込み計画\n・送迎後の開始時刻に合わせ、加熱・配膳・使い終えた道具の洗浄を含む17〜20時の工程表を作成する\n・18:30〜19:00の食事時間を親子の予定として確保し、調理工程がそこに重ならないよう調整する\n・主食・主菜・副菜・汁物と野菜の有無を家庭の基準で確認するチェック欄\n・食後は食器を食洗機に入れる、または水につけるところまでを片付け目標として表示する\n献立決めや一からの調理に時間を取られ、子どもと落ち着いて過ごす時間が短くなる問題を扱う。週末の仕込みを平日の加熱中心の調理につなげ、自炊負担と夕方の判断を減らす。\n下味冷凍や少ない器具の利用で調理時間を短縮しながら、家庭で味を整え、野菜を含む献立を選ぶことで手作り感・栄養への納得感を保つ。\n平日17〜20時の段取りが見通せ、18:30から少なくとも30分の親子時間を確保しやすくなる。調理と片付けの負担が減り、仕事後の疲労や焦りを抑えることを目指す。"
+  },
+  {
+    "candidate_id": "IDEA-002",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "○",
+      "G2": "×",
+      "G3": "×",
+      "C1": "×",
+      "C2": "×"
+    },
+    "counts": {
+      "○": 1,
+      "△": 0,
+      "×": 4
+    },
+    "route": "split",
+    "confidence": 0.2,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00を子どもの話を聞く時間として確保するための夕食ルーチンを作る。子どもの年齢やその日の様子に合わせた短い会話のきっかけを提示し",
+            "reason": "平日17〜20時内に30分を確保し、子どもの話を聞くための会話のきっかけを用意する手立ては、穏やかに関わる時間を持つ方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:04+09:00",
+                "finished_at": "2026-12-07T00:38:08+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00を子どもの話を聞く時間として確保するための夕食ルーチンを作る。子どもの年齢やその日の様子に合わせた短い会話のきっかけを提示し\",\"reason\":\"平日17〜20時内に30分を確保し、子どもの話を聞くための会話のきっかけを用意する手立ては、穏やかに関わる時間を持つ方法として一般的に妥当です。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 343,
+                  "prompt_tokens": 1500,
+                  "total_tokens": 1843,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 195,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1497
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00を子どもの話を聞く時間として確保するための夕食ルーチンを作る。子どもの年齢やその日の様子に合わせた短い会話のきっかけを提示し",
+            "reason": "18:30から30分の時間を先に確保し、子どもの話を聞くための問いかけを用いる方法は、時間の確保と穏やかな関わりの双方に向けた一般的な手立てである。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:08+09:00",
+                "finished_at": "2026-12-07T00:38:13+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00を子どもの話を聞く時間として確保するための夕食ルーチンを作る。子どもの年齢やその日の様子に合わせた短い会話のきっかけを提示し\",\"reason\":\"18:30から30分の時間を先に確保し、子どもの話を聞くための問いかけを用いる方法は、時間の確保と穏やかな関わりの双方に向けた一般的な手立てである。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 737,
+                  "prompt_tokens": 1500,
+                  "total_tokens": 2237,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 585,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1497,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "「18:30〜19:00を子どもの話を聞く時間として確保する」「子どもの話を聞くための短い問いかけ例を提示する」「30分の確保を優先する短縮献立・加熱方法の選択肢を表示する」",
+            "reason": "平日17〜20時内の30分を先に確保し、話を聞くための問いかけを用意する手立ては、穏やかに関わる時間を設ける方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:13+09:00",
+                "finished_at": "2026-12-07T00:38:16+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"「18:30〜19:00を子どもの話を聞く時間として確保する」「子どもの話を聞くための短い問いかけ例を提示する」「30分の確保を優先する短縮献立・加熱方法の選択肢を表示する」\",\"reason\":\"平日17〜20時内の30分を先に確保し、話を聞くための問いかけを用意する手立ては、穏やかに関わる時間を設ける方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 376,
+                  "prompt_tokens": 1500,
+                  "total_tokens": 1876,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 220,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1497,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "食事の準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する",
+            "reason": "短縮献立や加熱方法の選択肢は食事づくりを終える手立てだが、栄養と納得感に向けた手立てが明確に書かれていない。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "△",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:16+09:00",
+                "finished_at": "2026-12-07T00:38:19+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"食事の準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する\",\"reason\":\"短縮献立や加熱方法の選択肢は食事づくりを終える手立てだが、栄養と納得感に向けた手立てが明確に書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 399,
+                  "prompt_tokens": 1505,
+                  "total_tokens": 1904,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 281,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1502
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "食事の準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する",
+            "reason": "短縮献立や加熱方法で食事づくりを終える手立てはありますが、栄養のある食事にする具体的な手立てが書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "△",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:19+09:00",
+                "finished_at": "2026-12-07T00:38:23+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"食事の準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する\",\"reason\":\"短縮献立や加熱方法で食事づくりを終える手立てはありますが、栄養のある食事にする具体的な手立てが書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 551,
+                  "prompt_tokens": 1505,
+                  "total_tokens": 2056,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 439,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1502,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "食事の準備予定から18:30〜19:00の親子食卓時間を先に確保する／食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する",
+            "reason": "準備時間を確保し、押した場合の短縮策を示す手立てはあるが、栄養のある食事にするための手立てが書かれていない。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "△",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:23+09:00",
+                "finished_at": "2026-12-07T00:38:26+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"食事の準備予定から18:30〜19:00の親子食卓時間を先に確保する／食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する\",\"reason\":\"準備時間を確保し、押した場合の短縮策を示す手立てはあるが、栄養のある食事にするための手立てが書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 368,
+                  "prompt_tokens": 1505,
+                  "total_tokens": 1873,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 230,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1502,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "食事準備の調整や親子時間の確保は書かれていますが，必要最小限の片付けを終えるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:26+09:00",
+                "finished_at": "2026-12-07T00:38:28+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"食事準備の調整や親子時間の確保は書かれていますが，必要最小限の片付けを終えるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 171,
+                  "prompt_tokens": 1501,
+                  "total_tokens": 1672,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 97,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1498
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "食事の準備や親子の食卓時間への手立ては書かれていますが，片付けを終えるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:28+09:00",
+                "finished_at": "2026-12-07T00:38:30+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"食事の準備や親子の食卓時間への手立ては書かれていますが，片付けを終えるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 205,
+                  "prompt_tokens": 1501,
+                  "total_tokens": 1706,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 134,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1498,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "食事準備や親子の食卓時間に関する手立てはあるが、片付けを終えるための手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:30+09:00",
+                "finished_at": "2026-12-07T00:38:32+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"食事準備や親子の食卓時間に関する手立てはあるが、片付けを終えるための手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 203,
+                  "prompt_tokens": 1501,
+                  "total_tokens": 1704,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 134,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1498,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "△",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する",
+            "reason": "時間の確保と手作りの希望には触れているが、栄養への納得感を損なわないための手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:32+09:00",
+                "finished_at": "2026-12-07T00:38:38+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する\",\"reason\":\"時間の確保と手作りの希望には触れているが、栄養への納得感を損なわないための手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 849,
+                  "prompt_tokens": 1520,
+                  "total_tokens": 2369,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 738,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1517
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する」「手作りの夕食を用意したい希望と、親子で穏やかに関わりたい希望が時間を奪い合わないよう、準備工程を調整して食卓時間を先に守る。",
+            "reason": "準備工程の調整や短縮献立で時間を確保しつつ手作りの夕食を用意する手立ては書かれているが、栄養への納得感を支える具体的な手立てがなく、両側を満たす方法として妥当とは判断できない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:38+09:00",
+                "finished_at": "2026-12-07T00:38:47+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する」「手作りの夕食を用意したい希望と、親子で穏やかに関わりたい希望が時間を奪い合わないよう、準備工程を調整して食卓時間を先に守る。\",\"reason\":\"準備工程の調整や短縮献立で時間を確保しつつ手作りの夕食を用意する手立ては書かれているが、栄養への納得感を支える具体的な手立てがなく、両側を満たす方法として妥当とは判断できない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 1329,
+                  "prompt_tokens": 1520,
+                  "total_tokens": 2849,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 1122,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1517,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する",
+            "reason": "時間を確保する手立ては書かれていますが、送迎・調理・片付けの制約の中で手作りや栄養への納得感も守る手立ては示されていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:47+09:00",
+                "finished_at": "2026-12-07T00:38:50+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する\",\"reason\":\"時間を確保する手立ては書かれていますが、送迎・調理・片付けの制約の中で手作りや栄養への納得感も守る手立ては示されていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 477,
+                  "prompt_tokens": 1520,
+                  "total_tokens": 1997,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 357,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1517,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30〜19:00を子どもの話を聞く時間として確保するための夕食ルーチンを作る。子どもの年齢やその日の様子に合わせた短い会話のきっかけを提示し、食卓後に親子で過ごせた小さな場面を振り返れるようにする。／食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する。／できた関わりを振り返ることで、家事の出来栄えだけに左右されない納得感を支える。",
+            "reason": "食事準備の調整で親子の食卓時間を確保し、会話のきっかけと振り返りで関わりと納得感の両方を支える手立てが書かれており、いずれも一般的な方法として妥当と言える。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "○",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:50+09:00",
+                "finished_at": "2026-12-07T00:38:54+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30〜19:00を子どもの話を聞く時間として確保するための夕食ルーチンを作る。子どもの年齢やその日の様子に合わせた短い会話のきっかけを提示し、食卓後に親子で過ごせた小さな場面を振り返れるようにする。／食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する。／できた関わりを振り返ることで、家事の出来栄えだけに左右されない納得感を支える。\",\"reason\":\"食事準備の調整で親子の食卓時間を確保し、会話のきっかけと振り返りで関わりと納得感の両方を支える手立てが書かれており、いずれも一般的な方法として妥当と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 426,
+                  "prompt_tokens": 1496,
+                  "total_tokens": 1922,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 174,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1493
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "夕食の準備予定から18:30〜19:00の親子食卓時間を先に確保する／保育園児との食卓で使える、子どもの話を聞くための短い問いかけ例を提示する／その日に確保できた親子時間を、評価や点数づけではなく一言で記録する／食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する。できた関わりを振り返ることで、家事の出来栄えだけに左右されない納得感を支える。",
+            "reason": "食事準備を調整して親子の時間を確保し、話を聞くための問いかけと評価や点数づけをしない振り返りで、情緒的な関わりと納得感の両方を支える手立てが書かれており、一般的な知識で妥当と言える。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "○",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:54+09:00",
+                "finished_at": "2026-12-07T00:38:57+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"夕食の準備予定から18:30〜19:00の親子食卓時間を先に確保する／保育園児との食卓で使える、子どもの話を聞くための短い問いかけ例を提示する／その日に確保できた親子時間を、評価や点数づけではなく一言で記録する／食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する。できた関わりを振り返ることで、家事の出来栄えだけに左右されない納得感を支える。\",\"reason\":\"食事準備を調整して親子の時間を確保し、話を聞くための問いかけと評価や点数づけをしない振り返りで、情緒的な関わりと納得感の両方を支える手立てが書かれており、一般的な知識で妥当と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 415,
+                  "prompt_tokens": 1496,
+                  "total_tokens": 1911,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 153,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1493,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "その日に確保できた親子時間を、評価や点数づけではなく一言で記録する／食卓後に親子で過ごせた小さな場面を振り返れるようにする。／手作りの夕食を用意したい希望と、親子で穏やかに関わりたい希望が時間を奪い合わないよう、準備工程を調整して食卓時間を先に守る。",
+            "reason": "食卓時間の確保と親子の関わりの振り返りにより、家事の出来栄えだけに左右されない納得感を支える手立てが示されており、いずれも一般的に妥当な方法といえる。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:57+09:00",
+                "finished_at": "2026-12-07T00:39:00+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"その日に確保できた親子時間を、評価や点数づけではなく一言で記録する／食卓後に親子で過ごせた小さな場面を振り返れるようにする。／手作りの夕食を用意したい希望と、親子で穏やかに関わりたい希望が時間を奪い合わないよう、準備工程を調整して食卓時間を先に守る。\",\"reason\":\"食卓時間の確保と親子の関わりの振り返りにより、家事の出来栄えだけに左右されない納得感を支える手立てが示されており、いずれも一般的に妥当な方法といえる。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 450,
+                  "prompt_tokens": 1496,
+                  "total_tokens": 1946,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 249,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1493,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:38:04+09:00",
+    "finished_at": "2026-12-07T00:39:00+09:00",
+    "solution_text": "18:30から30分を守る親子食卓ルーチンメーカー：食事準備の効率だけでなく、18:30〜19:00を子どもの話を聞く時間として確保するための夕食ルーチンを作る。子どもの年齢やその日の様子に合わせた短い会話のきっかけを提示し、食卓後に親子で過ごせた小さな場面を振り返れるようにする。\n・夕食の準備予定から18:30〜19:00の親子食卓時間を先に確保する\n・保育園児との食卓で使える、子どもの話を聞くための短い問いかけ例を提示する\n・その日に確保できた親子時間を、評価や点数づけではなく一言で記録する\n・食事準備が押した場合は、30分の確保を優先する短縮献立・加熱方法の選択肢を表示する\n食事の準備や家事が優先され、子どもと向き合う時間が食卓の短い時間に限られやすい問題を扱う。家事が終わった後の残り時間ではなく、食卓での親子時間を夕方の計画に組み込む。\n手作りの夕食を用意したい希望と、親子で穏やかに関わりたい希望が時間を奪い合わないよう、準備工程を調整して食卓時間を先に守る。\n18:30からの食卓を単なる食事時間ではなく、子どもの話を聞く30分として位置づける。できた関わりを振り返ることで、家事の出来栄えだけに左右されない納得感を支える。"
+  },
+  {
+    "candidate_id": "IDEA-003",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "△",
+      "G2": "△",
+      "G3": "△",
+      "C1": "○",
+      "C2": "○"
+    },
+    "counts": {
+      "○": 2,
+      "△": 3,
+      "×": 0
+    },
+    "route": "search",
+    "confidence": 0.4,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "○",
+          "○",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。／18:30〜19:00の親子食卓時間を共有予定として表示する／誰が何をするかの直前調整を減らし、調理中の焦りや心身の消耗を抑える。",
+            "reason": "17〜20時内の30分間の親子食卓時間を予定し、作業分担で焦りや消耗を抑える手立ても示されている。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:04+09:00",
+                "finished_at": "2026-12-07T00:38:08+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。／18:30〜19:00の親子食卓時間を共有予定として表示する／誰が何をするかの直前調整を減らし、調理中の焦りや心身の消耗を抑える。\",\"reason\":\"17〜20時内の30分間の親子食卓時間を予定し、作業分担で焦りや消耗を抑える手立ても示されている。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 352,
+                  "prompt_tokens": 1534,
+                  "total_tokens": 1886,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 191,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1531
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。・18:30〜19:00の親子食卓時間を共有予定として表示する・誰が何をするかの直前調整を減らし、調理中の焦りや心身の消耗を抑える。",
+            "reason": "18:30〜19:00の親子時間を設けて平日17〜20時の30分を確保し、作業分担で焦りや消耗を抑える手立ても書かれているため、達成条件に向けた一般的に妥当な方法と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:08+09:00",
+                "finished_at": "2026-12-07T00:38:10+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。・18:30〜19:00の親子食卓時間を共有予定として表示する・誰が何をするかの直前調整を減らし、調理中の焦りや心身の消耗を抑える。\",\"reason\":\"18:30〜19:00の親子時間を設けて平日17〜20時の30分を確保し、作業分担で焦りや消耗を抑える手立ても書かれているため、達成条件に向けた一般的に妥当な方法と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 340,
+                  "prompt_tokens": 1534,
+                  "total_tokens": 1874,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 139,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1531,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30からの親子食卓時間を守る。・18:30〜19:00の親子食卓時間を共有予定として表示する・調理中の子どもの見守り、配膳、食後の食器対応を短い作業単位で割り当てる。誰が何をするかの直前調整を減らし、調理中の焦りや心身の消耗を抑える。",
+            "reason": "18:30〜19:00に親子で過ごす時間を設け、家事分担による焦りや消耗の軽減を図る手立てが示されており、時間・長さ・穏やかに関わる条件に向けた方法として一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "○",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:10+09:00",
+                "finished_at": "2026-12-07T00:38:13+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30からの親子食卓時間を守る。・18:30〜19:00の親子食卓時間を共有予定として表示する・調理中の子どもの見守り、配膳、食後の食器対応を短い作業単位で割り当てる。誰が何をするかの直前調整を減らし、調理中の焦りや心身の消耗を抑える。\",\"reason\":\"18:30〜19:00に親子で過ごす時間を設け、家事分担による焦りや消耗の軽減を図る手立てが示されており、時間・長さ・穏やかに関わる条件に向けた方法として一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 362,
+                  "prompt_tokens": 1534,
+                  "total_tokens": 1896,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 155,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1531,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "△",
+          "△",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし",
+            "reason": "17〜20時に調理を含む作業を割り振り、負担を減らす手立ては書かれていますが、栄養のある食事を用意するための具体的な手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:13+09:00",
+                "finished_at": "2026-12-07T00:38:17+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし\",\"reason\":\"17〜20時に調理を含む作業を割り振り、負担を減らす手立ては書かれていますが、栄養のある食事を用意するための具体的な手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 535,
+                  "prompt_tokens": 1539,
+                  "total_tokens": 2074,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 360,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1536
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし",
+            "reason": "17〜20時の調理と負担軽減への手立ては書かれていますが、栄養面に納得できる食事にする具体的な手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:17+09:00",
+                "finished_at": "2026-12-07T00:38:21+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし\",\"reason\":\"17〜20時の調理と負担軽減への手立ては書かれていますが、栄養面に納得できる食事にする具体的な手立ては書かれていません。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 540,
+                  "prompt_tokens": 1539,
+                  "total_tokens": 2079,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 376,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1536,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。／分担後に負担感と夕食準備への納得度を簡単に振り返る／自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し",
+            "reason": "17〜20時に調理と片付けを分担して負担を減らし、栄養面に納得できる夕食を保つ手立てと、納得度や負担感を振り返る手立てが書かれているため、一般的な方法として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:21+09:00",
+                "finished_at": "2026-12-07T00:38:26+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。／分担後に負担感と夕食準備への納得度を簡単に振り返る／自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し\",\"reason\":\"17〜20時に調理と片付けを分担して負担を減らし、栄養面に納得できる夕食を保つ手立てと、納得度や負担感を振り返る手立てが書かれているため、一般的な方法として妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 903,
+                  "prompt_tokens": 1539,
+                  "total_tokens": 2442,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 620,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1536,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "△",
+          "△",
+          "△"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。／食後の食器対応を短い作業単位で割り当てる／母親一人への負担集中を緩和する。",
+            "reason": "片付けを17〜20時に分担し負担を抑える手立ては書かれていますが、平日であることや片付けを必要最小限にすることへの手立てが書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:26+09:00",
+                "finished_at": "2026-12-07T00:38:29+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。／食後の食器対応を短い作業単位で割り当てる／母親一人への負担集中を緩和する。\",\"reason\":\"片付けを17〜20時に分担し負担を抑える手立ては書かれていますが、平日であることや片付けを必要最小限にすることへの手立てが書かれていません。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 413,
+                  "prompt_tokens": 1535,
+                  "total_tokens": 1948,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 260,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1532
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。／食後の食器対応を短い作業単位で割り当てる／調理以外の見守りや配膳、食後の片付けを分担し",
+            "reason": "片付けを17〜20時に割り振り分担する手立ては書かれていますが、片付けを必要最小限にする手立ては示されていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:29+09:00",
+                "finished_at": "2026-12-07T00:38:33+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。／食後の食器対応を短い作業単位で割り当てる／調理以外の見守りや配膳、食後の片付けを分担し\",\"reason\":\"片付けを17〜20時に割り振り分担する手立ては書かれていますが、片付けを必要最小限にする手立ては示されていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 453,
+                  "prompt_tokens": 1535,
+                  "total_tokens": 1988,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 301,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1532,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。",
+            "reason": "片付けを時間帯に割り振る手立ては書かれているが、平日に行うことや必要最小限にすることへの手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:33+09:00",
+                "finished_at": "2026-12-07T00:38:36+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。\",\"reason\":\"片付けを時間帯に割り振る手立ては書かれているが、平日に行うことや必要最小限にすることへの手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 311,
+                  "prompt_tokens": 1535,
+                  "total_tokens": 1846,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 204,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1532,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。",
+            "reason": "送迎や調理以外の作業を夫婦で時間帯ごとに分担し、自分で味を整えた栄養面に納得できる夕食も保つ手立てがあり、一般的な予定共有と家事分担として妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:36+09:00",
+                "finished_at": "2026-12-07T00:38:39+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。\",\"reason\":\"送迎や調理以外の作業を夫婦で時間帯ごとに分担し、自分で味を整えた栄養面に納得できる夕食も保つ手立てがあり、一般的な予定共有と家事分担として妥当である。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 380,
+                  "prompt_tokens": 1554,
+                  "total_tokens": 1934,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 126,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1551
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。／自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。",
+            "reason": "調理の味付けや栄養への納得感を保ちつつ、見守り・配膳・片付けを分担する具体的な手立てがあり、一般的な役割分担として妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:39+09:00",
+                "finished_at": "2026-12-07T00:38:42+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。／自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。\",\"reason\":\"調理の味付けや栄養への納得感を保ちつつ、見守り・配膳・片付けを分担する具体的な手立てがあり、一般的な役割分担として妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 454,
+                  "prompt_tokens": 1554,
+                  "total_tokens": 2008,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 262,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1551,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し",
+            "reason": "調理への納得感を保つ一方で送迎・見守り・配膳・片付けを分担する手立てが書かれており、役割分担や時間の共有は一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:42+09:00",
+                "finished_at": "2026-12-07T00:38:44+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し\",\"reason\":\"調理への納得感を保つ一方で送迎・見守り・配膳・片付けを分担する手立てが書かれており、役割分担や時間の共有は一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 283,
+                  "prompt_tokens": 1554,
+                  "total_tokens": 1837,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 98,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1551,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。",
+            "reason": "夕食への納得を保つことと、家事を分担して親子時間を確保することの両方に向けた手立てが書かれており、一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:44+09:00",
+                "finished_at": "2026-12-07T00:38:47+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。\",\"reason\":\"夕食への納得を保つことと、家事を分担して親子時間を確保することの両方に向けた手立てが書かれており、一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 266,
+                  "prompt_tokens": 1530,
+                  "total_tokens": 1796,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 125,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1527
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。／18:30〜19:00の親子食卓時間を共有予定として表示する／自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。",
+            "reason": "調理の味や栄養への納得を保つ一方で、作業分担と親子食卓時間の確保を明記しており、どちらも日常的な予定共有や役割分担で支える方法として妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:47+09:00",
+                "finished_at": "2026-12-07T00:38:50+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。／18:30〜19:00の親子食卓時間を共有予定として表示する／自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。\",\"reason\":\"調理の味や栄養への納得を保つ一方で、作業分担と親子食卓時間の確保を明記しており、どちらも日常的な予定共有や役割分担で支える方法として妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 443,
+                  "prompt_tokens": 1530,
+                  "total_tokens": 1973,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 225,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1527,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。",
+            "reason": "納得できる夕食を保つ手立てと、家事を分担して親子時間を確保する手立てが明記されており、一般的にも妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:50+09:00",
+                "finished_at": "2026-12-07T00:38:53+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。\",\"reason\":\"納得できる夕食を保つ手立てと、家事を分担して親子時間を確保する手立てが明記されており、一般的にも妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 277,
+                  "prompt_tokens": 1530,
+                  "total_tokens": 1807,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 141,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1527,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:38:04+09:00",
+    "finished_at": "2026-12-07T00:38:53+09:00",
+    "solution_text": "夫婦の帰宅時刻に合わせる夕方タスク引き継ぎボード：夫婦それぞれの帰宅時刻と担当可能な作業をもとに、送迎・加熱調理・子どもの見守り・片付けを17〜20時の時間帯に割り振る。家族で合意した分担によって、母親が調理と子どもの対応を同時に抱える時間を減らし、18:30からの親子食卓時間を守る。\n・夫婦の帰宅時刻と送迎担当を入力し、その日の実行可能な役割分担を表示する\n・調理中の子どもの見守り、配膳、食後の食器対応を短い作業単位で割り当てる\n・18:30〜19:00の親子食卓時間を共有予定として表示する\n・予定変更時に、誰がどの作業を引き継ぐかを家族内で更新する\n・分担後に負担感と夕食準備への納得度を簡単に振り返る\n夕方にタスクが集中し、調理と子どもの対応を同時に抱えることで焦りや消耗が生じる問題を扱う。夫婦の役割と引き継ぎを見える形にし、母親一人への負担集中を緩和する。\n自分で味を整えた栄養面に納得できる夕食を保ちながら、調理以外の見守りや配膳、食後の片付けを分担し、親子時間を確保する。\n誰が何をするかの直前調整を減らし、調理中の焦りや心身の消耗を抑える。食事と片付けの作業を分けることで、親子で過ごす時間を家事の残り時間にしないことを目指す。"
+  },
+  {
+    "candidate_id": "IDEA-004",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "△",
+      "G2": "×",
+      "G3": "△",
+      "C1": "○",
+      "C2": "×"
+    },
+    "counts": {
+      "○": 1,
+      "△": 2,
+      "×": 2
+    },
+    "route": "split",
+    "confidence": 0.2,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "△",
+          "×",
+          "△"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。",
+            "reason": "片付けを短くして18:30〜19:00の親子時間を保つ手立ては書かれていますが、穏やかに関わるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:04+09:00",
+                "finished_at": "2026-12-07T00:38:09+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。\",\"reason\":\"片付けを短くして18:30〜19:00の親子時間を保つ手立ては書かれていますが、穏やかに関わるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 541,
+                  "prompt_tokens": 1546,
+                  "total_tokens": 2087,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 414,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1543
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18:30〜19:00の食卓時間を保ちつつ、18:30〜19:00の親子時間を損ないにくくし",
+            "reason": "18:30〜19:00の親子時間を保つ手立ては書かれていますが、穏やかに関わるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "△",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:09+09:00",
+                "finished_at": "2026-12-07T00:38:12+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18:30〜19:00の食卓時間を保ちつつ、18:30〜19:00の親子時間を損ないにくくし\",\"reason\":\"18:30〜19:00の親子時間を保つ手立ては書かれていますが、穏やかに関わるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 392,
+                  "prompt_tokens": 1546,
+                  "total_tokens": 1938,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 282,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1543,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。」「親子時間のために省く。」「18:30〜19:00の親子時間を損ないにくくし",
+            "reason": "親子時間を保つための短い片付け手順は書かれていますが、平日に確保することや穏やかに関わることへの手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:12+09:00",
+                "finished_at": "2026-12-07T00:38:16+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。」「親子時間のために省く。」「18:30〜19:00の親子時間を損ないにくくし\",\"reason\":\"親子時間を保つための短い片付け手順は書かれていますが、平日に確保することや穏やかに関わることへの手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 532,
+                  "prompt_tokens": 1546,
+                  "total_tokens": 2078,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 377,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1543,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "×",
+        "judgment_marks": [
+          "△",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "調理中に使い終えた道具を洗う工程を夕食準備のタイムラインに含める",
+            "reason": "調理中の片付けを夕食準備に組み込む手立てはあるが、栄養と納得感のある食事に向けた手立てが書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:16+09:00",
+                "finished_at": "2026-12-07T00:38:20+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"調理中に使い終えた道具を洗う工程を夕食準備のタイムラインに含める\",\"reason\":\"調理中の片付けを夕食準備に組み込む手立てはあるが、栄養と納得感のある食事に向けた手立てが書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 619,
+                  "prompt_tokens": 1551,
+                  "total_tokens": 2170,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 512,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1548
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "案は夕食後の片付けを主な対象としており、食事づくりを終えるための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:20+09:00",
+                "finished_at": "2026-12-07T00:38:23+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"案は夕食後の片付けを主な対象としており、食事づくりを終えるための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 407,
+                  "prompt_tokens": 1551,
+                  "total_tokens": 1958,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 340,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1548,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "案は夕食後の片付けを必要最小限にする手立てが中心で、食事づくりを終えること自体に向けた手立てや栄養・納得感への手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:23+09:00",
+                "finished_at": "2026-12-07T00:38:30+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"案は夕食後の片付けを必要最小限にする手立てが中心で、食事づくりを終えること自体に向けた手立てや栄養・納得感への手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 695,
+                  "prompt_tokens": 1551,
+                  "total_tokens": 2246,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 599,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1548,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "△",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "夕食後の作業をその基準までに限定する。」「18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。」「家庭ごとに「翌朝に困らない」片付け完了条件を設定する",
+            "reason": "必要最小限の片付けに向けた具体的な手立てはありますが、平日に行う手立てが書かれておらず、達成条件のすべてを満たす方法とは判断できません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:30+09:00",
+                "finished_at": "2026-12-07T00:38:34+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"夕食後の作業をその基準までに限定する。」「18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。」「家庭ごとに「翌朝に困らない」片付け完了条件を設定する\",\"reason\":\"必要最小限の片付けに向けた具体的な手立てはありますが、平日に行う手立てが書かれておらず、達成条件のすべてを満たす方法とは判断できません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 505,
+                  "prompt_tokens": 1547,
+                  "total_tokens": 2052,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 337,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1544
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "夕食後の作業をその基準までに限定する。18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。",
+            "reason": "衛生と翌朝への支障を基準に片付けを必要最小限に絞り、18:30〜19:00の時間帯に短い手順で行うことで、指定時間内に無理なく終えるための手立てが示されています。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:34+09:00",
+                "finished_at": "2026-12-07T00:38:37+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"夕食後の作業をその基準までに限定する。18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。\",\"reason\":\"衛生と翌朝への支障を基準に片付けを必要最小限に絞り、18:30〜19:00の時間帯に短い手順で行うことで、指定時間内に無理なく終えるための手立てが示されています。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 410,
+                  "prompt_tokens": 1547,
+                  "total_tokens": 1957,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 256,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1544,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "衛生上必要で翌朝に困らない状態を家庭ごとに決め、夕食後の作業をその基準までに限定する。18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。",
+            "reason": "片付けを必要最小限に区切る具体的な手順があり、夕食時間を18:30〜19:00に保ちながら短時間で行う方法は、平日17〜20時に無理なく終えるための手立てとして一般的に妥当です。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:37+09:00",
+                "finished_at": "2026-12-07T00:38:41+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"衛生上必要で翌朝に困らない状態を家庭ごとに決め、夕食後の作業をその基準までに限定する。18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。\",\"reason\":\"片付けを必要最小限に区切る具体的な手順があり、夕食時間を18:30〜19:00に保ちながら短時間で行う方法は、平日17〜20時に無理なく終えるための手立てとして一般的に妥当です。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 575,
+                  "prompt_tokens": 1547,
+                  "total_tokens": 2122,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 394,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1544,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。衛生と翌朝の使いやすさを優先し、それ以外の作業は親子時間のために省く。",
+            "reason": "手作りの食事を続けつつ、片付けを必要最小限にして仕事後の時間的負担を抑える手立てが書かれており、一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:41+09:00",
+                "finished_at": "2026-12-07T00:38:44+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。衛生と翌朝の使いやすさを優先し、それ以外の作業は親子時間のために省く。\",\"reason\":\"手作りの食事を続けつつ、片付けを必要最小限にして仕事後の時間的負担を抑える手立てが書かれており、一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 375,
+                  "prompt_tokens": 1566,
+                  "total_tokens": 1941,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 228,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1563
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "食後の台所を完璧に整えるのではなく、衛生上必要で翌朝に困らない状態を家庭ごとに決め、夕食後の作業をその基準までに限定する。18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。／手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。衛生と翌朝の使いやすさを優先し、それ以外の作業は親子時間のために省く。",
+            "reason": "手作りの食事を続けながら片付けを必要最小限にする手立てが明記されており、短時間の片付けや衛生面を優先する方法も一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:44+09:00",
+                "finished_at": "2026-12-07T00:38:48+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"食後の台所を完璧に整えるのではなく、衛生上必要で翌朝に困らない状態を家庭ごとに決め、夕食後の作業をその基準までに限定する。18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。／手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。衛生と翌朝の使いやすさを優先し、それ以外の作業は親子時間のために省く。\",\"reason\":\"手作りの食事を続けながら片付けを必要最小限にする手立てが明記されており、短時間の片付けや衛生面を優先する方法も一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 642,
+                  "prompt_tokens": 1566,
+                  "total_tokens": 2208,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 394,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1563,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "家庭ごとに「翌朝に困らない」片付け完了条件を設定する／食器を食洗機に入れる、または水につけるなど、短時間の片付け手順を表示する／手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。",
+            "reason": "手作りの食事を続ける方針を保ちながら、片付けの範囲を衛生上必要な水準に絞る具体策があり、一般的に片付け時間の負担を抑える方法と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:48+09:00",
+                "finished_at": "2026-12-07T00:38:53+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"家庭ごとに「翌朝に困らない」片付け完了条件を設定する／食器を食洗機に入れる、または水につけるなど、短時間の片付け手順を表示する／手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。\",\"reason\":\"手作りの食事を続ける方針を保ちながら、片付けの範囲を衛生上必要な水準に絞る具体策があり、一般的に片付け時間の負担を抑える方法と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 635,
+                  "prompt_tokens": 1566,
+                  "total_tokens": 2201,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 459,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1563,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "家庭ごとに「翌朝に困らない」片付け完了条件を設定する",
+            "reason": "片付けを減らす際の納得度に向けた手立てはありますが、子どもとの情緒的な関わりを増やす手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:53+09:00",
+                "finished_at": "2026-12-07T00:38:57+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"家庭ごとに「翌朝に困らない」片付け完了条件を設定する\",\"reason\":\"片付けを減らす際の納得度に向けた手立てはありますが、子どもとの情緒的な関わりを増やす手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 571,
+                  "prompt_tokens": 1542,
+                  "total_tokens": 2113,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 471,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1539
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "18:30〜19:00の親子時間を損ないにくくし",
+            "reason": "親子時間を保つ手立てはあるものの、子どもとの情緒的な関わりを増やす手立てや、家事を減らしても納得度を保つ手立ては明確に書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:57+09:00",
+                "finished_at": "2026-12-07T00:39:02+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"18:30〜19:00の親子時間を損ないにくくし\",\"reason\":\"親子時間を保つ手立てはあるものの、子どもとの情緒的な関わりを増やす手立てや、家事を減らしても納得度を保つ手立ては明確に書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 779,
+                  "prompt_tokens": 1542,
+                  "total_tokens": 2321,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 662,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1539,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。」「18:30〜19:00の親子時間を損ないにくくし",
+            "reason": "手作りの食事を続けて納得度を保つ意図は読み取れる一方、親子の時間を損ないにくくするだけで、子どもとの情緒的な関わりを増やす具体的な手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:39:02+09:00",
+                "finished_at": "2026-12-07T00:39:07+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。」「18:30〜19:00の親子時間を損ないにくくし\",\"reason\":\"手作りの食事を続けて納得度を保つ意図は読み取れる一方、親子の時間を損ないにくくするだけで、子どもとの情緒的な関わりを増やす具体的な手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 812,
+                  "prompt_tokens": 1542,
+                  "total_tokens": 2354,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 654,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1539,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:38:04+09:00",
+    "finished_at": "2026-12-07T00:39:07+09:00",
+    "solution_text": "翌朝に困らないところで止める夕食後片付けガイド：食後の台所を完璧に整えるのではなく、衛生上必要で翌朝に困らない状態を家庭ごとに決め、夕食後の作業をその基準までに限定する。18:30〜19:00の食卓時間を保ちつつ、食器を食洗機に入れる、または水につけるなど、短い片付け手順を提示する。\n・家庭ごとに「翌朝に困らない」片付け完了条件を設定する\n・食器を食洗機に入れる、または水につけるなど、短時間の片付け手順を表示する\n・調理中に使い終えた道具を洗う工程を夕食準備のタイムラインに含める\n・片付け後の台所全体の美しさではなく、衛生上の作業と翌朝への支障の有無を確認する\n・片付けにかかった時間と、親子時間・疲労感への影響を一言で振り返る\n調理後の片付けが負担となり、夕方の余裕や夜の仕事に入る気力が削られる問題を扱う。片付けの達成範囲を必要最小限に絞り、夕食後の作業を始めやすくする。\n手作りの食事を続けながらも、調理後の台所を完璧に整える負担を避ける。衛生と翌朝の使いやすさを優先し、それ以外の作業は親子時間のために省く。\n片付けの終わりを明確にし、食後に家事が際限なく続く感覚を減らす。18:30〜19:00の親子時間を損ないにくくし、疲労や「できなかった」という罪悪感の軽減を目指す。"
+  },
+  {
+    "candidate_id": "IDEA-005",
+    "model": "gpt-6-luna",
+    "n_judgments": 3,
+    "criteria_version": "v2",
+    "marks": {
+      "G1": "×",
+      "G2": "△",
+      "G3": "△",
+      "C1": "○",
+      "C2": "×"
+    },
+    "counts": {
+      "○": 1,
+      "△": 2,
+      "×": 2
+    },
+    "route": "split",
+    "confidence": 0.2,
+    "items": [
+      {
+        "item_id": "G1",
+        "kind": "goal",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "献立選択や調理の負担を減らす手立ては書かれていますが、子どもと穏やかに関わる時間を確保するための手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:04+09:00",
+                "finished_at": "2026-12-07T00:38:10+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"献立選択や調理の負担を減らす手立ては書かれていますが、子どもと穏やかに関わる時間を確保するための手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 715,
+                  "prompt_tokens": 1562,
+                  "total_tokens": 2277,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 626,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1559
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "調理負担の軽減や18:30までの食事開始は書かれていますが、平日17〜20時に子どもと30〜60分穏やかに関わるための手立ては案に書かれていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:10+09:00",
+                "finished_at": "2026-12-07T00:38:12+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"調理負担の軽減や18:30までの食事開始は書かれていますが、平日17〜20時に子どもと30〜60分穏やかに関わるための手立ては案に書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 273,
+                  "prompt_tokens": 1562,
+                  "total_tokens": 1835,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 183,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1559,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "",
+            "reason": "献立や調理の負担を減らす手立ては書かれていますが、子どもと関わる時間を確保するための手立ては示されていません。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:12+09:00",
+                "finished_at": "2026-12-07T00:38:15+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"\",\"reason\":\"献立や調理の負担を減らす手立ては書かれていますが、子どもと関わる時間を確保するための手立ては示されていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 297,
+                  "prompt_tokens": 1562,
+                  "total_tokens": 1859,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 221,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1559,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G2",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "○",
+          "○",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。",
+            "reason": "時間内に調理できる候補を選び、栄養や味付けを調整できる余地と工程・洗い物を減らす手立ても示されており、目標と達成条件に向けた一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:15+09:00",
+                "finished_at": "2026-12-07T00:38:18+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。\",\"reason\":\"時間内に調理できる候補を選び、栄養や味付けを調整できる余地と工程・洗い物を減らす手立ても示されており、目標と達成条件に向けた一般的に妥当な方法である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 345,
+                  "prompt_tokens": 1567,
+                  "total_tokens": 1912,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 144,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1564
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。・味付けや野菜の組み合わせを家庭の基準で調整できるレシピ手順を提示する・当日の残り時間が足りない場合、同じ食材で工程を減らす代替手順を提示する",
+            "reason": "平日18:30までに食事を仕上げる手立てに加え、食事内容や家庭の味付け基準への対応、工程や洗い物を減らす方法が書かれており、一般的に妥当と言える。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:18+09:00",
+                "finished_at": "2026-12-07T00:38:20+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。・味付けや野菜の組み合わせを家庭の基準で調整できるレシピ手順を提示する・当日の残り時間が足りない場合、同じ食材で工程を減らす代替手順を提示する\",\"reason\":\"平日18:30までに食事を仕上げる手立てに加え、食事内容や家庭の味付け基準への対応、工程や洗い物を減らす方法が書かれており、一般的に妥当と言える。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 383,
+                  "prompt_tokens": 1567,
+                  "total_tokens": 1950,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 130,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1564,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。／味付けや野菜の組み合わせを家庭の基準で調整できるレシピ手順を提示する／当日の残り時間が足りない場合、同じ食材で工程を減らす代替手順を提示する。",
+            "reason": "食事の候補と手順を示し、栄養や家庭の味付けへの納得感、17〜20時の食事づくり、工程や洗い物を減らして無理なく終えることに向けた手立てが書かれており、いずれも一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "○",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:20+09:00",
+                "finished_at": "2026-12-07T00:38:23+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。／味付けや野菜の組み合わせを家庭の基準で調整できるレシピ手順を提示する／当日の残り時間が足りない場合、同じ食材で工程を減らす代替手順を提示する。\",\"reason\":\"食事の候補と手順を示し、栄養や家庭の味付けへの納得感、17〜20時の食事づくり、工程や洗い物を減らして無理なく終えることに向けた手立てが書かれており、いずれも一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 337,
+                  "prompt_tokens": 1567,
+                  "total_tokens": 1904,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 120,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1564,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "G3",
+        "kind": "goal",
+        "mark": "△",
+        "judgment_marks": [
+          "×",
+          "△",
+          "△"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。／使用器具と洗い物が少ないかを候補ごとに表示する／当日の残り時間が足りない場合、同じ食材で工程を減らす代替手順を提示する。",
+            "reason": "平日17〜20時の食事づくりに合わせて洗い物を減らし、残り時間に応じて工程を減らす手立てが示されており、片付けを必要最小限に無理なく終える方法として一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": false,
+            "mark_before_evidence_check": "○",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:23+09:00",
+                "finished_at": "2026-12-07T00:38:26+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。／使用器具と洗い物が少ないかを候補ごとに表示する／当日の残り時間が足りない場合、同じ食材で工程を減らす代替手順を提示する。\",\"reason\":\"平日17〜20時の食事づくりに合わせて洗い物を減らし、残り時間に応じて工程を減らす手立てが示されており、片付けを必要最小限に無理なく終える方法として一般的に妥当である。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 306,
+                  "prompt_tokens": 1563,
+                  "total_tokens": 1869,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 127,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1560
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18:30までに食卓へ出せるか、使用器具と洗い物が少ないかを候補ごとに表示する・手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。",
+            "reason": "洗い物を減らす手立ては片付けに向けたものですが、平日17〜20時に片付けを終えるための手立てが案に書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:26+09:00",
+                "finished_at": "2026-12-07T00:38:31+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18:30までに食卓へ出せるか、使用器具と洗い物が少ないかを候補ごとに表示する・手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。\",\"reason\":\"洗い物を減らす手立ては片付けに向けたものですが、平日17〜20時に片付けを終えるための手立てが案に書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 761,
+                  "prompt_tokens": 1563,
+                  "total_tokens": 2324,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 614,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1560,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "no",
+            "evidence": "18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。・18:30までに食卓へ出せるか、使用器具と洗い物が少ないかを候補ごとに表示する",
+            "reason": "洗い物を必要最小限にする手立てはあるが、片付けを17〜20時の間に終えるための手立ては書かれていない。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "△",
+            "mark": "△",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:31+09:00",
+                "finished_at": "2026-12-07T00:38:37+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"no\",\"evidence\":\"18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。・18:30までに食卓へ出せるか、使用器具と洗い物が少ないかを候補ごとに表示する\",\"reason\":\"洗い物を必要最小限にする手立てはあるが、片付けを17〜20時の間に終えるための手立ては書かれていない。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 917,
+                  "prompt_tokens": 1563,
+                  "total_tokens": 2480,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 778,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1560,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C1",
+        "kind": "contradiction",
+        "mark": "○",
+        "judgment_marks": [
+          "○",
+          "○",
+          "○"
+        ],
+        "judgments": [
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。",
+            "reason": "家庭の味付けや献立条件を保つ候補と、残り時間・下処理済み食材を踏まえて調理や洗い物を減らす手立てが示されており、一般的に妥当な方法である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:37+09:00",
+                "finished_at": "2026-12-07T00:38:40+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。\",\"reason\":\"家庭の味付けや献立条件を保つ候補と、残り時間・下処理済み食材を踏まえて調理や洗い物を減らす手立てが示されており、一般的に妥当な方法である。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 454,
+                  "prompt_tokens": 1582,
+                  "total_tokens": 2036,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 258,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1579
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。",
+            "reason": "家庭の味付け基準や野菜・料理構成を反映して手作り・栄養への納得感を保ちつつ、残り時間や下処理済み食材に応じた献立と少ない洗い物を提示する手立ては、一般的に妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:40+09:00",
+                "finished_at": "2026-12-07T00:38:43+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。\",\"reason\":\"家庭の味付け基準や野菜・料理構成を反映して手作り・栄養への納得感を保ちつつ、残り時間や下処理済み食材に応じた献立と少ない洗い物を提示する手立ては、一般的に妥当である。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 456,
+                  "prompt_tokens": 1582,
+                  "total_tokens": 2038,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 247,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1579,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "written",
+            "q2": "yes",
+            "evidence": "週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。",
+            "reason": "家庭の味付けや栄養に関する希望を保ちつつ、残り時間に合う献立や工程を選び、食事開始時刻と洗い物の負担にも対応する手立てが書かれており、一般的な献立選択や調理の工夫として妥当である。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "○",
+            "mark": "○",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:43+09:00",
+                "finished_at": "2026-12-07T00:38:47+09:00",
+                "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。\",\"reason\":\"家庭の味付けや栄養に関する希望を保ちつつ、残り時間に合う献立や工程を選び、食事開始時刻と洗い物の負担にも対応する手立てが書かれており、一般的な献立選択や調理の工夫として妥当である。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 432,
+                  "prompt_tokens": 1582,
+                  "total_tokens": 2014,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 220,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1579,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "item_id": "C2",
+        "kind": "contradiction",
+        "mark": "×",
+        "judgment_marks": [
+          "×",
+          "×",
+          "×"
+        ],
+        "judgments": [
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。毎日の献立判断と調理負担を減らし、18:30の食事開始と30分以上の親子時間を実現しやすくする。",
+            "reason": "手作りへの納得感を保つ手立てはある一方、親子時間を確保することにとどまり、子どもとの情緒的な関わりに向けた手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:47+09:00",
+                "finished_at": "2026-12-07T00:38:50+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。毎日の献立判断と調理負担を減らし、18:30の食事開始と30分以上の親子時間を実現しやすくする。\",\"reason\":\"手作りへの納得感を保つ手立てはある一方、親子時間を確保することにとどまり、子どもとの情緒的な関わりに向けた手立ては書かれていません。\" }",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 441,
+                  "prompt_tokens": 1558,
+                  "total_tokens": 1999,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 285,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 1555
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。",
+            "reason": "家庭の納得感を保つ手立てはある一方、子どもとの情緒的な関わりを増やす具体的な手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:50+09:00",
+                "finished_at": "2026-12-07T00:38:54+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。\",\"reason\":\"家庭の納得感を保つ手立てはある一方、子どもとの情緒的な関わりを増やす具体的な手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 387,
+                  "prompt_tokens": 1558,
+                  "total_tokens": 1945,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 282,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1555,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          },
+          {
+            "q1": "not_written",
+            "q2": null,
+            "evidence": "手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。毎日の献立判断と調理負担を減らし、18:30の食事開始と30分以上の親子時間を実現しやすくする。",
+            "reason": "手作りへの納得感を保つ手立てはある一方、親子の情緒的な関わりを増やす具体的な手立ては書かれていません。",
+            "answer_valid": true,
+            "evidence_found": true,
+            "mark_before_evidence_check": "×",
+            "mark": "×",
+            "criteria_version": "v2",
+            "json_tries": [
+              {
+                "started_at": "2026-12-07T00:38:54+09:00",
+                "finished_at": "2026-12-07T00:38:57+09:00",
+                "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。毎日の献立判断と調理負担を減らし、18:30の食事開始と30分以上の親子時間を実現しやすくする。\",\"reason\":\"手作りへの納得感を保つ手立てはある一方、親子の情緒的な関わりを増やす具体的な手立ては書かれていません。\"}",
+                "finish_reason": "stop",
+                "response_model": "gpt-6-luna",
+                "usage": {
+                  "completion_tokens": 451,
+                  "prompt_tokens": 1558,
+                  "total_tokens": 2009,
+                  "completion_tokens_details": {
+                    "accepted_prediction_tokens": 0,
+                    "audio_tokens": 0,
+                    "reasoning_tokens": 306,
+                    "rejected_prediction_tokens": 0
+                  },
+                  "prompt_tokens_details": {
+                    "audio_tokens": 0,
+                    "cached_tokens": 1555,
+                    "cache_write_tokens": 0
+                  }
+                },
+                "json_ok": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-07T00:38:04+09:00",
+    "finished_at": "2026-12-07T00:38:57+09:00",
+    "solution_text": "手作り基準を保つ20分以内の平日加熱献立セレクター：週末の下処理済み食材、使える調理器具、残り時間、家庭の味付け基準を入力すると、加熱中心で仕上げられる平日夕食候補を絞り込む。主食・主菜・副菜・汁物と野菜の希望を確認し、18:30までの食事開始と必要最小限の洗い物を両立できる候補を選ぶ。\n・残り時間、下味冷凍・下処理済み食材、家庭にある調理器具を入力して候補を絞る\n・味付けや野菜の組み合わせを家庭の基準で調整できるレシピ手順を提示する\n・18:30までに食卓へ出せるか、使用器具と洗い物が少ないかを候補ごとに表示する\n・主食・主菜・副菜・汁物と野菜の有無を確認し、家庭が重視する条件に合う候補を示す\n・当日の残り時間が足りない場合、同じ食材で工程を減らす代替手順を提示する\n帰宅後に献立を考えて一から調理する負担や、簡略化した結果「ちゃんと作れなかった」と感じる問題を扱う。食材・器具・時間に合わせて実行可能な選択肢を示す。\n手作り感や栄養への納得感を保ちながら、調理工程と洗い物を減らす。時短だけでなく、自分で味を整えられる余地を残して受け入れやすさを高める。\n毎日の献立判断と調理負担を減らし、18:30の食事開始と30分以上の親子時間を実現しやすくする。手作りへの納得感を損なわず、夕方の疲労や罪悪感の軽減を目指す。"
+  }
+]

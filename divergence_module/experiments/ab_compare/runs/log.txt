@@ -1,0 +1,38 @@
+run2/A: ok mode=llm ideas=5 sources=0
+[info] CiNii 検索: '親子関係' → total=4441
+[info] CiNii 検索: '時間確保' → total=218
+[info] CiNii 検索: '食事づくり' → total=173
+[info] CiNii 検索: '時間制約' → total=498
+[info] CiNii 検索: '片付け' → total=852
+[info] CiNii キャッシュ使用: '時間制約'
+[info] CiNii 検索: '共働き家庭' → total=198
+[info] CiNii キャッシュ使用: '時間制約'
+[info] CiNii 検索: '家事削減' → total=0
+[info] CiNii 検索: '納得感' → total=310
+[info] CiNii 検索: '親子コミュニケーション' → total=50
+run2/B: ok mode=llm ideas=5 sources=60
+run4/A: ok mode=llm ideas=5 sources=0
+[info] CiNii 検索: '親子' → total=19186
+[info] CiNii キャッシュ使用: '時間確保'
+[info] CiNii キャッシュ使用: '食事づくり'
+[info] CiNii キャッシュ使用: '時間制約'
+[info] CiNii キャッシュ使用: '片付け'
+[info] CiNii キャッシュ使用: '時間制約'
+[info] CiNii 検索: '手作り' → total=3149
+[info] CiNii 検索: '栄養' → total=176891
+[info] CiNii 検索: '家事' → total=13050
+[info] CiNii キャッシュ使用: '納得感'
+run4/B: ok mode=llm ideas=5 sources=60
+run5/A: ok mode=llm ideas=5 sources=0
+[info] CiNii キャッシュ使用: '親子関係'
+[info] CiNii キャッシュ使用: '時間確保'
+[info] CiNii キャッシュ使用: '食事づくり'
+[info] CiNii キャッシュ使用: '時間制約'
+[info] CiNii キャッシュ使用: '片付け'
+[info] CiNii 検索: '必要最小限' → total=659
+[info] CiNii キャッシュ使用: '共働き家庭'
+[info] CiNii キャッシュ使用: '時間制約'
+[info] CiNii キャッシュ使用: '家事削減'
+[info] CiNii 検索: '納得度' → total=104
+[info] CiNii キャッシュ使用: '親子関係'
+run5/B: ok mode=llm ideas=5 sources=60

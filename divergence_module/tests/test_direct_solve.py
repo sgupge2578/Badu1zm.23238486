@@ -158,5 +158,66 @@ class FlowTest(unittest.TestCase):
         self.assertNotIn("objective_elements", ir["objective_card"])
 
 
+class SearchResolveTest(unittest.TestCase):
+    """S2（検索・解き直し・点検）。CiNii の検索は差し替える。"""
+
+    def test_s2_end_to_end(self):
+        from unittest import mock
+        import search_resolve
+        from item_keyword_generator import build_item_keyword_prompt
+        from models import Source
+
+        ir = flow.with_contradiction_sentences(v1_of(fake_ir()), [S1, S2])
+        items = si.inspection_items(ir)
+        # 検索語の入力は項目の言葉だけ（解決策は入らない）
+        _, user = build_item_keyword_prompt(items[0])
+        self.assertIn(items[0]["content"], user)
+        kw = {"facets": [{"facet": "f", "ja": ["a", "b", "c"], "en": ["x", "y", "z"]}],
+              "queries": [{"target": "文献", "lang": "ja", "direction": "d", "query": "a AND b", "aim": "m"}]}
+        src = Source(source_id="CR1", source_type="CiNii", title="t", abstract="ab")
+        seeds = {"seeds": [{"source_id": "CR1", "idea_seed": "種", "related_ir_item": "problem"}]}
+        solve = {"candidates": [{"direction": "方向", "used_source_ids": ["CR1"], "measures": [
+            {"item_id": i, "measure": f"手立て{i}"} for i in ("G1", "G2", "C1", "C2")]}]}
+        good = {"q1": "written", "q2": "yes", "evidence": "手立てG1", "reason": "r"}
+        # G1 だけ検索する: 検索語 1 回・種 1 回・解き直し 1 回・点検 4 項目 × 3 回
+        client = FakeClient([kw, seeds, solve] + [good] * 12)
+        cfg = _config(cinii_app_id="dummy")
+        with mock.patch.object(search_resolve, "fetch_for_item", return_value=[src]):
+            res = search_resolve.run_s2(ir, items, ["G1"], client, cfg, "unused")
+        self.assertEqual(client.responses, [])
+        self.assertTrue(res["resolved"])
+        self.assertEqual(res["items"][0]["seeds"][0]["item_id"], "G1")
+        self.assertEqual(res["solve"]["candidates"][0]["used_source_ids"], ["CR1"])
+        self.assertIn("項目 G1 の検索で得た文献", client.calls[2]["messages"][1]["content"])
+        self.assertEqual(res["route"], si.ROUTE_DONE)
+
+    def test_s2_without_sources_does_not_resolve(self):
+        from unittest import mock
+        import search_resolve
+
+        ir = flow.with_contradiction_sentences(v1_of(fake_ir()), [S1, S2])
+        items = si.inspection_items(ir)
+        kw = {"facets": [{"facet": "f", "ja": ["a", "b", "c"], "en": ["x", "y", "z"]}],
+              "queries": [{"target": "文献", "lang": "ja", "direction": "d", "query": "a", "aim": "m"}]}
+        client = FakeClient([kw])
+        with mock.patch.object(search_resolve, "fetch_for_item", return_value=[]):
+            res = search_resolve.run_s2(ir, items, ["G1"], client, _config(cinii_app_id="x"), "unused")
+        self.assertFalse(res["resolved"])
+        self.assertEqual(res["n_sources"], 0)
+
+
+class IdeaPromptTest(unittest.TestCase):
+    def test_solution_section_is_optional(self):
+        from idea_generator import build_prompt
+        from ir_loader import normalize_objective_card
+        card = normalize_objective_card(fake_ir()["objective_card"])
+        _, plain = build_prompt(card, {}, [], [], 3)
+        _, with_sol = build_prompt(card, {}, [], [], 3, solution_text="解決策の文")
+        self.assertNotIn("3d.", plain)
+        self.assertIn("## 3d.", with_sol)
+        self.assertIn("解決策の文", with_sol)
+        self.assertEqual(with_sol.replace(with_sol[with_sol.index("\n\n## 3d."):with_sol.index("## 4.")], "\n\n"), plain)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,463 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%89%87%E4%BB%98%E3%81%91&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 片付け 10 1 4 ja json",
+  "description": "CiNii Research articles - 片付け 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%89%87%E4%BB%98%E3%81%91&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-06T23:29:59.352+09:00",
+  "opensearch:totalResults": 852,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520858286683536768",
+      "@type": "item",
+      "title": "失敗しない実家の片付け(1)こんどこそ実家を片付ける!",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520858286683536768"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520858286683536768.json"
+      },
+      "dc:publisher": "東京 : 朝日新聞出版",
+      "dc:type": "Article",
+      "prism:publicationName": "週刊朝日",
+      "prism:volume": "128",
+      "prism:number": "12",
+      "prism:startingPage": "24",
+      "prism:endingPage": "27",
+      "prism:publicationDate": "2023-03-10",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "032673302"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/032673302"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032673302"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/032673302"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032673302"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520013939075816448",
+      "@type": "item",
+      "title": "失敗しない実家の片付け(2)いざ実践! 片付けは準備が8割",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520013939075816448"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520013939075816448.json"
+      },
+      "dc:publisher": "東京 : 朝日新聞出版",
+      "dc:type": "Article",
+      "prism:publicationName": "週刊朝日",
+      "prism:volume": "128",
+      "prism:number": "13",
+      "prism:startingPage": "58",
+      "prism:endingPage": "61",
+      "prism:publicationDate": "2023-03-17",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "032686640"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/032686640"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032686640"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/032686640"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032686640"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520578603924096384",
+      "@type": "item",
+      "title": "片付けられない親は、なぜ片付けられないか",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520578603924096384"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520578603924096384.json"
+      },
+      "dc:creator": [
+        "菅原 誠"
+      ],
+      "dc:publisher": "東京 : プレジデント社",
+      "dc:type": "Article",
+      "prism:publicationName": "プレジデント = President",
+      "prism:issn": "00327751",
+      "prism:volume": "61",
+      "prism:number": "16",
+      "prism:startingPage": "76",
+      "prism:endingPage": "78",
+      "prism:publicationDate": "2023-09-01",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "032975596"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/032975596"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032975596"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/032975596"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032975596"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1524232505310707712",
+      "@type": "item",
+      "title": "人生の片付け方",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1524232505310707712"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1524232505310707712.json"
+      },
+      "dc:publisher": "東京 : 講談社",
+      "dc:type": "Article",
+      "prism:publicationName": "週刊現代 = Weekly gendai",
+      "prism:volume": "53",
+      "prism:number": "10ママ",
+      "prism:startingPage": "154",
+      "prism:endingPage": "158",
+      "prism:publicationDate": "2011-03-05",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10975368"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10975368"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10975368"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40018268328"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10975368"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10975368"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520587903933091968",
+      "@type": "item",
+      "title": "片付け下手でもできる7つの整理ルール 今どきのお片付け 収納事情",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520587903933091968"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520587903933091968.json"
+      },
+      "dc:creator": [
+        "田村 幸子"
+      ],
+      "dc:publisher": "東京 : 毎日新聞出版",
+      "dc:type": "Article",
+      "prism:publicationName": "サンデー毎日",
+      "prism:issn": "00395234",
+      "prism:volume": "104",
+      "prism:number": "48",
+      "prism:startingPage": "44",
+      "prism:endingPage": "47",
+      "prism:publicationDate": "2025-11-30",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "034417936"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/034417936"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I034417936"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/034417936"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I034417936"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1524232504660552192",
+      "@type": "item",
+      "title": "片付けを通して感じる、神様の深い愛 : 「片付け」で活躍中の井田典子さん",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1524232504660552192"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1524232504660552192.json"
+      },
+      "dc:creator": [
+        "海老澤 佳美"
+      ],
+      "dc:publisher": "日野 : 地引網出版",
+      "dc:type": "Article",
+      "prism:publicationName": "舟の右側",
+      "prism:volume": "48",
+      "prism:startingPage": "8",
+      "prism:endingPage": "13",
+      "prism:publicationDate": "2017-12",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "028674220"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/028674220"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I028674220"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021391154"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/028674220"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I028674220"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520858690668194816",
+      "@type": "item",
+      "title": "失敗しない実家の片付け(4)遺品整理はつらいよ : 効率的に片付けるためのコツとは",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520858690668194816"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520858690668194816.json"
+      },
+      "dc:publisher": "東京 : 朝日新聞出版",
+      "dc:type": "Article",
+      "prism:publicationName": "週刊朝日",
+      "prism:volume": "128",
+      "prism:number": "16",
+      "prism:startingPage": "52",
+      "prism:endingPage": "55",
+      "prism:publicationDate": "2023-03-31",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "032713238"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/032713238"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032713238"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/032713238"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032713238"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/2051151841907431168",
+      "@type": "item",
+      "title": "収納上手、だけど片付けは苦手 : 片付けのすすめ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/2051151841907431168"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/2051151841907431168.json"
+      },
+      "dc:creator": [
+        "梶津利江"
+      ],
+      "dc:publisher": "日本 : ジェイ・エム・エス",
+      "dc:type": "Article",
+      "prism:publicationName": "VIVID : 腹膜透析の情報誌",
+      "prism:number": "92",
+      "prism:publicationDate": "2022-03",
+      "description": "コレクション : 国立国会図書館デジタルコレクション > 電子書籍・電子雑誌 > その他",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "033392210"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/033392210"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I033392210"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/033392210"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I033392210"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1521699230033207808",
+      "@type": "item",
+      "title": "生前の片付け 片付けさせてもらえない 健在な親が抵抗に回る",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1521699230033207808"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1521699230033207808.json"
+      },
+      "dc:publisher": "東京 : 東洋経済新報社",
+      "dc:type": "Article",
+      "prism:publicationName": "週刊東洋経済",
+      "prism:issn": "09185755",
+      "prism:number": "6544",
+      "prism:startingPage": "40",
+      "prism:endingPage": "43",
+      "prism:publicationDate": "2014-08-23",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "025640752"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/025640752"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I025640752"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40020154796"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/025640752"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I025640752"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1521699230828763392",
+      "@type": "item",
+      "title": "相続後の片付け 2つの実家を同時に相続 片付けはまるで「修行」",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1521699230828763392"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1521699230828763392.json"
+      },
+      "dc:publisher": "東京 : 東洋経済新報社",
+      "dc:type": "Article",
+      "prism:publicationName": "週刊東洋経済",
+      "prism:issn": "09185755",
+      "prism:number": "6544",
+      "prism:startingPage": "48",
+      "prism:endingPage": "53",
+      "prism:publicationDate": "2014-08-23",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "025640766"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/025640766"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I025640766"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40020154808"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/025640766"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I025640766"
+        }
+      ]
+    }
+  ]
+}

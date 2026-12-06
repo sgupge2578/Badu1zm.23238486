@@ -19,7 +19,7 @@ IR とアイデアの種を使って、複数のソフトウェア企画案を�
 
 from __future__ import annotations
 
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 
 from config import AppConfig
 from models import Idea, IdeaSeed, LinkedIRItem, ObjectiveCard, Source
@@ -130,13 +130,16 @@ _OUTPUT_SCHEMA = """{
 
 def build_prompt(card: ObjectiveCard, keywords: Dict[str, List[str]],
                  sources: List[Source], seeds: List[IdeaSeed],
-                 num_ideas: int) -> Tuple[str, str]:
+                 num_ideas: int, solution_text: Optional[str] = None) -> Tuple[str, str]:
     """LLM 用の (system, user) プロンプトを構築する。
 
     user 側は依頼仕様の必須 6 要素（1.IR要約 / 2.IR主要項目 / 3.外部情報源 /
     4.発散観点 / 5.出力スキーマ / 6.注意事項）をこの順に連結して作る。
     ブロックごとに文字列を分けて組み立てるため、要素の差し替え・追加を
     局所的に行える。
+
+    solution_text（試行中の流れで、点検を通った解決策。2026-12-06）を渡すと、
+    3d の節として加える。None なら従来と同じ文字列になる。
     """
     system = (
         "あなたは情報ネットワーク工学・ソフトウェア工学・要求工学・生成AI応用に詳しい"
@@ -174,6 +177,12 @@ def build_prompt(card: ObjectiveCard, keywords: Dict[str, List[str]],
 ## 3c. 検索・発散キーワード
 - 日本語: {", ".join(keywords.get("ja", [])) or "（なし）"}
 - 英語: {", ".join(keywords.get("en", [])) or "（なし）"}"""
+    if solution_text is not None:
+        src_block += f"""
+
+## 3d. 解決策（IR の目標の要素と矛盾の各文を満たすと点検で確かめたもの）
+企画案は、この解決策をソフトウェアで実現・支援する形で具体化すること。
+{solution_text.strip()}"""
 
     # 4. 発散観点
     persp_block = f"""## 4. 発散観点（観点を変えて多様に発散すること）
@@ -308,14 +317,15 @@ def _coerce_idea(item: dict, idx: int, card: ObjectiveCard,
 
 def _llm_generate(card: ObjectiveCard, keywords, sources: List[Source],
                   seeds: List[IdeaSeed], num_ideas: int,
-                  client, config: AppConfig) -> List[Idea]:
+                  client, config: AppConfig,
+                  solution_text: Optional[str] = None) -> List[Idea]:
     """LLM で企画案を生成する（プロンプト構築 → 問い合わせ → 正規化）。
 
     出力が {"ideas": [...]} でも、いきなり [...] でも受け取れるようにしておく。
     1 件も取れなかった場合だけ LLMError を送出し、呼び出し側の
     ルールベース生成へフォールバックさせる。
     """
-    system, user = build_prompt(card, keywords, sources, seeds, num_ideas)
+    system, user = build_prompt(card, keywords, sources, seeds, num_ideas, solution_text)
     data = chat_json(client, config, system, user)
     # スキーマ揺れの吸収: dict なら "ideas" キー、配列ならそれ自体を企画案リストとみなす
     raw = data.get("ideas", []) if isinstance(data, dict) else (
@@ -579,7 +589,8 @@ def _rule_based_generate(card: ObjectiveCard, sources: List[Source],
 def generate_ideas(card: ObjectiveCard, keywords: Dict[str, List[str]],
                    sources: List[Source], seeds: List[IdeaSeed],
                    num_ideas: int = 5, client=None,
-                   config: AppConfig = None) -> Tuple[List[Idea], str]:
+                   config: AppConfig = None,
+                   solution_text: Optional[str] = None) -> Tuple[List[Idea], str]:
     """企画案を生成する。
 
     LLM が使えるときは LLM 生成を試し、失敗したらルールベース生成へ切り替える。
@@ -592,7 +603,7 @@ def generate_ideas(card: ObjectiveCard, keywords: Dict[str, List[str]],
     if client is not None and config is not None and config.use_llm:
         try:
             ideas = _llm_generate(card, keywords, sources, seeds, num_ideas,
-                                  client, config)
+                                  client, config, solution_text)
             return ideas, "llm"
         except LLMError as exc:
             print(f"[警告] LLM 生成に失敗したためルールベースに切替: {exc}")

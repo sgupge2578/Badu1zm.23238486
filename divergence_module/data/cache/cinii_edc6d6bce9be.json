@@ -1,0 +1,479 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%A6%AA%E5%AD%90%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 親子コミュニケーション 10 1 4 ja json",
+  "description": "CiNii Research articles - 親子コミュニケーション 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%A6%AA%E5%AD%90%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-06T23:31:35.742+09:00",
+  "opensearch:totalResults": 50,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520291855874175104",
+      "@type": "item",
+      "title": "親子コミュニケーションの実態",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855874175104"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855874175104.json"
+      },
+      "dc:publisher": "東京 : リクルート",
+      "dc:type": "Article",
+      "prism:publicationName": "Career guidance = キャリアガイダンス",
+      "prism:volume": "35",
+      "prism:number": "4",
+      "prism:startingPage": "12",
+      "prism:endingPage": "15",
+      "prism:publicationDate": "2003-10",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6734124"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6734124"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6734124"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40005985513"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6734124"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6734124"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523669554734850560",
+      "@type": "item",
+      "title": "親子コミュニケーションの実態",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669554734850560"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669554734850560.json"
+      },
+      "dc:publisher": "東京 : リクルート",
+      "dc:type": "Article",
+      "prism:publicationName": "Career guidance = キャリアガイダンス",
+      "prism:volume": "46",
+      "prism:number": "1",
+      "prism:startingPage": "10",
+      "prism:endingPage": "16",
+      "prism:publicationDate": "2014-02",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "025186282"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/025186282"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I025186282"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019964873"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/025186282"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I025186282"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1572824500688732416",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1572824500688732416"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1572824500688732416.json"
+      },
+      "dc:creator": [
+        "並木美砂子"
+      ],
+      "dc:publisher": "風間書房",
+      "dc:type": "Article",
+      "prism:publicationName": "動物園における親子コミュニケーション",
+      "prism:publicationDate": "2005",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10028099974"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523951029537078272",
+      "@type": "item",
+      "title": "親子コミュニケーションの実態",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951029537078272"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951029537078272.json"
+      },
+      "dc:publisher": "東京 : リクルート",
+      "dc:type": "Article",
+      "prism:publicationName": "Career guidance = キャリアガイダンス",
+      "prism:volume": "44",
+      "prism:number": "1",
+      "prism:startingPage": "10",
+      "prism:endingPage": "16",
+      "prism:publicationDate": "2012-02",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "023515801"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/023515801"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I023515801"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019195096"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/023515801"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I023515801"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520009408977483392",
+      "@type": "item",
+      "title": "子どもの発達と親子コミュニケーション",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520009408977483392"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520009408977483392.json"
+      },
+      "dc:creator": [
+        "荻野 美佐子"
+      ],
+      "dc:publisher": "東京 : 慶應義塾大学出版会",
+      "dc:type": "Article",
+      "prism:publicationName": "教育と医学 / 教育と医学の会 編",
+      "prism:issn": "04529677",
+      "prism:volume": "63",
+      "prism:number": "6",
+      "prism:startingPage": "444",
+      "prism:endingPage": "451",
+      "prism:publicationDate": "2015-06",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "026401764"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/026401764"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I026401764"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40020468243"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/2015270391"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/026401764"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I026401764"
+        },
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/2015270391"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520291856211814912",
+      "@type": "item",
+      "title": "思春期に向けた子育て--「視界ゼロ」時代の親子コミュニケーション",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291856211814912"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291856211814912.json"
+      },
+      "dc:creator": [
+        "黒川 衣代"
+      ],
+      "dc:publisher": "大阪 : 子ども情報研究センター",
+      "dc:type": "Article",
+      "prism:publicationName": "子ども情報研究センター研究紀要 / 子ども情報研究センター 編",
+      "prism:issn": "13441019",
+      "prism:number": "15",
+      "prism:startingPage": "79",
+      "prism:endingPage": "89",
+      "prism:publicationDate": "1998-05",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "4504580"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/4504580"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I4504580"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40005201945"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/4504580"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I4504580"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522825129889385472",
+      "@type": "item",
+      "title": "親子コミュニケーションの実態",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825129889385472"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825129889385472.json"
+      },
+      "dc:publisher": "東京 : リクルート",
+      "dc:type": "Article",
+      "prism:publicationName": "Career guidance = キャリアガイダンス",
+      "prism:volume": "38",
+      "prism:number": "1",
+      "prism:startingPage": "8",
+      "prism:endingPage": "17",
+      "prism:publicationDate": "2006-01",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "7794034"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/7794034"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I7794034"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40007118740"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/7794034"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I7794034"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523669555101683328",
+      "@type": "item",
+      "title": "親子コミュニケーションの実態",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669555101683328"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669555101683328.json"
+      },
+      "dc:publisher": "東京 : リクルート",
+      "dc:type": "Article",
+      "prism:publicationName": "Career guidance = キャリアガイダンス",
+      "prism:volume": "40",
+      "prism:number": "1",
+      "prism:startingPage": "10",
+      "prism:endingPage": "19",
+      "prism:publicationDate": "2008-02",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "9372802"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/9372802"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I9372802"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40015853607"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/9372802"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I9372802"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523951030013397632",
+      "@type": "item",
+      "title": "親子コミュニケーションの実態",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951030013397632"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951030013397632.json"
+      },
+      "dc:publisher": "東京 : リクルート",
+      "dc:type": "Article",
+      "prism:publicationName": "Career guidance = キャリアガイダンス",
+      "prism:volume": "42",
+      "prism:number": "1",
+      "prism:startingPage": "10",
+      "prism:endingPage": "17",
+      "prism:publicationDate": "2010-02",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10583098"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10583098"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10583098"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40016992254"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10583098"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10583098"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1521699229890265984",
+      "@type": "item",
+      "title": "音楽療法と親子コミュニケーション",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1521699229890265984"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1521699229890265984.json"
+      },
+      "dc:creator": [
+        "たたら 康恵"
+      ],
+      "dc:publisher": "東京 : 杏林書院",
+      "dc:type": "Article",
+      "prism:publicationName": "保健の科学 = Health care",
+      "prism:issn": "00183342",
+      "prism:volume": "51",
+      "prism:number": "6",
+      "prism:startingPage": "387",
+      "prism:endingPage": "390",
+      "prism:publicationDate": "2009-06",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10327813"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10327813"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10327813"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40016698391"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/2009244606"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10327813"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10327813"
+        },
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/2009244606"
+        }
+      ]
+    }
+  ]
+}

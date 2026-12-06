@@ -1,0 +1,493 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E5%BF%85%E8%A6%81%E6%9C%80%E5%B0%8F%E9%99%90&count=10&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 必要最小限 10 1 4 ja json",
+  "description": "CiNii Research articles - 必要最小限 10 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E5%BF%85%E8%A6%81%E6%9C%80%E5%B0%8F%E9%99%90&count=10&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-07T00:33:15.15+09:00",
+  "opensearch:totalResults": 659,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 10,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522543655208168832",
+      "@type": "item",
+      "title": "最近の防衛論争と「戦力」論議--「必要最小限度の自衛力」の限界",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522543655208168832"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522543655208168832.json"
+      },
+      "dc:creator": [
+        "佐藤 功"
+      ],
+      "dc:publisher": "東京 : 有斐閣",
+      "dc:type": "Article",
+      "prism:publicationName": "ジュリスト = Monthly jurist / 有斐閣 [編]",
+      "prism:issn": "04480791",
+      "prism:number": "663",
+      "prism:startingPage": "p55",
+      "prism:endingPage": "63",
+      "prism:publicationDate": "1978-05-01",
+      "description": "記事分類: 法律・司法--憲法--日本 ; 政治・行政--国防・軍事--日本",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "1884075"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/1884075"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I1884075"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40001751383"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/1884075"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I1884075"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520853833656229248",
+      "@type": "item",
+      "title": "土地利用規制立法における「必要最小限規制原則」の克服・再論",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520853833656229248"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520853833656229248.json"
+      },
+      "dc:creator": [
+        "大貫 裕之"
+      ],
+      "dc:publisher": "仙台 : 東北大学法学会 ; 1932-",
+      "dc:type": "Article",
+      "prism:publicationName": "法學 : the journal of law and political science",
+      "prism:issn": "03855082",
+      "prism:volume": "67",
+      "prism:number": "5",
+      "prism:startingPage": "740",
+      "prism:endingPage": "770",
+      "prism:publicationDate": "2004-01",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6841019"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6841019"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6841019"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110000332355"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6841019"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6841019"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520854806002596608",
+      "@type": "item",
+      "title": "製品と技術 指示記録警報計<必要最小限の機能を搭載>",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854806002596608"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854806002596608.json"
+      },
+      "dc:creator": [
+        "黒田 昌孝"
+      ],
+      "dc:publisher": "東京 : 日本工業出版",
+      "dc:type": "Article",
+      "prism:publicationName": "計測技術 / 計測技術編集委員会 編",
+      "prism:issn": "03859886",
+      "prism:volume": "32",
+      "prism:number": "9",
+      "prism:startingPage": "34",
+      "prism:endingPage": "36",
+      "prism:publicationDate": "2004-08",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "7042443"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/7042443"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I7042443"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40006347547"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/7042443"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I7042443"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1571980075771328000",
+      "@type": "item",
+      "title": "必要最小限の検査で手術へ. 脳保護を考えた麻酔管理を",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1571980075771328000"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1571980075771328000.json"
+      },
+      "dc:creator": [
+        "山下浩一"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "LiSA",
+      "prism:volume": "11",
+      "prism:number": "2",
+      "prism:startingPage": "168",
+      "prism:endingPage": "172",
+      "prism:publicationDate": "2004",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "50000406522"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/2004139776"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/2004139776"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523951030259342464",
+      "@type": "item",
+      "title": "地方税法を必要最小限度に改正",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951030259342464"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951030259342464.json"
+      },
+      "dc:creator": [
+        "石川 一郎"
+      ],
+      "dc:publisher": "草加 : 朝陽会 ; 1953-2022",
+      "dc:type": "Article",
+      "prism:publicationName": "時の法令 / 雅粒社 編",
+      "prism:issn": "04934067",
+      "prism:number": "111",
+      "prism:startingPage": "9",
+      "prism:endingPage": "15",
+      "prism:publicationDate": "1953",
+      "description": "資料形態 : テキストデータ プレーンテキスト",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "5052791"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/5052791"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I5052791"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40002686272"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/5052791"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I5052791"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523106604523972864",
+      "@type": "item",
+      "title": "必要最小限の術前処置",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523106604523972864"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523106604523972864.json"
+      },
+      "dc:creator": [
+        "奥野 登志子"
+      ],
+      "dc:publisher": "東京 : 金原出版",
+      "dc:type": "Article",
+      "prism:publicationName": "手術 = Operation",
+      "prism:issn": "00374423",
+      "prism:volume": "35",
+      "prism:number": "5",
+      "prism:startingPage": "p581",
+      "prism:endingPage": "587",
+      "prism:publicationDate": "1981-05",
+      "description": "資料形態 : テキストデータ プレーンテキスト",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "2351262"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/2351262"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I2351262"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40001738948"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/1981151818"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/2351262"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I2351262"
+        },
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/1981151818"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573387450652309504",
+      "@type": "item",
+      "title": "Minimal Intervention Dentistry とは必要最小限の侵襲に基づく新しい歯科医療の形",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573387450652309504"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573387450652309504.json"
+      },
+      "dc:creator": [
+        "眞木吉信"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "歯科衛生士",
+      "prism:volume": "26",
+      "prism:startingPage": "38",
+      "prism:endingPage": "40",
+      "prism:publicationDate": "2002",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "50000739424"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/2003153954"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/2003153954"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520573330942034816",
+      "@type": "item",
+      "title": "都市農業と機械化 家族経営で必要最小限の装備",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520573330942034816"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520573330942034816.json"
+      },
+      "dc:creator": [
+        "北沢 俊春"
+      ],
+      "dc:publisher": "東京 : 新農林社",
+      "dc:type": "Article",
+      "prism:publicationName": "機械化農業 = Farming mechanization",
+      "prism:issn": "00231371",
+      "prism:number": "3187",
+      "prism:startingPage": "17",
+      "prism:endingPage": "22",
+      "prism:publicationDate": "2016-12",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "027742044"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/027742044"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I027742044"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021004211"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/027742044"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I027742044"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522262179846292992",
+      "@type": "item",
+      "title": "視角 必要最小限の監督とは何かを議論しよう",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262179846292992"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262179846292992.json"
+      },
+      "dc:publisher": "東京 : 金融財政事情研究会 ; [1950]-",
+      "dc:type": "Article",
+      "prism:publicationName": "金融財政事情",
+      "prism:issn": "13453033",
+      "prism:volume": "48",
+      "prism:number": "36",
+      "prism:startingPage": "13",
+      "prism:publicationDate": "1997-09-22",
+      "description": "資料形態 : テキストデータ プレーンテキスト",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "4289061"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/4289061"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I4289061"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40000793575"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/4289061"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I4289061"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520291855198083968",
+      "@type": "item",
+      "title": "必要最小限度の限定的な集団的自衛権論",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855198083968"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855198083968.json"
+      },
+      "dc:creator": [
+        "山形 英郎"
+      ],
+      "dc:publisher": "東京 : 日本評論社",
+      "dc:type": "Article",
+      "prism:publicationName": "法律時報",
+      "prism:issn": "03873420",
+      "prism:volume": "86",
+      "prism:number": "10",
+      "prism:startingPage": "66",
+      "prism:endingPage": "71",
+      "prism:publicationDate": "2014-09",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "025698711"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/025698711"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I025698711"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40020164426"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/025698711"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I025698711"
+        }
+      ]
+    }
+  ]
+}
