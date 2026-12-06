@@ -19,6 +19,12 @@ OpenAI 互換 API を想定しているため、以下を環境変数で受け�
     FILTER_MODEL / FILTER_TEMPERATURE :
                        問題分割のフィルター（8要件）の LLM 判定だけに使うモデル名と温度
                        （省略時 OPENAI_MODEL / LLM_TEMPERATURE）。温度の "default" の扱いは同じ
+    SOLVE_MODEL / SOLVE_TEMPERATURE :
+                       IR を直接解く段階（S1。2026-12-06 試行）だけに使うモデル名と温度
+                       （省略時 OPENAI_MODEL / LLM_TEMPERATURE）。温度の "default" の扱いは同じ
+    INSPECT_MODEL / INSPECT_TEMPERATURE :
+                       解決策の点検（確信度。2026-12-06 試行）だけに使うモデル名と温度
+                       （省略時 OPENAI_MODEL / LLM_TEMPERATURE）。温度の "default" の扱いは同じ
     LLM_MAX_JSON_RETRIES : JSON として読めなかったときの再試行回数（省略時 2）
     IR_COPY_MAX_RETRIES  : 問題分割の IRW で，出力が入力の IR を一字一句写せていなかったときの
                        再試行回数（省略時 2）。LLM_MAX_JSON_RETRIES とは別に数える
@@ -71,6 +77,14 @@ class AppConfig:
     filter_model: Optional[str] = None
     filter_temperature: Optional[float] = None
     filter_temperature_is_default: bool = False
+    # IR を直接解く段階（S1）だけに使うモデルと温度（None なら model / temperature と同じ）
+    solve_model: Optional[str] = None
+    solve_temperature: Optional[float] = None
+    solve_temperature_is_default: bool = False
+    # 解決策の点検だけに使うモデルと温度（None なら model / temperature と同じ）
+    inspect_model: Optional[str] = None
+    inspect_temperature: Optional[float] = None
+    inspect_temperature_is_default: bool = False
     # JSON 生成失敗時の再試行回数
     max_json_retries: int = 2
     # IRW で，出力が入力の IR を写せていなかったときの再試行回数（JSON の再試行とは別）
@@ -124,6 +138,26 @@ class AppConfig:
         elif self.filter_temperature is not None:
             temperature = self.filter_temperature
         return replace(self, model=self.filter_model or self.model, temperature=temperature)
+
+    def _for_stage(self, model: Optional[str], stage_temperature: Optional[float],
+                   is_default: bool) -> "AppConfig":
+        """工程別のモデルと温度を差し替えた複製を返す（for_solve・for_inspect の共通部分）。"""
+        temperature = self.temperature
+        if is_default:
+            temperature = None
+        elif stage_temperature is not None:
+            temperature = stage_temperature
+        return replace(self, model=model or self.model, temperature=temperature)
+
+    def for_solve(self) -> "AppConfig":
+        """IR を直接解く段階（S1）用の設定を返す。"""
+        return self._for_stage(self.solve_model, self.solve_temperature,
+                               self.solve_temperature_is_default)
+
+    def for_inspect(self) -> "AppConfig":
+        """解決策の点検用の設定を返す。判定のモデルを解く段階と別に設定できるようにするため。"""
+        return self._for_stage(self.inspect_model, self.inspect_temperature,
+                               self.inspect_temperature_is_default)
 
 
 def _read_stage_temperature(name: str) -> Tuple[Optional[float], bool]:
@@ -181,6 +215,9 @@ def load_config() -> AppConfig:
         "DECOMPOSITION_TEMPERATURE")
     filter_temperature, filter_temperature_is_default = _read_stage_temperature(
         "FILTER_TEMPERATURE")
+    solve_temperature, solve_temperature_is_default = _read_stage_temperature("SOLVE_TEMPERATURE")
+    inspect_temperature, inspect_temperature_is_default = _read_stage_temperature(
+        "INSPECT_TEMPERATURE")
 
     return AppConfig(
         api_key=api_key,
@@ -196,6 +233,12 @@ def load_config() -> AppConfig:
         filter_model=os.getenv("FILTER_MODEL") or None,
         filter_temperature=filter_temperature,
         filter_temperature_is_default=filter_temperature_is_default,
+        solve_model=os.getenv("SOLVE_MODEL") or None,
+        solve_temperature=solve_temperature,
+        solve_temperature_is_default=solve_temperature_is_default,
+        inspect_model=os.getenv("INSPECT_MODEL") or None,
+        inspect_temperature=inspect_temperature,
+        inspect_temperature_is_default=inspect_temperature_is_default,
         max_json_retries=max_json_retries,
         ir_copy_max_retries=ir_copy_max_retries,
         cinii_app_id=os.getenv("CINII_APP_ID") or None,

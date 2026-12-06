@@ -1,0 +1,5 @@
+run1: ok route=split marks={'G1': '△', 'G2': '×', 'G3': '×', 'C1': '○', 'C2': '△'} calls=47
+run2: ok route=split marks={'G1': '○', 'G2': '×', 'G3': '△', 'C1': '×', 'C2': '×'} calls=47
+run3: ok route=split marks={'G1': '△', 'G2': '△', 'G3': '○', 'C1': '△', 'C2': '×'} calls=47
+run4: ok route=search marks={'G1': '○', 'G2': '△', 'G3': '△', 'C1': '△', 'C2': '△'} calls=48
+run5: ok route=search marks={'G1': '○', 'G2': '△', 'G3': '○', 'C1': '△', 'C2': '△'} calls=48

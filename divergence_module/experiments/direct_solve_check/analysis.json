@@ -1,0 +1,28 @@
+{
+  "exp1_v1": {
+    "cases": 40,
+    "judgments": 120,
+    "single_match": 83,
+    "agg_match": 28,
+    "stable": 39
+  },
+  "exp1_v2": {
+    "cases": 40,
+    "judgments": 120,
+    "single_match": 102,
+    "agg_match": 34,
+    "stable": 36
+  },
+  "exp2": {
+    "trials": 5,
+    "ok": 5,
+    "routes_at_run": {
+      "split": 3,
+      "search": 2
+    },
+    "routes_rechecked": {
+      "search": 2,
+      "done": 3
+    }
+  }
+}

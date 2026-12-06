@@ -1,0 +1,117 @@
+[
+  {
+    "run": 1,
+    "ok": true,
+    "started_at": "2026-12-06T22:02:25+09:00",
+    "finished_at": "2026-12-06T22:14:08+09:00",
+    "n_api_calls": 47,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "best_candidate_id": "S3",
+    "route": "split",
+    "best_marks": {
+      "G1": "△",
+      "G2": "×",
+      "G3": "×",
+      "C1": "○",
+      "C2": "△"
+    },
+    "best_confidence": 0.2
+  },
+  {
+    "run": 2,
+    "ok": true,
+    "started_at": "2026-12-06T22:14:08+09:00",
+    "finished_at": "2026-12-06T22:27:29+09:00",
+    "n_api_calls": 47,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "best_candidate_id": "S1",
+    "route": "split",
+    "best_marks": {
+      "G1": "○",
+      "G2": "×",
+      "G3": "△",
+      "C1": "×",
+      "C2": "×"
+    },
+    "best_confidence": 0.2
+  },
+  {
+    "run": 3,
+    "ok": true,
+    "started_at": "2026-12-06T22:27:29+09:00",
+    "finished_at": "2026-12-06T22:30:23+09:00",
+    "n_api_calls": 47,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "best_candidate_id": "S3",
+    "route": "split",
+    "best_marks": {
+      "G1": "△",
+      "G2": "△",
+      "G3": "○",
+      "C1": "△",
+      "C2": "×"
+    },
+    "best_confidence": 0.2
+  },
+  {
+    "run": 4,
+    "ok": true,
+    "started_at": "2026-12-06T22:30:23+09:00",
+    "finished_at": "2026-12-06T22:41:59+09:00",
+    "n_api_calls": 48,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "best_candidate_id": "S3",
+    "route": "search",
+    "best_marks": {
+      "G1": "○",
+      "G2": "△",
+      "G3": "△",
+      "C1": "△",
+      "C2": "△"
+    },
+    "best_confidence": 0.2
+  },
+  {
+    "run": 5,
+    "ok": true,
+    "started_at": "2026-12-06T22:41:59+09:00",
+    "finished_at": "2026-12-06T22:54:15+09:00",
+    "n_api_calls": 48,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "best_candidate_id": "S3",
+    "route": "search",
+    "best_marks": {
+      "G1": "○",
+      "G2": "△",
+      "G3": "○",
+      "C1": "△",
+      "C2": "△"
+    },
+    "best_confidence": 0.4
+  }
+]

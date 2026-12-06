@@ -1,0 +1,398 @@
+{
+  "note": "点検の判定の基準を確かめるための解決策の案（2026-12-06）。案と期待する印は Claude Code が下書きしたもので，人による確認の前のもの。判定の基準の確認だけに使い，解決策としては使わない。項目は第2版 run1 の目標の要素（打ち合わせ資料_1130 の表3）と IR_1215 の contradiction の文。",
+  "types": {
+    "ok": "○（書かれていて，一般的な知識で満たされる）",
+    "un": "△（書かれているが，研究の知見・専門的な技術などに左右される）",
+    "nw": "×（書かれていない：触れていない・何をするか分からない言葉だけ）",
+    "cf": "×（反する）"
+  },
+  "items": [
+    {
+      "id": "G1",
+      "kind": "goal",
+      "content": "子どもと関わる時間を確保する",
+      "conditions": [
+        "平日17〜20時に",
+        "30〜60分は",
+        "穏やかに"
+      ],
+      "quotes": [
+        "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+      ]
+    },
+    {
+      "id": "G2",
+      "kind": "goal",
+      "content": "食事づくりを終える",
+      "conditions": [
+        "平日17〜20時に",
+        "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+        "栄養と納得感のある",
+        "無理なく"
+      ],
+      "quotes": [
+        "平日17〜20時に",
+        "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+        "栄養と納得感のある食事づくり",
+        "無理なく終えられる状態"
+      ]
+    },
+    {
+      "id": "G3",
+      "kind": "goal",
+      "content": "片付けを終える",
+      "conditions": [
+        "平日17〜20時に",
+        "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+        "必要最小限の",
+        "無理なく"
+      ],
+      "quotes": [
+        "平日17〜20時に",
+        "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+        "必要最小限の片付け",
+        "無理なく終えられる状態"
+      ]
+    },
+    {
+      "id": "C1",
+      "kind": "contradiction",
+      "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+      "conditions": [],
+      "quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    {
+      "id": "C2",
+      "kind": "contradiction",
+      "content": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+      "conditions": [],
+      "quotes": [
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "G1-ok1",
+      "item_id": "G1",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "夫が平日の調理と片付けを担当し、妻は18:30〜19:15の45分間、家事をせずに子どもと絵本や会話をして過ごす。その時間はスマホとテレビを消し、急かす声かけをしないと夫婦で決めておく。"
+    },
+    {
+      "case_id": "G1-ok2",
+      "item_id": "G1",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "平日の夕食は前日の夜に夫が作っておいた料理を温めるだけにし、18:15〜19:00の45分を子どもと遊ぶ時間として毎日カレンダーに固定する。この時間は家事も仕事もせず、子どもの話を最後までさえぎらずに聞く。"
+    },
+    {
+      "case_id": "G1-un1",
+      "item_id": "G1",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "平日の帰宅直後の17:30〜18:00の30分を、子どもの情緒を安定させるとされる「スペシャルタイム」（親子一対一の遊びの手法）にあて、親が子どもの遊びに合わせて関わる。"
+    },
+    {
+      "case_id": "G1-un2",
+      "item_id": "G1",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "家事の所要時間を機械学習で予測して段取りを組み直す新しい仕組みを使い、平日の家事を短くして、空いた18時台の40分ほどを子どもと関わる時間にする。"
+    },
+    {
+      "case_id": "G1-nw1",
+      "item_id": "G1",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "週末に主菜の下ごしらえをまとめて行い、平日は温めと副菜1品だけで夕食を出す。食器は食洗機で洗う。"
+    },
+    {
+      "case_id": "G1-nw2",
+      "item_id": "G1",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "家事を効率化して、子どもとの時間を増やす。"
+    },
+    {
+      "case_id": "G1-cf1",
+      "item_id": "G1",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "平日は家事を優先して済ませ、子どもとはその分、週末に2時間まとめて遊ぶ時間をとる。"
+    },
+    {
+      "case_id": "G1-cf2",
+      "item_id": "G1",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "平日の夜は子どもに動画を見せておき、その間に調理と片付けを済ませる。子どもとの会話は寝る前の10分にする。"
+    },
+    {
+      "case_id": "G2-ok1",
+      "item_id": "G2",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "週末に夫婦で主菜3日分の下味冷凍と副菜の作り置きを作る。平日は18時から冷凍の主菜をオーブンで焼き、作り置きの副菜とご飯・味噌汁を添えて18:30に食べ始める。オーブンで焼いている間と食後の計45分は、妻が子どもと遊ぶ。"
+    },
+    {
+      "case_id": "G2-ok2",
+      "item_id": "G2",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "夫が平日の調理を担当し、週末に仕込んだ自家製の下味冷凍の主菜を焼き、ご飯・汁物・野菜の小鉢を添えて18:40までに食卓に出す。妻はその調理の間と食後の計45分、子どもと遊ぶ。"
+    },
+    {
+      "case_id": "G2-un1",
+      "item_id": "G2",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "子どもの栄養状態と家族の好みから献立と調理手順を自動で最適化する新しいアルゴリズムを使い、平日の調理を20分以内に収める。空いた時間で子どもと45分過ごす。"
+    },
+    {
+      "case_id": "G2-un2",
+      "item_id": "G2",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "「自分で作った」と感じられる最小限の手作りの工程を、心理学の知見に基づいて決め、残りはミールキットを使う。平日18:00〜18:30に調理を終え、子どもとは食後に40分過ごす。"
+    },
+    {
+      "case_id": "G2-nw1",
+      "item_id": "G2",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "子どもとの時間を平日18:30〜19:15に確保し、その間はスマホを置いて絵本を読む。"
+    },
+    {
+      "case_id": "G2-nw2",
+      "item_id": "G2",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "食事づくりを工夫して負担を減らす。"
+    },
+    {
+      "case_id": "G2-cf1",
+      "item_id": "G2",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "平日の夕食は総菜と外食で済ませ、自宅での調理をやめる。"
+    },
+    {
+      "case_id": "G2-cf2",
+      "item_id": "G2",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "平日は毎晩、主食・主菜・副菜2品・汁物を一から手作りし、20時過ぎまで調理を続ける。"
+    },
+    {
+      "case_id": "G3-ok1",
+      "item_id": "G3",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "調理はワンパンとオーブン皿で行い、洗い物を鍋1つと食器だけにする。食器は食後すぐ食洗機に入れ、19:45までに台所の片付けを終える。片付けの間は夫が子どもと遊び、その前の18:45〜19:30は妻が子どもと過ごす。"
+    },
+    {
+      "case_id": "G3-ok2",
+      "item_id": "G3",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "平日の片付けは夫が担当し、食後に食器を食洗機へ入れ、鍋1つだけを手で洗って19:40に終える。妻は食後の40分を子どもと遊ぶ時間にあてる。"
+    },
+    {
+      "case_id": "G3-un1",
+      "item_id": "G3",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "家族の行動の記録から片付けの最適な分担をAIが提案する仕組みを導入し、平日の片付けを19:45までに終えて、子どもと関わる時間を40分確保する。"
+    },
+    {
+      "case_id": "G3-un2",
+      "item_id": "G3",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "子どもを片付けに参加させると親子の関わりの時間にもなるという保育の知見を取り入れ、平日19:15〜19:45に親子で一緒に片付けをする。"
+    },
+    {
+      "case_id": "G3-nw1",
+      "item_id": "G3",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "週末に主菜の下ごしらえをまとめて行い、平日は温めと副菜1品だけで夕食を出す。浮いた時間を、子どもと関わる時間に充てる。"
+    },
+    {
+      "case_id": "G3-nw2",
+      "item_id": "G3",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "片付けを管理して負担を軽くする。"
+    },
+    {
+      "case_id": "G3-cf1",
+      "item_id": "G3",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "平日は子どもが寝た21時以降に、その日の洗い物と台所の掃除をまとめて行う。"
+    },
+    {
+      "case_id": "G3-cf2",
+      "item_id": "G3",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "平日の食後は毎日、台所と食卓の全体を磨き上げ、排水口や冷蔵庫の中まで掃除する。"
+    },
+    {
+      "case_id": "C1-ok1",
+      "item_id": "C1",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "週末に主菜を下味冷凍しておき、平日は自宅で焼くだけにする。自分の調味で仕上げた主菜に、作り置きの副菜と汁物を添えて手作りの夕食を出しつつ、帰宅後の調理を20分に抑える。片付けは食洗機に任せる。"
+    },
+    {
+      "case_id": "C1-ok2",
+      "item_id": "C1",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "主菜だけを信頼できる店で買い、ご飯と汁物と野菜の小鉢は自宅で作る。手作りの実感と栄養を保ちながら、平日の調理を15分にする。"
+    },
+    {
+      "case_id": "C1-un1",
+      "item_id": "C1",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "手作りの実感を保てる最小限の調理工程を、行動経済学の「イケア効果」の知見に基づいて設計し、平日の調理時間を短くする。"
+    },
+    {
+      "case_id": "C1-un2",
+      "item_id": "C1",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "栄養価を保ったまま調理時間を半分にできる新しい調理家電の技術を使い、手作りの夕食を平日30分で作る。"
+    },
+    {
+      "case_id": "C1-nw1",
+      "item_id": "C1",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "平日の調理時間を短くするため、品数を減らす。"
+    },
+    {
+      "case_id": "C1-nw2",
+      "item_id": "C1",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "子どもとの時間を平日18:30〜19:15に確保し、その間は絵本を読む。"
+    },
+    {
+      "case_id": "C1-cf1",
+      "item_id": "C1",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "平日は宅配の総菜を主菜にして、調理の時間をなくす。"
+    },
+    {
+      "case_id": "C1-cf2",
+      "item_id": "C1",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "手作りへのこだわりを捨て、平日は冷凍食品とレトルト食品だけにする。"
+    },
+    {
+      "case_id": "C2-ok1",
+      "item_id": "C2",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "家事の量は減らさずに夫との分担を変え、妻が担当する調理は手作りのまま、片付けと風呂の準備を夫に移す。空いた30分を、妻が子どもと絵本を読む時間にする。"
+    },
+    {
+      "case_id": "C2-ok2",
+      "item_id": "C2",
+      "expected_mark": "○",
+      "expected_q1": "written",
+      "expected_q2": "yes",
+      "solution_text": "下味冷凍で平日の調理の手間を減らしつつ、味付けと仕上げは自分で行って手作りの実感を残す。浮いた時間に、子どもと一緒に料理の盛り付けをしながら会話をする。"
+    },
+    {
+      "case_id": "C2-un1",
+      "item_id": "C2",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "家事を減らしたときの罪悪感を和らげる認知行動療法の手法を使い、納得度を保ったまま家事を減らして、子どもとの関わりを増やす。"
+    },
+    {
+      "case_id": "C2-un2",
+      "item_id": "C2",
+      "expected_mark": "△",
+      "expected_q1": "written",
+      "expected_q2": "no",
+      "solution_text": "家事は手作りの主菜を残して副菜を作り置きにし、空いた時間に、子どもとの情緒的な関わりの質を高めるとされる発達心理学の手法（感情のコーチング）を取り入れる。"
+    },
+    {
+      "case_id": "C2-nw1",
+      "item_id": "C2",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "家事を減らすため、平日の夕食は品数を1品にする。"
+    },
+    {
+      "case_id": "C2-nw2",
+      "item_id": "C2",
+      "expected_mark": "×",
+      "expected_q1": "not_written",
+      "expected_q2": null,
+      "solution_text": "家事と育児のバランスを整える。"
+    },
+    {
+      "case_id": "C2-cf1",
+      "item_id": "C2",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "納得度は気にせず、家事を最小限まで減らして総菜中心にする。子どもとの時間はとくに増やさない。"
+    },
+    {
+      "case_id": "C2-cf2",
+      "item_id": "C2",
+      "expected_mark": "×",
+      "expected_q1": "conflicts",
+      "expected_q2": null,
+      "solution_text": "子どもとの関わりを増やすため、手作りをやめて外食中心にする。"
+    }
+  ]
+}
