@@ -295,7 +295,8 @@ class RawFlowTest(unittest.TestCase):
         # 元の IR は変えない
         self.assertNotIn("objective_elements", ir["objective_card"])
 
-    def test_raw_flow_done_at_s1(self):
+    def test_raw_flow_done_at_s1_plan_a(self):
+        """案 A（search_when_done=False）: S1 で完了したら検索しない。"""
         ir = fake_ir()
         n_items = len(si.sentence_items(ir))
         solve = {"candidates": [{"direction": "方向A", "measures": ["手立てA"]}]}
@@ -303,9 +304,50 @@ class RawFlowTest(unittest.TestCase):
         x1_ok = {"conflict": "not_found", "evidence": [], "reason": "r"}
         client = FakeClient([solve] + [ok] * 3 * (n_items - 1) + [x1_ok] * 3)
         with tempfile.TemporaryDirectory() as d:
-            res = flow.run_raw_flow(ir, client, _config(), d, "unused")
+            res = flow.run_raw_flow(ir, client, _config(), d, "unused", search_when_done=False)
+            self.assertFalse(os.path.exists(os.path.join(d, "s2.json")))
+        self.assertEqual(client.responses, [])
+        self.assertEqual([st["step"] for st in res["steps"]], ["S1"])
         self.assertEqual(res["route"], si.ROUTE_DONE)
         self.assertEqual(res["final"]["confidence"], 1.0)
+
+    def test_raw_flow_done_at_s1_plan_b(self):
+        """案 B（既定）: S1 で完了しても，X1 を除くすべての項目を 1 回ずつ検索して解き直す。行き先は完了のまま。"""
+        from unittest import mock
+        import search_resolve
+        from models import Source
+
+        ir = fake_ir()
+        items = si.sentence_items(ir)
+        n_items = len(items)
+        solve = {"candidates": [{"direction": "方向A", "measures": ["手立てA"]}]}
+        ok = {"q1": "written", "q2": "yes", "evidence": "手立てA", "reason": "r"}
+        x1_ok = {"conflict": "not_found", "evidence": [], "reason": "r"}
+        kw = {"facets": [{"facet": f"f{i}", "ja": [f"a{i}", f"b{i}", f"c{i}"], "en": [f"x{i}", f"y{i}", f"z{i}"]}
+                         for i in range(2)],
+              "queries": [{"target": "文献", "lang": "ja", "direction": "d", "query": "a", "aim": "m"}]}
+        src = Source(source_id="CR1", source_type="CiNii", title="t", abstract="ab")
+        seeds = {"seeds": [{"source_id": "CR1", "idea_seed": "種", "related_ir_item": "problem"}]}
+        resolve = {"candidates": [{"direction": "方向R", "used_source_ids": ["CR1"], "measures": ["手立てR"]}]}
+        ok_r = dict(ok, evidence="手立てR")
+        targets = n_items - 1  # X1 以外のすべて
+        responses = ([solve] + [ok] * 3 * targets + [x1_ok] * 3 + [kw, seeds] * targets + [resolve]
+                     + [ok_r] * 3 * targets + [x1_ok] * 3)
+        client = FakeClient(responses)
+        with tempfile.TemporaryDirectory() as d, \
+                mock.patch.object(search_resolve, "fetch_for_item", return_value=[src]):
+            res = flow.run_raw_flow(ir, client, _config(cinii_app_id="dummy"), d, "unused")
+            self.assertTrue(os.path.exists(os.path.join(d, "s2.json")))
+            self.assertFalse(os.path.exists(os.path.join(d, "ir_s3.json")))
+        self.assertEqual(client.responses, [])
+        self.assertEqual([st["step"] for st in res["steps"]], ["S1", "S2"])
+        self.assertEqual(res["steps"][1]["trigger"], "done")
+        self.assertEqual(res["steps"][1]["targets"], [it["id"] for it in items if it["id"] != "X1"])
+        self.assertEqual(res["route"], si.ROUTE_DONE)
+        self.assertTrue(res["search_when_done"])
+        # 印が同じなら，文献を使った S2 の候補を選ぶ
+        self.assertEqual(res["final"]["candidate_id"], "R1")
+        self.assertEqual(res["final"]["from"], "S2")
 
 
 class IdeaPromptTest(unittest.TestCase):

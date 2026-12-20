@@ -1,0 +1,195 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E4%BD%8E%E6%B8%9B&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - ストレス低減 3 1 4 ja json",
+  "description": "CiNii Research articles - ストレス低減 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E4%BD%8E%E6%B8%9B&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:31:22.54+09:00",
+  "opensearch:totalResults": 300,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522825130152197120",
+      "@type": "item",
+      "title": "肉用牛のヒートストレス低減法",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825130152197120"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825130152197120.json"
+      },
+      "dc:creator": [
+        "村上 重雄"
+      ],
+      "dc:publisher": "東京 : 日本畜産振興会",
+      "dc:type": "Article",
+      "prism:publicationName": "養牛の友",
+      "prism:issn": "03850897",
+      "prism:number": "387",
+      "prism:startingPage": "39",
+      "prism:endingPage": "41",
+      "prism:publicationDate": "2008-06",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "9525379"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/9525379"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I9525379"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40016077124"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/9525379"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I9525379"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390290699781331456",
+      "@type": "item",
+      "title": "対人関係の悩みについての自己開示がストレス低減に及ぼす影響",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390290699781331456"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390290699781331456.json"
+      },
+      "dc:creator": [
+        "丸山 利弥",
+        "今川 民雄"
+      ],
+      "dc:publisher": "大阪大学大学院人間科学研究科対人社会心理学研究室",
+      "dc:type": "Article",
+      "prism:publicationName": "対人社会心理学研究",
+      "prism:issn": "13462857",
+      "prism:volume": "1",
+      "prism:startingPage": "107",
+      "prism:endingPage": "118",
+      "prism:publicationDate": "2001",
+      "description": "本研究の目的は、第１に自己開示によるストレス低減のプロセスを明らかにすること、第２に個人変数による自己開示のストレス低減プロセスの差を検証することであった。結果、まず自己開示がカタルシス機能を持つことを確認した。また自己開示後に経験する他者からのフィードバックを不十分なフィードバック、心理的資源、ストレス対処のための直接的なサポートに分類し、心理的資源にストレス低減効果が認められたが直接的なサポートにはストレス低減効果が認められなかった。さらに個人差が自己開示のストレス低減効果に影響を与えていることが確かめられた。",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.18910/5113"
+        },
+        {
+          "@type": "cir:HDL",
+          "@value": "https://hdl.handle.net/11094/5113"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "5961385"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/5961385"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I5961385"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "120004839310"
+        }
+      ],
+      "dc:subject": [
+        "自己開示",
+        "ストレス低減",
+        "サポート",
+        "個人差",
+        "カタルシス",
+        "self-disclosure",
+        "stress reduction",
+        "supports",
+        "individual differences",
+        "catharsis"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/5961385"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I5961385"
+        },
+        {
+          "@id": "http://hdl.handle.net/11094/5113"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520291855944591104",
+      "@type": "item",
+      "title": "豚のストレス低減環境の検討--至適ストレスを目指して",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855944591104"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520291855944591104.json"
+      },
+      "dc:creator": [
+        "大石 仁"
+      ],
+      "dc:publisher": "東京 : 日本畜産振興会",
+      "dc:type": "Article",
+      "prism:publicationName": "養豚の友",
+      "prism:issn": "03851656",
+      "prism:number": "479",
+      "prism:startingPage": "60",
+      "prism:endingPage": "65",
+      "prism:publicationDate": "2009-02",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "9802734"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/9802734"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I9802734"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40016450713"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/9802734"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I9802734"
+        }
+      ]
+    }
+  ]
+}

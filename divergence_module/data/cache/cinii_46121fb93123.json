@@ -1,0 +1,161 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E9%A3%9F%E4%BA%8B%E3%81%A5%E3%81%8F%E3%82%8A&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 食事づくり 3 1 4 ja json",
+  "description": "CiNii Research articles - 食事づくり 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E9%A3%9F%E4%BA%8B%E3%81%A5%E3%81%8F%E3%82%8A&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:31:17.889+09:00",
+  "opensearch:totalResults": 173,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520028680765730560",
+      "@type": "item",
+      "title": "学生の食事づくり効力感が食事づくり行動に及ぼす影響について",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520028680765730560"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520028680765730560.json"
+      },
+      "dc:creator": [
+        "鎌田 久子",
+        "相川 りゑ子"
+      ],
+      "dc:publisher": "東京 : 日本健康体力栄養学会",
+      "dc:type": "Article",
+      "prism:publicationName": "日本健康体力栄養学会誌 = Japanese journal of health fitness and nutrition",
+      "prism:volume": "18",
+      "prism:number": "1",
+      "prism:startingPage": "6",
+      "prism:endingPage": "11",
+      "prism:publicationDate": "2013-12",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "034992346"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/034992346"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I034992346"
+        }
+      ],
+      "dc:subject": [
+        "Meal-making self-efficacy(食事づくり効力感)",
+        "Meal-making behavior(食事づくり行動)",
+        "Past eating experiences(食事経験)",
+        "Meal information(食情報)"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/034992346"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I034992346"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1050845763330645376",
+      "@type": "item",
+      "title": "食事づくり効力感尺度の開発の試み",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1050845763330645376"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1050845763330645376.json"
+      },
+      "dc:creator": [
+        "鎌田, 久子",
+        "相川, りゑ子"
+      ],
+      "dc:publisher": "東京 : 大妻女子大学",
+      "dc:type": "Article",
+      "prism:publicationName": "大妻女子大学家政系研究紀要",
+      "prism:issn": "1346860X",
+      "prism:volume": "48",
+      "prism:startingPage": "87",
+      "prism:endingPage": "94",
+      "prism:publicationDate": "2012-03-03",
+      "description": "type:P(論文)",
+      "dc:identifier": [
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.nii.ac.jp/1114/00001810/"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "023622628"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/023622628"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I023622628"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110009395761"
+        }
+      ],
+      "dc:subject": [
+        "食事づくり効力感",
+        "調理スキル",
+        "食事調整力",
+        "食事づくり行動",
+        "女子学生"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.nii.ac.jp/1114/00001810/"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/bib/023622628"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I023622628"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573105974049196928",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573105974049196928"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573105974049196928.json"
+      },
+      "dc:publisher": "晶文社",
+      "dc:type": "Article",
+      "prism:publicationName": "老人と生きる食事づくり",
+      "prism:publicationDate": "1989",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10004246295"
+        }
+      ]
+    }
+  ]
+}

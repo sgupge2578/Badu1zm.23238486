@@ -68,7 +68,8 @@ def run_trial(n: int) -> dict:
     error = None
     result = None
     try:
-        result = run_raw_flow(record.raw, client, config, out, CACHE_DIR)
+        # 2026-12-07 の 5 回は案 A（S1 で完了したら検索しない）で実行した。同じ条件で再現するため明示する
+        result = run_raw_flow(record.raw, client, config, out, CACHE_DIR, search_when_done=False)
     except Exception:  # noqa: BLE001
         error = traceback.format_exc()
         print(error)

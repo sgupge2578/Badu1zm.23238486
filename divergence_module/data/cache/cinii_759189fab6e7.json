@@ -1,0 +1,159 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%89%8B%E4%BD%9C%E3%82%8A&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 手作り 3 1 4 ja json",
+  "description": "CiNii Research articles - 手作り 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%89%8B%E4%BD%9C%E3%82%8A&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:32:22.436+09:00",
+  "opensearch:totalResults": 3155,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522825130478894080",
+      "@type": "item",
+      "title": "手作り一年生 私の手作りコーナー",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825130478894080"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825130478894080.json"
+      },
+      "dc:publisher": "東京 : 婦人之友社",
+      "dc:type": "Article",
+      "prism:publicationName": "婦人之友",
+      "prism:volume": "94",
+      "prism:number": "9",
+      "prism:startingPage": "97",
+      "prism:endingPage": "101",
+      "prism:publicationDate": "2000-08",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "5455466"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/5455466"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I5455466"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40003333836"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/5455466"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I5455466"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522262179858484352",
+      "@type": "item",
+      "title": "手作りの人形劇",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262179858484352"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522262179858484352.json"
+      },
+      "dc:publisher": "東京 : 福音館書店",
+      "dc:type": "Article",
+      "prism:publicationName": "母の友",
+      "prism:number": "634",
+      "prism:startingPage": "67",
+      "prism:endingPage": "71",
+      "prism:publicationDate": "2006-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "7825002"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/7825002"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I7825002"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40007144740"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/7825002"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I7825002"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520305499937690752",
+      "@type": "item",
+      "title": "手作りおもちゃ 五感に響き、働かせる手作りおもちゃ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520305499937690752"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520305499937690752.json"
+      },
+      "dc:creator": [
+        "武田 彩音"
+      ],
+      "dc:publisher": "東京 : 東京都公立保育園研究会",
+      "dc:type": "Article",
+      "prism:publicationName": "東京都公立保育園研究会の広報",
+      "prism:volume": "2025年度",
+      "prism:number": "1",
+      "prism:startingPage": "84",
+      "prism:endingPage": "86",
+      "prism:publicationDate": "2025-07",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "034290008"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/034290008"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I034290008"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/034290008"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I034290008"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4082 @@
+{
+  "mode": "raw",
+  "target_item_ids": [
+    "O1",
+    "C1",
+    "C2"
+  ],
+  "items": [
+    {
+      "item_id": "O1",
+      "keywords": {
+        "item_id": "O1",
+        "model": "gpt-5.5",
+        "ja": [
+          "生活時間",
+          "親子時間",
+          "食事づくり",
+          "栄養バランス",
+          "片付け",
+          "家事支援システム",
+          "ストレス低減",
+          "時間制約",
+          "親子コミュニケーション",
+          "夕食準備",
+          "食事の質",
+          "洗い物",
+          "調理支援システム",
+          "心理的負担",
+          "家事時間",
+          "親子関係",
+          "調理支援",
+          "健康的な食事",
+          "台所片付け",
+          "スケジューリング",
+          "メンタルロード",
+          "家事育児両立",
+          "養育行動",
+          "時短調理",
+          "食事満足度",
+          "家事負担",
+          "タスク管理",
+          "負担感",
+          "ワークライフバランス",
+          "情緒的サポート",
+          "簡便調理",
+          "家族の嗜好",
+          "家事効率化",
+          "意思決定支援",
+          "継続可能性",
+          "帰宅後ルーティン",
+          "子どもとの関わり",
+          "献立計画",
+          "献立推薦",
+          "負担軽減",
+          "スマートキッチン",
+          "ウェルビーイング",
+          "ミールプランニング",
+          "最小化",
+          "家電制御"
+        ],
+        "en": [
+          "time use",
+          "family time",
+          "meal preparation",
+          "nutritional balance",
+          "cleanup",
+          "housework support system",
+          "stress reduction",
+          "time constraints",
+          "parent-child interaction",
+          "dinner preparation",
+          "diet quality",
+          "dishwashing",
+          "cooking support system",
+          "psychological burden",
+          "household labor time",
+          "parent-child communication",
+          "cooking support",
+          "healthy meals",
+          "kitchen cleanup",
+          "scheduling",
+          "mental load",
+          "work-family balance",
+          "parenting behavior",
+          "quick cooking",
+          "meal satisfaction",
+          "housework burden",
+          "task management",
+          "perceived burden",
+          "work-life balance",
+          "emotional support",
+          "convenience cooking",
+          "family preferences",
+          "household efficiency",
+          "decision support",
+          "sustainability",
+          "after-work routine",
+          "positive parenting",
+          "meal planning",
+          "recipe recommendation",
+          "burden reduction",
+          "smart kitchen",
+          "well-being",
+          "menu planning",
+          "minimization",
+          "appliance control"
+        ],
+        "facets": [
+          {
+            "facet": "家庭の時間配分・制約",
+            "ja": [
+              "生活時間",
+              "時間制約",
+              "家事時間",
+              "家事育児両立",
+              "ワークライフバランス",
+              "帰宅後ルーティン"
+            ],
+            "en": [
+              "time use",
+              "time constraints",
+              "household labor time",
+              "work-family balance",
+              "work-life balance",
+              "after-work routine"
+            ]
+          },
+          {
+            "facet": "親子の穏やかな関わり",
+            "ja": [
+              "親子時間",
+              "親子コミュニケーション",
+              "親子関係",
+              "養育行動",
+              "情緒的サポート",
+              "子どもとの関わり"
+            ],
+            "en": [
+              "family time",
+              "parent-child interaction",
+              "parent-child communication",
+              "parenting behavior",
+              "emotional support",
+              "positive parenting"
+            ]
+          },
+          {
+            "facet": "食事づくり・調理の効率化",
+            "ja": [
+              "食事づくり",
+              "夕食準備",
+              "調理支援",
+              "時短調理",
+              "簡便調理",
+              "献立計画",
+              "ミールプランニング"
+            ],
+            "en": [
+              "meal preparation",
+              "dinner preparation",
+              "cooking support",
+              "quick cooking",
+              "convenience cooking",
+              "meal planning",
+              "menu planning"
+            ]
+          },
+          {
+            "facet": "栄養・納得感・満足度",
+            "ja": [
+              "栄養バランス",
+              "食事の質",
+              "健康的な食事",
+              "食事満足度",
+              "家族の嗜好",
+              "献立推薦"
+            ],
+            "en": [
+              "nutritional balance",
+              "diet quality",
+              "healthy meals",
+              "meal satisfaction",
+              "family preferences",
+              "recipe recommendation"
+            ]
+          },
+          {
+            "facet": "片付け・家事負担の軽減",
+            "ja": [
+              "片付け",
+              "洗い物",
+              "台所片付け",
+              "家事負担",
+              "家事効率化",
+              "負担軽減",
+              "最小化"
+            ],
+            "en": [
+              "cleanup",
+              "dishwashing",
+              "kitchen cleanup",
+              "housework burden",
+              "household efficiency",
+              "burden reduction",
+              "minimization"
+            ]
+          },
+          {
+            "facet": "支援システム・技術",
+            "ja": [
+              "家事支援システム",
+              "調理支援システム",
+              "スケジューリング",
+              "タスク管理",
+              "意思決定支援",
+              "スマートキッチン",
+              "家電制御"
+            ],
+            "en": [
+              "housework support system",
+              "cooking support system",
+              "scheduling",
+              "task management",
+              "decision support",
+              "smart kitchen",
+              "appliance control"
+            ]
+          },
+          {
+            "facet": "心理的負担・無理のなさ",
+            "ja": [
+              "ストレス低減",
+              "心理的負担",
+              "メンタルロード",
+              "負担感",
+              "継続可能性",
+              "ウェルビーイング"
+            ],
+            "en": [
+              "stress reduction",
+              "psychological burden",
+              "mental load",
+              "perceived burden",
+              "sustainability",
+              "well-being"
+            ]
+          }
+        ],
+        "queries": [
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "家政学・生活時間研究・ワークライフバランスの方向",
+            "query": "(子育て世帯 OR 共働き家庭 OR 家族) AND (生活時間 OR 時間制約 OR 家事時間 OR 家事育児両立) AND (食事づくり OR 夕食準備 OR 片付け) AND (親子時間 OR 親子コミュニケーション OR 親子関係)",
+            "aim": "限られた家庭時間の中で、食事準備・片付けと親子の関わりを両立する生活設計や時間配分の知見を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "栄養学・公衆衛生・食行動研究の方向",
+            "query": "(献立計画 OR ミールプランニング OR 献立推薦) AND (栄養バランス OR 食事の質 OR 健康的な食事) AND (食事満足度 OR 家族の嗜好 OR 納得感) AND (時短調理 OR 簡便調理 OR 調理支援)",
+            "aim": "短時間・低負担でも栄養と家族の満足を満たす献立設計、食品選択、調理方法の知見を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "HCI・生活支援情報システム・行動支援の方向",
+            "query": "(家事支援システム OR 調理支援システム OR スマートキッチン) AND (スケジューリング OR タスク管理 OR 意思決定支援) AND (食事づくり OR 献立計画 OR 片付け) AND (育児 OR 親子コミュニケーション OR 家族)",
+            "aim": "調理、片付け、育児時間を同時に扱うアプリ、推薦システム、家庭内タスク支援技術を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "心理学・家族研究・育児ストレス研究の方向",
+            "query": "(育児ストレス OR ストレス低減 OR 心理的負担 OR メンタルロード) AND (家事負担 OR 食事づくり OR 片付け) AND (親子関係 OR 親子時間 OR ポジティブ育児) AND (ワークライフバランス OR 家事育児両立)",
+            "aim": "食事づくりや片付けの負担が親子関係やストレスに与える影響、穏やかな関わりを保つ介入策を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "Home economics, time-use research, and work-family balance",
+            "query": "(\"working parents\" OR \"dual-earner families\" OR \"families with children\") AND (\"time use\" OR \"time constraints\" OR \"household labor time\" OR \"work-family balance\") AND (\"meal preparation\" OR \"dinner preparation\" OR cleanup) AND (\"family time\" OR \"parent-child interaction\" OR \"parent-child communication\")",
+            "aim": "Find studies on allocating constrained household time to balance meal preparation, cleanup, and calm parent-child interaction"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "Nutrition, public health, and food behavior",
+            "query": "(\"meal planning\" OR \"menu planning\" OR \"recipe recommendation\") AND (\"nutritional balance\" OR \"diet quality\" OR \"healthy meals\") AND (\"meal satisfaction\" OR \"family preferences\" OR acceptability) AND (\"quick cooking\" OR \"convenience cooking\" OR \"cooking support\")",
+            "aim": "Find evidence on low-effort meal planning and cooking methods that preserve nutrition, acceptability, and satisfaction"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "Human-computer interaction, ubiquitous computing, and domestic technology",
+            "query": "(\"housework support system\" OR \"cooking support system\" OR \"smart kitchen\") AND (scheduling OR \"task management\" OR \"decision support\") AND (\"meal preparation\" OR \"meal planning\" OR cleanup) AND (childcare OR \"parent-child interaction\" OR family)",
+            "aim": "Find systems that coordinate cooking, cleanup, family routines, and childcare-related time demands"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "Family psychology, parenting, and stress research",
+            "query": "(\"parenting stress\" OR \"stress reduction\" OR \"psychological burden\" OR \"mental load\") AND (\"housework burden\" OR \"meal preparation\" OR cleanup) AND (\"parent-child relationship\" OR \"family time\" OR \"positive parenting\") AND (\"work-family balance\" OR \"work-life balance\")",
+            "aim": "Find interventions and explanatory models for reducing household burden while maintaining positive parent-child relationships"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "調理家電・スマートキッチン技術の方向",
+            "query": "(調理支援システム OR スマートキッチン OR 家電制御 OR 調理家電) AND (献立計画 OR 献立推薦 OR レシピ推薦) AND (栄養バランス OR 家族の嗜好 OR 食事満足度) AND (時短調理 OR 簡便調理 OR 負担軽減)",
+            "aim": "栄養や嗜好を考慮しながら調理工程を短縮・自動化する機器、制御方法、推薦技術を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "家事タスク管理・家庭内スケジューリング技術の方向",
+            "query": "(家事支援システム OR タスク管理 OR スケジューリング OR 生活支援システム) AND (食事づくり OR 夕食準備 OR 片付け OR 洗い物) AND (育児 OR 子ども OR 親子コミュニケーション) AND (時間制約 OR 負担軽減 OR 最小化)",
+            "aim": "食事づくり、片付け、育児・親子時間を統合的に計画する家庭向け管理システムを見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "台所片付け・洗浄・後工程削減技術の方向",
+            "query": "(片付け OR 洗い物 OR 台所片付け OR 食器洗浄) AND (自動化 OR 効率化 OR 最小化 OR 負担軽減) AND (調理支援 OR 食事づくり OR 家事支援) AND (家庭 OR 子育て OR 家族)",
+            "aim": "調理後の洗い物や片付けを減らす器具、手順、システム、食器洗浄関連技術を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "Cooking appliances and smart kitchen technologies",
+            "query": "(\"cooking support system\" OR \"smart kitchen\" OR \"appliance control\" OR \"cooking appliance\") AND (\"meal planning\" OR \"menu planning\" OR \"recipe recommendation\") AND (\"nutritional balance\" OR \"family preferences\" OR \"meal satisfaction\") AND (\"quick cooking\" OR \"convenience cooking\" OR \"burden reduction\")",
+            "aim": "Find patented appliances, control methods, and recommendation technologies that shorten or automate cooking while considering nutrition and preferences"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "Household task management and domestic scheduling technologies",
+            "query": "(\"housework support system\" OR \"task management\" OR scheduling OR \"life support system\") AND (\"meal preparation\" OR \"dinner preparation\" OR cleanup OR dishwashing) AND (childcare OR child OR \"parent-child communication\") AND (\"time constraints\" OR \"burden reduction\" OR minimization)",
+            "aim": "Find home management systems that coordinate cooking, cleanup, childcare, and family interaction under time constraints"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "Kitchen cleanup, dishwashing, and post-cooking workload reduction",
+            "query": "(cleanup OR dishwashing OR \"kitchen cleanup\" OR \"dish washer\") AND (automation OR efficiency OR minimization OR \"burden reduction\") AND (\"cooking support\" OR \"meal preparation\" OR \"housework support\") AND (home OR family OR childcare)",
+            "aim": "Find technologies that reduce post-meal cleanup workload through devices, workflows, or automated systems"
+          }
+        ],
+        "related_terms": {
+          "ja": [
+            "ミールキット",
+            "食材宅配",
+            "中食",
+            "惣菜",
+            "冷凍食品",
+            "作り置き",
+            "下ごしらえ",
+            "下味冷凍",
+            "一括調理",
+            "バッチ調理",
+            "ワンポット調理",
+            "フライパン調理",
+            "電子レンジ調理",
+            "食洗機",
+            "調理ロボット",
+            "スマートスピーカー",
+            "音声入力",
+            "買い物リスト",
+            "在庫管理",
+            "冷蔵庫管理",
+            "子どもの見守り",
+            "遊びの支援",
+            "感情調整",
+            "家族ルーティン",
+            "生活導線",
+            "省力化",
+            "同時並行家事"
+          ],
+          "en": [
+            "meal kit",
+            "grocery delivery",
+            "prepared food",
+            "ready meal",
+            "frozen food",
+            "batch cooking",
+            "make-ahead meals",
+            "meal prep",
+            "mise en place",
+            "one-pot cooking",
+            "sheet-pan meal",
+            "microwave cooking",
+            "dishwasher",
+            "cooking robot",
+            "voice assistant",
+            "voice input",
+            "shopping list",
+            "pantry management",
+            "refrigerator management",
+            "child monitoring",
+            "play support",
+            "emotion regulation",
+            "family routine",
+            "home workflow",
+            "labor saving",
+            "multitasking housework"
+          ]
+        },
+        "json_tries": [
+          {
+            "started_at": "2026-12-21T01:30:35+09:00",
+            "finished_at": "2026-12-21T01:31:15+09:00",
+            "raw": "{\n  \"facets\": [\n    {\n      \"facet\": \"家庭の時間配分・制約\",\n      \"ja\": [\"生活時間\", \"時間制約\", \"家事時間\", \"家事育児両立\", \"ワークライフバランス\", \"帰宅後ルーティン\"],\n      \"en\": [\"time use\", \"time constraints\", \"household labor time\", \"work-family balance\", \"work-life balance\", \"after-work routine\"]\n    },\n    {\n      \"facet\": \"親子の穏やかな関わり\",\n      \"ja\": [\"親子時間\", \"親子コミュニケーション\", \"親子関係\", \"養育行動\", \"情緒的サポート\", \"子どもとの関わり\"],\n      \"en\": [\"family time\", \"parent-child interaction\", \"parent-child communication\", \"parenting behavior\", \"emotional support\", \"positive parenting\"]\n    },\n    {\n      \"facet\": \"食事づくり・調理の効率化\",\n      \"ja\": [\"食事づくり\", \"夕食準備\", \"調理支援\", \"時短調理\", \"簡便調理\", \"献立計画\", \"ミールプランニング\"],\n      \"en\": [\"meal preparation\", \"dinner preparation\", \"cooking support\", \"quick cooking\", \"convenience cooking\", \"meal planning\", \"menu planning\"]\n    },\n    {\n      \"facet\": \"栄養・納得感・満足度\",\n      \"ja\": [\"栄養バランス\", \"食事の質\", \"健康的な食事\", \"食事満足度\", \"家族の嗜好\", \"献立推薦\"],\n      \"en\": [\"nutritional balance\", \"diet quality\", \"healthy meals\", \"meal satisfaction\", \"family preferences\", \"recipe recommendation\"]\n    },\n    {\n      \"facet\": \"片付け・家事負担の軽減\",\n      \"ja\": [\"片付け\", \"洗い物\", \"台所片付け\", \"家事負担\", \"家事効率化\", \"負担軽減\", \"最小化\"],\n      \"en\": [\"cleanup\", \"dishwashing\", \"kitchen cleanup\", \"housework burden\", \"household efficiency\", \"burden reduction\", \"minimization\"]\n    },\n    {\n      \"facet\": \"支援システム・技術\",\n      \"ja\": [\"家事支援システム\", \"調理支援システム\", \"スケジューリング\", \"タスク管理\", \"意思決定支援\", \"スマートキッチン\", \"家電制御\"],\n      \"en\": [\"housework support system\", \"cooking support system\", \"scheduling\", \"task management\", \"decision support\", \"smart kitchen\", \"appliance control\"]\n    },\n    {\n      \"facet\": \"心理的負担・無理のなさ\",\n      \"ja\": [\"ストレス低減\", \"心理的負担\", \"メンタルロード\", \"負担感\", \"継続可能性\", \"ウェルビーイング\"],\n      \"en\": [\"stress reduction\", \"psychological burden\", \"mental load\", \"perceived burden\", \"sustainability\", \"well-being\"]\n    }\n  ],\n  \"queries\": [\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"家政学・生活時間研究・ワークライフバランスの方向\",\n      \"query\": \"(子育て世帯 OR 共働き家庭 OR 家族) AND (生活時間 OR 時間制約 OR 家事時間 OR 家事育児両立) AND (食事づくり OR 夕食準備 OR 片付け) AND (親子時間 OR 親子コミュニケーション OR 親子関係)\",\n      \"aim\": \"限られた家庭時間の中で、食事準備・片付けと親子の関わりを両立する生活設計や時間配分の知見を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"栄養学・公衆衛生・食行動研究の方向\",\n      \"query\": \"(献立計画 OR ミールプランニング OR 献立推薦) AND (栄養バランス OR 食事の質 OR 健康的な食事) AND (食事満足度 OR 家族の嗜好 OR 納得感) AND (時短調理 OR 簡便調理 OR 調理支援)\",\n      \"aim\": \"短時間・低負担でも栄養と家族の満足を満たす献立設計、食品選択、調理方法の知見を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"HCI・生活支援情報システム・行動支援の方向\",\n      \"query\": \"(家事支援システム OR 調理支援システム OR スマートキッチン) AND (スケジューリング OR タスク管理 OR 意思決定支援) AND (食事づくり OR 献立計画 OR 片付け) AND (育児 OR 親子コミュニケーション OR 家族)\",\n      \"aim\": \"調理、片付け、育児時間を同時に扱うアプリ、推薦システム、家庭内タスク支援技術を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"心理学・家族研究・育児ストレス研究の方向\",\n      \"query\": \"(育児ストレス OR ストレス低減 OR 心理的負担 OR メンタルロード) AND (家事負担 OR 食事づくり OR 片付け) AND (親子関係 OR 親子時間 OR ポジティブ育児) AND (ワークライフバランス OR 家事育児両立)\",\n      \"aim\": \"食事づくりや片付けの負担が親子関係やストレスに与える影響、穏やかな関わりを保つ介入策を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"Home economics, time-use research, and work-family balance\",\n      \"query\": \"(\\\"working parents\\\" OR \\\"dual-earner families\\\" OR \\\"families with children\\\") AND (\\\"time use\\\" OR \\\"time constraints\\\" OR \\\"household labor time\\\" OR \\\"work-family balance\\\") AND (\\\"meal preparation\\\" OR \\\"dinner preparation\\\" OR cleanup) AND (\\\"family time\\\" OR \\\"parent-child interaction\\\" OR \\\"parent-child communication\\\")\",\n      \"aim\": \"Find studies on allocating constrained household time to balance meal preparation, cleanup, and calm parent-child interaction\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"Nutrition, public health, and food behavior\",\n      \"query\": \"(\\\"meal planning\\\" OR \\\"menu planning\\\" OR \\\"recipe recommendation\\\") AND (\\\"nutritional balance\\\" OR \\\"diet quality\\\" OR \\\"healthy meals\\\") AND (\\\"meal satisfaction\\\" OR \\\"family preferences\\\" OR acceptability) AND (\\\"quick cooking\\\" OR \\\"convenience cooking\\\" OR \\\"cooking support\\\")\",\n      \"aim\": \"Find evidence on low-effort meal planning and cooking methods that preserve nutrition, acceptability, and satisfaction\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"Human-computer interaction, ubiquitous computing, and domestic technology\",\n      \"query\": \"(\\\"housework support system\\\" OR \\\"cooking support system\\\" OR \\\"smart kitchen\\\") AND (scheduling OR \\\"task management\\\" OR \\\"decision support\\\") AND (\\\"meal preparation\\\" OR \\\"meal planning\\\" OR cleanup) AND (childcare OR \\\"parent-child interaction\\\" OR family)\",\n      \"aim\": \"Find systems that coordinate cooking, cleanup, family routines, and childcare-related time demands\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"Family psychology, parenting, and stress research\",\n      \"query\": \"(\\\"parenting stress\\\" OR \\\"stress reduction\\\" OR \\\"psychological burden\\\" OR \\\"mental load\\\") AND (\\\"housework burden\\\" OR \\\"meal preparation\\\" OR cleanup) AND (\\\"parent-child relationship\\\" OR \\\"family time\\\" OR \\\"positive parenting\\\") AND (\\\"work-family balance\\\" OR \\\"work-life balance\\\")\",\n      \"aim\": \"Find interventions and explanatory models for reducing household burden while maintaining positive parent-child relationships\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"調理家電・スマートキッチン技術の方向\",\n      \"query\": \"(調理支援システム OR スマートキッチン OR 家電制御 OR 調理家電) AND (献立計画 OR 献立推薦 OR レシピ推薦) AND (栄養バランス OR 家族の嗜好 OR 食事満足度) AND (時短調理 OR 簡便調理 OR 負担軽減)\",\n      \"aim\": \"栄養や嗜好を考慮しながら調理工程を短縮・自動化する機器、制御方法、推薦技術を見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"家事タスク管理・家庭内スケジューリング技術の方向\",\n      \"query\": \"(家事支援システム OR タスク管理 OR スケジューリング OR 生活支援システム) AND (食事づくり OR 夕食準備 OR 片付け OR 洗い物) AND (育児 OR 子ども OR 親子コミュニケーション) AND (時間制約 OR 負担軽減 OR 最小化)\",\n      \"aim\": \"食事づくり、片付け、育児・親子時間を統合的に計画する家庭向け管理システムを見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"台所片付け・洗浄・後工程削減技術の方向\",\n      \"query\": \"(片付け OR 洗い物 OR 台所片付け OR 食器洗浄) AND (自動化 OR 効率化 OR 最小化 OR 負担軽減) AND (調理支援 OR 食事づくり OR 家事支援) AND (家庭 OR 子育て OR 家族)\",\n      \"aim\": \"調理後の洗い物や片付けを減らす器具、手順、システム、食器洗浄関連技術を見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"Cooking appliances and smart kitchen technologies\",\n      \"query\": \"(\\\"cooking support system\\\" OR \\\"smart kitchen\\\" OR \\\"appliance control\\\" OR \\\"cooking appliance\\\") AND (\\\"meal planning\\\" OR \\\"menu planning\\\" OR \\\"recipe recommendation\\\") AND (\\\"nutritional balance\\\" OR \\\"family preferences\\\" OR \\\"meal satisfaction\\\") AND (\\\"quick cooking\\\" OR \\\"convenience cooking\\\" OR \\\"burden reduction\\\")\",\n      \"aim\": \"Find patented appliances, control methods, and recommendation technologies that shorten or automate cooking while considering nutrition and preferences\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"Household task management and domestic scheduling technologies\",\n      \"query\": \"(\\\"housework support system\\\" OR \\\"task management\\\" OR scheduling OR \\\"life support system\\\") AND (\\\"meal preparation\\\" OR \\\"dinner preparation\\\" OR cleanup OR dishwashing) AND (childcare OR child OR \\\"parent-child communication\\\") AND (\\\"time constraints\\\" OR \\\"burden reduction\\\" OR minimization)\",\n      \"aim\": \"Find home management systems that coordinate cooking, cleanup, childcare, and family interaction under time constraints\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"Kitchen cleanup, dishwashing, and post-cooking workload reduction\",\n      \"query\": \"(cleanup OR dishwashing OR \\\"kitchen cleanup\\\" OR \\\"dish washer\\\") AND (automation OR efficiency OR minimization OR \\\"burden reduction\\\") AND (\\\"cooking support\\\" OR \\\"meal preparation\\\" OR \\\"housework support\\\") AND (home OR family OR childcare)\",\n      \"aim\": \"Find technologies that reduce post-meal cleanup workload through devices, workflows, or automated systems\"\n    }\n  ],\n  \"related_terms\": {\n    \"ja\": [\"ミールキット\", \"食材宅配\", \"中食\", \"惣菜\", \"冷凍食品\", \"作り置き\", \"下ごしらえ\", \"下味冷凍\", \"一括調理\", \"バッチ調理\", \"ワンポット調理\", \"フライパン調理\", \"電子レンジ調理\", \"食洗機\", \"調理ロボット\", \"スマートスピーカー\", \"音声入力\", \"買い物リスト\", \"在庫管理\", \"冷蔵庫管理\", \"子どもの見守り\", \"遊びの支援\", \"感情調整\", \"家族ルーティン\", \"生活導線\", \"省力化\", \"同時並行家事\"],\n    \"en\": [\"meal kit\", \"grocery delivery\", \"prepared food\", \"ready meal\", \"frozen food\", \"batch cooking\", \"make-ahead meals\", \"meal prep\", \"mise en place\", \"one-pot cooking\", \"sheet-pan meal\", \"microwave cooking\", \"dishwasher\", \"cooking robot\", \"voice assistant\", \"voice input\", \"shopping list\", \"pantry management\", \"refrigerator management\", \"child monitoring\", \"play support\", \"emotion regulation\", \"family routine\", \"home workflow\", \"labor saving\", \"multitasking housework\"]\n  }\n}",
+            "finish_reason": "stop",
+            "response_model": "gpt-5.5-2026-04-23",
+            "usage": {
+              "completion_tokens": 4166,
+              "prompt_tokens": 629,
+              "total_tokens": 4795,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 1024,
+                "rejected_prediction_tokens": 0
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cached_tokens": 0
+              }
+            },
+            "json_ok": true
+          }
+        ],
+        "started_at": "2026-12-21T01:30:35+09:00",
+        "finished_at": "2026-12-21T01:31:15+09:00"
+      },
+      "cinii_options": {
+        "num_queries": 7,
+        "per_query_count": 3,
+        "max_sources": 21
+      },
+      "sources": [
+        {
+          "source_id": "CIR1390303620065907968",
+          "source_type": "CiNii",
+          "title": "オンライン面会におけるNICU・GCU児とその親に対するボンディング形成に向けての看護実践",
+          "abstract": "<p>本研究は、オンライン面会中にNICU・GCU児とその親に対してボンディング形成に向けて行っている看護実践を明らかにすることを目的とした。看護者７名に対して、半構造化面接にてデータを収集し、質的帰納的に分析を行った。その結果、【NICU・GCUの外にいる親からの信頼の獲得】、【画面上の親子双方の反応への積極的な関心と共感】、【ライブ通信における早産児のサインへの意味づけ】、【画面を通した親子時間の創造】、【家族中心のオンライン面会】、【NICU・GCU退院後の家庭生活のイメージ化への促進】の６テーマに集約された。視聴覚情報のみでコミュニケーションを図るオンライン面会において、看護者は非言語的コミュニケーションも駆使して親の思いに共感し信頼を得ていた。そして、親子双方に関心を寄せ、早産児のサインを意味づけることで親の肯定的理解や退院後の生活イメージを促し、見守りのもと親子時間を創造していた。\n</p>",
+          "keywords": "オンラインシステム;新生児ICU;ボンディング",
+          "url": "https://cir.nii.ac.jp/crid/1390303620065907968"
+        },
+        {
+          "source_id": "CIR1520028680765730560",
+          "source_type": "CiNii",
+          "title": "学生の食事づくり効力感が食事づくり行動に及ぼす影響について",
+          "abstract": "",
+          "keywords": "Meal-making self-efficacy(食事づくり効力感);Meal-making behavior(食事づくり行動);Past eating experiences(食事経験);Meal information(食情報)",
+          "url": "https://cir.nii.ac.jp/crid/1520028680765730560"
+        },
+        {
+          "source_id": "CIR1050845763330645376",
+          "source_type": "CiNii",
+          "title": "食事づくり効力感尺度の開発の試み",
+          "abstract": "type:P(論文)",
+          "keywords": "食事づくり効力感;調理スキル;食事調整力;食事づくり行動;女子学生",
+          "url": "https://cir.nii.ac.jp/crid/1050845763330645376"
+        },
+        {
+          "source_id": "CIR1050001338853131264",
+          "source_type": "CiNii",
+          "title": "食育と栄養バランスに配慮した食生活 : 食生活調査、2009 年、2010 年と2016 年の比較",
+          "abstract": "",
+          "keywords": "食育;栄養バランス;食生活;摂取頻度;栄養素等摂取量",
+          "url": "https://cir.nii.ac.jp/crid/1050001338853131264"
+        },
+        {
+          "source_id": "CIR1520572358535741952",
+          "source_type": "CiNii",
+          "title": "大学生の生活習慣・経済状況・身体状況と栄養バランスとの関連--標準モデル栄養バランス表ソフトを用いた分析",
+          "abstract": "",
+          "keywords": "大学生;栄養バランス;標準モデル栄養バランス表;生活習慣;経済状況;身体状況",
+          "url": "https://cir.nii.ac.jp/crid/1520572358535741952"
+        },
+        {
+          "source_id": "CIR1523388079757890432",
+          "source_type": "CiNii",
+          "title": "「栄養バランスのよい食べ方」を知っていますか",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1523388079757890432"
+        },
+        {
+          "source_id": "CIR1520858286683536768",
+          "source_type": "CiNii",
+          "title": "失敗しない実家の片付け(1)こんどこそ実家を片付ける!",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520858286683536768"
+        },
+        {
+          "source_id": "CIR1520013939075816448",
+          "source_type": "CiNii",
+          "title": "失敗しない実家の片付け(2)いざ実践! 片付けは準備が8割",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520013939075816448"
+        },
+        {
+          "source_id": "CIR1520578603924096384",
+          "source_type": "CiNii",
+          "title": "片付けられない親は、なぜ片付けられないか",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520578603924096384"
+        },
+        {
+          "source_id": "CIR1522825130152197120",
+          "source_type": "CiNii",
+          "title": "肉用牛のヒートストレス低減法",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1522825130152197120"
+        },
+        {
+          "source_id": "CIR1390290699781331456",
+          "source_type": "CiNii",
+          "title": "対人関係の悩みについての自己開示がストレス低減に及ぼす影響",
+          "abstract": "本研究の目的は、第１に自己開示によるストレス低減のプロセスを明らかにすること、第２に個人変数による自己開示のストレス低減プロセスの差を検証することであった。結果、まず自己開示がカタルシス機能を持つことを確認した。また自己開示後に経験する他者からのフィードバックを不十分なフィードバック、心理的資源、ストレス対処のための直接的なサポートに分類し、心理的資源にストレス低減効果が認められたが直接的なサポートにはストレス低減効果が認められなかった。さらに個人差が自己開示のストレス低減効果に影響を与えていることが確かめられた。",
+          "keywords": "自己開示;ストレス低減;サポート;個人差;カタルシス;self-disclosure;stress reduction;supports;individual differences;catharsis",
+          "url": "https://cir.nii.ac.jp/crid/1390290699781331456"
+        },
+        {
+          "source_id": "CIR1520291855944591104",
+          "source_type": "CiNii",
+          "title": "豚のストレス低減環境の検討--至適ストレスを目指して",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520291855944591104"
+        }
+      ],
+      "seeds": [
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1390303620065907968",
+          "source_title": "オンライン面会におけるNICU・GCU児とその親に対するボンディング形成に向けての看護実践",
+          "source_type": "CiNii",
+          "idea_seed": "オンライン面会で親子双方の反応に関心を向け、子どものサインを意味づけて関わりを促す考え方を、夕食準備中の短い親子時間に応用する。調理の合間でも子どもの様子に気づき、会話や小さな共同作業につなげる支援が考えられる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520028680765730560",
+          "source_title": "学生の食事づくり効力感が食事づくり行動に及ぼす影響について",
+          "source_type": "CiNii",
+          "idea_seed": "食事づくりへの自信が行動に関わるという視点から、限られた時間でも達成しやすい献立や調理手順を提示し、作れた実感を積み重ねる支援を考えられる。時短だけでなく「自分で納得して作れた」という感覚も支える。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1050845763330645376",
+          "source_title": "食事づくり効力感尺度の開発の試み",
+          "source_type": "CiNii",
+          "idea_seed": "調理スキルだけでなく、食事を調整する力も捉える考え方を、利用者ごとの支援設計に転用できる。得意な工程や不足しがちな栄養要素に合わせて提案を変えれば、負担を増やさず食事への納得感を保ちやすい。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1050001338853131264",
+          "source_title": "食育と栄養バランスに配慮した食生活 : 食生活調査、2009 年、2010 年と2016 年の比較",
+          "source_type": "CiNii",
+          "idea_seed": "複数時点の食生活を比較する視点を応用し、個々の夕食だけでなく数日単位で栄養の偏りを見える化する仕組みが考えられる。毎食を完璧に作る負担を抑えながら、全体としての栄養バランスへの納得感を支える。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520572358535741952",
+          "source_title": "大学生の生活習慣・経済状況・身体状況と栄養バランスとの関連--標準モデル栄養バランス表ソフトを用いた分析",
+          "source_type": "CiNii",
+          "idea_seed": "栄養バランスを食事モデルで可視化する考え方を使い、献立候補を栄養面から簡潔に比較できるようにする。忙しい夕方の選択を助け、手軽さと健康面の納得感を両立させる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1523388079757890432",
+          "source_title": "「栄養バランスのよい食べ方」を知っていますか",
+          "source_type": "CiNii",
+          "idea_seed": "栄養バランスのよい食べ方を、専門知識がなくても使える簡単な選択ルールに置き換える発想が有効である。食材や総菜を組み合わせる場合も、何を補えばよいかが分かれば、手作りへのこだわりと時間制約の折り合いをつけやすい。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520858286683536768",
+          "source_title": "失敗しない実家の片付け(1)こんどこそ実家を片付ける!",
+          "source_type": "CiNii",
+          "idea_seed": "片付けを始める前に対象や優先順位を決める発想を、夕食後の台所にも応用する。片付ける範囲を「翌朝困らない最低限」などに絞り、調理前に道具や置き場所を整えておけば、後片付けの負担を抑えられる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520013939075816448",
+          "source_title": "失敗しない実家の片付け(2)いざ実践! 片付けは準備が8割",
+          "source_type": "CiNii",
+          "idea_seed": "片付けは準備段階が重要という視点から、調理前に洗い物の置き場や作業後の動線を決めておく支援が考えられる。調理中に片付けを少しずつ進められるようにし、食後に残る作業を減らす。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520578603924096384",
+          "source_title": "片付けられない親は、なぜ片付けられないか",
+          "source_type": "CiNii",
+          "idea_seed": "片付けにくさを本人の意欲だけの問題とせず、物の量や収納、時間などの障壁に分けて捉える視点を活用できる。各家庭の台所環境や帰宅後の流れに合わせて、無理なく続く片付け手順を提案する。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1522825130152197120",
+          "source_title": "肉用牛のヒートストレス低減法",
+          "source_type": "CiNii",
+          "idea_seed": "ストレスを本人の努力だけで抑えるのではなく、負荷が生まれる環境条件に着目する考え方を、夕方の家事設計に転用できる。作業場所や手順、同時に進めるタスクを調整し、親子で過ごす時間を圧迫する環境的な負担を減らす。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1390290699781331456",
+          "source_title": "対人関係の悩みについての自己開示がストレス低減に及ぼす影響",
+          "source_type": "CiNii",
+          "idea_seed": "自己開示の後に得られる心理的資源がストレス低減に関わるという知見から、家事の分担や疲れを夫婦で振り返り、互いの状況を理解する機会を支援に組み込める。具体的な作業代行だけでなく、気持ちを受け止めてもらえる関係を育てることも負担感の軽減につながりうる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "value",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520291855944591104",
+          "source_title": "豚のストレス低減環境の検討--至適ストレスを目指して",
+          "source_type": "CiNii",
+          "idea_seed": "ストレスを生む環境条件を調整する発想を、帰宅後の家庭環境に応用する。夕食準備中の刺激や作業の中断、タスクの重なりを減らし、親子が落ち着いて過ごせる流れを設計するアイデアにつながる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "O1"
+        }
+      ]
+    },
+    {
+      "item_id": "C1",
+      "keywords": {
+        "item_id": "C1",
+        "model": "gpt-5.5",
+        "ja": [
+          "手作り",
+          "栄養バランス",
+          "時間制約",
+          "子ども送迎",
+          "時短調理",
+          "片付け負担",
+          "納得感",
+          "自動調理",
+          "家庭料理",
+          "栄養管理",
+          "時間不足",
+          "保育園送迎",
+          "献立支援",
+          "食器洗浄",
+          "満足度",
+          "スマートキッチン",
+          "家庭調理",
+          "健康的食事",
+          "仕事後",
+          "学童送迎",
+          "下ごしらえ支援",
+          "洗い物削減",
+          "知覚価値",
+          "ミールキット",
+          "内食",
+          "食事品質",
+          "共働き世帯",
+          "育児スケジュール",
+          "調理支援",
+          "キッチン清掃",
+          "食の安心感",
+          "食材配送",
+          "家庭の食事",
+          "食生活改善",
+          "働く親",
+          "移動負担",
+          "ミールプランニング",
+          "後片付け支援",
+          "利用意向",
+          "レシピ推薦"
+        ],
+        "en": [
+          "home cooking",
+          "nutritional balance",
+          "time constraints",
+          "child pickup",
+          "quick cooking",
+          "cleanup burden",
+          "acceptability",
+          "automated cooking",
+          "homemade meals",
+          "nutrition management",
+          "time scarcity",
+          "childcare pickup",
+          "meal planning",
+          "dishwashing",
+          "satisfaction",
+          "smart kitchen",
+          "scratch cooking",
+          "healthy eating",
+          "after work",
+          "school pickup",
+          "prep assistance",
+          "washing-up reduction",
+          "perceived value",
+          "meal kits",
+          "home-prepared meals",
+          "diet quality",
+          "dual-earner households",
+          "caregiving schedule",
+          "cooking assistance",
+          "kitchen cleaning",
+          "food trust",
+          "grocery delivery",
+          "family meals",
+          "dietary improvement",
+          "working parents",
+          "transportation burden",
+          "meal preparation efficiency",
+          "post-meal cleanup support",
+          "intention to use",
+          "recipe recommendation"
+        ],
+        "facets": [
+          {
+            "facet": "手作り・家庭調理の価値",
+            "ja": [
+              "手作り",
+              "家庭料理",
+              "家庭調理",
+              "内食",
+              "家庭の食事"
+            ],
+            "en": [
+              "home cooking",
+              "homemade meals",
+              "scratch cooking",
+              "home-prepared meals",
+              "family meals"
+            ]
+          },
+          {
+            "facet": "栄養・健康への納得感",
+            "ja": [
+              "栄養バランス",
+              "栄養管理",
+              "健康的食事",
+              "食事品質",
+              "食生活改善"
+            ],
+            "en": [
+              "nutritional balance",
+              "nutrition management",
+              "healthy eating",
+              "diet quality",
+              "dietary improvement"
+            ]
+          },
+          {
+            "facet": "時間制約・仕事後の負担",
+            "ja": [
+              "時間制約",
+              "時間不足",
+              "仕事後",
+              "共働き世帯",
+              "働く親"
+            ],
+            "en": [
+              "time constraints",
+              "time scarcity",
+              "after work",
+              "dual-earner households",
+              "working parents"
+            ]
+          },
+          {
+            "facet": "送迎・育児スケジュール",
+            "ja": [
+              "子ども送迎",
+              "保育園送迎",
+              "学童送迎",
+              "育児スケジュール",
+              "移動負担"
+            ],
+            "en": [
+              "child pickup",
+              "childcare pickup",
+              "school pickup",
+              "caregiving schedule",
+              "transportation burden"
+            ]
+          },
+          {
+            "facet": "調理効率化・献立支援",
+            "ja": [
+              "時短調理",
+              "献立支援",
+              "下ごしらえ支援",
+              "調理支援",
+              "ミールプランニング"
+            ],
+            "en": [
+              "quick cooking",
+              "meal planning",
+              "prep assistance",
+              "cooking assistance",
+              "meal preparation efficiency"
+            ]
+          },
+          {
+            "facet": "片付け・洗浄負担軽減",
+            "ja": [
+              "片付け負担",
+              "食器洗浄",
+              "洗い物削減",
+              "キッチン清掃",
+              "後片付け支援"
+            ],
+            "en": [
+              "cleanup burden",
+              "dishwashing",
+              "washing-up reduction",
+              "kitchen cleaning",
+              "post-meal cleanup support"
+            ]
+          },
+          {
+            "facet": "受容性・満足感",
+            "ja": [
+              "納得感",
+              "満足度",
+              "知覚価値",
+              "食の安心感",
+              "利用意向"
+            ],
+            "en": [
+              "acceptability",
+              "satisfaction",
+              "perceived value",
+              "food trust",
+              "intention to use"
+            ]
+          },
+          {
+            "facet": "支援技術・サービス",
+            "ja": [
+              "自動調理",
+              "スマートキッチン",
+              "ミールキット",
+              "食材配送",
+              "レシピ推薦"
+            ],
+            "en": [
+              "automated cooking",
+              "smart kitchen",
+              "meal kits",
+              "grocery delivery",
+              "recipe recommendation"
+            ]
+          }
+        ],
+        "queries": [
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "家政学・栄養学・食行動研究の方向",
+            "query": "((手作り OR 家庭料理 OR 家庭調理 OR 内食) AND (栄養バランス OR 栄養管理 OR 健康的食事 OR 食事品質) AND (時間制約 OR 時間不足 OR 仕事後 OR 働く親 OR 共働き世帯) AND (献立支援 OR ミールプランニング OR 時短調理 OR 調理支援))",
+            "aim": "働く親が手作り感と栄養品質を保ちながら夕食準備を効率化する研究や介入策を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "HCI・サービスデザイン・ワークライフバランス研究の方向",
+            "query": "((働く親 OR 共働き世帯) AND (子ども送迎 OR 保育園送迎 OR 学童送迎 OR 育児スケジュール OR 移動負担) AND (調理支援 OR 献立支援 OR レシピ推薦 OR 食材配送) AND (時間制約 OR 時間不足) AND (満足度 OR 納得感 OR 利用意向))",
+            "aim": "送迎を含む仕事後の生活動線に合わせた食事準備支援サービスや意思決定支援を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "調理科学・食品工学・家事労働軽減研究の方向",
+            "query": "((家庭料理 OR 家庭調理 OR 家庭の食事) AND (時短調理 OR 下ごしらえ支援 OR 調理支援 OR ミールプランニング) AND (片付け負担 OR 食器洗浄 OR 洗い物削減 OR 後片付け支援) AND (栄養バランス OR 健康的食事 OR 食事品質))",
+            "aim": "調理時間だけでなく後片付けまで含めて家事負担を減らす調理方法・プロセス改善を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "nutrition, family studies, and food behavior",
+            "query": "((\"home cooking\" OR \"homemade meals\" OR \"scratch cooking\" OR \"home-prepared meals\") AND (\"nutritional balance\" OR \"nutrition management\" OR \"healthy eating\" OR \"diet quality\") AND (\"time constraints\" OR \"time scarcity\" OR \"after work\" OR \"working parents\" OR \"dual-earner households\") AND (\"meal planning\" OR \"quick cooking\" OR \"cooking assistance\" OR \"meal preparation efficiency\"))",
+            "aim": "Find studies on maintaining homemade meal value and diet quality under parental time scarcity"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "human-computer interaction, service design, and work-life balance",
+            "query": "((\"working parents\" OR \"dual-earner households\") AND (\"child pickup\" OR \"childcare pickup\" OR \"school pickup\" OR \"caregiving schedule\" OR \"transportation burden\") AND (\"meal planning\" OR \"recipe recommendation\" OR \"grocery delivery\" OR \"cooking assistance\") AND (\"time constraints\" OR \"time scarcity\") AND (acceptability OR satisfaction OR \"perceived value\" OR \"intention to use\"))",
+            "aim": "Find digital or service-based solutions that fit meal preparation around childcare pickup and after-work routines"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "food engineering, cooking science, and household labor reduction",
+            "query": "((\"home cooking\" OR \"home-prepared meals\" OR \"family meals\") AND (\"quick cooking\" OR \"prep assistance\" OR \"meal preparation efficiency\" OR \"cooking assistance\") AND (\"cleanup burden\" OR dishwashing OR \"washing-up reduction\" OR \"post-meal cleanup support\") AND (\"nutritional balance\" OR \"healthy eating\" OR \"diet quality\"))",
+            "aim": "Find preparation and cleanup process innovations that reduce total household meal workload while preserving nutrition"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "スマートキッチン・調理家電の技術分野",
+            "query": "((自動調理 OR スマートキッチン OR 調理支援 OR 献立支援 OR レシピ推薦) AND (手作り OR 家庭料理 OR 家庭調理 OR 内食) AND (栄養管理 OR 栄養バランス OR 健康的食事) AND (時間制約 OR 時間不足 OR 時短調理) AND (片付け負担 OR 食器洗浄 OR 洗い物削減 OR 後片付け支援))",
+            "aim": "栄養管理、調理自動化、後片付け軽減を統合するキッチン機器・システムの特許を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "ミールキット・食材配送・献立推薦サービスの技術分野",
+            "query": "((ミールキット OR 食材配送 OR 献立支援 OR レシピ推薦) AND (栄養管理 OR 栄養バランス OR 食事品質) AND (働く親 OR 共働き世帯 OR 時間制約 OR 時間不足) AND (子ども送迎 OR 育児スケジュール OR 移動負担) AND (納得感 OR 満足度 OR 食の安心感))",
+            "aim": "送迎などの予定制約を考慮して栄養性と家庭調理感を両立する食材提供・推薦システムの特許を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "家事支援システム・生活スケジューリングの技術分野",
+            "query": "((育児スケジュール OR 子ども送迎 OR 移動負担) AND (ミールプランニング OR 献立支援 OR 調理支援) AND (時間制約 OR 時間不足 OR 仕事後) AND (食器洗浄 OR キッチン清掃 OR 後片付け支援) AND (スマートキッチン OR 自動調理 OR 食材配送))",
+            "aim": "送迎、調理、片付けを一連のタスクとして最適化する生活支援システムの特許を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "smart kitchen and cooking appliance technologies",
+            "query": "((\"automated cooking\" OR \"smart kitchen\" OR \"cooking assistance\" OR \"meal planning\" OR \"recipe recommendation\") AND (\"home cooking\" OR \"homemade meals\" OR \"home-prepared meals\") AND (\"nutrition management\" OR \"nutritional balance\" OR \"healthy eating\") AND (\"time constraints\" OR \"time scarcity\" OR \"quick cooking\") AND (\"cleanup burden\" OR dishwashing OR \"washing-up reduction\" OR \"post-meal cleanup support\"))",
+            "aim": "Find patents for kitchen appliances or systems combining nutrition control, home-style cooking, time saving, and cleanup reduction"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "meal kit, grocery delivery, and recipe recommendation technologies",
+            "query": "((\"meal kits\" OR \"grocery delivery\" OR \"meal planning\" OR \"recipe recommendation\") AND (\"nutrition management\" OR \"nutritional balance\" OR \"diet quality\") AND (\"working parents\" OR \"dual-earner households\" OR \"time constraints\" OR \"time scarcity\") AND (\"child pickup\" OR \"childcare pickup\" OR \"caregiving schedule\" OR \"transportation burden\") AND (acceptability OR satisfaction OR \"food trust\"))",
+            "aim": "Find patents for meal provision or recommendation systems that account for family schedules and nutrition requirements"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "household task support and life scheduling technologies",
+            "query": "((\"caregiving schedule\" OR \"child pickup\" OR \"transportation burden\") AND (\"meal planning\" OR \"cooking assistance\" OR \"meal preparation efficiency\") AND (\"time constraints\" OR \"time scarcity\" OR \"after work\") AND (dishwashing OR \"kitchen cleaning\" OR \"post-meal cleanup support\") AND (\"smart kitchen\" OR \"automated cooking\" OR \"grocery delivery\"))",
+            "aim": "Find patents that optimize the sequence of pickup, cooking, and cleanup as connected household tasks"
+          }
+        ],
+        "related_terms": {
+          "ja": [
+            "家事シェア",
+            "親子調理",
+            "冷凍ストック",
+            "作り置き",
+            "中食活用",
+            "惣菜アレンジ",
+            "半調理品",
+            "食育",
+            "フードリテラシー",
+            "家事代行",
+            "買い物代行",
+            "献立テンプレート"
+          ],
+          "en": [
+            "household labor sharing",
+            "parent-child cooking",
+            "freezer inventory",
+            "batch cooking",
+            "ready-to-eat meal adaptation",
+            "semi-prepared foods",
+            "food education",
+            "food literacy",
+            "domestic outsourcing",
+            "grocery shopping service",
+            "menu templates",
+            "family routine design"
+          ]
+        },
+        "json_tries": [
+          {
+            "started_at": "2026-12-21T01:31:36+09:00",
+            "finished_at": "2026-12-21T01:32:22+09:00",
+            "raw": "{\n  \"facets\": [\n    {\n      \"facet\": \"手作り・家庭調理の価値\",\n      \"ja\": [\"手作り\", \"家庭料理\", \"家庭調理\", \"内食\", \"家庭の食事\"],\n      \"en\": [\"home cooking\", \"homemade meals\", \"scratch cooking\", \"home-prepared meals\", \"family meals\"]\n    },\n    {\n      \"facet\": \"栄養・健康への納得感\",\n      \"ja\": [\"栄養バランス\", \"栄養管理\", \"健康的食事\", \"食事品質\", \"食生活改善\"],\n      \"en\": [\"nutritional balance\", \"nutrition management\", \"healthy eating\", \"diet quality\", \"dietary improvement\"]\n    },\n    {\n      \"facet\": \"時間制約・仕事後の負担\",\n      \"ja\": [\"時間制約\", \"時間不足\", \"仕事後\", \"共働き世帯\", \"働く親\"],\n      \"en\": [\"time constraints\", \"time scarcity\", \"after work\", \"dual-earner households\", \"working parents\"]\n    },\n    {\n      \"facet\": \"送迎・育児スケジュール\",\n      \"ja\": [\"子ども送迎\", \"保育園送迎\", \"学童送迎\", \"育児スケジュール\", \"移動負担\"],\n      \"en\": [\"child pickup\", \"childcare pickup\", \"school pickup\", \"caregiving schedule\", \"transportation burden\"]\n    },\n    {\n      \"facet\": \"調理効率化・献立支援\",\n      \"ja\": [\"時短調理\", \"献立支援\", \"下ごしらえ支援\", \"調理支援\", \"ミールプランニング\"],\n      \"en\": [\"quick cooking\", \"meal planning\", \"prep assistance\", \"cooking assistance\", \"meal preparation efficiency\"]\n    },\n    {\n      \"facet\": \"片付け・洗浄負担軽減\",\n      \"ja\": [\"片付け負担\", \"食器洗浄\", \"洗い物削減\", \"キッチン清掃\", \"後片付け支援\"],\n      \"en\": [\"cleanup burden\", \"dishwashing\", \"washing-up reduction\", \"kitchen cleaning\", \"post-meal cleanup support\"]\n    },\n    {\n      \"facet\": \"受容性・満足感\",\n      \"ja\": [\"納得感\", \"満足度\", \"知覚価値\", \"食の安心感\", \"利用意向\"],\n      \"en\": [\"acceptability\", \"satisfaction\", \"perceived value\", \"food trust\", \"intention to use\"]\n    },\n    {\n      \"facet\": \"支援技術・サービス\",\n      \"ja\": [\"自動調理\", \"スマートキッチン\", \"ミールキット\", \"食材配送\", \"レシピ推薦\"],\n      \"en\": [\"automated cooking\", \"smart kitchen\", \"meal kits\", \"grocery delivery\", \"recipe recommendation\"]\n    }\n  ],\n  \"queries\": [\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"家政学・栄養学・食行動研究の方向\",\n      \"query\": \"((手作り OR 家庭料理 OR 家庭調理 OR 内食) AND (栄養バランス OR 栄養管理 OR 健康的食事 OR 食事品質) AND (時間制約 OR 時間不足 OR 仕事後 OR 働く親 OR 共働き世帯) AND (献立支援 OR ミールプランニング OR 時短調理 OR 調理支援))\",\n      \"aim\": \"働く親が手作り感と栄養品質を保ちながら夕食準備を効率化する研究や介入策を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"HCI・サービスデザイン・ワークライフバランス研究の方向\",\n      \"query\": \"((働く親 OR 共働き世帯) AND (子ども送迎 OR 保育園送迎 OR 学童送迎 OR 育児スケジュール OR 移動負担) AND (調理支援 OR 献立支援 OR レシピ推薦 OR 食材配送) AND (時間制約 OR 時間不足) AND (満足度 OR 納得感 OR 利用意向))\",\n      \"aim\": \"送迎を含む仕事後の生活動線に合わせた食事準備支援サービスや意思決定支援を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"調理科学・食品工学・家事労働軽減研究の方向\",\n      \"query\": \"((家庭料理 OR 家庭調理 OR 家庭の食事) AND (時短調理 OR 下ごしらえ支援 OR 調理支援 OR ミールプランニング) AND (片付け負担 OR 食器洗浄 OR 洗い物削減 OR 後片付け支援) AND (栄養バランス OR 健康的食事 OR 食事品質))\",\n      \"aim\": \"調理時間だけでなく後片付けまで含めて家事負担を減らす調理方法・プロセス改善を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"nutrition, family studies, and food behavior\",\n      \"query\": \"((\\\"home cooking\\\" OR \\\"homemade meals\\\" OR \\\"scratch cooking\\\" OR \\\"home-prepared meals\\\") AND (\\\"nutritional balance\\\" OR \\\"nutrition management\\\" OR \\\"healthy eating\\\" OR \\\"diet quality\\\") AND (\\\"time constraints\\\" OR \\\"time scarcity\\\" OR \\\"after work\\\" OR \\\"working parents\\\" OR \\\"dual-earner households\\\") AND (\\\"meal planning\\\" OR \\\"quick cooking\\\" OR \\\"cooking assistance\\\" OR \\\"meal preparation efficiency\\\"))\",\n      \"aim\": \"Find studies on maintaining homemade meal value and diet quality under parental time scarcity\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"human-computer interaction, service design, and work-life balance\",\n      \"query\": \"((\\\"working parents\\\" OR \\\"dual-earner households\\\") AND (\\\"child pickup\\\" OR \\\"childcare pickup\\\" OR \\\"school pickup\\\" OR \\\"caregiving schedule\\\" OR \\\"transportation burden\\\") AND (\\\"meal planning\\\" OR \\\"recipe recommendation\\\" OR \\\"grocery delivery\\\" OR \\\"cooking assistance\\\") AND (\\\"time constraints\\\" OR \\\"time scarcity\\\") AND (acceptability OR satisfaction OR \\\"perceived value\\\" OR \\\"intention to use\\\"))\",\n      \"aim\": \"Find digital or service-based solutions that fit meal preparation around childcare pickup and after-work routines\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"food engineering, cooking science, and household labor reduction\",\n      \"query\": \"((\\\"home cooking\\\" OR \\\"home-prepared meals\\\" OR \\\"family meals\\\") AND (\\\"quick cooking\\\" OR \\\"prep assistance\\\" OR \\\"meal preparation efficiency\\\" OR \\\"cooking assistance\\\") AND (\\\"cleanup burden\\\" OR dishwashing OR \\\"washing-up reduction\\\" OR \\\"post-meal cleanup support\\\") AND (\\\"nutritional balance\\\" OR \\\"healthy eating\\\" OR \\\"diet quality\\\"))\",\n      \"aim\": \"Find preparation and cleanup process innovations that reduce total household meal workload while preserving nutrition\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"スマートキッチン・調理家電の技術分野\",\n      \"query\": \"((自動調理 OR スマートキッチン OR 調理支援 OR 献立支援 OR レシピ推薦) AND (手作り OR 家庭料理 OR 家庭調理 OR 内食) AND (栄養管理 OR 栄養バランス OR 健康的食事) AND (時間制約 OR 時間不足 OR 時短調理) AND (片付け負担 OR 食器洗浄 OR 洗い物削減 OR 後片付け支援))\",\n      \"aim\": \"栄養管理、調理自動化、後片付け軽減を統合するキッチン機器・システムの特許を見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"ミールキット・食材配送・献立推薦サービスの技術分野\",\n      \"query\": \"((ミールキット OR 食材配送 OR 献立支援 OR レシピ推薦) AND (栄養管理 OR 栄養バランス OR 食事品質) AND (働く親 OR 共働き世帯 OR 時間制約 OR 時間不足) AND (子ども送迎 OR 育児スケジュール OR 移動負担) AND (納得感 OR 満足度 OR 食の安心感))\",\n      \"aim\": \"送迎などの予定制約を考慮して栄養性と家庭調理感を両立する食材提供・推薦システムの特許を見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"家事支援システム・生活スケジューリングの技術分野\",\n      \"query\": \"((育児スケジュール OR 子ども送迎 OR 移動負担) AND (ミールプランニング OR 献立支援 OR 調理支援) AND (時間制約 OR 時間不足 OR 仕事後) AND (食器洗浄 OR キッチン清掃 OR 後片付け支援) AND (スマートキッチン OR 自動調理 OR 食材配送))\",\n      \"aim\": \"送迎、調理、片付けを一連のタスクとして最適化する生活支援システムの特許を見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"smart kitchen and cooking appliance technologies\",\n      \"query\": \"((\\\"automated cooking\\\" OR \\\"smart kitchen\\\" OR \\\"cooking assistance\\\" OR \\\"meal planning\\\" OR \\\"recipe recommendation\\\") AND (\\\"home cooking\\\" OR \\\"homemade meals\\\" OR \\\"home-prepared meals\\\") AND (\\\"nutrition management\\\" OR \\\"nutritional balance\\\" OR \\\"healthy eating\\\") AND (\\\"time constraints\\\" OR \\\"time scarcity\\\" OR \\\"quick cooking\\\") AND (\\\"cleanup burden\\\" OR dishwashing OR \\\"washing-up reduction\\\" OR \\\"post-meal cleanup support\\\"))\",\n      \"aim\": \"Find patents for kitchen appliances or systems combining nutrition control, home-style cooking, time saving, and cleanup reduction\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"meal kit, grocery delivery, and recipe recommendation technologies\",\n      \"query\": \"((\\\"meal kits\\\" OR \\\"grocery delivery\\\" OR \\\"meal planning\\\" OR \\\"recipe recommendation\\\") AND (\\\"nutrition management\\\" OR \\\"nutritional balance\\\" OR \\\"diet quality\\\") AND (\\\"working parents\\\" OR \\\"dual-earner households\\\" OR \\\"time constraints\\\" OR \\\"time scarcity\\\") AND (\\\"child pickup\\\" OR \\\"childcare pickup\\\" OR \\\"caregiving schedule\\\" OR \\\"transportation burden\\\") AND (acceptability OR satisfaction OR \\\"food trust\\\"))\",\n      \"aim\": \"Find patents for meal provision or recommendation systems that account for family schedules and nutrition requirements\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"household task support and life scheduling technologies\",\n      \"query\": \"((\\\"caregiving schedule\\\" OR \\\"child pickup\\\" OR \\\"transportation burden\\\") AND (\\\"meal planning\\\" OR \\\"cooking assistance\\\" OR \\\"meal preparation efficiency\\\") AND (\\\"time constraints\\\" OR \\\"time scarcity\\\" OR \\\"after work\\\") AND (dishwashing OR \\\"kitchen cleaning\\\" OR \\\"post-meal cleanup support\\\") AND (\\\"smart kitchen\\\" OR \\\"automated cooking\\\" OR \\\"grocery delivery\\\"))\",\n      \"aim\": \"Find patents that optimize the sequence of pickup, cooking, and cleanup as connected household tasks\"\n    }\n  ],\n  \"related_terms\": {\n    \"ja\": [\"家事シェア\", \"親子調理\", \"冷凍ストック\", \"作り置き\", \"中食活用\", \"惣菜アレンジ\", \"半調理品\", \"食育\", \"フードリテラシー\", \"家事代行\", \"買い物代行\", \"献立テンプレート\"],\n    \"en\": [\"household labor sharing\", \"parent-child cooking\", \"freezer inventory\", \"batch cooking\", \"ready-to-eat meal adaptation\", \"semi-prepared foods\", \"food education\", \"food literacy\", \"domestic outsourcing\", \"grocery shopping service\", \"menu templates\", \"family routine design\"]\n  }\n}",
+            "finish_reason": "stop",
+            "response_model": "gpt-5.5-2026-04-23",
+            "usage": {
+              "completion_tokens": 4890,
+              "prompt_tokens": 590,
+              "total_tokens": 5480,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 1982,
+                "rejected_prediction_tokens": 0
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cached_tokens": 0
+              }
+            },
+            "json_ok": true
+          }
+        ],
+        "started_at": "2026-12-21T01:31:36+09:00",
+        "finished_at": "2026-12-21T01:32:22+09:00"
+      },
+      "cinii_options": {
+        "num_queries": 8,
+        "per_query_count": 3,
+        "max_sources": 24
+      },
+      "sources": [
+        {
+          "source_id": "CIR1522825130478894080",
+          "source_type": "CiNii",
+          "title": "手作り一年生 私の手作りコーナー",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1522825130478894080"
+        },
+        {
+          "source_id": "CIR1522262179858484352",
+          "source_type": "CiNii",
+          "title": "手作りの人形劇",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1522262179858484352"
+        },
+        {
+          "source_id": "CIR1520305499937690752",
+          "source_type": "CiNii",
+          "title": "手作りおもちゃ 五感に響き、働かせる手作りおもちゃ",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520305499937690752"
+        },
+        {
+          "source_id": "CIR1050001338853131264",
+          "source_type": "CiNii",
+          "title": "食育と栄養バランスに配慮した食生活 : 食生活調査、2009 年、2010 年と2016 年の比較",
+          "abstract": "",
+          "keywords": "食育;栄養バランス;食生活;摂取頻度;栄養素等摂取量",
+          "url": "https://cir.nii.ac.jp/crid/1050001338853131264"
+        },
+        {
+          "source_id": "CIR1520572358535741952",
+          "source_type": "CiNii",
+          "title": "大学生の生活習慣・経済状況・身体状況と栄養バランスとの関連--標準モデル栄養バランス表ソフトを用いた分析",
+          "abstract": "",
+          "keywords": "大学生;栄養バランス;標準モデル栄養バランス表;生活習慣;経済状況;身体状況",
+          "url": "https://cir.nii.ac.jp/crid/1520572358535741952"
+        },
+        {
+          "source_id": "CIR1523388079757890432",
+          "source_type": "CiNii",
+          "title": "「栄養バランスのよい食べ方」を知っていますか",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1523388079757890432"
+        },
+        {
+          "source_id": "CIR1520572358620372992",
+          "source_type": "CiNii",
+          "title": "予算制約と時間制約,労働と効用に関する一考察",
+          "abstract": "",
+          "keywords": "時間制約;労働供給;労働の効用;パレート効率性;time constraint;labor supply;utility of labor;Pareto efficiency",
+          "url": "https://cir.nii.ac.jp/crid/1520572358620372992"
+        },
+        {
+          "source_id": "CIR1520572359189495936",
+          "source_type": "CiNii",
+          "title": "時間制約によるAlloyに対する拡張",
+          "abstract": "",
+          "keywords": "Alloy;SMT solver;SMT-LIB2;時間制約;time constraints",
+          "url": "https://cir.nii.ac.jp/crid/1520572359189495936"
+        },
+        {
+          "source_id": "CIR1050574047111473152",
+          "source_type": "CiNii",
+          "title": "時間制約構文の実装",
+          "abstract": "ハードウェアや圧縮技術などの進歩により、UNIXワークステーション上で音声や映像などの連続データを処理することが可能となってきている。連続データを処理する際には、それを購成する個々のデータが持つ時間制約を満たすようにしなければならない。しかしUNIX環境では、時間に関する処理は通常タイマーやシグナルなどの機購を組み合わせなければならないので、プログラムが非常に複雑になってしまう。そのため時間制約を直接記述する購文が必要となる。本論文では、C言語の文レベルで時間制約を明示的に記述するための構文とその実装について述べる。時間制約構文を用いることにより、時間制約を持つ処理を簡潔に記述することが可能となる。",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1050574047111473152"
+        },
+        {
+          "source_id": "CIR1010865643832121096",
+          "source_type": "CiNii",
+          "title": "子ども送迎行動の世代間比較とAVs導入による親子コミュニケーションの変容可能性",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1010865643832121096"
+        },
+        {
+          "source_id": "CIR1520302071841806848",
+          "source_type": "CiNii",
+          "title": "刈谷放課後子育てMaaSプロジェクト",
+          "abstract": "",
+          "keywords": "放課後教育;子ども送迎;子育てMaaS;教育拠点",
+          "url": "https://cir.nii.ac.jp/crid/1520302071841806848"
+        },
+        {
+          "source_id": "CIR1390282680482496512",
+          "source_type": "CiNii",
+          "title": "電子レンジを活用した時短調理",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1390282680482496512"
+        },
+        {
+          "source_id": "CIR1523951030312412160",
+          "source_type": "CiNii",
+          "title": "商品戦略 エスビー食品 : 内食志向の追い風を生かす時短調理と本格の味わいを提案",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1523951030312412160"
+        },
+        {
+          "source_id": "CIR1520298046891325952",
+          "source_type": "CiNii",
+          "title": "卸オリジナル商品 : 健康志向、時短調理などに対応したオリジナル商品が続々",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520298046891325952"
+        },
+        {
+          "source_id": "CIR1520301763617182976",
+          "source_type": "CiNii",
+          "title": "保険料負担の納得感が最大課題 : 出産等検討会",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520301763617182976"
+        },
+        {
+          "source_id": "CIR1520020984021486848",
+          "source_type": "CiNii",
+          "title": "人の「納得感」の落としどころとは : 内村薫風『ボートと鏡』",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520020984021486848"
+        },
+        {
+          "source_id": "CIR1520290884454704768",
+          "source_type": "CiNii",
+          "title": "特集 どうする? 中小企業の賃金 : 「金額」よりも「納得感」",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520290884454704768"
+        },
+        {
+          "source_id": "CIR1520577598090551680",
+          "source_type": "CiNii",
+          "title": "特集 自動調理鍋 : メーカー5社の代表機種をピックアップ",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520577598090551680"
+        },
+        {
+          "source_id": "CIR1523669554988155776",
+          "source_type": "CiNii",
+          "title": "魚類自動調理機による処理試験",
+          "abstract": "資料形態 : テキストデータ プレーンテキスト",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1523669554988155776"
+        },
+        {
+          "source_id": "CIR1520572360049437952",
+          "source_type": "CiNii",
+          "title": "人と協力して自動調理するYPCの料理ロボット トヨタ系ファンドが出資 : NIKKEI Roboticsから今月の1本",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520572360049437952"
+        }
+      ],
+      "seeds": [
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1522825130478894080",
+          "source_title": "手作り一年生 私の手作りコーナー",
+          "source_type": "CiNii",
+          "idea_seed": "「手作りを始める人向けの入口づくり」を食事支援に応用し、難しい調理ではなく、仕上げや盛り付けだけで手作り感を得られる短い工程を用意する。調理負担を抑えながら、親が納得できる食事づくりにつなげられる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1522262179858484352",
+          "source_title": "手作りの人形劇",
+          "source_type": "CiNii",
+          "idea_seed": "人形劇のように、食事の準備を親子で楽しめる小さな共同体験に変える発想を取り入れる。子どもが簡単な盛り付けや食材選びに参加できれば、調理時間を親子の関わりの時間としても活用できる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520305499937690752",
+          "source_title": "手作りおもちゃ 五感に響き、働かせる手作りおもちゃ",
+          "source_type": "CiNii",
+          "idea_seed": "五感を使う手作りおもちゃの考え方を、食材に触れる・香りをかぐ・色を選ぶといった食卓準備に転用する。短時間の参加でも子どもの満足感を高め、食事づくりを親子の穏やかな交流にできる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "value",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1050001338853131264",
+          "source_title": "食育と栄養バランスに配慮した食生活 : 食生活調査、2009 年、2010 年と2016 年の比較",
+          "source_type": "CiNii",
+          "idea_seed": "食生活の調査・比較という視点を、家庭の食事記録に応用し、毎食の完璧さではなく週単位で栄養の偏りを把握できる仕組みを考える。日々の調理負担を増やさずに、栄養への納得感を保ちやすくなる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520572358535741952",
+          "source_title": "大学生の生活習慣・経済状況・身体状況と栄養バランスとの関連--標準モデル栄養バランス表ソフトを用いた分析",
+          "source_type": "CiNii",
+          "idea_seed": "栄養バランスを見える化するモデルの発想を、家族の食事に合わせた簡単なチェック機能として活用する。献立ごとの細かな計算を避け、足りない食品群だけを示せば、短時間でも食事内容を調整できる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1523388079757890432",
+          "source_title": "「栄養バランスのよい食べ方」を知っていますか",
+          "source_type": "CiNii",
+          "idea_seed": "「栄養バランスのよい食べ方」を伝える知見を、料理を増やす指示ではなく、主食・主菜・副菜の組み合わせ例として提示する支援に転用する。手持ちの食材や惣菜を含めて整え方を示せば、納得感と時短を両立しやすい。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520572358620372992",
+          "source_title": "予算制約と時間制約,労働と効用に関する一考察",
+          "source_type": "CiNii",
+          "idea_seed": "時間と予算の制約下で効用を考える視点を、夕方の家事配分に応用する。調理時間だけでなく親子時間や片付けの負担も含めて選択肢を比較し、家庭ごとに価値の高い時間の使い方を提案できる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520572359189495936",
+          "source_title": "時間制約によるAlloyに対する拡張",
+          "source_type": "CiNii",
+          "idea_seed": "時間制約を形式的に扱う発想を、送迎・調理・食事・片付けの予定管理に応用する。各工程の所要時間や開始条件を明示し、夕方の限られた時間内に実行可能な段取りだけを組み立てる支援が考えられる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1050574047111473152",
+          "source_title": "時間制約構文の実装",
+          "source_type": "CiNii",
+          "idea_seed": "時間制約を処理の中に直接記述する考え方を、献立・調理支援の設計に転用する。帰宅時刻や食事の締切、子どもと過ごしたい時間を条件として入力すれば、その条件を満たす手順を簡潔に提示できる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1010865643832121096",
+          "source_title": "子ども送迎行動の世代間比較とAVs導入による親子コミュニケーションの変容可能性",
+          "source_type": "CiNii",
+          "idea_seed": "送迎を単なる移動ではなく親子のコミュニケーション機会として捉える視点を、帰宅後の過ごし方にも広げる。送迎中の会話と短い共同調理を一続きの関わりとして設計し、家事に追われる時間の中でも親子の接点を確保する。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "value",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520302071841806848",
+          "source_title": "刈谷放課後子育てMaaSプロジェクト",
+          "source_type": "CiNii",
+          "idea_seed": "送迎先や放課後拠点を連携させるMaaSの発想を、保育園から買い物・帰宅までの夕方の移動設計に応用する。食材の受け取りや必要な用事を移動経路に組み込めれば、帰宅後の時間と気力を親子の時間に回しやすい。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1390282680482496512",
+          "source_title": "電子レンジを活用した時短調理",
+          "source_type": "CiNii",
+          "idea_seed": "電子レンジを活用した時短調理の考え方を、加熱中に別の家事や子どもとの会話を進められる工程設計へ展開する。火加減の見守りや鍋洗いを減らすメニューを組み合わせ、調理時間と後片付けの負担を同時に抑える。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1523951030312412160",
+          "source_title": "商品戦略 エスビー食品 : 内食志向の追い風を生かす時短調理と本格の味わいを提案",
+          "source_type": "CiNii",
+          "idea_seed": "時短と本格的な味わいを両立させる商品提案の発想を、下ごしらえ済み食材や調味ベースの活用に転用する。仕上げの一工程を家庭で行える形にすれば、手作り感を保ちながら平日の調理負担を減らせる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520298046891325952",
+          "source_title": "卸オリジナル商品 : 健康志向、時短調理などに対応したオリジナル商品が続々",
+          "source_type": "CiNii",
+          "idea_seed": "健康志向と時短ニーズに対応する商品開発の視点を、家族の好みや栄養目標に合う常備食材の選定支援に応用する。使い切りやすく調理工程の少ない選択肢を示せば、食事の質を保ちながら献立決定の負担も軽くできる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520301763617182976",
+          "source_title": "保険料負担の納得感が最大課題 : 出産等検討会",
+          "source_type": "CiNii",
+          "idea_seed": "負担に対する納得感が課題になるという視点を、時短サービスの利用設計に転用する。費用だけでなく、削減できる調理・片付け時間や得られる親子時間を見える化し、利用する価値を家庭が判断しやすくする。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520020984021486848",
+          "source_title": "人の「納得感」の落としどころとは : 内村薫風『ボートと鏡』",
+          "source_type": "CiNii",
+          "idea_seed": "納得感の落としどころを探る発想を、手作りへの理想と現実の時間制約の調整に応用する。すべてを一から作るのではなく、手作りする部分を家庭が選べる献立設計により、負担を抑えながら自分なりの納得を得られる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520290884454704768",
+          "source_title": "特集 どうする? 中小企業の賃金 : 「金額」よりも「納得感」",
+          "source_type": "CiNii",
+          "idea_seed": "金額だけでなく受け手の納得感を重視する考え方を、ミールキットや調理家電の価値設計に応用する。食材の由来、栄養面、削減できる手間を説明すれば、手作りを大切にする人も支援を取り入れやすくなる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520577598090551680",
+          "source_title": "特集 自動調理鍋 : メーカー5社の代表機種をピックアップ",
+          "source_type": "CiNii",
+          "idea_seed": "自動調理鍋の機能を比較する視点を、調理時間だけでなく洗い物や見守りの手間まで含めた評価に広げる。家庭の人数や夕方の予定に合う機器・レシピを選べれば、親子時間を確保しやすくなる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1523669554988155776",
+          "source_title": "魚類自動調理機による処理試験",
+          "source_type": "CiNii",
+          "idea_seed": "魚類の自動調理機による処理試験の発想を、家庭で手間のかかる食材の下処理支援に転用する。魚などを扱いやすい状態で提供・加工できれば、栄養のある食材を選ぶ際の準備負担を下げられる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520572360049437952",
+          "source_title": "人と協力して自動調理するYPCの料理ロボット トヨタ系ファンドが出資 : NIKKEI Roboticsから今月の1本",
+          "source_type": "CiNii",
+          "idea_seed": "人と協力して調理するロボットの発想を、全工程を自動化するのではなく、計量・加熱・見守りなど負担の大きい作業だけを補助する仕組みに転用する。親が仕上げや味付けを担える設計なら、手作りへの納得感を残しつつ子どもと過ごす時間を増やせる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C1"
+        }
+      ]
+    },
+    {
+      "item_id": "C2",
+      "keywords": {
+        "item_id": "C2",
+        "model": "gpt-5.5",
+        "ja": [
+          "家事",
+          "納得度",
+          "親子",
+          "時間配分",
+          "スマートホーム",
+          "家庭内労働",
+          "満足度",
+          "子ども",
+          "時間利用",
+          "家電",
+          "家事負担",
+          "受容性",
+          "育児",
+          "余暇時間",
+          "家庭支援",
+          "家事削減",
+          "受け入れ",
+          "子育て",
+          "再配分",
+          "育児支援",
+          "省力化",
+          "心理的抵抗",
+          "情緒的関わり",
+          "行動変容",
+          "推薦",
+          "自動化",
+          "公平感",
+          "情緒的交流",
+          "習慣形成",
+          "可視化",
+          "家事代行",
+          "負担感",
+          "愛着",
+          "介入",
+          "通知",
+          "タスク分担",
+          "生活満足",
+          "ふれあい",
+          "促進",
+          "スケジューリング",
+          "親子コミュニケーション",
+          "ゲーミフィケーション",
+          "質の高い時間"
+        ],
+        "en": [
+          "housework",
+          "acceptance",
+          "parent-child",
+          "time allocation",
+          "smart home",
+          "domestic labor",
+          "satisfaction",
+          "children",
+          "time use",
+          "home appliance",
+          "household chores",
+          "user acceptance",
+          "parenting",
+          "leisure time",
+          "family support",
+          "household tasks",
+          "perceived fairness",
+          "childcare",
+          "reallocation",
+          "parenting support",
+          "reduction",
+          "psychological resistance",
+          "emotional engagement",
+          "behavior change",
+          "recommendation",
+          "labor-saving",
+          "burden",
+          "emotional interaction",
+          "habit formation",
+          "visualization",
+          "automation",
+          "life satisfaction",
+          "attachment",
+          "intervention",
+          "notification",
+          "outsourcing",
+          "perceived value",
+          "parent-child communication",
+          "promotion",
+          "scheduling",
+          "task sharing",
+          "quality time",
+          "gamification",
+          "family bonding"
+        ],
+        "facets": [
+          {
+            "facet": "家事負担の削減・省力化",
+            "ja": [
+              "家事",
+              "家庭内労働",
+              "家事負担",
+              "家事削減",
+              "省力化",
+              "自動化",
+              "家事代行",
+              "タスク分担"
+            ],
+            "en": [
+              "housework",
+              "domestic labor",
+              "household chores",
+              "household tasks",
+              "reduction",
+              "labor-saving",
+              "automation",
+              "outsourcing",
+              "task sharing"
+            ]
+          },
+          {
+            "facet": "納得度・満足度・受容性",
+            "ja": [
+              "納得度",
+              "満足度",
+              "受容性",
+              "受け入れ",
+              "心理的抵抗",
+              "公平感",
+              "負担感",
+              "生活満足"
+            ],
+            "en": [
+              "acceptance",
+              "satisfaction",
+              "user acceptance",
+              "perceived fairness",
+              "psychological resistance",
+              "burden",
+              "life satisfaction",
+              "perceived value"
+            ]
+          },
+          {
+            "facet": "親子の情緒的関わり",
+            "ja": [
+              "親子",
+              "子ども",
+              "育児",
+              "子育て",
+              "情緒的関わり",
+              "情緒的交流",
+              "愛着",
+              "ふれあい",
+              "親子コミュニケーション",
+              "質の高い時間"
+            ],
+            "en": [
+              "parent-child",
+              "children",
+              "parenting",
+              "childcare",
+              "emotional engagement",
+              "emotional interaction",
+              "attachment",
+              "parent-child communication",
+              "quality time",
+              "family bonding"
+            ]
+          },
+          {
+            "facet": "時間配分・行動変容",
+            "ja": [
+              "時間配分",
+              "時間利用",
+              "余暇時間",
+              "再配分",
+              "行動変容",
+              "習慣形成",
+              "介入",
+              "促進"
+            ],
+            "en": [
+              "time allocation",
+              "time use",
+              "leisure time",
+              "reallocation",
+              "behavior change",
+              "habit formation",
+              "intervention",
+              "promotion"
+            ]
+          },
+          {
+            "facet": "家庭内支援技術・サービス",
+            "ja": [
+              "スマートホーム",
+              "家電",
+              "家庭支援",
+              "育児支援",
+              "推薦",
+              "可視化",
+              "通知",
+              "スケジューリング",
+              "ゲーミフィケーション"
+            ],
+            "en": [
+              "smart home",
+              "home appliance",
+              "family support",
+              "parenting support",
+              "recommendation",
+              "visualization",
+              "notification",
+              "scheduling",
+              "gamification"
+            ]
+          }
+        ],
+        "queries": [
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "家族社会学・生活時間研究の方向",
+            "query": "(家事 OR 家庭内労働 OR 家事負担) AND (削減 OR 省力化 OR 家事代行 OR 分担) AND (納得度 OR 満足度 OR 受容性 OR 公平感 OR 負担感) AND (親子 OR 子ども OR 育児 OR 子育て) AND (情緒的関わり OR 情緒的交流 OR 愛着 OR ふれあい OR 質の高い時間)",
+            "aim": "家事負担を減らした際に、満足度や納得感を損なわず、親子の情緒的関わりにつなげる要因や介入を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "心理学・行動科学の方向",
+            "query": "(時間配分 OR 時間利用 OR 再配分 OR 余暇時間) AND (家事 OR 家庭内労働 OR 家事負担) AND (行動変容 OR 習慣形成 OR 介入 OR 促進) AND (親子コミュニケーション OR 情緒的交流 OR 愛着 OR ふれあい) AND (満足度 OR 納得度 OR 生活満足)",
+            "aim": "家事削減で生じた時間を親子交流へ移す行動変容手法や心理的条件を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "ja",
+            "direction": "HCI・家庭内情報技術の方向",
+            "query": "(スマートホーム OR 家庭支援 OR 育児支援 OR 家事支援) AND (家事 OR 家庭内タスク OR 家庭内労働) AND (推薦 OR 可視化 OR 通知 OR スケジューリング OR ゲーミフィケーション) AND (親子 OR 家族 OR 子ども) AND (満足度 OR 受容性 OR 納得度 OR ユーザ受容)",
+            "aim": "家事支援技術が利用者の納得感を保ちながら親子の関わりを促す設計原理を見つける"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "family studies and time-use research",
+            "query": "(housework OR \"domestic labor\" OR \"household chores\" OR \"household tasks\") AND (reduction OR \"labor-saving\" OR outsourcing OR \"task sharing\" OR delegation) AND (acceptance OR satisfaction OR \"perceived fairness\" OR burden OR \"life satisfaction\") AND (\"parent-child\" OR children OR parenting OR childcare) AND (\"emotional engagement\" OR \"emotional interaction\" OR attachment OR \"quality time\" OR \"family bonding\")",
+            "aim": "Find studies on how reducing domestic labor affects perceived satisfaction, fairness, and emotional parent-child engagement"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "behavioral science and parenting intervention",
+            "query": "(\"time allocation\" OR \"time use\" OR reallocation OR \"leisure time\") AND (housework OR \"domestic labor\" OR \"household chores\") AND (\"behavior change\" OR \"habit formation\" OR intervention OR promotion) AND (\"parent-child communication\" OR \"emotional interaction\" OR attachment OR \"quality time\") AND (satisfaction OR acceptance OR \"life satisfaction\")",
+            "aim": "Find interventions that convert saved household labor time into emotionally meaningful parent-child time without reducing satisfaction"
+          },
+          {
+            "target": "文献",
+            "lang": "en",
+            "direction": "HCI, smart home, and family informatics",
+            "query": "(\"smart home\" OR \"family support\" OR \"parenting support\" OR \"domestic technology\") AND (housework OR \"household tasks\" OR \"domestic labor\") AND (recommendation OR visualization OR notification OR scheduling OR gamification) AND (\"parent-child\" OR family OR children) AND (acceptance OR satisfaction OR \"user acceptance\" OR \"perceived value\")",
+            "aim": "Find design methods for domestic technologies that maintain user acceptance and encourage parent-child interaction"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "スマートホーム・家電制御技術の方向",
+            "query": "(家事 OR 家庭内タスク OR 家庭作業 OR 家事負担) AND (省力化 OR 自動化 OR 支援 OR 分担) AND (スマートホーム OR 家電 OR ロボット OR 家庭支援システム) AND (満足度 OR 受容性 OR 納得度 OR ユーザ満足) AND (親子 OR 家族 OR 子ども OR 育児)",
+            "aim": "家事を省力化しつつ、利用者の納得感や家族・親子の関わりを考慮する家庭支援システムの技術を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "家庭内タスク管理・推薦技術の方向",
+            "query": "(家事 OR 家庭内タスク OR 育児 OR 子育て) AND (スケジューリング OR 推薦 OR 通知 OR 可視化 OR 優先度 OR 最適化) AND (親子コミュニケーション OR ふれあい OR 情緒的交流 OR 家族交流) AND (満足度 OR 納得度 OR 負担感 OR 公平感)",
+            "aim": "家事削減後の時間を親子交流に誘導し、家庭内の納得感を高めるタスク管理・推薦技術を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "ja",
+            "direction": "育児支援・家族コミュニケーション技術の方向",
+            "query": "(育児支援 OR 子育て支援 OR 家族支援 OR 親子支援) AND (コミュニケーション OR 交流 OR ふれあい OR 遊び OR 愛着) AND (促進 OR 支援 OR 提案 OR 記録 OR 可視化) AND (家事 OR 家庭内労働 OR 家庭内タスク) AND (満足度 OR ユーザ受容 OR 納得度)",
+            "aim": "家事負担と親子の情緒的交流を同時に扱う育児支援・家族コミュニケーション技術を見つける"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "smart home and home appliance technologies",
+            "query": "(housework OR \"household tasks\" OR \"domestic chores\" OR \"domestic labor\") AND (\"labor-saving\" OR automation OR support OR sharing OR delegation) AND (\"smart home\" OR \"home appliance\" OR robot OR \"home support system\") AND (satisfaction OR acceptance OR \"user satisfaction\" OR \"user acceptance\") AND (\"parent-child\" OR family OR children OR parenting)",
+            "aim": "Find patented smart-home or appliance technologies that reduce household work while considering user acceptance and family interaction"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "household task management and recommendation technologies",
+            "query": "(housework OR \"household tasks\" OR parenting OR childcare) AND (scheduling OR recommendation OR notification OR visualization OR prioritization OR optimization) AND (\"parent-child communication\" OR \"family interaction\" OR \"emotional interaction\" OR bonding) AND (satisfaction OR acceptance OR burden OR \"perceived fairness\")",
+            "aim": "Find patented task management or recommendation systems that redirect household time toward parent-child engagement and improve perceived satisfaction"
+          },
+          {
+            "target": "特許",
+            "lang": "en",
+            "direction": "parenting support and family communication technologies",
+            "query": "(\"parenting support\" OR \"childcare support\" OR \"family support\" OR \"parent-child support\") AND (communication OR interaction OR play OR bonding OR attachment) AND (promotion OR support OR suggestion OR recording OR visualization) AND (housework OR \"domestic labor\" OR \"household tasks\") AND (satisfaction OR \"user acceptance\" OR acceptance)",
+            "aim": "Find patented parenting-support technologies that link reduction of household tasks with emotionally meaningful parent-child interaction"
+          }
+        ],
+        "related_terms": {
+          "ja": [
+            "ワークライフバランス",
+            "家庭内役割",
+            "役割葛藤",
+            "罪悪感",
+            "母親ゲートキーピング",
+            "父親関与",
+            "共同養育",
+            "育児参加",
+            "ケア労働",
+            "見えない家事",
+            "メンタルロード",
+            "家族ウェルビーイング",
+            "主観的幸福感",
+            "自己効力感",
+            "生活の質",
+            "サービス受容",
+            "意味づけ",
+            "心理的所有感",
+            "家族ルーティン",
+            "共同活動"
+          ],
+          "en": [
+            "work-life balance",
+            "family roles",
+            "role conflict",
+            "parental guilt",
+            "maternal gatekeeping",
+            "father involvement",
+            "co-parenting",
+            "care work",
+            "invisible labor",
+            "mental load",
+            "family well-being",
+            "subjective well-being",
+            "self-efficacy",
+            "quality of life",
+            "service acceptance",
+            "meaning making",
+            "psychological ownership",
+            "family routines",
+            "joint activity",
+            "domestic outsourcing"
+          ]
+        },
+        "json_tries": [
+          {
+            "started_at": "2026-12-21T01:32:45+09:00",
+            "finished_at": "2026-12-21T01:33:17+09:00",
+            "raw": "{\n  \"facets\": [\n    {\n      \"facet\": \"家事負担の削減・省力化\",\n      \"ja\": [\n        \"家事\",\n        \"家庭内労働\",\n        \"家事負担\",\n        \"家事削減\",\n        \"省力化\",\n        \"自動化\",\n        \"家事代行\",\n        \"タスク分担\"\n      ],\n      \"en\": [\n        \"housework\",\n        \"domestic labor\",\n        \"household chores\",\n        \"household tasks\",\n        \"reduction\",\n        \"labor-saving\",\n        \"automation\",\n        \"outsourcing\",\n        \"task sharing\"\n      ]\n    },\n    {\n      \"facet\": \"納得度・満足度・受容性\",\n      \"ja\": [\n        \"納得度\",\n        \"満足度\",\n        \"受容性\",\n        \"受け入れ\",\n        \"心理的抵抗\",\n        \"公平感\",\n        \"負担感\",\n        \"生活満足\"\n      ],\n      \"en\": [\n        \"acceptance\",\n        \"satisfaction\",\n        \"user acceptance\",\n        \"perceived fairness\",\n        \"psychological resistance\",\n        \"burden\",\n        \"life satisfaction\",\n        \"perceived value\"\n      ]\n    },\n    {\n      \"facet\": \"親子の情緒的関わり\",\n      \"ja\": [\n        \"親子\",\n        \"子ども\",\n        \"育児\",\n        \"子育て\",\n        \"情緒的関わり\",\n        \"情緒的交流\",\n        \"愛着\",\n        \"ふれあい\",\n        \"親子コミュニケーション\",\n        \"質の高い時間\"\n      ],\n      \"en\": [\n        \"parent-child\",\n        \"children\",\n        \"parenting\",\n        \"childcare\",\n        \"emotional engagement\",\n        \"emotional interaction\",\n        \"attachment\",\n        \"parent-child communication\",\n        \"quality time\",\n        \"family bonding\"\n      ]\n    },\n    {\n      \"facet\": \"時間配分・行動変容\",\n      \"ja\": [\n        \"時間配分\",\n        \"時間利用\",\n        \"余暇時間\",\n        \"再配分\",\n        \"行動変容\",\n        \"習慣形成\",\n        \"介入\",\n        \"促進\"\n      ],\n      \"en\": [\n        \"time allocation\",\n        \"time use\",\n        \"leisure time\",\n        \"reallocation\",\n        \"behavior change\",\n        \"habit formation\",\n        \"intervention\",\n        \"promotion\"\n      ]\n    },\n    {\n      \"facet\": \"家庭内支援技術・サービス\",\n      \"ja\": [\n        \"スマートホーム\",\n        \"家電\",\n        \"家庭支援\",\n        \"育児支援\",\n        \"推薦\",\n        \"可視化\",\n        \"通知\",\n        \"スケジューリング\",\n        \"ゲーミフィケーション\"\n      ],\n      \"en\": [\n        \"smart home\",\n        \"home appliance\",\n        \"family support\",\n        \"parenting support\",\n        \"recommendation\",\n        \"visualization\",\n        \"notification\",\n        \"scheduling\",\n        \"gamification\"\n      ]\n    }\n  ],\n  \"queries\": [\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"家族社会学・生活時間研究の方向\",\n      \"query\": \"(家事 OR 家庭内労働 OR 家事負担) AND (削減 OR 省力化 OR 家事代行 OR 分担) AND (納得度 OR 満足度 OR 受容性 OR 公平感 OR 負担感) AND (親子 OR 子ども OR 育児 OR 子育て) AND (情緒的関わり OR 情緒的交流 OR 愛着 OR ふれあい OR 質の高い時間)\",\n      \"aim\": \"家事負担を減らした際に、満足度や納得感を損なわず、親子の情緒的関わりにつなげる要因や介入を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"心理学・行動科学の方向\",\n      \"query\": \"(時間配分 OR 時間利用 OR 再配分 OR 余暇時間) AND (家事 OR 家庭内労働 OR 家事負担) AND (行動変容 OR 習慣形成 OR 介入 OR 促進) AND (親子コミュニケーション OR 情緒的交流 OR 愛着 OR ふれあい) AND (満足度 OR 納得度 OR 生活満足)\",\n      \"aim\": \"家事削減で生じた時間を親子交流へ移す行動変容手法や心理的条件を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"ja\",\n      \"direction\": \"HCI・家庭内情報技術の方向\",\n      \"query\": \"(スマートホーム OR 家庭支援 OR 育児支援 OR 家事支援) AND (家事 OR 家庭内タスク OR 家庭内労働) AND (推薦 OR 可視化 OR 通知 OR スケジューリング OR ゲーミフィケーション) AND (親子 OR 家族 OR 子ども) AND (満足度 OR 受容性 OR 納得度 OR ユーザ受容)\",\n      \"aim\": \"家事支援技術が利用者の納得感を保ちながら親子の関わりを促す設計原理を見つける\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"family studies and time-use research\",\n      \"query\": \"(housework OR \\\"domestic labor\\\" OR \\\"household chores\\\" OR \\\"household tasks\\\") AND (reduction OR \\\"labor-saving\\\" OR outsourcing OR \\\"task sharing\\\" OR delegation) AND (acceptance OR satisfaction OR \\\"perceived fairness\\\" OR burden OR \\\"life satisfaction\\\") AND (\\\"parent-child\\\" OR children OR parenting OR childcare) AND (\\\"emotional engagement\\\" OR \\\"emotional interaction\\\" OR attachment OR \\\"quality time\\\" OR \\\"family bonding\\\")\",\n      \"aim\": \"Find studies on how reducing domestic labor affects perceived satisfaction, fairness, and emotional parent-child engagement\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"behavioral science and parenting intervention\",\n      \"query\": \"(\\\"time allocation\\\" OR \\\"time use\\\" OR reallocation OR \\\"leisure time\\\") AND (housework OR \\\"domestic labor\\\" OR \\\"household chores\\\") AND (\\\"behavior change\\\" OR \\\"habit formation\\\" OR intervention OR promotion) AND (\\\"parent-child communication\\\" OR \\\"emotional interaction\\\" OR attachment OR \\\"quality time\\\") AND (satisfaction OR acceptance OR \\\"life satisfaction\\\")\",\n      \"aim\": \"Find interventions that convert saved household labor time into emotionally meaningful parent-child time without reducing satisfaction\"\n    },\n    {\n      \"target\": \"文献\",\n      \"lang\": \"en\",\n      \"direction\": \"HCI, smart home, and family informatics\",\n      \"query\": \"(\\\"smart home\\\" OR \\\"family support\\\" OR \\\"parenting support\\\" OR \\\"domestic technology\\\") AND (housework OR \\\"household tasks\\\" OR \\\"domestic labor\\\") AND (recommendation OR visualization OR notification OR scheduling OR gamification) AND (\\\"parent-child\\\" OR family OR children) AND (acceptance OR satisfaction OR \\\"user acceptance\\\" OR \\\"perceived value\\\")\",\n      \"aim\": \"Find design methods for domestic technologies that maintain user acceptance and encourage parent-child interaction\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"スマートホーム・家電制御技術の方向\",\n      \"query\": \"(家事 OR 家庭内タスク OR 家庭作業 OR 家事負担) AND (省力化 OR 自動化 OR 支援 OR 分担) AND (スマートホーム OR 家電 OR ロボット OR 家庭支援システム) AND (満足度 OR 受容性 OR 納得度 OR ユーザ満足) AND (親子 OR 家族 OR 子ども OR 育児)\",\n      \"aim\": \"家事を省力化しつつ、利用者の納得感や家族・親子の関わりを考慮する家庭支援システムの技術を見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"家庭内タスク管理・推薦技術の方向\",\n      \"query\": \"(家事 OR 家庭内タスク OR 育児 OR 子育て) AND (スケジューリング OR 推薦 OR 通知 OR 可視化 OR 優先度 OR 最適化) AND (親子コミュニケーション OR ふれあい OR 情緒的交流 OR 家族交流) AND (満足度 OR 納得度 OR 負担感 OR 公平感)\",\n      \"aim\": \"家事削減後の時間を親子交流に誘導し、家庭内の納得感を高めるタスク管理・推薦技術を見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"ja\",\n      \"direction\": \"育児支援・家族コミュニケーション技術の方向\",\n      \"query\": \"(育児支援 OR 子育て支援 OR 家族支援 OR 親子支援) AND (コミュニケーション OR 交流 OR ふれあい OR 遊び OR 愛着) AND (促進 OR 支援 OR 提案 OR 記録 OR 可視化) AND (家事 OR 家庭内労働 OR 家庭内タスク) AND (満足度 OR ユーザ受容 OR 納得度)\",\n      \"aim\": \"家事負担と親子の情緒的交流を同時に扱う育児支援・家族コミュニケーション技術を見つける\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"smart home and home appliance technologies\",\n      \"query\": \"(housework OR \\\"household tasks\\\" OR \\\"domestic chores\\\" OR \\\"domestic labor\\\") AND (\\\"labor-saving\\\" OR automation OR support OR sharing OR delegation) AND (\\\"smart home\\\" OR \\\"home appliance\\\" OR robot OR \\\"home support system\\\") AND (satisfaction OR acceptance OR \\\"user satisfaction\\\" OR \\\"user acceptance\\\") AND (\\\"parent-child\\\" OR family OR children OR parenting)\",\n      \"aim\": \"Find patented smart-home or appliance technologies that reduce household work while considering user acceptance and family interaction\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"household task management and recommendation technologies\",\n      \"query\": \"(housework OR \\\"household tasks\\\" OR parenting OR childcare) AND (scheduling OR recommendation OR notification OR visualization OR prioritization OR optimization) AND (\\\"parent-child communication\\\" OR \\\"family interaction\\\" OR \\\"emotional interaction\\\" OR bonding) AND (satisfaction OR acceptance OR burden OR \\\"perceived fairness\\\")\",\n      \"aim\": \"Find patented task management or recommendation systems that redirect household time toward parent-child engagement and improve perceived satisfaction\"\n    },\n    {\n      \"target\": \"特許\",\n      \"lang\": \"en\",\n      \"direction\": \"parenting support and family communication technologies\",\n      \"query\": \"(\\\"parenting support\\\" OR \\\"childcare support\\\" OR \\\"family support\\\" OR \\\"parent-child support\\\") AND (communication OR interaction OR play OR bonding OR attachment) AND (promotion OR support OR suggestion OR recording OR visualization) AND (housework OR \\\"domestic labor\\\" OR \\\"household tasks\\\") AND (satisfaction OR \\\"user acceptance\\\" OR acceptance)\",\n      \"aim\": \"Find patented parenting-support technologies that link reduction of household tasks with emotionally meaningful parent-child interaction\"\n    }\n  ],\n  \"related_terms\": {\n    \"ja\": [\n      \"ワークライフバランス\",\n      \"家庭内役割\",\n      \"役割葛藤\",\n      \"罪悪感\",\n      \"母親ゲートキーピング\",\n      \"父親関与\",\n      \"共同養育\",\n      \"育児参加\",\n      \"ケア労働\",\n      \"見えない家事\",\n      \"メンタルロード\",\n      \"家族ウェルビーイング\",\n      \"主観的幸福感\",\n      \"自己効力感\",\n      \"生活の質\",\n      \"サービス受容\",\n      \"意味づけ\",\n      \"心理的所有感\",\n      \"家族ルーティン\",\n      \"共同活動\"\n    ],\n    \"en\": [\n      \"work-life balance\",\n      \"family roles\",\n      \"role conflict\",\n      \"parental guilt\",\n      \"maternal gatekeeping\",\n      \"father involvement\",\n      \"co-parenting\",\n      \"care work\",\n      \"invisible labor\",\n      \"mental load\",\n      \"family well-being\",\n      \"subjective well-being\",\n      \"self-efficacy\",\n      \"quality of life\",\n      \"service acceptance\",\n      \"meaning making\",\n      \"psychological ownership\",\n      \"family routines\",\n      \"joint activity\",\n      \"domestic outsourcing\"\n    ]\n  }\n}",
+            "finish_reason": "stop",
+            "response_model": "gpt-5.5-2026-04-23",
+            "usage": {
+              "completion_tokens": 3434,
+              "prompt_tokens": 566,
+              "total_tokens": 4000,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 512,
+                "rejected_prediction_tokens": 0
+              },
+              "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cached_tokens": 0
+              }
+            },
+            "json_ok": true
+          }
+        ],
+        "started_at": "2026-12-21T01:32:45+09:00",
+        "finished_at": "2026-12-21T01:33:17+09:00"
+      },
+      "cinii_options": {
+        "num_queries": 5,
+        "per_query_count": 3,
+        "max_sources": 15
+      },
+      "sources": [
+        {
+          "source_id": "CIR1390572174679675264",
+          "source_type": "CiNii",
+          "title": "家事及裁縫 3(4)",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1390572174679675264"
+        },
+        {
+          "source_id": "CIR1390572174687622144",
+          "source_type": "CiNii",
+          "title": "家事及裁縫 3(7)",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1390572174687622144"
+        },
+        {
+          "source_id": "CIR1390572174669126912",
+          "source_type": "CiNii",
+          "title": "家事及裁縫 3(6)",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1390572174669126912"
+        },
+        {
+          "source_id": "CIR1522825129778281728",
+          "source_type": "CiNii",
+          "title": "都道府県別 葬儀社350社納得度ランキング",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1522825129778281728"
+        },
+        {
+          "source_id": "CIR1520290882702616320",
+          "source_type": "CiNii",
+          "title": "人事評価制度の納得度を決定する要因--職場目標への納得度と職務配分の公正さ",
+          "abstract": "",
+          "keywords": "人事マイクロデータ;人事評価制度;手続き的公正さ;職場目標;職務配分",
+          "url": "https://cir.nii.ac.jp/crid/1520290882702616320"
+        },
+        {
+          "source_id": "CIR1520010380011015040",
+          "source_type": "CiNii",
+          "title": "全国350葬儀社納得度ランキング",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520010380011015040"
+        },
+        {
+          "source_id": "CIR1571417125119894656",
+          "source_type": "CiNii",
+          "title": "検体別培養法. 尿",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1571417125119894656"
+        },
+        {
+          "source_id": "CIR1523669555038319616",
+          "source_type": "CiNii",
+          "title": "模擬授業の時間配分は--子供達に授業するのと同じ時間配分で授業してみる",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1523669555038319616"
+        },
+        {
+          "source_id": "CIR1390009224577442048",
+          "source_type": "CiNii",
+          "title": "時間配分と環境配慮行動 : リサイクル活動を事例として",
+          "abstract": "",
+          "keywords": "時間配分;詰め替え用製品;マイバック;リサイクル活動",
+          "url": "https://cir.nii.ac.jp/crid/1390009224577442048"
+        },
+        {
+          "source_id": "CIR1520572359625056384",
+          "source_type": "CiNii",
+          "title": "消費と時間配分",
+          "abstract": "記事分類: 経済・経営--経済学",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520572359625056384"
+        },
+        {
+          "source_id": "CIR1520292706217134976",
+          "source_type": "CiNii",
+          "title": "基本から学ぶスマートホーム(第1回)スマートホームで暮らしはどう変わる?",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520292706217134976"
+        },
+        {
+          "source_id": "CIR1520854804911069696",
+          "source_type": "CiNii",
+          "title": "スマートホーム \"本当の\"スマートホームへ : 必然性の創出が鍵に",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1520854804911069696"
+        },
+        {
+          "source_id": "CIR1521417754947053056",
+          "source_type": "CiNii",
+          "title": "イベント報告 スマートホームジャパン2003",
+          "abstract": "",
+          "keywords": "",
+          "url": "https://cir.nii.ac.jp/crid/1521417754947053056"
+        }
+      ],
+      "seeds": [
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1390572174679675264",
+          "source_title": "家事及裁縫 3(4)",
+          "source_type": "CiNii",
+          "idea_seed": "家事を細かな手順や定型に分ける発想を、平日の夕食準備に応用する。献立・下ごしらえ・片付けを迷いにくい短い手順に整え、親子の時間を圧迫しにくくする。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1390572174687622144",
+          "source_title": "家事及裁縫 3(7)",
+          "source_type": "CiNii",
+          "idea_seed": "裁縫のように工程を前もって整理する考え方を、週末の仕込みや平日の調理に転用する。準備の一部を前倒しして、仕事後に必要な作業と判断を減らす。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1390572174669126912",
+          "source_title": "家事及裁縫 3(6)",
+          "source_type": "CiNii",
+          "idea_seed": "家事の知識や手順を家庭内で共有できる形にする発想を、家族共通の「夕方の段取り表」に生かす。特定の親だけに作業や段取りの記憶が集中しないようにし、負担感を抑える。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1522825129778281728",
+          "source_title": "都道府県別 葬儀社350社納得度ランキング",
+          "source_type": "CiNii",
+          "idea_seed": "納得度をランキングで見える化する発想を、時短食材や家事支援サービスの比較に応用する。価格だけでなく栄養面・手作り感・片付け時間など本人が重視する基準で選べると、利用への心理的抵抗を下げられる。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520290882702616320",
+          "source_title": "人事評価制度の納得度を決定する要因--職場目標への納得度と職務配分の公正さ",
+          "source_type": "CiNii",
+          "idea_seed": "目標への納得感と仕事配分の公正さに着目する視点を、家庭の家事分担にも取り入れる。作業量だけでなく段取りや見えにくい負担も共有し、双方が分担の理由に納得できる形を探る。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520010380011015040",
+          "source_title": "全国350葬儀社納得度ランキング",
+          "source_type": "CiNii",
+          "idea_seed": "納得度を比べて選択を支える発想を、食事準備の支援策にも転用する。家庭ごとに異なる「これなら受け入れられる」条件を記録し、総菜・ミールキット・自炊の組み合わせを納得感に沿って選びやすくする。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1571417125119894656",
+          "source_title": "検体別培養法. 尿",
+          "source_type": "CiNii",
+          "idea_seed": "検査手順を標準化する考え方を、夕食後の片付けに応用する。食器や調理器具の扱いを迷わない最小限の手順にそろえ、衛生面を保ちながら片付け負担を減らす。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1523669555038319616",
+          "source_title": "模擬授業の時間配分は--子供達に授業するのと同じ時間配分で授業してみる",
+          "source_type": "CiNii",
+          "idea_seed": "子どもに向き合う時間を基準にして夕方の時間配分を組み立てる。家事を先に詰め込むのでなく、親子の時間を予定に確保したうえで、調理や片付けを短縮・分担する。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1390009224577442048",
+          "source_title": "時間配分と環境配慮行動 : リサイクル活動を事例として",
+          "source_type": "CiNii",
+          "idea_seed": "時間がかかる行動ほど継続しにくいという観点から、栄養や環境への配慮を保ちながら準備の手間を抑える選択肢を用意する。たとえば食材の使い回しや買い物の定型化で、納得できる食事づくりに必要な時間を減らす。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "contradiction",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520572359625056384",
+          "source_title": "消費と時間配分",
+          "source_type": "CiNii",
+          "idea_seed": "消費と時間配分を一緒に考える視点を、食材や家事支援の選択に生かす。費用だけでなく、購入によって節約できる時間と、その時間を親子の関わりに振り向ける価値も比較できるようにする。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "value",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520292706217134976",
+          "source_title": "基本から学ぶスマートホーム(第1回)スマートホームで暮らしはどう変わる?",
+          "source_type": "CiNii",
+          "idea_seed": "スマートホームの導入を目的化せず、帰宅後のどの手間を減らすのかから設計する。調理開始や洗濯などの状況に応じた通知・家電連携で、親子の時間を削る作業や判断を減らす。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1520854804911069696",
+          "source_title": "スマートホーム \"本当の\"スマートホームへ : 必然性の創出が鍵に",
+          "source_type": "CiNii",
+          "idea_seed": "スマートホームの機能を増やすより、家庭にとって導入する必然性がある場面を見極める。夕方の負担が大きい作業だけを自動化し、操作や管理の手間を新たに増やさない設計にする。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "problem",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        },
+        {
+          "seed_id": "",
+          "pattern_id": "",
+          "subproblem_id": "",
+          "source_id": "CIR1521417754947053056",
+          "source_title": "イベント報告 スマートホームジャパン2003",
+          "source_type": "CiNii",
+          "idea_seed": "スマートホームの展示・事例を集めて技術の組み合わせを検討する発想を、家庭内の小さな実験に転用する。タイマー、調理家電、共有カレンダーなどを一つずつ試し、親子の時間や家事負担に効果がある組み合わせを見つける。",
+          "source_finding": "",
+          "design_hint": "",
+          "possible_software_function": "",
+          "related_ir_item": "objective",
+          "confidence": "",
+          "failure_note": "",
+          "item_id": "C2"
+        }
+      ]
+    }
+  ],
+  "n_sources": 45,
+  "n_seeds": 45,
+  "resolved": true,
+  "solve": {
+    "model": "gpt-6-luna",
+    "mode": "raw",
+    "candidates": [
+      {
+        "candidate_id": "R1",
+        "llm_candidate_id": "S1",
+        "direction": "毎食を一から整えるのではなく、数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。",
+        "measures": [
+          {
+            "item_id": "",
+            "measure": "週末に母親と夫が翌週の平日夕食を一緒に決め、主食・主菜・野菜を含む献立を並べる。毎食で品数をそろえるのではなく、数日間で野菜などの不足を補えるようにする。"
+          },
+          {
+            "item_id": "",
+            "measure": "週末の買い物後、母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。"
+          },
+          {
+            "item_id": "",
+            "measure": "帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。"
+          }
+        ],
+        "used_source_ids": [
+          "CIR1050001338853131264",
+          "CIR1520028680765730560",
+          "CIR1390282680482496512",
+          "CIR1523951030312412160"
+        ]
+      },
+      {
+        "candidate_id": "R2",
+        "llm_candidate_id": "S2",
+        "direction": "夕方の家事を母親の段取りや実行力に頼らず、夫婦で作業と判断を分け、親子時間を先に確保する。担当が明確な流れを作り、調理・片付けが一人に集中する状況を減らす。",
+        "measures": [
+          {
+            "item_id": "",
+            "measure": "夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。共有の段取り表に担当者と開始時刻を書き、母親だけが覚えておく状態を避ける。"
+          },
+          {
+            "item_id": "",
+            "measure": "平日は帰宅後、担当になった親が調理または子どもの相手を引き受け、もう一人が残りを担当する。18時の調理開始から食事、片付けまで、途中で担当を曖昧にしない。"
+          },
+          {
+            "item_id": "",
+            "measure": "食後は夫婦で「翌朝困らない最低限」を決め、担当者が食器を食洗機または洗い桶に集め、調理台を拭くところまでを片付けの区切りにする。週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。"
+          }
+        ],
+        "used_source_ids": [
+          "CIR1390572174669126912",
+          "CIR1520290882702616320",
+          "CIR1523669555038319616",
+          "CIR1390290699781331456"
+        ]
+      },
+      {
+        "candidate_id": "R3",
+        "llm_candidate_id": "S3",
+        "direction": "調理を減らす日をあらかじめ設け、親が納得できる手作りの範囲を選べるようにする。食後の片付けも「翌朝に支障がない範囲」に絞り、浮いた時間を子どもとの落ち着いた関わりに充てる。",
+        "measures": [
+          {
+            "item_id": "",
+            "measure": "週末に母親と夫が、平日のうち調理負担を軽くする日を決める。その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。"
+          },
+          {
+            "item_id": "",
+            "measure": "母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。"
+          },
+          {
+            "item_id": "",
+            "measure": "食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。"
+          }
+        ],
+        "used_source_ids": [
+          "CIR1520020984021486848",
+          "CIR1520010380011015040",
+          "CIR1520858286683536768",
+          "CIR1520013939075816448"
+        ]
+      }
+    ],
+    "raw_output": {
+      "candidates": [
+        {
+          "candidate_id": "S1",
+          "direction": "毎食を一から整えるのではなく、数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。",
+          "used_source_ids": [
+            "CIR1050001338853131264",
+            "CIR1520028680765730560",
+            "CIR1390282680482496512",
+            "CIR1523951030312412160"
+          ],
+          "measures": [
+            "週末に母親と夫が翌週の平日夕食を一緒に決め、主食・主菜・野菜を含む献立を並べる。毎食で品数をそろえるのではなく、数日間で野菜などの不足を補えるようにする。",
+            "週末の買い物後、母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。",
+            "帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。"
+          ]
+        },
+        {
+          "candidate_id": "S2",
+          "direction": "夕方の家事を母親の段取りや実行力に頼らず、夫婦で作業と判断を分け、親子時間を先に確保する。担当が明確な流れを作り、調理・片付けが一人に集中する状況を減らす。",
+          "used_source_ids": [
+            "CIR1390572174669126912",
+            "CIR1520290882702616320",
+            "CIR1523669555038319616",
+            "CIR1390290699781331456"
+          ],
+          "measures": [
+            "夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。共有の段取り表に担当者と開始時刻を書き、母親だけが覚えておく状態を避ける。",
+            "平日は帰宅後、担当になった親が調理または子どもの相手を引き受け、もう一人が残りを担当する。18時の調理開始から食事、片付けまで、途中で担当を曖昧にしない。",
+            "食後は夫婦で「翌朝困らない最低限」を決め、担当者が食器を食洗機または洗い桶に集め、調理台を拭くところまでを片付けの区切りにする。週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。"
+          ]
+        },
+        {
+          "candidate_id": "S3",
+          "direction": "調理を減らす日をあらかじめ設け、親が納得できる手作りの範囲を選べるようにする。食後の片付けも「翌朝に支障がない範囲」に絞り、浮いた時間を子どもとの落ち着いた関わりに充てる。",
+          "used_source_ids": [
+            "CIR1520020984021486848",
+            "CIR1520010380011015040",
+            "CIR1520858286683536768",
+            "CIR1520013939075816448"
+          ],
+          "measures": [
+            "週末に母親と夫が、平日のうち調理負担を軽くする日を決める。その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。",
+            "母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。",
+            "食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。"
+          ]
+        }
+      ]
+    },
+    "json_tries": [
+      {
+        "started_at": "2026-12-21T01:33:34+09:00",
+        "finished_at": "2026-12-21T01:33:46+09:00",
+        "raw": "{\"candidates\":[{\"candidate_id\":\"S1\",\"direction\":\"毎食を一から整えるのではなく、数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。\",\"used_source_ids\":[\"CIR1050001338853131264\",\"CIR1520028680765730560\",\"CIR1390282680482496512\",\"CIR1523951030312412160\"],\"measures\":[\"週末に母親と夫が翌週の平日夕食を一緒に決め、主食・主菜・野菜を含む献立を並べる。毎食で品数をそろえるのではなく、数日間で野菜などの不足を補えるようにする。\",\"週末の買い物後、母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。\",\"帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。\"]},{\"candidate_id\":\"S2\",\"direction\":\"夕方の家事を母親の段取りや実行力に頼らず、夫婦で作業と判断を分け、親子時間を先に確保する。担当が明確な流れを作り、調理・片付けが一人に集中する状況を減らす。\",\"used_source_ids\":[\"CIR1390572174669126912\",\"CIR1520290882702616320\",\"CIR1523669555038319616\",\"CIR1390290699781331456\"],\"measures\":[\"夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。共有の段取り表に担当者と開始時刻を書き、母親だけが覚えておく状態を避ける。\",\"平日は帰宅後、担当になった親が調理または子どもの相手を引き受け、もう一人が残りを担当する。18時の調理開始から食事、片付けまで、途中で担当を曖昧にしない。\",\"食後は夫婦で「翌朝困らない最低限」を決め、担当者が食器を食洗機または洗い桶に集め、調理台を拭くところまでを片付けの区切りにする。週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。\"]},{\"candidate_id\":\"S3\",\"direction\":\"調理を減らす日をあらかじめ設け、親が納得できる手作りの範囲を選べるようにする。食後の片付けも「翌朝に支障がない範囲」に絞り、浮いた時間を子どもとの落ち着いた関わりに充てる。\",\"used_source_ids\":[\"CIR1520020984021486848\",\"CIR1520010380011015040\",\"CIR1520858286683536768\",\"CIR1520013939075816448\"],\"measures\":[\"週末に母親と夫が、平日のうち調理負担を軽くする日を決める。その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。\",\"母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。\",\"食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。\"]}]}",
+        "finish_reason": "stop",
+        "response_model": "gpt-6-luna",
+        "usage": {
+          "completion_tokens": 1414,
+          "prompt_tokens": 8250,
+          "total_tokens": 9664,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 351,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 8247
+          }
+        },
+        "json_ok": true
+      }
+    ],
+    "started_at": "2026-12-21T01:33:34+09:00",
+    "finished_at": "2026-12-21T01:33:46+09:00"
+  },
+  "inspections": [
+    {
+      "candidate_id": "R1",
+      "model": "gpt-6-luna",
+      "n_judgments": 3,
+      "criteria_version": "v3",
+      "marks": {
+        "O1": "×",
+        "C1": "×",
+        "C2": "×",
+        "X1": "○"
+      },
+      "counts": {
+        "○": 1,
+        "△": 0,
+        "×": 3
+      },
+      "route": "split",
+      "confidence": 0.25,
+      "items": [
+        {
+          "item_id": "O1",
+          "kind": "objective",
+          "mark": "×",
+          "judgment_marks": [
+            "×",
+            "×",
+            "×"
+          ],
+          "judgments": [
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "週末に母親と夫が翌週の平日夕食を一緒に決め、主食・主菜・野菜を含む献立を並べる。毎食で品数をそろえるのではなく、数日間で野菜などの不足を補えるようにする。・週末の買い物後、母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。・帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。",
+              "reason": "食事づくりには具体的な手立てがある一方、子どもと30〜60分穏やかに関わることや必要最小限の片付けに向けた手立ては書かれていません。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:33:46+09:00",
+                  "finished_at": "2026-12-21T01:33:50+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"週末に母親と夫が翌週の平日夕食を一緒に決め、主食・主菜・野菜を含む献立を並べる。毎食で品数をそろえるのではなく、数日間で野菜などの不足を補えるようにする。・週末の買い物後、母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。・帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。\",\"reason\":\"食事づくりには具体的な手立てがある一方、子どもと30〜60分穏やかに関わることや必要最小限の片付けに向けた手立ては書かれていません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 443,
+                    "prompt_tokens": 1497,
+                    "total_tokens": 1940,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 152,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1494
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。",
+              "reason": "食事づくりへの手立てはあるものの、子どもと30〜60分穏やかに関わることや必要最小限の片付けに向けた手立てが書かれていません。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:33:50+09:00",
+                  "finished_at": "2026-12-21T01:33:54+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。\",\"reason\":\"食事づくりへの手立てはあるものの、子どもと30〜60分穏やかに関わることや必要最小限の片付けに向けた手立てが書かれていません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 370,
+                    "prompt_tokens": 1497,
+                    "total_tokens": 1867,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 223,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1494,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "週末に母親と夫が翌週の平日夕食を一緒に決め、主食・主菜・野菜を含む献立を並べる。毎食で品数をそろえるのではなく、数日間で野菜などの不足を補えるようにする。・週末の買い物後、母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。・帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。",
+              "reason": "食事づくりへの手立てはあるが、子どもと30〜60分穏やかに関わる時間や必要最小限の片付けに向けた手立てが書かれていないため、項目全体には不十分です。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:33:54+09:00",
+                  "finished_at": "2026-12-21T01:33:58+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"週末に母親と夫が翌週の平日夕食を一緒に決め、主食・主菜・野菜を含む献立を並べる。毎食で品数をそろえるのではなく、数日間で野菜などの不足を補えるようにする。・週末の買い物後、母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。・帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。\",\"reason\":\"食事づくりへの手立てはあるが、子どもと30〜60分穏やかに関わる時間や必要最小限の片付けに向けた手立てが書かれていないため、項目全体には不十分です。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 443,
+                    "prompt_tokens": 1497,
+                    "total_tokens": 1940,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 146,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1494,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "C1",
+          "kind": "contradiction",
+          "mark": "×",
+          "judgment_marks": [
+            "○",
+            "×",
+            "×"
+          ],
+          "judgments": [
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。",
+              "reason": "数日単位で栄養を補い家庭で仕上げることで栄養・手作りへの納得感を保ち、週末の準備や加熱調理で平日の調理負担を減らす方法は一般的に妥当です。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:33:58+09:00",
+                  "finished_at": "2026-12-21T01:34:09+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。\",\"reason\":\"数日単位で栄養を補い家庭で仕上げることで栄養・手作りへの納得感を保ち、週末の準備や加熱調理で平日の調理負担を減らす方法は一般的に妥当です。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 1222,
+                    "prompt_tokens": 1458,
+                    "total_tokens": 2680,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 1054,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1455
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "毎食を一から整えるのではなく、数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。",
+              "reason": "栄養や手作りへの納得感と調理の負担には手立てがある一方、限られた時間での送迎や片付けに向けた手立ては書かれていません。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:09+09:00",
+                  "finished_at": "2026-12-21T01:34:14+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"毎食を一から整えるのではなく、数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。\",\"reason\":\"栄養や手作りへの納得感と調理の負担には手立てがある一方、限られた時間での送迎や片付けに向けた手立ては書かれていません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 451,
+                    "prompt_tokens": 1458,
+                    "total_tokens": 1909,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 294,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1455,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "週末に母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。／帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。",
+              "reason": "事前準備や購入した主菜の活用で仕事後の調理負担を抑えつつ、家庭で仕上げることと数日単位で不足を補うことにより手作り・栄養への納得感も保つ方法が書かれており、いずれも一般的に妥当な手立てです。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "×",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:14+09:00",
+                  "finished_at": "2026-12-21T01:34:24+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末に母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。／帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。\",\"reason\":\"事前準備や購入した主菜の活用で仕事後の調理負担を抑えつつ、家庭で仕上げることと数日単位で不足を補うことにより手作り・栄養への納得感も保つ方法が書かれており、いずれも一般的に妥当な手立てです。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 1183,
+                    "prompt_tokens": 1458,
+                    "total_tokens": 2641,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 933,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1455,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "C2",
+          "kind": "contradiction",
+          "mark": "×",
+          "judgment_marks": [
+            "×",
+            "×",
+            "×"
+          ],
+          "judgments": [
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "調理の判断と工程を減らしつつ、手作りへの納得感を保つ。",
+              "reason": "家事を減らしながら手作りへの納得感を保つ手立てはあるが、子どもとの情緒的な関わりに向けた手立てが書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:24+09:00",
+                  "finished_at": "2026-12-21T01:34:27+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"調理の判断と工程を減らしつつ、手作りへの納得感を保つ。\",\"reason\":\"家事を減らしながら手作りへの納得感を保つ手立てはあるが、子どもとの情緒的な関わりに向けた手立てが書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 320,
+                    "prompt_tokens": 1434,
+                    "total_tokens": 1754,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 215,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1431
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "調理の判断と工程を減らしつつ、手作りへの納得感を保つ。",
+              "reason": "家事を減らしながら納得感を保つ手立てはあるが、子どもとの情緒的な関わりを増やす手立てが書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:27+09:00",
+                  "finished_at": "2026-12-21T01:34:30+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"調理の判断と工程を減らしつつ、手作りへの納得感を保つ。\",\"reason\":\"家事を減らしながら納得感を保つ手立てはあるが、子どもとの情緒的な関わりを増やす手立てが書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 216,
+                    "prompt_tokens": 1434,
+                    "total_tokens": 1650,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 115,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1431,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "調理の判断と工程を減らしつつ、手作りへの納得感を保つ。",
+              "reason": "家事の負担を減らしながら手作りへの納得感を保つ手立てはあるが、子どもとの情緒的な関わりに向けた手立ては書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:30+09:00",
+                  "finished_at": "2026-12-21T01:34:33+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"調理の判断と工程を減らしつつ、手作りへの納得感を保つ。\",\"reason\":\"家事の負担を減らしながら手作りへの納得感を保つ手立てはあるが、子どもとの情緒的な関わりに向けた手立ては書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 316,
+                    "prompt_tokens": 1434,
+                    "total_tokens": 1750,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 208,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1431,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "X1",
+          "kind": "feasibility",
+          "mark": "○",
+          "judgment_marks": [
+            "○",
+            "○",
+            "○"
+          ],
+          "judgments": [
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "週末の準備と平日の調理・購入の選択肢は時刻や条件が異なり、同時に実行できない手立ての組はありません。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:33+09:00",
+                  "finished_at": "2026-12-21T01:34:35+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"週末の準備と平日の調理・購入の選択肢は時刻や条件が異なり、同時に実行できない手立ての組はありません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 166,
+                    "prompt_tokens": 923,
+                    "total_tokens": 1089,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 98,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "平日は下準備した食材を加熱・仕上げし、調理時間が足りない日は主菜を購入すると場合によって使い分けており、同時に実行できない手立ての組はありません。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:35+09:00",
+                  "finished_at": "2026-12-21T01:34:38+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"平日は下準備した食材を加熱・仕上げし、調理時間が足りない日は主菜を購入すると場合によって使い分けており、同時に実行できない手立ての組はありません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 226,
+                    "prompt_tokens": 923,
+                    "total_tokens": 1149,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 144,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "週末の献立決めと下ごしらえの時刻は重なると書かれておらず、時間が足りない日は主菜を購入する手立ても平日の加熱調理と場合によって使い分けられます。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:38+09:00",
+                  "finished_at": "2026-12-21T01:34:41+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"週末の献立決めと下ごしらえの時刻は重なると書かれておらず、時間が足りない日は主菜を購入する手立ても平日の加熱調理と場合によって使い分けられます。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 166,
+                    "prompt_tokens": 923,
+                    "total_tokens": 1089,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 81,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "started_at": "2026-12-21T01:33:46+09:00",
+      "finished_at": "2026-12-21T01:34:41+09:00",
+      "solution_text": "毎食を一から整えるのではなく、数日単位で栄養の偏りを補いながら、平日は家庭で味付けや仕上げをする献立に切り替える。調理の判断と工程を減らしつつ、手作りへの納得感を保つ。\n・週末に母親と夫が翌週の平日夕食を一緒に決め、主食・主菜・野菜を含む献立を並べる。毎食で品数をそろえるのではなく、数日間で野菜などの不足を補えるようにする。\n・週末の買い物後、母親か夫が下味冷凍や野菜のカットを数食分だけ行い、平日は18時から電子レンジやオーブンで加熱し、最後の味付けや盛り付けを家庭で行う。\n・帰宅後に調理時間が足りない日は、母親と夫が主菜だけを購入する選択肢を使い、ご飯と汁物は自宅で用意する。数日単位で食事を振り返り、次の献立で不足を補う。"
+    },
+    {
+      "candidate_id": "R2",
+      "model": "gpt-6-luna",
+      "n_judgments": 3,
+      "criteria_version": "v3",
+      "marks": {
+        "O1": "×",
+        "C1": "×",
+        "C2": "○",
+        "X1": "○"
+      },
+      "counts": {
+        "○": 2,
+        "△": 0,
+        "×": 2
+      },
+      "route": "split",
+      "confidence": 0.5,
+      "items": [
+        {
+          "item_id": "O1",
+          "kind": "objective",
+          "mark": "×",
+          "judgment_marks": [
+            "×",
+            "×",
+            "×"
+          ],
+          "judgments": [
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "平日は帰宅後、担当になった親が調理または子どもの相手を引き受け、もう一人が残りを担当する。18時の調理開始から食事、片付けまで、途中で担当を曖昧にしない。",
+              "reason": "調理・子どもの相手・片付けの分担は書かれていますが、子どもと穏やかに30〜60分関わることや、栄養と納得感のある食事を作ることへの手立てが書かれていません。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:41+09:00",
+                  "finished_at": "2026-12-21T01:34:44+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"平日は帰宅後、担当になった親が調理または子どもの相手を引き受け、もう一人が残りを担当する。18時の調理開始から食事、片付けまで、途中で担当を曖昧にしない。\",\"reason\":\"調理・子どもの相手・片付けの分担は書かれていますが、子どもと穏やかに30〜60分関わることや、栄養と納得感のある食事を作ることへの手立てが書かれていません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 296,
+                    "prompt_tokens": 1513,
+                    "total_tokens": 1809,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 135,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1510
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "親子時間を先に確保する。・平日は帰宅後、担当になった親が調理または子どもの相手を引き受け、もう一人が残りを担当する。",
+              "reason": "親子時間や調理・片付けの分担には触れているが、栄養と納得感のある食事づくりや、30〜60分穏やかに関わることに向けた手立てが書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:44+09:00",
+                  "finished_at": "2026-12-21T01:34:49+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"親子時間を先に確保する。・平日は帰宅後、担当になった親が調理または子どもの相手を引き受け、もう一人が残りを担当する。\",\"reason\":\"親子時間や調理・片付けの分担には触れているが、栄養と納得感のある食事づくりや、30〜60分穏やかに関わることに向けた手立てが書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 444,
+                    "prompt_tokens": 1513,
+                    "total_tokens": 1957,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 304,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1510,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。共有の段取り表に担当者と開始時刻を書き、母親だけが覚えておく状態を避ける。",
+              "reason": "親子時間や片付けの分担には触れていますが、栄養と納得感のある食事づくりに向けた手立てが書かれていません。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:49+09:00",
+                  "finished_at": "2026-12-21T01:34:53+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。共有の段取り表に担当者と開始時刻を書き、母親だけが覚えておく状態を避ける。\",\"reason\":\"親子時間や片付けの分担には触れていますが、栄養と納得感のある食事づくりに向けた手立てが書かれていません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 299,
+                    "prompt_tokens": 1513,
+                    "total_tokens": 1812,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 154,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1510,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "C1",
+          "kind": "contradiction",
+          "mark": "×",
+          "judgment_marks": [
+            "×",
+            "×",
+            "×"
+          ],
+          "judgments": [
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "夫婦で作業と判断を分け、親子時間を先に確保する。担当が明確な流れを作り、調理・片付けが一人に集中する状況を減らす。",
+              "reason": "時間の負担を分担する手立てはあるが、手作りや栄養への納得感を守る手立ては書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:53+09:00",
+                  "finished_at": "2026-12-21T01:34:56+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"夫婦で作業と判断を分け、親子時間を先に確保する。担当が明確な流れを作り、調理・片付けが一人に集中する状況を減らす。\",\"reason\":\"時間の負担を分担する手立てはあるが、手作りや栄養への納得感を守る手立ては書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 244,
+                    "prompt_tokens": 1474,
+                    "total_tokens": 1718,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 123,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1471
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。",
+              "reason": "送迎・調理・片付けの分担には触れているが、手作りや栄養への納得感を保つ手立ては書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:34:56+09:00",
+                  "finished_at": "2026-12-21T01:35:00+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。\",\"reason\":\"送迎・調理・片付けの分担には触れているが、手作りや栄養への納得感を保つ手立ては書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 302,
+                    "prompt_tokens": 1474,
+                    "total_tokens": 1776,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 190,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1471,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。",
+              "reason": "送迎・調理・片付けの分担には触れているが、手作りや栄養への納得感を守る手立ては書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:00+09:00",
+                  "finished_at": "2026-12-21T01:35:03+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。\",\"reason\":\"送迎・調理・片付けの分担には触れているが、手作りや栄養への納得感を守る手立ては書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 256,
+                    "prompt_tokens": 1474,
+                    "total_tokens": 1730,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 142,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1471,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "C2",
+          "kind": "contradiction",
+          "mark": "○",
+          "judgment_marks": [
+            "○",
+            "○",
+            "○"
+          ],
+          "judgments": [
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "親子時間を先に確保する。／夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。／食後は夫婦で「翌朝困らない最低限」を決め、／週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。",
+              "reason": "家事の最低限を夫婦で決めて分担や負担を調整しながら、子どもの相手を担当して親子時間を確保する手立てがあり、一般的な計画・分担方法として妥当と言える。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:03+09:00",
+                  "finished_at": "2026-12-21T01:35:10+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"親子時間を先に確保する。／夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。／食後は夫婦で「翌朝困らない最低限」を決め、／週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。\",\"reason\":\"家事の最低限を夫婦で決めて分担や負担を調整しながら、子どもの相手を担当して親子時間を確保する手立てがあり、一般的な計画・分担方法として妥当と言える。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 844,
+                    "prompt_tokens": 1450,
+                    "total_tokens": 2294,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 645,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1447
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "夫婦で作業と判断を分け、親子時間を先に確保する。／食後は夫婦で「翌朝困らない最低限」を決め、／週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。",
+              "reason": "家事の最低限を夫婦で決めて分担や負担を調整しつつ、親子時間を確保する手立てが書かれており、いずれも一般的に妥当な方法です。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:10+09:00",
+                  "finished_at": "2026-12-21T01:35:16+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"夫婦で作業と判断を分け、親子時間を先に確保する。／食後は夫婦で「翌朝困らない最低限」を決め、／週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。\",\"reason\":\"家事の最低限を夫婦で決めて分担や負担を調整しつつ、親子時間を確保する手立てが書かれており、いずれも一般的に妥当な方法です。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 733,
+                    "prompt_tokens": 1450,
+                    "total_tokens": 2183,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 571,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1447,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "夫婦で作業と判断を分け、親子時間を先に確保する。／夫婦で「翌朝困らない最低限」を決め／週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。",
+              "reason": "家事の最低限を夫婦で決めて負担や疲れを共有・調整する手立てと、親子時間を先に確保する手立ての両方が書かれており、一般的に妥当な方法である。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:16+09:00",
+                  "finished_at": "2026-12-21T01:35:22+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"夫婦で作業と判断を分け、親子時間を先に確保する。／夫婦で「翌朝困らない最低限」を決め／週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。\",\"reason\":\"家事の最低限を夫婦で決めて負担や疲れを共有・調整する手立てと、親子時間を先に確保する手立ての両方が書かれており、一般的に妥当な方法である。\" }",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 566,
+                    "prompt_tokens": 1450,
+                    "total_tokens": 2016,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 407,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1447,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "X1",
+          "kind": "feasibility",
+          "mark": "○",
+          "judgment_marks": [
+            "○",
+            "○",
+            "○"
+          ],
+          "judgments": [
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "曜日ごとの担当分けと平日の調理・子どもの対応・片付けの分担は両立でき、同じ人や物が同じ時間に別のことをする記述もありません。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:22+09:00",
+                  "finished_at": "2026-12-21T01:35:25+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"曜日ごとの担当分けと平日の調理・子どもの対応・片付けの分担は両立でき、同じ人や物が同じ時間に別のことをする記述もありません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 234,
+                    "prompt_tokens": 939,
+                    "total_tokens": 1173,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 159,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "曜日ごとの分担や担当者は調整できる形で示されており、同じ人が同じ時間に別の作業をするなどの食い違いはありません。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:25+09:00",
+                  "finished_at": "2026-12-21T01:35:27+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"曜日ごとの分担や担当者は調整できる形で示されており、同じ人が同じ時間に別の作業をするなどの食い違いはありません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 239,
+                    "prompt_tokens": 939,
+                    "total_tokens": 1178,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 169,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "曜日ごとの分担に従って調理・子どもの対応・片付けを行う手立ての間に、同じ人が同じ時間に別の作業をするなどの食い違いはありません。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:27+09:00",
+                  "finished_at": "2026-12-21T01:35:31+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"曜日ごとの分担に従って調理・子どもの対応・片付けを行う手立ての間に、同じ人が同じ時間に別の作業をするなどの食い違いはありません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 231,
+                    "prompt_tokens": 939,
+                    "total_tokens": 1170,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 152,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "started_at": "2026-12-21T01:34:41+09:00",
+      "finished_at": "2026-12-21T01:35:31+09:00",
+      "solution_text": "夕方の家事を母親の段取りや実行力に頼らず、夫婦で作業と判断を分け、親子時間を先に確保する。担当が明確な流れを作り、調理・片付けが一人に集中する状況を減らす。\n・夫婦で週末に翌週の予定を確認し、迎え・調理・子どもの対応・食後の片付けを曜日ごとに割り振る。共有の段取り表に担当者と開始時刻を書き、母親だけが覚えておく状態を避ける。\n・平日は帰宅後、担当になった親が調理または子どもの相手を引き受け、もう一人が残りを担当する。18時の調理開始から食事、片付けまで、途中で担当を曖昧にしない。\n・食後は夫婦で「翌朝困らない最低限」を決め、担当者が食器を食洗機または洗い桶に集め、調理台を拭くところまでを片付けの区切りにする。週末に数分、負担の偏りや疲れを互いに共有して翌週の分担を調整する。"
+    },
+    {
+      "candidate_id": "R3",
+      "model": "gpt-6-luna",
+      "n_judgments": 3,
+      "criteria_version": "v3",
+      "marks": {
+        "O1": "×",
+        "C1": "○",
+        "C2": "○",
+        "X1": "○"
+      },
+      "counts": {
+        "○": 3,
+        "△": 0,
+        "×": 1
+      },
+      "route": "split",
+      "confidence": 0.75,
+      "items": [
+        {
+          "item_id": "O1",
+          "kind": "objective",
+          "mark": "×",
+          "judgment_marks": [
+            "×",
+            "×",
+            "×"
+          ],
+          "judgments": [
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。",
+              "reason": "食事や片付け、子どもとの関わりへの手立てはあるが、子どもと関わる時間を30〜60分確保する手立てが書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:31+09:00",
+                  "finished_at": "2026-12-21T01:35:34+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。\",\"reason\":\"食事や片付け、子どもとの関わりへの手立てはあるが、子どもと関わる時間を30〜60分確保する手立てが書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 338,
+                    "prompt_tokens": 1521,
+                    "total_tokens": 1859,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 233,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1518
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。",
+              "reason": "食事づくりと片付けへの手立てはあるが、子どもと関わる時間を30〜60分確保する手立てが書かれていない。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:34+09:00",
+                  "finished_at": "2026-12-21T01:35:38+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。\",\"reason\":\"食事づくりと片付けへの手立てはあるが、子どもと関わる時間を30〜60分確保する手立てが書かれていない。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 427,
+                    "prompt_tokens": 1521,
+                    "total_tokens": 1948,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 318,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1518,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "not_written",
+              "q2": null,
+              "evidence": "「親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。」",
+              "reason": "食事づくりや片付け、子どもと関わる手立ては書かれていますが、関わる時間を30〜60分確保する手立てが示されていません。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "×",
+              "mark": "×",
+              "kind": "objective",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:38+09:00",
+                  "finished_at": "2026-12-21T01:35:41+09:00",
+                  "raw": "{\"q1\":\"not_written\",\"q2\":null,\"evidence\":\"「親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。」\",\"reason\":\"食事づくりや片付け、子どもと関わる手立ては書かれていますが、関わる時間を30〜60分確保する手立てが示されていません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 291,
+                    "prompt_tokens": 1521,
+                    "total_tokens": 1812,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 184,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1518,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "C1",
+          "kind": "contradiction",
+          "mark": "○",
+          "judgment_marks": [
+            "○",
+            "○",
+            "○"
+          ],
+          "judgments": [
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "週末に母親と夫が、平日のうち調理負担を軽くする日を決める。その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。・母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。・食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。",
+              "reason": "調理負担を軽くしつつ家庭で用意するものや商品選びで手作り・栄養への納得感を保ち、片付けを限定して時間を確保する手立てがあり、いずれも一般的な方法として妥当である。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:41+09:00",
+                  "finished_at": "2026-12-21T01:35:45+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"週末に母親と夫が、平日のうち調理負担を軽くする日を決める。その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。・母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。・食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。\",\"reason\":\"調理負担を軽くしつつ家庭で用意するものや商品選びで手作り・栄養への納得感を保ち、片付けを限定して時間を確保する手立てがあり、いずれも一般的な方法として妥当である。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 459,
+                    "prompt_tokens": 1482,
+                    "total_tokens": 1941,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 140,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1479
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。・母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。・食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。",
+              "reason": "家庭で用意するものや納得できる商品を選ぶことで手作り・栄養への納得感を保ちつつ、調理と片付けを減らす方法が示されており、一般的に妥当だから。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:45+09:00",
+                  "finished_at": "2026-12-21T01:35:52+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。・母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。・食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。\",\"reason\":\"家庭で用意するものや納得できる商品を選ぶことで手作り・栄養への納得感を保ちつつ、調理と片付けを減らす方法が示されており、一般的に妥当だから。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 835,
+                    "prompt_tokens": 1482,
+                    "total_tokens": 2317,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 583,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1479,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。」「原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。」「食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。",
+              "reason": "手作りしたいものを残しながら購入品やミールキットで調理負担を減らし、納得できる商品選びと片付けの範囲の調整を行う方法は、一般的に妥当です。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:52+09:00",
+                  "finished_at": "2026-12-21T01:35:56+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。」「原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。」「食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。\",\"reason\":\"手作りしたいものを残しながら購入品やミールキットで調理負担を減らし、納得できる商品選びと片付けの範囲の調整を行う方法は、一般的に妥当です。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 463,
+                    "prompt_tokens": 1482,
+                    "total_tokens": 1945,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 257,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1479,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "C2",
+          "kind": "contradiction",
+          "mark": "○",
+          "judgment_marks": [
+            "○",
+            "○",
+            "○"
+          ],
+          "judgments": [
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。／母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。／片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。",
+              "reason": "調理負担を軽くしながら納得できる手作りの範囲を選ぶ手立てと、浮いた時間を親子の関わりに充てる手立てがあり、いずれも一般的な方法として妥当です。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:56+09:00",
+                  "finished_at": "2026-12-21T01:35:59+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。／母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。／片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。\",\"reason\":\"調理負担を軽くしながら納得できる手作りの範囲を選ぶ手立てと、浮いた時間を親子の関わりに充てる手立てがあり、いずれも一般的な方法として妥当です。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 323,
+                    "prompt_tokens": 1458,
+                    "total_tokens": 1781,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 113,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 1455
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。／母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。／片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。",
+              "reason": "調理負担を軽くしつつ家庭で用意したいものや納得できる商品を選ぶ手立てがあり、片付け後に親子で過ごす時間を確保する方法も一般的に妥当です。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:35:59+09:00",
+                  "finished_at": "2026-12-21T01:36:03+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。／母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。／片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。\",\"reason\":\"調理負担を軽くしつつ家庭で用意したいものや納得できる商品を選ぶ手立てがあり、片付け後に親子で過ごす時間を確保する方法も一般的に妥当です。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 330,
+                    "prompt_tokens": 1458,
+                    "total_tokens": 1788,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 125,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1455,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "q1": "written",
+              "q2": "yes",
+              "evidence": "母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。／片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。",
+              "reason": "調理の一部を減らしながら納得できる商品や献立を選ぶ手立てと、確保した時間に子どもと絵本を読む手立ての両方が記されており、いずれも一般的に妥当な方法である。",
+              "answer_valid": true,
+              "evidence_found": true,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "contradiction",
+              "criteria_version": "v3",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:36:03+09:00",
+                  "finished_at": "2026-12-21T01:36:06+09:00",
+                  "raw": "{\"q1\":\"written\",\"q2\":\"yes\",\"evidence\":\"母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。／片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。\",\"reason\":\"調理の一部を減らしながら納得できる商品や献立を選ぶ手立てと、確保した時間に子どもと絵本を読む手立ての両方が記されており、いずれも一般的に妥当な方法である。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 347,
+                    "prompt_tokens": 1458,
+                    "total_tokens": 1805,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 140,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 1455,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_id": "X1",
+          "kind": "feasibility",
+          "mark": "○",
+          "judgment_marks": [
+            "○",
+            "○",
+            "○"
+          ],
+          "judgments": [
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "調理負担を軽くする日を設けること、翌朝に必要な片付けを優先すること、片付け後に親子で過ごすことの間に、同じ時間・人・物の取り合いや前提の食い違いはありません。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:36:06+09:00",
+                  "finished_at": "2026-12-21T01:36:08+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"調理負担を軽くする日を設けること、翌朝に必要な片付けを優先すること、片付け後に親子で過ごすことの間に、同じ時間・人・物の取り合いや前提の食い違いはありません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 171,
+                    "prompt_tokens": 947,
+                    "total_tokens": 1118,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 79,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "調理の簡便化、食後の優先的な片付け、親子で過ごす時間は順に行う内容であり、同じ時刻の人・物の取り合いや前提の食い違いはありません。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:36:08+09:00",
+                  "finished_at": "2026-12-21T01:36:11+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"調理の簡便化、食後の優先的な片付け、親子で過ごす時間は順に行う内容であり、同じ時刻の人・物の取り合いや前提の食い違いはありません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 248,
+                    "prompt_tokens": 947,
+                    "total_tokens": 1195,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 166,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            },
+            {
+              "conflict": "not_found",
+              "q1": null,
+              "q2": null,
+              "evidence": "",
+              "evidence_list": [],
+              "reason": "調理負担を軽くする日の食事準備と、食後の片付けおよび親子で過ごす時間は、同じ人・物・時間を取り合うとは書かれておらず、手立ての前提にも食い違いがありません。",
+              "answer_valid": true,
+              "evidence_found": false,
+              "mark_before_evidence_check": "○",
+              "mark": "○",
+              "kind": "feasibility",
+              "criteria_version": "x1",
+              "json_tries": [
+                {
+                  "started_at": "2026-12-21T01:36:11+09:00",
+                  "finished_at": "2026-12-21T01:36:15+09:00",
+                  "raw": "{\"conflict\":\"not_found\",\"evidence\":[],\"reason\":\"調理負担を軽くする日の食事準備と、食後の片付けおよび親子で過ごす時間は、同じ人・物・時間を取り合うとは書かれておらず、手立ての前提にも食い違いがありません。\"}",
+                  "finish_reason": "stop",
+                  "response_model": "gpt-6-luna",
+                  "usage": {
+                    "completion_tokens": 244,
+                    "prompt_tokens": 947,
+                    "total_tokens": 1191,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": 0,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 152,
+                      "rejected_prediction_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0
+                    }
+                  },
+                  "json_ok": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "started_at": "2026-12-21T01:35:31+09:00",
+      "finished_at": "2026-12-21T01:36:15+09:00",
+      "solution_text": "調理を減らす日をあらかじめ設け、親が納得できる手作りの範囲を選べるようにする。食後の片付けも「翌朝に支障がない範囲」に絞り、浮いた時間を子どもとの落ち着いた関わりに充てる。\n・週末に母親と夫が、平日のうち調理負担を軽くする日を決める。その日は主菜のみ購入、または簡便なミールキットを使い、ご飯や汁物など家庭で用意したいものは自宅で作る。\n・母親は利用する商品や献立を選ぶ際、原材料・味付け・野菜の有無を確認し、自分が納得できるものを選ぶ。必要に応じて自宅の野菜や汁物を添え、品数を増やすことを目的にしない。\n・食後は母親と夫で、翌朝必要な食器を洗う・生ごみをまとめる・調理台を空ける作業を優先し、それ以外は翌日に回す。片付けの区切り後、親子で絵本を読むなど、17〜20時の中に確保した時間を過ごす。"
+    }
+  ],
+  "pool_candidate_ids": [
+    "R1",
+    "R2",
+    "R3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "best_candidate_id": "S3",
+  "best_from": "S1",
+  "best_marks": {
+    "O1": "○",
+    "C1": "○",
+    "C2": "○",
+    "X1": "○"
+  },
+  "best_confidence": 1.0,
+  "route": "done",
+  "finished_at": "2026-12-21T01:36:15+09:00"
+}

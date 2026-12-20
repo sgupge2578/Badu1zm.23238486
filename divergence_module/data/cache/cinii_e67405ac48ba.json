@@ -1,0 +1,176 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%A0%84%E9%A4%8A%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 栄養バランス 3 1 4 ja json",
+  "description": "CiNii Research articles - 栄養バランス 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%A0%84%E9%A4%8A%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:31:19.061+09:00",
+  "opensearch:totalResults": 773,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1050001338853131264",
+      "@type": "item",
+      "title": "食育と栄養バランスに配慮した食生活 : 食生活調査、2009 年、2010 年と2016 年の比較",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1050001338853131264"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1050001338853131264.json"
+      },
+      "dc:creator": [
+        "奥寺, 昌子",
+        "OKUDERA, Masako"
+      ],
+      "dc:publisher": "千葉敬愛短期大学",
+      "dc:type": "Article",
+      "prism:publicationName": "千葉敬愛短期大学紀要",
+      "prism:issn": "0389-4584",
+      "prism:number": "39",
+      "prism:startingPage": "185",
+      "prism:endingPage": "191",
+      "prism:publicationDate": "2017-03-31",
+      "dc:identifier": [
+        {
+          "@type": "cir:URI",
+          "@value": "https://keiai.repo.nii.ac.jp/records/2862"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "120006318230"
+        }
+      ],
+      "dc:subject": [
+        "食育",
+        "栄養バランス",
+        "食生活",
+        "摂取頻度",
+        "栄養素等摂取量"
+      ],
+      "dc:source": [
+        {
+          "@id": "https://keiai.repo.nii.ac.jp/records/2862"
+        },
+        {
+          "@id": "http://id.nii.ac.jp/1341/00002839/"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520572358535741952",
+      "@type": "item",
+      "title": "大学生の生活習慣・経済状況・身体状況と栄養バランスとの関連--標準モデル栄養バランス表ソフトを用いた分析",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572358535741952"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572358535741952.json"
+      },
+      "dc:creator": [
+        "佐藤 厚子",
+        "渡辺 恵実",
+        "河原木 美聡"
+      ],
+      "dc:publisher": "大館 : 秋田看護福祉大学総合研究所",
+      "dc:type": "Article",
+      "prism:publicationName": "秋田看護福祉大学総合研究所研究所報 = Akita University of Nursing and Welfare, the journal of the Institute of Research / 秋田看護福祉大学総合研究所 編",
+      "prism:issn": "21887675",
+      "prism:number": "6",
+      "prism:startingPage": "61",
+      "prism:endingPage": "68",
+      "prism:publicationDate": "2011-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "11060705"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/11060705"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I11060705"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40018789018"
+        }
+      ],
+      "dc:subject": [
+        "大学生",
+        "栄養バランス",
+        "標準モデル栄養バランス表",
+        "生活習慣",
+        "経済状況",
+        "身体状況"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/11060705"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I11060705"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523388079757890432",
+      "@type": "item",
+      "title": "「栄養バランスのよい食べ方」を知っていますか",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388079757890432"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523388079757890432.json"
+      },
+      "dc:publisher": "東京 : ニチレイ",
+      "dc:type": "Article",
+      "prism:publicationName": "Oriori : ニチレイグループ広報誌",
+      "prism:volume": "29",
+      "prism:startingPage": "7",
+      "prism:endingPage": "9",
+      "prism:publicationDate": "2013",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "024639154"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/024639154"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I024639154"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019676615"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/024639154"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I024639154"
+        }
+      ]
+    }
+  ]
+}

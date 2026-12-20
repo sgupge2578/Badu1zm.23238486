@@ -1,0 +1,113 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E5%AE%B6%E4%BA%8B&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 家事 3 1 4 ja json",
+  "description": "CiNii Research articles - 家事 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E5%AE%B6%E4%BA%8B&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:33:18.21+09:00",
+  "opensearch:totalResults": 13058,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390572174679675264",
+      "@type": "item",
+      "title": "家事及裁縫 3(4)",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390572174679675264"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390572174679675264.json"
+      },
+      "dc:creator": [
+        "家事及裁縫社",
+        "東京家事講習所"
+      ],
+      "dc:publisher": "家事及裁縫社",
+      "dc:type": "Article",
+      "prism:startingPage": "-",
+      "prism:publicationDate": "1929-04",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.11501/1893986"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "000000003819"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390572174687622144",
+      "@type": "item",
+      "title": "家事及裁縫 3(7)",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390572174687622144"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390572174687622144.json"
+      },
+      "dc:creator": [
+        "家事及裁縫社",
+        "東京家事講習所"
+      ],
+      "dc:publisher": "家事及裁縫社",
+      "dc:type": "Article",
+      "prism:startingPage": "-",
+      "prism:publicationDate": "1929-07",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.11501/1893989"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "000000003819"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390572174669126912",
+      "@type": "item",
+      "title": "家事及裁縫 3(6)",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390572174669126912"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390572174669126912.json"
+      },
+      "dc:creator": [
+        "家事及裁縫社",
+        "東京家事講習所"
+      ],
+      "dc:publisher": "家事及裁縫社",
+      "dc:type": "Article",
+      "prism:startingPage": "-",
+      "prism:publicationDate": "1929-06",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.11501/1893988"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "000000003819"
+        }
+      ]
+    }
+  ]
+}

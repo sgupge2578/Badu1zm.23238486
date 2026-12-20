@@ -1,0 +1,164 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%A0&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - スマートホーム 3 1 4 ja json",
+  "description": "CiNii Research articles - スマートホーム 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%A0&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:33:22.93+09:00",
+  "opensearch:totalResults": 267,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520292706217134976",
+      "@type": "item",
+      "title": "基本から学ぶスマートホーム(第1回)スマートホームで暮らしはどう変わる?",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520292706217134976"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520292706217134976.json"
+      },
+      "dc:creator": [
+        "安蔵 靖志"
+      ],
+      "dc:publisher": "東京 : 日経BP",
+      "dc:type": "Article",
+      "prism:publicationName": "日経パソコン = Nikkei personal computing",
+      "prism:issn": "02879506",
+      "prism:number": "893",
+      "prism:startingPage": "59",
+      "prism:endingPage": "64",
+      "prism:publicationDate": "2022-07-11",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "032243952"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/032243952"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032243952"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/032243952"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032243952"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520854804911069696",
+      "@type": "item",
+      "title": "スマートホーム \"本当の\"スマートホームへ : 必然性の創出が鍵に",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854804911069696"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520854804911069696.json"
+      },
+      "dc:creator": [
+        "吉岡 佐和子"
+      ],
+      "dc:publisher": "東京 : 創樹社",
+      "dc:type": "Article",
+      "prism:publicationName": "ハウジング・トリビューン",
+      "prism:volume": "2019",
+      "prism:number": "7",
+      "prism:startingPage": "28",
+      "prism:endingPage": "30",
+      "prism:publicationDate": "2019-04-26",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "029627909"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/029627909"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I029627909"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021864240"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/029627909"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I029627909"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1521417754947053056",
+      "@type": "item",
+      "title": "イベント報告 スマートホームジャパン2003",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1521417754947053056"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1521417754947053056.json"
+      },
+      "dc:publisher": "東京 : テレケーブル新聞社",
+      "dc:type": "Article",
+      "prism:publicationName": "衛星&ケーブルテレビ",
+      "prism:issn": "13465244",
+      "prism:volume": "36",
+      "prism:number": "9",
+      "prism:startingPage": "16",
+      "prism:endingPage": "19",
+      "prism:publicationDate": "2003-09",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "6702672"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/6702672"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I6702672"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40005949144"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/6702672"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I6702672"
+        }
+      ]
+    }
+  ]
+}

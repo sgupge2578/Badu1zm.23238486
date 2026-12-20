@@ -1,0 +1,192 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E9%96%93%E9%85%8D%E5%88%86&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 時間配分 3 1 4 ja json",
+  "description": "CiNii Research articles - 時間配分 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E9%96%93%E9%85%8D%E5%88%86&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:33:21.788+09:00",
+  "opensearch:totalResults": 582,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523669555038319616",
+      "@type": "item",
+      "title": "模擬授業の時間配分は--子供達に授業するのと同じ時間配分で授業してみる",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669555038319616"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669555038319616.json"
+      },
+      "dc:creator": [
+        "石黒 修"
+      ],
+      "dc:publisher": "東京 : 明治図書出版",
+      "dc:type": "Article",
+      "prism:publicationName": "現代教育科学",
+      "prism:issn": "13425315",
+      "prism:volume": "32",
+      "prism:number": "10",
+      "prism:startingPage": "p50",
+      "prism:endingPage": "53",
+      "prism:publicationDate": "1989-10",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "2948552"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/2948552"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I2948552"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40001103748"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/2948552"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I2948552"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390009224577442048",
+      "@type": "item",
+      "title": "時間配分と環境配慮行動 : リサイクル活動を事例として",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390009224577442048"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390009224577442048.json"
+      },
+      "dc:creator": [
+        "松本 茂"
+      ],
+      "dc:publisher": "出版社不明",
+      "dc:type": "Article",
+      "prism:publicationName": "経済研究",
+      "prism:volume": "10",
+      "prism:startingPage": "131",
+      "prism:endingPage": "144",
+      "prism:publicationDate": "2018-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.34321/20591"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://opac.agulin.aoyama.ac.jp/iwjs0011opc/TF01308223"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "029060517"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/029060517"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I029060517"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "120006518193"
+        }
+      ],
+      "dc:subject": [
+        "時間配分",
+        "詰め替え用製品",
+        "マイバック",
+        "リサイクル活動"
+      ],
+      "dc:source": [
+        {
+          "@id": "https://opac.agulin.aoyama.ac.jp/iwjs0011opc/TF01308223"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/bib/029060517"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I029060517"
+        },
+        {
+          "@id": "https://www.agulin.aoyama.ac.jp/repo/repository/1000/20591/"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520572359625056384",
+      "@type": "item",
+      "title": "消費と時間配分",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572359625056384"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572359625056384.json"
+      },
+      "dc:creator": [
+        "寺本 浩昭"
+      ],
+      "dc:publisher": "広島 : 広島修道大学ひろしま未来協創センター",
+      "dc:type": "Article",
+      "prism:publicationName": "修道商学 = Papers of the Research Society of Commerce and Economics",
+      "prism:issn": "03875083",
+      "prism:volume": "27",
+      "prism:number": "2",
+      "prism:startingPage": "p45",
+      "prism:endingPage": "63",
+      "prism:publicationDate": "1987-02",
+      "description": "記事分類: 経済・経営--経済学",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "2822444"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/2822444"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I2822444"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40004242095"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/2822444"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I2822444"
+        }
+      ]
+    }
+  ]
+}

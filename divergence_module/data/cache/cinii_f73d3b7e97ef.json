@@ -1,0 +1,165 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%87%AA%E5%8B%95%E8%AA%BF%E7%90%86&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 自動調理 3 1 4 ja json",
+  "description": "CiNii Research articles - 自動調理 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%87%AA%E5%8B%95%E8%AA%BF%E7%90%86&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:32:29.37+09:00",
+  "opensearch:totalResults": 25,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520577598090551680",
+      "@type": "item",
+      "title": "特集 自動調理鍋 : メーカー5社の代表機種をピックアップ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520577598090551680"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520577598090551680.json"
+      },
+      "dc:publisher": "東京 : 日刊電気通信社",
+      "dc:type": "Article",
+      "prism:publicationName": "アントろピテクスエレクトロ人 = Anthropithecus electrojin : 家電の雑誌",
+      "prism:volume": "67",
+      "prism:number": "3",
+      "prism:startingPage": "4",
+      "prism:endingPage": "15",
+      "prism:publicationDate": "2023-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "032805044"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/032805044"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I032805044"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/032805044"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I032805044"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523669554988155776",
+      "@type": "item",
+      "title": "魚類自動調理機による処理試験",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669554988155776"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523669554988155776.json"
+      },
+      "dc:creator": [
+        "大川 鉄男"
+      ],
+      "dc:publisher": "余市町 (北海道) : 北海道立中央水産試験場",
+      "dc:type": "Article",
+      "prism:publicationName": "北水試月報 / 北海道立中央水産試験場 編",
+      "prism:issn": "00183504",
+      "prism:volume": "10",
+      "prism:number": "6",
+      "prism:startingPage": "4",
+      "prism:endingPage": "15",
+      "prism:publicationDate": "1953-06",
+      "description": "資料形態 : テキストデータ プレーンテキスト",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10106686"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10106686"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10106686"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40018500794"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10106686"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10106686"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520572360049437952",
+      "@type": "item",
+      "title": "人と協力して自動調理するYPCの料理ロボット トヨタ系ファンドが出資 : NIKKEI Roboticsから今月の1本",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572360049437952"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572360049437952.json"
+      },
+      "dc:creator": [
+        "Gunnar Grass"
+      ],
+      "dc:publisher": "東京 : 日経BP",
+      "dc:type": "Article",
+      "prism:publicationName": "日経エレクトロニクス = Nikkei electronics : sources of innovation",
+      "prism:issn": "03851680",
+      "prism:number": "1230",
+      "prism:startingPage": "77",
+      "prism:endingPage": "79",
+      "prism:publicationDate": "2021-08",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "031620851"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/031620851"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I031620851"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40022656160"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/031620851"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I031620851"
+        }
+      ]
+    }
+  ]
+}

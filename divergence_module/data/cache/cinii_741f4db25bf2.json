@@ -1,0 +1,73 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%A6%AA%E5%AD%90%E6%99%82%E9%96%93&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 親子時間 3 1 4 ja json",
+  "description": "CiNii Research articles - 親子時間 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%A6%AA%E5%AD%90%E6%99%82%E9%96%93&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:31:16.732+09:00",
+  "opensearch:totalResults": 1,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 1,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390303620065907968",
+      "@type": "item",
+      "title": "オンライン面会におけるNICU・GCU児とその親に対するボンディング形成に向けての看護実践",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390303620065907968"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390303620065907968.json"
+      },
+      "dc:creator": [
+        "石井 柚衣",
+        "森 恵美",
+        "前原 邦江"
+      ],
+      "dc:publisher": "一般社団法人 日本母性看護学会",
+      "dc:type": "Article",
+      "prism:publicationName": "日本母性看護学会誌",
+      "prism:issn": "1345-773X",
+      "prism:volume": "25",
+      "prism:number": "2",
+      "prism:startingPage": "9",
+      "prism:endingPage": "16",
+      "prism:publicationDate": "2025-03-24",
+      "description": "<p>本研究は、オンライン面会中にNICU・GCU児とその親に対してボンディング形成に向けて行っている看護実践を明らかにすることを目的とした。看護者７名に対して、半構造化面接にてデータを収集し、質的帰納的に分析を行った。その結果、【NICU・GCUの外にいる親からの信頼の獲得】、【画面上の親子双方の反応への積極的な関心と共感】、【ライブ通信における早産児のサインへの意味づけ】、【画面を通した親子時間の創造】、【家族中心のオンライン面会】、【NICU・GCU退院後の家庭生活のイメージ化への促進】の６テーマに集約された。視聴覚情報のみでコミュニケーションを図るオンライン面会において、看護者は非言語的コミュニケーションも駆使して親の思いに共感し信頼を得ていた。そして、親子双方に関心を寄せ、早産児のサインを意味づけることで親の肯定的理解や退院後の生活イメージを促し、見守りのもと親子時間を創造していた。\n</p>",
+      "abstractLicenseFlag": "disallow",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.32305/jjsmn.25.2_9"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/2025229993"
+        }
+      ],
+      "dc:subject": [
+        "オンラインシステム",
+        "新生児ICU",
+        "ボンディング"
+      ],
+      "dc:source": [
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/2025229993"
+        }
+      ]
+    }
+  ]
+}

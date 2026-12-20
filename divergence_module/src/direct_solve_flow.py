@@ -49,6 +49,7 @@ from problem_decomposer_v2 import (
     with_contradiction_sentences,
 )
 from solution_inspector import (
+    KIND_FEASIBILITY,
     MARK_NG,
     MARK_OK,
     MARK_UNSURE,
@@ -211,6 +212,11 @@ def render_markdown(result: Dict[str, Any]) -> str:
 # S2: △ だけなら，△ の文ごとに検索して解き直し，S1 と S2 の候補を合わせて最もよい候補を選ぶ。
 # S3: × が残れば，ここで初めて目標の要素を取り出し（問題分割の呼び出し 1），数える。
 #     1 件 → 未解決ありで出力（unresolved），2 件以上 → 問題分割へ（decompose。S4 は未実装）。
+# 案 B（2026-12-13 の打ち合わせで既定に決まった）: S1 で完了した（すべて ○）ときも，X1 を除く
+#     すべての項目を 1 回ずつ検索して解き直す（S2 と同じ処理。12-07 の案 A・案 B の比較と同じ範囲）。
+#     S1 と S2 の候補を合わせて最もよい候補を選ぶ（S1 の候補はすべて ○ なので，行き先は完了のまま）。
+#     文献とアイデアの種は s2.json に残り，企画案の生成に渡す。search_when_done=False なら案 A
+#     （S1 で完了したら検索しない。2026-12-07 の 5 回の実行と同じ）。
 # 元の IR ファイルは書き換えない。S3 で目標の要素を加えた IR は ir_s3.json に保存する。
 
 ROUTE_UNRESOLVED = "unresolved"   # 目標の要素が 1 件。分割せずに未解決ありで出力する
@@ -263,15 +269,16 @@ def run_s3(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: str) -
 
 def run_raw_flow(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: str,
                  cache_dir: str, n_judgments: int = 3, criteria_version: str = "v3",
-                 stop_after_s1: bool = False) -> Dict[str, Any]:
+                 stop_after_s1: bool = False, search_when_done: bool = True) -> Dict[str, Any]:
     """改訂案の S1 → S2 → S3 を，行き先に従って順に行い，結果を out_dir に保存する。
 
     stop_after_s1 なら S1 だけで止める（行き先は記録する）。途中で止まっても，そこまでの記録は残す。
+    search_when_done なら，S1 で完了したときも X1 を除くすべての項目を 1 回ずつ検索して解き直す（案 B）。
     """
     from search_resolve import run_s2_raw
     os.makedirs(out_dir, exist_ok=True)
-    flow: Dict[str, Any] = {"mode": "raw", "criteria_version": criteria_version, "started_at": now(),
-                            "steps": []}
+    flow: Dict[str, Any] = {"mode": "raw", "criteria_version": criteria_version,
+                            "search_when_done": search_when_done, "started_at": now(), "steps": []}
     try:
         s1 = run_s1_raw(ir_record, client, config, n_judgments, criteria_version)
         _write_json(os.path.join(out_dir, "s1.json"), s1)
@@ -283,7 +290,24 @@ def run_raw_flow(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: 
                  "confidence": s1["best_confidence"],
                  "solution_text": next((i["solution_text"] for i in s1["inspections"]
                                         if i["candidate_id"] == s1["best_candidate_id"]), "")}
-        if not stop_after_s1 and route == "search":
+        if not stop_after_s1 and route == "done" and search_when_done:
+            # 案 B: 完了しても 1 回は検索する。X1 は検索で補う項目ではないので除く
+            targets = [it["id"] for it in s1["items"] if it["kind"] != KIND_FEASIBILITY]
+            s2 = run_s2_raw(ir_record, s1["items"], targets, s1["inspections"], client, config,
+                            cache_dir, n_judgments, criteria_version)
+            _write_json(os.path.join(out_dir, "s2.json"), s2)
+            if s2["resolved"]:
+                pool = s2["inspections"] + s1["inspections"]
+                best = next(r for r in pool if r["candidate_id"] == s2["best_candidate_id"])
+                final = {"from": s2["best_from"], "candidate_id": best["candidate_id"],
+                         "marks": best["marks"], "confidence": best["confidence"],
+                         "solution_text": best["solution_text"]}
+            flow["steps"].append({"step": "S2", "trigger": "done", "targets": targets,
+                                  "n_sources": s2["n_sources"], "resolved": s2["resolved"],
+                                  "best_candidate_id": s2.get("best_candidate_id"),
+                                  "best_from": s2.get("best_from"), "best_marks": s2.get("best_marks"),
+                                  "route": route})
+        elif not stop_after_s1 and route == "search":
             targets = [k for k, m in s1["best_marks"].items() if m == MARK_UNSURE]
             s2 = run_s2_raw(ir_record, s1["items"], targets, s1["inspections"], client, config,
                             cache_dir, n_judgments, criteria_version)
@@ -298,7 +322,8 @@ def run_raw_flow(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: 
                          "solution_text": best["solution_text"]}
             else:
                 route = "split"
-            flow["steps"].append({"step": "S2", "targets": targets, "n_sources": s2["n_sources"],
+            flow["steps"].append({"step": "S2", "trigger": "search", "targets": targets,
+                                  "n_sources": s2["n_sources"],
                                   "resolved": s2["resolved"],
                                   "best_candidate_id": s2.get("best_candidate_id"),
                                   "best_from": s2.get("best_from"), "best_marks": s2.get("best_marks"),

@@ -1,0 +1,187 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E9%96%93%E5%88%B6%E7%B4%84&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 時間制約 3 1 4 ja json",
+  "description": "CiNii Research articles - 時間制約 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E9%96%93%E5%88%B6%E7%B4%84&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:32:23.617+09:00",
+  "opensearch:totalResults": 505,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520572358620372992",
+      "@type": "item",
+      "title": "予算制約と時間制約,労働と効用に関する一考察",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572358620372992"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572358620372992.json"
+      },
+      "dc:creator": [
+        "河野 敏鑑"
+      ],
+      "dc:publisher": "川崎 : 専修大学情報科学研究所",
+      "dc:type": "Article",
+      "prism:publicationName": "情報科学研究",
+      "prism:issn": "02866048",
+      "prism:number": "39",
+      "prism:startingPage": "1",
+      "prism:endingPage": "13",
+      "prism:publicationDate": "2018",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "029663563"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/029663563"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I029663563"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40021881852"
+        }
+      ],
+      "dc:subject": [
+        "時間制約",
+        "労働供給",
+        "労働の効用",
+        "パレート効率性",
+        "time constraint",
+        "labor supply",
+        "utility of labor",
+        "Pareto efficiency"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/029663563"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I029663563"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520572359189495936",
+      "@type": "item",
+      "title": "時間制約によるAlloyに対する拡張",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572359189495936"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520572359189495936.json"
+      },
+      "dc:creator": [
+        "黒板 亮太",
+        "結縁 祥治"
+      ],
+      "dc:publisher": "東京 : 電子情報通信学会",
+      "dc:type": "Article",
+      "prism:publicationName": "電子情報通信学会技術研究報告 = IEICE technical report : 信学技報",
+      "prism:issn": "09135685",
+      "prism:volume": "113",
+      "prism:number": "489",
+      "prism:startingPage": "1",
+      "prism:endingPage": "6",
+      "prism:publicationDate": "2014-03",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "025402541"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/025402541"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I025402541"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110009861285"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110009803945"
+        }
+      ],
+      "dc:subject": [
+        "Alloy",
+        "SMT solver",
+        "SMT-LIB2",
+        "時間制約",
+        "time constraints"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/025402541"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I025402541"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1050574047111473152",
+      "@type": "item",
+      "title": "時間制約構文の実装",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1050574047111473152"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1050574047111473152.json"
+      },
+      "dc:creator": [
+        "佐藤, 孝治",
+        "Sato, Koji"
+      ],
+      "dc:publisher": "情報処理学会",
+      "dc:type": "Article",
+      "prism:publicationName": "全国大会講演論文集",
+      "prism:volume": "第49回",
+      "prism:number": "ソフトウェア",
+      "prism:startingPage": "109",
+      "prism:endingPage": "110",
+      "prism:publicationDate": "1994-09-20",
+      "description": "ハードウェアや圧縮技術などの進歩により、UNIXワークステーション上で音声や映像などの連続データを処理することが可能となってきている。連続データを処理する際には、それを購成する個々のデータが持つ時間制約を満たすようにしなければならない。しかしUNIX環境では、時間に関する処理は通常タイマーやシグナルなどの機購を組み合わせなければならないので、プログラムが非常に複雑になってしまう。そのため時間制約を直接記述する購文が必要となる。本論文では、C言語の文レベルで時間制約を明示的に記述するための構文とその実装について述べる。時間制約構文を用いることにより、時間制約を持つ処理を簡潔に記述することが可能となる。",
+      "dc:identifier": [
+        {
+          "@type": "cir:URI",
+          "@value": "https://ipsj.ixsq.nii.ac.jp/records/126654"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "110002885764"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "https://ipsj.ixsq.nii.ac.jp/records/126654"
+        },
+        {
+          "@id": "http://id.nii.ac.jp/1001/00126839/"
+        }
+      ]
+    }
+  ]
+}

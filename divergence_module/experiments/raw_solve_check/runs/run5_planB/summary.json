@@ -1,0 +1,66 @@
+{
+  "env": {
+    "OPENAI_MODEL": "gpt-6-luna",
+    "LLM_TEMPERATURE": "default",
+    "KEYWORD_MODEL": "gpt-5.5",
+    "KEYWORD_TEMPERATURE": "default",
+    "SOLVE_MODEL": "gpt-6-luna",
+    "SOLVE_TEMPERATURE": "default",
+    "INSPECT_MODEL": "gpt-6-luna",
+    "INSPECT_TEMPERATURE": "default",
+    "LLM_MAX_JSON_RETRIES": "2"
+  },
+  "s1_from": "runs/run5/s1.json",
+  "s1_best_candidate_id": "S3",
+  "s1_best_marks": {
+    "O1": "○",
+    "C1": "○",
+    "C2": "○",
+    "X1": "○"
+  },
+  "targets": [
+    "O1",
+    "C1",
+    "C2"
+  ],
+  "started_at": "2026-12-21T01:30:35+09:00",
+  "ok": true,
+  "n_sources": 45,
+  "n_seeds": 45,
+  "resolved": true,
+  "resolve_candidates": {
+    "R1": {
+      "O1": "×",
+      "C1": "×",
+      "C2": "×",
+      "X1": "○"
+    },
+    "R2": {
+      "O1": "×",
+      "C1": "×",
+      "C2": "○",
+      "X1": "○"
+    },
+    "R3": {
+      "O1": "×",
+      "C1": "○",
+      "C2": "○",
+      "X1": "○"
+    }
+  },
+  "best_candidate_id": "S3",
+  "best_from": "S1",
+  "best_marks": {
+    "O1": "○",
+    "C1": "○",
+    "C2": "○",
+    "X1": "○"
+  },
+  "route": "done",
+  "finished_at": "2026-12-21T01:36:15+09:00",
+  "n_api_calls": 43,
+  "response_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-6-luna"
+  ]
+}

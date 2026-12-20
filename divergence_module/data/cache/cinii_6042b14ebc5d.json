@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%94%9F%E6%B4%BB%E6%99%82%E9%96%93&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 生活時間 3 1 4 ja json",
+  "description": "CiNii Research articles - 生活時間 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%94%9F%E6%B4%BB%E6%99%82%E9%96%93&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:31:15.564+09:00",
+  "opensearch:totalResults": 2954,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573387451179116800",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573387451179116800"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573387451179116800.json"
+      },
+      "dc:creator": [
+        "国民生活時間調査"
+      ],
+      "dc:publisher": "大空社",
+      "dc:type": "Article",
+      "prism:publicationName": "日本放送協会文化研究所",
+      "prism:volume": "1",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "20000344459"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1573105975295502592",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1573105975295502592"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1573105975295502592.json"
+      },
+      "dc:creator": [
+        "2000年度国民生活時間調査全国編"
+      ],
+      "dc:publisher": "日本放送出版協会NHK放送文化研究所",
+      "dc:type": "Article",
+      "prism:publicationName": "NHK国民生活時間調査",
+      "prism:publicationDate": "2001",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10019387737"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1570291226435302528",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1570291226435302528"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1570291226435302528.json"
+      },
+      "dc:creator": [
+        "データブック 国民生活時間調査"
+      ],
+      "dc:publisher": "日本放送出版協会",
+      "dc:type": "Article",
+      "prism:publicationName": "NHK放送文化研究所",
+      "prism:publicationDate": "1995",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "20000344460"
+        }
+      ]
+    }
+  ]
+}

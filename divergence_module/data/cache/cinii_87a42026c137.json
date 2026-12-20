@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E5%AD%90%E3%81%A9%E3%82%82%E9%80%81%E8%BF%8E&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 子ども送迎 3 1 4 ja json",
+  "description": "CiNii Research articles - 子ども送迎 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E5%AD%90%E3%81%A9%E3%82%82%E9%80%81%E8%BF%8E&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:32:24.771+09:00",
+  "opensearch:totalResults": 2,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 2,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1010865643832121096",
+      "@type": "item",
+      "title": "子ども送迎行動の世代間比較とAVs導入による親子コミュニケーションの変容可能性",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1010865643832121096"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1010865643832121096.json"
+      },
+      "dc:creator": [
+        "谷口 綾子"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "第68回土木計画学研究・講演集(CD-ROM)",
+      "prism:volume": "－",
+      "prism:publicationDate": "2023"
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520302071841806848",
+      "@type": "item",
+      "title": "刈谷放課後子育てMaaSプロジェクト",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520302071841806848"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520302071841806848.json"
+      },
+      "dc:creator": [
+        "刈谷子どもの未来共創プラットフォーム"
+      ],
+      "dc:publisher": "東京 : 交通工学研究会 ; [1966]-",
+      "dc:type": "Article",
+      "prism:publicationName": "交通工学 = Traffic engineering / 交通工学研究会 編",
+      "prism:issn": "04544595",
+      "prism:volume": "59",
+      "prism:number": "4",
+      "prism:startingPage": "巻頭1p,38",
+      "prism:endingPage": "41",
+      "prism:publicationDate": "2024-10",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "033767840"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/033767840"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I033767840"
+        }
+      ],
+      "dc:subject": [
+        "放課後教育",
+        "子ども送迎",
+        "子育てMaaS",
+        "教育拠点"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/033767840"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I033767840"
+        }
+      ]
+    }
+  ]
+}

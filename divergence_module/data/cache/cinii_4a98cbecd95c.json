@@ -1,0 +1,104 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%A6%AA%E5%AD%90&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 親子 3 1 4 ja json",
+  "description": "CiNii Research articles - 親子 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E8%A6%AA%E5%AD%90&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:33:20.637+09:00",
+  "opensearch:totalResults": 19237,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1571135651372305408",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1571135651372305408"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1571135651372305408.json"
+      },
+      "dc:creator": [
+        "健やか親子21"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "http://rhino.med.yamanashi.ac.jp/sukoyaka/index.html",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "20000528235"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1571417125119894656",
+      "@type": "item",
+      "title": "検体別培養法. 尿",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1571417125119894656"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1571417125119894656.json"
+      },
+      "dc:creator": [
+        "餅田親子"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "検査と技術",
+      "prism:volume": "17",
+      "prism:startingPage": "735",
+      "prism:endingPage": "740",
+      "prism:publicationDate": "1989",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "50002610772"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://search.jamas.or.jp/link/ui/1989201396"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "https://search.jamas.or.jp/link/ui/1989201396"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1570572700597616128",
+      "@type": "item",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1570572700597616128"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1570572700597616128.json"
+      },
+      "dc:creator": [
+        "「健やか親子21」推進検討会"
+      ],
+      "dc:type": "Article",
+      "prism:publicationName": "「健やか親子21」中間評価報告書",
+      "prism:publicationDate": "2006",
+      "dc:identifier": [
+        {
+          "@type": "cir:NAID",
+          "@value": "10020205377"
+        }
+      ]
+    }
+  ]
+}

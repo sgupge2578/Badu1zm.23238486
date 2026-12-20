@@ -1,0 +1,169 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E7%9F%AD%E8%AA%BF%E7%90%86&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 時短調理 3 1 4 ja json",
+  "description": "CiNii Research articles - 時短調理 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E6%99%82%E7%9F%AD%E8%AA%BF%E7%90%86&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:32:25.912+09:00",
+  "opensearch:totalResults": 23,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1390282680482496512",
+      "@type": "item",
+      "title": "電子レンジを活用した時短調理",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1390282680482496512"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1390282680482496512.json"
+      },
+      "dc:creator": [
+        "肥後 温子"
+      ],
+      "dc:publisher": "一般社団法人 日本調理科学会",
+      "dc:type": "Article",
+      "prism:publicationName": "日本調理科学会誌",
+      "prism:issn": "13411535",
+      "prism:volume": "51",
+      "prism:number": "2",
+      "prism:startingPage": "125",
+      "prism:endingPage": "128",
+      "prism:publicationDate": "2018",
+      "dc:identifier": [
+        {
+          "@type": "cir:DOI",
+          "@value": "10.11402/cookeryscience.51.125"
+        },
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "028975357"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/028975357"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I028975357"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "130006712593"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/028975357"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I028975357"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1523951030312412160",
+      "@type": "item",
+      "title": "商品戦略 エスビー食品 : 内食志向の追い風を生かす時短調理と本格の味わいを提案",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951030312412160"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1523951030312412160.json"
+      },
+      "dc:publisher": "東京 : 国際商業出版",
+      "dc:type": "Article",
+      "prism:publicationName": "激流 / 国際商業出版株式会社 [編]",
+      "prism:issn": "03850722",
+      "prism:volume": "39",
+      "prism:number": "4",
+      "prism:startingPage": "121",
+      "prism:endingPage": "124",
+      "prism:publicationDate": "2014-04",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "025303338"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/025303338"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I025303338"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40019996532"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/025303338"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I025303338"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520298046891325952",
+      "@type": "item",
+      "title": "卸オリジナル商品 : 健康志向、時短調理などに対応したオリジナル商品が続々",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520298046891325952"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520298046891325952.json"
+      },
+      "dc:creator": [
+        "山田 陽美"
+      ],
+      "dc:publisher": "東京 : ダイヤモンド・フリードマン社 ; 2015-",
+      "dc:type": "Article",
+      "prism:publicationName": "Diamond chain store = ダイヤモンド・チェーンストア",
+      "prism:volume": "54",
+      "prism:number": "19",
+      "prism:startingPage": "74",
+      "prism:endingPage": "77",
+      "prism:publicationDate": "2023-11-01",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "033137566"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/033137566"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I033137566"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/033137566"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I033137566"
+        }
+      ]
+    }
+  ]
+}

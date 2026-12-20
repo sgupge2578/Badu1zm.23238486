@@ -1,0 +1,172 @@
+{
+  "@context": {
+    "@vocab": "http://purl.org/rss/1.0/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "prism": "http://prismstandard.org/namespaces/basic/2.0/",
+    "ndl": "http://ndl.go.jp/dcndl/terms",
+    "opensearch": "http://a9.com/-/spec/opensearch/1.1/",
+    "cir": "https://cir.nii.ac.jp/schema/1.0/",
+    "@language": "ja"
+  },
+  "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%B4%8D%E5%BE%97%E5%BA%A6&count=3&start=1&sortorder=4&lang=ja&format=json",
+  "@type": "channel",
+  "title": "CiNii Research articles - 納得度 3 1 4 ja json",
+  "description": "CiNii Research articles - 納得度 3 1 4 ja json",
+  "link": {
+    "@id": "https://cir.nii.ac.jp/opensearch/articles?q=%E7%B4%8D%E5%BE%97%E5%BA%A6&count=3&start=1&sortorder=4&lang=ja&format=json"
+  },
+  "dc:date": "2026-12-21T01:33:19.361+09:00",
+  "opensearch:totalResults": 104,
+  "opensearch:startIndex": 1,
+  "opensearch:itemsPerPage": 3,
+  "items": [
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1522825129778281728",
+      "@type": "item",
+      "title": "都道府県別 葬儀社350社納得度ランキング",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825129778281728"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1522825129778281728.json"
+      },
+      "dc:publisher": "[東京] : [ダイヤモンド社]",
+      "dc:type": "Article",
+      "prism:publicationName": "Diamond weekly = 週刊ダイヤモンド",
+      "prism:volume": "99",
+      "prism:number": "8",
+      "prism:startingPage": "56",
+      "prism:endingPage": "69",
+      "prism:publicationDate": "2011-02-19",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10966585"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10966585"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10966585"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40017661287"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10966585"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10966585"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520290882702616320",
+      "@type": "item",
+      "title": "人事評価制度の納得度を決定する要因--職場目標への納得度と職務配分の公正さ",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290882702616320"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520290882702616320.json"
+      },
+      "dc:creator": [
+        "中嶋 哲夫"
+      ],
+      "dc:publisher": "神戸 : 日本労務学会",
+      "dc:type": "Article",
+      "prism:publicationName": "日本労務学会誌 = Japan journal of personnel and labor research",
+      "prism:issn": "18813828",
+      "prism:volume": "9",
+      "prism:number": "1",
+      "prism:startingPage": "68",
+      "prism:endingPage": "80",
+      "prism:publicationDate": "2007-04",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "8887315"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/8887315"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I8887315"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40015564803"
+        }
+      ],
+      "dc:subject": [
+        "人事マイクロデータ",
+        "人事評価制度",
+        "手続き的公正さ",
+        "職場目標",
+        "職務配分"
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/8887315"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I8887315"
+        }
+      ]
+    },
+    {
+      "@id": "https://cir.nii.ac.jp/crid/1520010380011015040",
+      "@type": "item",
+      "title": "全国350葬儀社納得度ランキング",
+      "link": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010380011015040"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://cir.nii.ac.jp/crid/1520010380011015040.json"
+      },
+      "dc:publisher": "[東京] : [ダイヤモンド社]",
+      "dc:type": "Article",
+      "prism:publicationName": "Diamond weekly = 週刊ダイヤモンド",
+      "prism:volume": "99",
+      "prism:number": "8",
+      "prism:startingPage": "54",
+      "prism:endingPage": "69",
+      "prism:publicationDate": "2011-02-19",
+      "dc:identifier": [
+        {
+          "@type": "cir:NDL_BIB_ID",
+          "@value": "10966576"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "http://id.ndl.go.jp/bib/10966576"
+        },
+        {
+          "@type": "cir:URI",
+          "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I10966576"
+        },
+        {
+          "@type": "cir:NAID",
+          "@value": "40017661285"
+        }
+      ],
+      "dc:source": [
+        {
+          "@id": "http://id.ndl.go.jp/bib/10966576"
+        },
+        {
+          "@id": "https://ndlsearch.ndl.go.jp/books/R000000004-I10966576"
+        }
+      ]
+    }
+  ]
+}
