@@ -202,3 +202,142 @@ def render_markdown(result: Dict[str, Any]) -> str:
                 lines.append(f"| {row['item_id']} | {k} | {j['q1']} | {j['q2']} | "
                              f"{'○' if j['evidence_found'] else '×'} | {j['mark']} | {reason} |")
     return "\n".join(lines) + "\n"
+
+
+# --------------------------------------------------------------------------- #
+# 改訂案の流れ（2026-12-07。docs/research_context.md の「流れの改訂案」）
+# --------------------------------------------------------------------------- #
+# S1: 元の IR（加工しない）を直接解き，objective・contradiction の文と X1 で点検する。
+# S2: △ だけなら，△ の文ごとに検索して解き直し，S1 と S2 の候補を合わせて最もよい候補を選ぶ。
+# S3: × が残れば，ここで初めて目標の要素を取り出し（問題分割の呼び出し 1），数える。
+#     1 件 → 未解決ありで出力（unresolved），2 件以上 → 問題分割へ（decompose。S4 は未実装）。
+# 元の IR ファイルは書き換えない。S3 で目標の要素を加えた IR は ir_s3.json に保存する。
+
+ROUTE_UNRESOLVED = "unresolved"   # 目標の要素が 1 件。分割せずに未解決ありで出力する
+ROUTE_DECOMPOSE = "decompose"     # 目標の要素が 2 件以上。S4（問題分割）へ
+
+RAW_ROUTE_LABELS = {"done": "完了", "search": "検索（S2）へ", "split": "分割できるかの判定（S3）へ",
+                    ROUTE_UNRESOLVED: "未解決ありで出力（目標の要素が 1 件）",
+                    ROUTE_DECOMPOSE: "問題分割（S4）へ（目標の要素が 2 件以上）"}
+
+
+def run_s1_raw(ir_record: Dict[str, Any], client, config: AppConfig,
+               n_judgments: int = 3, criteria_version: str = "v3") -> Dict[str, Any]:
+    """改訂案の S1。config は全体の設定。"""
+    from direct_solver import solve_raw
+    from solution_inspector import sentence_items
+    items = sentence_items(ir_record)
+    solved = solve_raw(client, config.for_solve(), ir_record)
+    inspect_cfg = config.for_inspect()
+    inspections: List[Dict[str, Any]] = []
+    for cand in solved["candidates"]:
+        text = solution_text(cand)
+        res = inspect_solution(client, inspect_cfg, items, text, n_judgments, cand["candidate_id"],
+                               criteria_version)
+        res["solution_text"] = text
+        inspections.append(res)
+    best = best_candidate(inspections)
+    return {"mode": "raw", "criteria_version": criteria_version, "items": items, "solve": solved,
+            "inspections": inspections,
+            "best_candidate_id": best["candidate_id"] if best else None,
+            "best_marks": best["marks"] if best else {},
+            "best_confidence": best["confidence"] if best else 0.0,
+            "route": best["route"] if best else None}
+
+
+def run_s3(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: str) -> Dict[str, Any]:
+    """改訂案の S3。目標の要素を取り出して数える（取り出しは S0 の処理をそのまま使う）。"""
+    dcfg = config.for_decomposition()
+    copy_check = new_copy_check(dcfg)
+    try:
+        ir = run_s0(ir_record, client, dcfg, copy_check)
+    finally:
+        _write_json(os.path.join(out_dir, "ir_copy_check.json"), copy_check)
+    _write_json(os.path.join(out_dir, "ir_s3.json"), ir)
+    elements = ir["objective_card"].get("objective_elements") or []
+    ids = [str(e.get("id", "")) for e in elements if isinstance(e, dict)]
+    route = ROUTE_DECOMPOSE if len(ids) >= 2 else ROUTE_UNRESOLVED
+    return {"goal_element_ids": ids, "n_goal_elements": len(ids), "route": route,
+            "saved_to": "ir_s3.json"}
+
+
+def run_raw_flow(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: str,
+                 cache_dir: str, n_judgments: int = 3, criteria_version: str = "v3",
+                 stop_after_s1: bool = False) -> Dict[str, Any]:
+    """改訂案の S1 → S2 → S3 を，行き先に従って順に行い，結果を out_dir に保存する。
+
+    stop_after_s1 なら S1 だけで止める（行き先は記録する）。途中で止まっても，そこまでの記録は残す。
+    """
+    from search_resolve import run_s2_raw
+    os.makedirs(out_dir, exist_ok=True)
+    flow: Dict[str, Any] = {"mode": "raw", "criteria_version": criteria_version, "started_at": now(),
+                            "steps": []}
+    try:
+        s1 = run_s1_raw(ir_record, client, config, n_judgments, criteria_version)
+        _write_json(os.path.join(out_dir, "s1.json"), s1)
+        flow["steps"].append({"step": "S1", "best_candidate_id": s1["best_candidate_id"],
+                              "best_marks": s1["best_marks"], "confidence": s1["best_confidence"],
+                              "route": s1["route"]})
+        route = s1["route"]
+        final = {"from": "S1", "candidate_id": s1["best_candidate_id"], "marks": s1["best_marks"],
+                 "confidence": s1["best_confidence"],
+                 "solution_text": next((i["solution_text"] for i in s1["inspections"]
+                                        if i["candidate_id"] == s1["best_candidate_id"]), "")}
+        if not stop_after_s1 and route == "search":
+            targets = [k for k, m in s1["best_marks"].items() if m == MARK_UNSURE]
+            s2 = run_s2_raw(ir_record, s1["items"], targets, s1["inspections"], client, config,
+                            cache_dir, n_judgments, criteria_version)
+            _write_json(os.path.join(out_dir, "s2.json"), s2)
+            if s2["resolved"]:
+                # 解き直しても △ か × が残れば S3 へ（S2 は 1 回だけ）
+                route = "done" if s2["route"] == "done" else "split"
+                pool = s2["inspections"] + s1["inspections"]
+                best = next(r for r in pool if r["candidate_id"] == s2["best_candidate_id"])
+                final = {"from": s2["best_from"], "candidate_id": best["candidate_id"],
+                         "marks": best["marks"], "confidence": best["confidence"],
+                         "solution_text": best["solution_text"]}
+            else:
+                route = "split"
+            flow["steps"].append({"step": "S2", "targets": targets, "n_sources": s2["n_sources"],
+                                  "resolved": s2["resolved"],
+                                  "best_candidate_id": s2.get("best_candidate_id"),
+                                  "best_from": s2.get("best_from"), "best_marks": s2.get("best_marks"),
+                                  "route": route})
+        if not stop_after_s1 and route == "split":
+            s3 = run_s3(ir_record, client, config, out_dir)
+            route = s3["route"]
+            flow["steps"].append(dict(step="S3", **s3))
+        flow.update(route=route, final=final, finished_at=now())
+    except Exception as exc:  # noqa: BLE001  途中で止まったことを記録してから投げ直す
+        flow.update(error=repr(exc), finished_at=now())
+        raise
+    finally:
+        _write_json(os.path.join(out_dir, "flow.json"), flow)
+    with open(os.path.join(out_dir, "flow.md"), "w", encoding="utf-8") as f:
+        f.write(render_raw_markdown(flow, s1))
+    return flow
+
+
+def render_raw_markdown(flow: Dict[str, Any], s1: Dict[str, Any]) -> str:
+    """改訂案の流れの要約（人が読む用）。"""
+    lines = ["# 改訂案の流れ（元の IR を直接解く）の結果", "",
+             f"- 最後の行き先: {RAW_ROUTE_LABELS.get(flow.get('route'), flow.get('route'))}",
+             f"- 最もよい候補: {flow['final']['candidate_id']}（{flow['final']['from']}）",
+             f"- 点検の印: {' '.join(k + v for k, v in flow['final']['marks'].items())}",
+             f"- 確信度: {flow['final']['confidence']}", "", "## 段階", ""]
+    for st in flow["steps"]:
+        lines.append(f"- {st['step']}: " + ", ".join(f"{k}={v}" for k, v in st.items() if k != "step"))
+    lines += ["", "## 点検の項目", "", "| 項目 | 種類 | 内容 |", "|---|---|---|"]
+    for it in s1["items"]:
+        lines.append(f"| {it['id']} | {it['kind']} | {it['content']} |")
+    lines += ["", "## S1 の候補", ""]
+    for cand, ins in zip(s1["solve"]["candidates"], s1["inspections"]):
+        marks = " ".join(f"{r['item_id']}{''.join(r['judgment_marks'])}→{r['mark']}" for r in ins["items"])
+        lines += [f"### {cand['candidate_id']}（{marks}）", "", ins["solution_text"], ""]
+        for row in ins["items"]:
+            for k, j in enumerate(row["judgments"], start=1):
+                reason = j["reason"].replace("\n", " ")
+                lines.append(f"- {row['item_id']} {k} 回目: {j['mark']}（{reason}）")
+        lines.append("")
+    lines += ["## 最もよい候補の文", "", flow["final"]["solution_text"], ""]
+    return "\n".join(lines) + "\n"

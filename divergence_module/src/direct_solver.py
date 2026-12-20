@@ -176,3 +176,122 @@ def solve_directly(client, config: AppConfig, ir: Dict[str, Any], item_ids: List
         raise DirectSolveError("直接解く段階の出力に解決策の候補がありません。")
     return {"model": config.model, "candidates": candidates, "raw_output": data,
             "json_tries": tries, "started_at": started, "finished_at": now()}
+
+
+# --------------------------------------------------------------------------- #
+# 元の IR を直接解く形（2026-12-07 の改訂案。docs/research_context.md の「流れの改訂案」）
+# --------------------------------------------------------------------------- #
+# 上の形（S0 の後の IR を渡し，項目ごとに手立てを書かせる）は，点検のものさし（点検の項目）を
+# 解く側に見せることになり（考え方 12 と同じ問題），目標の要素ごとに解くことは問題分割の
+# 目標要素別の軸と同じになっていた。改訂案では，IR ファイルのレコードを加工せずに渡し，
+# 項目の一覧や項目ごとの欄は与えない。候補は方向性と手立ての並び（項目の ID なし）にする。
+# 上の形は比較のために残す（direct_solve_flow の mode="items"）。
+
+def _format_seeds_raw(seeds: List[Dict[str, Any]]) -> str:
+    """解き直しに渡すアイデアの種の節（どの項目の検索で得たかは書かない。点検の項目を見せないため）。"""
+    lines = []
+    for sd in seeds:
+        lines.append(f"- source_id: {sd['source_id']}\n"
+                     f"  文献名: {sd.get('source_title', '')}\n"
+                     f"  アイデアの種: {sd['idea_seed']}")
+    return "\n".join(lines)
+
+
+def build_raw_solve_prompt(ir: Dict[str, Any], max_candidates: int = MAX_CANDIDATES,
+                           seeds: Optional[List[Dict[str, Any]]] = None) -> Dict[str, str]:
+    """元の IR を直接解く system / user プロンプト。入力は IR の JSON 全体だけ（加工しない）。
+
+    seeds（S2 の解き直し）を渡すと，アイデアの種の節と使い方の指示を加え，used_source_ids を足す。
+    """
+    ir_text = json.dumps(ir, ensure_ascii=False, indent=2)
+    seed_section = ""
+    seed_rule = ""
+    seed_schema = ""
+    if seeds is not None:
+        seed_section = f"""
+# 文献から得たアイデアの種
+入力IRの問題について文献データベースを検索し，得た文献から作ったアイデアの種です。
+{_format_seeds_raw(seeds) if seeds else "（なし）"}
+"""
+        seed_rule = ("- アイデアの種は発想の材料として使い，そのまま写さないでください。"
+                     "使った種の source_id を，候補ごとに used_source_ids に入れてください。\n"
+                     "- アイデアの種が IR の内容と食い違うときは，IR を優先してください。\n")
+        seed_schema = '\n   "used_source_ids": ["使った種の source_id"],'
+    user = f"""# 入力IR
+{ir_text}
+{seed_section}
+# 依頼
+入力IRの利用者の問題に対する解決策の候補を，{max_candidates}件まで考えてください。
+候補どうしは，解決の方向性が異なるものにしてください。
+
+# 守ること
+- 解決策は，解決の方向性と，それを実行するための手立ての並びで書いてください。
+- 手立ては，誰が・いつ・何をするかが分かるように具体的に書いてください。
+  「効率化する」「管理する」のような，何をするかが分からない言葉だけで書かないでください。
+- IR に数値や時間帯が書かれているときは，それに合うように書いてください。
+- IR に書かれた利用者の価値観や避けたいことに反する手立ては書かないでください。
+{seed_rule}
+# 出力JSONスキーマ
+{{"candidates": [
+  {{"candidate_id": "S1",
+   "direction": "解決の方向性（1〜3文）",{seed_schema}
+   "measures": ["手立て", "手立て"]
+  }}
+]}}
+
+# 出力
+上記スキーマに従うJSONオブジェクトのみを出力してください。"""
+    return {"system": SYSTEM_SOLVE, "user": user}
+
+
+def _parse_raw_candidates(data: Any, max_candidates: int, prefix: str = "S") -> List[Dict[str, Any]]:
+    """元の IR を解いた出力を候補の一覧に正規化する。候補 ID は prefix1, prefix2, … に振り直す。
+
+    手立ては項目の ID を持たない（item_id は空文字）。solution_text() でそのまま案の文にできる。
+    手立てが dict で返ったときは measure の値を使う。
+    """
+    raw_list = data.get("candidates") if isinstance(data, dict) else data
+    if not isinstance(raw_list, list):
+        return []
+    candidates: List[Dict[str, Any]] = []
+    for raw in raw_list:
+        if not isinstance(raw, dict):
+            continue
+        measures = []
+        for m in raw.get("measures") or []:
+            text = str(m.get("measure") or "") if isinstance(m, dict) else str(m or "")
+            if text.strip():
+                measures.append({"item_id": "", "measure": text.strip()})
+        direction = str(raw.get("direction") or "").strip()
+        if not direction and not measures:
+            continue
+        candidates.append({
+            "candidate_id": f"{prefix}{len(candidates) + 1}",
+            "llm_candidate_id": str(raw.get("candidate_id") or ""),
+            "direction": direction,
+            "measures": measures,
+            "used_source_ids": [str(x).strip() for x in raw.get("used_source_ids") or []
+                                if str(x).strip()],
+        })
+        if len(candidates) >= max_candidates:
+            break
+    return candidates
+
+
+def solve_raw(client, config: AppConfig, ir: Dict[str, Any], max_candidates: int = MAX_CANDIDATES,
+              seeds: Optional[List[Dict[str, Any]]] = None, prefix: str = "S") -> Dict[str, Any]:
+    """元の IR を直接解き，候補を返す。config は for_solve() 済みを渡す。
+
+    seeds を渡すと S2 の解き直しになる。prefix は候補 ID の頭（S1 は "S"，S2 の解き直しは "R"）。
+    """
+    prompt = build_raw_solve_prompt(ir, max_candidates, seeds)
+    started = now()
+    data, tries = chat_json_recorded(client, config, prompt["system"], prompt["user"])
+    if data is None:
+        raise DirectSolveError(f"直接解く段階の出力を JSON として読めませんでした（{len(tries)} 回）: "
+                               f"{tries[-1].get('error', '') if tries else ''}")
+    candidates = _parse_raw_candidates(data, max_candidates, prefix)
+    if not candidates:
+        raise DirectSolveError("直接解く段階の出力に解決策の候補がありません。")
+    return {"model": config.model, "mode": "raw", "candidates": candidates, "raw_output": data,
+            "json_tries": tries, "started_at": started, "finished_at": now()}

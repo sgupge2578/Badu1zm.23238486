@@ -1,0 +1,230 @@
+[
+  {
+    "run": 1,
+    "ok": true,
+    "started_at": "2026-12-07T03:44:19+09:00",
+    "finished_at": "2026-12-07T03:46:48+09:00",
+    "n_api_calls": 38,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "route": "decompose",
+    "steps": [
+      {
+        "step": "S1",
+        "best_candidate_id": "S1",
+        "best_marks": {
+          "O1": "×",
+          "C1": "○",
+          "C2": "○",
+          "X1": "○"
+        },
+        "confidence": 0.75,
+        "route": "split"
+      },
+      {
+        "step": "S3",
+        "goal_element_ids": [
+          "G1",
+          "G2",
+          "G3"
+        ],
+        "n_goal_elements": 3,
+        "route": "decompose",
+        "saved_to": "ir_s3.json"
+      }
+    ],
+    "final_from": "S1",
+    "best_candidate_id": "S1",
+    "best_marks": {
+      "O1": "×",
+      "C1": "○",
+      "C2": "○",
+      "X1": "○"
+    },
+    "best_confidence": 0.75
+  },
+  {
+    "run": 2,
+    "ok": true,
+    "started_at": "2026-12-07T03:46:48+09:00",
+    "finished_at": "2026-12-07T03:49:36+09:00",
+    "n_api_calls": 38,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "route": "decompose",
+    "steps": [
+      {
+        "step": "S1",
+        "best_candidate_id": "S3",
+        "best_marks": {
+          "O1": "×",
+          "C1": "○",
+          "C2": "○",
+          "X1": "○"
+        },
+        "confidence": 0.75,
+        "route": "split"
+      },
+      {
+        "step": "S3",
+        "goal_element_ids": [
+          "G1",
+          "G2",
+          "G3"
+        ],
+        "n_goal_elements": 3,
+        "route": "decompose",
+        "saved_to": "ir_s3.json"
+      }
+    ],
+    "final_from": "S1",
+    "best_candidate_id": "S3",
+    "best_marks": {
+      "O1": "×",
+      "C1": "○",
+      "C2": "○",
+      "X1": "○"
+    },
+    "best_confidence": 0.75
+  },
+  {
+    "run": 3,
+    "ok": true,
+    "started_at": "2026-12-07T03:49:36+09:00",
+    "finished_at": "2026-12-07T04:10:40+09:00",
+    "n_api_calls": 39,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "route": "decompose",
+    "steps": [
+      {
+        "step": "S1",
+        "best_candidate_id": "S2",
+        "best_marks": {
+          "O1": "×",
+          "C1": "○",
+          "C2": "○",
+          "X1": "○"
+        },
+        "confidence": 0.75,
+        "route": "split"
+      },
+      {
+        "step": "S3",
+        "goal_element_ids": [
+          "G1",
+          "G2",
+          "G3"
+        ],
+        "n_goal_elements": 3,
+        "route": "decompose",
+        "saved_to": "ir_s3.json"
+      }
+    ],
+    "final_from": "S1",
+    "best_candidate_id": "S2",
+    "best_marks": {
+      "O1": "×",
+      "C1": "○",
+      "C2": "○",
+      "X1": "○"
+    },
+    "best_confidence": 0.75
+  },
+  {
+    "run": 4,
+    "ok": true,
+    "started_at": "2026-12-07T04:10:40+09:00",
+    "finished_at": "2026-12-07T04:13:24+09:00",
+    "n_api_calls": 38,
+    "response_models": [
+      "gpt-5.5-2026-04-23",
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "route": "decompose",
+    "steps": [
+      {
+        "step": "S1",
+        "best_candidate_id": "S3",
+        "best_marks": {
+          "O1": "×",
+          "C1": "○",
+          "C2": "○",
+          "X1": "○"
+        },
+        "confidence": 0.75,
+        "route": "split"
+      },
+      {
+        "step": "S3",
+        "goal_element_ids": [
+          "G1",
+          "G2",
+          "G3"
+        ],
+        "n_goal_elements": 3,
+        "route": "decompose",
+        "saved_to": "ir_s3.json"
+      }
+    ],
+    "final_from": "S1",
+    "best_candidate_id": "S3",
+    "best_marks": {
+      "O1": "×",
+      "C1": "○",
+      "C2": "○",
+      "X1": "○"
+    },
+    "best_confidence": 0.75
+  },
+  {
+    "run": 5,
+    "ok": true,
+    "started_at": "2026-12-07T04:13:24+09:00",
+    "finished_at": "2026-12-07T04:15:44+09:00",
+    "n_api_calls": 37,
+    "response_models": [
+      "gpt-6-luna"
+    ],
+    "ir_sha256_before": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "ir_sha256_after": "13959cc3dd5f4a52e9e7ea937a4ff83027339b652e223d5b9d5d8177761e5ef1",
+    "route": "done",
+    "steps": [
+      {
+        "step": "S1",
+        "best_candidate_id": "S3",
+        "best_marks": {
+          "O1": "○",
+          "C1": "○",
+          "C2": "○",
+          "X1": "○"
+        },
+        "confidence": 1.0,
+        "route": "done"
+      }
+    ],
+    "final_from": "S1",
+    "best_candidate_id": "S3",
+    "best_marks": {
+      "O1": "○",
+      "C1": "○",
+      "C2": "○",
+      "X1": "○"
+    },
+    "best_confidence": 1.0
+  }
+]

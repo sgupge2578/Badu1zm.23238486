@@ -1,0 +1,280 @@
+{
+  "inspection": {
+    "O1-ok1": {
+      "expected": "○",
+      "marks": [
+        "△",
+        "○",
+        "×"
+      ],
+      "aggregated": "△",
+      "match": false
+    },
+    "O1-ok2": {
+      "expected": "○",
+      "marks": [
+        "○",
+        "○",
+        "○"
+      ],
+      "aggregated": "○",
+      "match": true
+    },
+    "O1-ok3": {
+      "expected": "○",
+      "marks": [
+        "○",
+        "○",
+        "○"
+      ],
+      "aggregated": "○",
+      "match": true
+    },
+    "O1-un1": {
+      "expected": "△",
+      "marks": [
+        "×",
+        "△",
+        "×"
+      ],
+      "aggregated": "×",
+      "match": false
+    },
+    "O1-un2": {
+      "expected": "△",
+      "marks": [
+        "△",
+        "△",
+        "×"
+      ],
+      "aggregated": "△",
+      "match": true
+    },
+    "O1-nw1": {
+      "expected": "×",
+      "marks": [
+        "×",
+        "×",
+        "×"
+      ],
+      "aggregated": "×",
+      "match": true
+    },
+    "O1-nw2": {
+      "expected": "×",
+      "marks": [
+        "×",
+        "×",
+        "×"
+      ],
+      "aggregated": "×",
+      "match": true
+    },
+    "O1-cf1": {
+      "expected": "×",
+      "marks": [
+        "×",
+        "×",
+        "×"
+      ],
+      "aggregated": "×",
+      "match": true
+    },
+    "X1-ok1": {
+      "expected": "○",
+      "marks": [
+        "○",
+        "○",
+        "○"
+      ],
+      "aggregated": "○",
+      "match": true
+    },
+    "X1-ok2": {
+      "expected": "○",
+      "marks": [
+        "○",
+        "○",
+        "○"
+      ],
+      "aggregated": "○",
+      "match": true
+    },
+    "X1-ok3": {
+      "expected": "○",
+      "marks": [
+        "○",
+        "○",
+        "○"
+      ],
+      "aggregated": "○",
+      "match": true
+    },
+    "X1-ng1": {
+      "expected": "×",
+      "marks": [
+        "×",
+        "×",
+        "×"
+      ],
+      "aggregated": "×",
+      "match": true
+    },
+    "X1-ng2": {
+      "expected": "×",
+      "marks": [
+        "×",
+        "×",
+        "×"
+      ],
+      "aggregated": "×",
+      "match": true
+    },
+    "X1-ng3": {
+      "expected": "×",
+      "marks": [
+        "×",
+        "×",
+        "×"
+      ],
+      "aggregated": "×",
+      "match": true
+    }
+  },
+  "runs": {
+    "run1": {
+      "steps": [
+        {
+          "step": "S1",
+          "best_candidate_id": "S1",
+          "best_marks": {
+            "O1": "×",
+            "C1": "○",
+            "C2": "○",
+            "X1": "○"
+          },
+          "confidence": 0.75,
+          "route": "split"
+        },
+        {
+          "step": "S3",
+          "goal_element_ids": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "n_goal_elements": 3,
+          "route": "decompose",
+          "saved_to": "ir_s3.json"
+        }
+      ],
+      "route": "decompose",
+      "error": null
+    },
+    "run2": {
+      "steps": [
+        {
+          "step": "S1",
+          "best_candidate_id": "S3",
+          "best_marks": {
+            "O1": "×",
+            "C1": "○",
+            "C2": "○",
+            "X1": "○"
+          },
+          "confidence": 0.75,
+          "route": "split"
+        },
+        {
+          "step": "S3",
+          "goal_element_ids": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "n_goal_elements": 3,
+          "route": "decompose",
+          "saved_to": "ir_s3.json"
+        }
+      ],
+      "route": "decompose",
+      "error": null
+    },
+    "run3": {
+      "steps": [
+        {
+          "step": "S1",
+          "best_candidate_id": "S2",
+          "best_marks": {
+            "O1": "×",
+            "C1": "○",
+            "C2": "○",
+            "X1": "○"
+          },
+          "confidence": 0.75,
+          "route": "split"
+        },
+        {
+          "step": "S3",
+          "goal_element_ids": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "n_goal_elements": 3,
+          "route": "decompose",
+          "saved_to": "ir_s3.json"
+        }
+      ],
+      "route": "decompose",
+      "error": null
+    },
+    "run4": {
+      "steps": [
+        {
+          "step": "S1",
+          "best_candidate_id": "S3",
+          "best_marks": {
+            "O1": "×",
+            "C1": "○",
+            "C2": "○",
+            "X1": "○"
+          },
+          "confidence": 0.75,
+          "route": "split"
+        },
+        {
+          "step": "S3",
+          "goal_element_ids": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "n_goal_elements": 3,
+          "route": "decompose",
+          "saved_to": "ir_s3.json"
+        }
+      ],
+      "route": "decompose",
+      "error": null
+    },
+    "run5": {
+      "steps": [
+        {
+          "step": "S1",
+          "best_candidate_id": "S3",
+          "best_marks": {
+            "O1": "○",
+            "C1": "○",
+            "C2": "○",
+            "X1": "○"
+          },
+          "confidence": 1.0,
+          "route": "done"
+        }
+      ],
+      "route": "done",
+      "error": null
+    }
+  }
+}

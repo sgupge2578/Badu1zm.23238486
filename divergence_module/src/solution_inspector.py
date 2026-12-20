@@ -19,6 +19,12 @@ docs/23238486_打ち合わせ資料_1130.docx の 4 章と別紙）。
 判定の基準には版がある（CRITERIA）。v1 は別紙の案のまま，v2（既定）は案 A
 （問い 2 を「手立てが一般的な知識で妥当と言えるか」にしたもの。2026-12-06）。
 
+2026-12-07 の改訂案（docs/research_context.md の「流れの改訂案」）で，元の IR を直接解く形を加えた。
+このときの点検の項目は sentence_items() が作る。objective と contradiction を句点で区切った文
+（O1, O2, …、C1, C2, …。コードで作り LLM は使わない）と，X1（手立てどうしを同時に実行できるか。
+どの IR でも同じ文面でプログラムが加える）。判定の基準は v3（v2 に，達成したい状態の文の読み方を
+足したもの）。X1 は別の問い（食い違う手立ての組があるか）で判定し，○ か × だけを付ける。
+
 判定の入力は，項目（種類・内容・達成条件・原文の引用）と解決策の文だけとする。
 解決策が自分で書いた「どの項目に応えるか」は見せない（solution_text は項目の ID を含めない）。
 """
@@ -44,7 +50,12 @@ Q2_VALUES = ("yes", "no")
 
 KIND_GOAL = "goal"
 KIND_CONTRADICTION = "contradiction"
-KIND_LABELS = {KIND_GOAL: "目標の要素", KIND_CONTRADICTION: "両立しにくい事柄"}
+KIND_OBJECTIVE = "objective"        # objective を句点で区切った文（2026-12-07）
+KIND_FEASIBILITY = "feasibility"    # X1: 手立てどうしを同時に実行できるか（2026-12-07）
+KIND_LABELS = {KIND_GOAL: "目標の要素", KIND_CONTRADICTION: "両立しにくい事柄",
+               KIND_OBJECTIVE: "達成したい状態", KIND_FEASIBILITY: "手立てどうしを同時に実行できるか"}
+
+CONFLICT_VALUES = ("found", "not_found")
 
 
 class InspectionError(Exception):
@@ -92,6 +103,56 @@ def inspection_items(ir: Dict[str, Any]) -> List[Dict[str, Any]]:
     if not any(it["kind"] == KIND_GOAL for it in items):
         raise InspectionError("IR に目標の要素（objective_card.objective_elements）がありません。"
                               "S0（目標の要素の取り出し）の後の IR を渡してください。")
+    return items
+
+
+FEASIBILITY_ITEM_ID = "X1"
+FEASIBILITY_CONTENT = "解決策の中の手立てを，すべて書かれたとおりに同時に実行できる"
+
+
+def feasibility_item() -> Dict[str, Any]:
+    """X1 の項目。IR の内容ではなく，解決策が 1 つの計画として成り立つかを見る（どの IR でも同じ）。"""
+    return {"id": FEASIBILITY_ITEM_ID, "kind": KIND_FEASIBILITY, "content": FEASIBILITY_CONTENT,
+            "conditions": [], "quotes": []}
+
+
+def _split_sentences(text: str) -> List[str]:
+    """句点（。）で文に分ける（problem_decomposer_v2.split_sentences と同じ規則）。"""
+    sentences: List[str] = []
+    buf = ""
+    for ch in str(text or ""):
+        buf += ch
+        if ch == "。":
+            if buf.strip():
+                sentences.append(buf.strip())
+            buf = ""
+    if buf.strip():
+        sentences.append(buf.strip())
+    return sentences
+
+
+def sentence_items(ir: Dict[str, Any], with_feasibility: bool = True) -> List[Dict[str, Any]]:
+    """元の IR から点検の項目を作る（2026-12-07 の改訂案）。LLM は使わない。
+
+    objective を句点で区切った文（O1, O2, …），contradiction を句点で区切った文（C1, C2, …），
+    with_feasibility なら最後に X1。objective_card のキー名の揺れは ir_loader と同じく吸収する。
+    """
+    from ir_loader import normalize_objective_card
+    card_dict = ir.get("objective_card") if isinstance(ir, dict) else None
+    if not isinstance(card_dict, dict):
+        raise InspectionError("IR に objective_card がありません。")
+    card = normalize_objective_card(card_dict)
+    items: List[Dict[str, Any]] = []
+    for i, sentence in enumerate(_split_sentences(card.objective), start=1):
+        items.append({"id": f"O{i}", "kind": KIND_OBJECTIVE, "content": sentence,
+                      "conditions": [], "quotes": [sentence]})
+    if not items:
+        raise InspectionError("IR の objective が空です。")
+    for i, sentence in enumerate(_split_sentences(card.contradiction), start=1):
+        items.append({"id": f"C{i}", "kind": KIND_CONTRADICTION, "content": sentence,
+                      "conditions": [], "quotes": [sentence]})
+    if with_feasibility:
+        items.append(feasibility_item())
     return items
 
 
@@ -167,7 +228,32 @@ CRITERIA_V2 = """# 判定の基準
 案の良し悪し，新しさ，実現のしやすさは判定しないでください。
 """
 
-CRITERIA = {"v1": CRITERIA_V1, "v2": CRITERIA_V2}
+# 2026-12-07。元の IR を直接解く形の点検（項目が objective の文になる）のために，v2 に
+# 達成したい状態の文の読み方を足した。目標の要素・両立しにくい事柄の部分は v2 と同じ。
+CRITERIA_V3 = CRITERIA_V2.replace(
+    "- written（書かれている）: 項目の内容に対して，何をするかが案の文から読み取れる。\n"
+    "  目標の要素なら，その行為や成果に向けた手立て。",
+    "- written（書かれている）: 項目の内容に対して，何をするかが案の文から読み取れる。\n"
+    "  達成したい状態の文なら，文に書かれた行為や成果のすべてに向けた手立て\n"
+    "  （一部の行為や成果にしか手立てがなければ not_written）。\n"
+    "  目標の要素なら，その行為や成果に向けた手立て。",
+).replace(
+    "問い2（問い1が written のときだけ答える）：その手立ては，項目の内容と達成条件を\n"
+    "満たすための方法として，一般的な知識で妥当と言えるか。\n",
+    "問い2（問い1が written のときだけ答える）：その手立ては，項目の内容と達成条件を\n"
+    "満たすための方法として，一般的な知識で妥当と言えるか。\n"
+    "達成したい状態の文では，文の中の時間帯・数量・様子などを達成条件とみなしてください。\n",
+).replace(
+    # 2026-12-21。例文を特定の IR（IR_1215 の家事と子育て）の語から一般的な語に替えた。
+    # raw_solve_check の 2026-12-07 の結果は，替える前の例文で得たもの（v2 は試作 1 の記録と
+    # 比べられるように替えない）。
+    "（例: 家事が減れば\n子どもと関わる時間ができるだろう）",
+    "（例: ある作業が減れば\n別のことに使える時間ができるだろう）",
+)
+assert CRITERIA_V3 != CRITERIA_V2 and CRITERIA_V3.count("達成したい状態の文") == 2
+assert "子ども" not in CRITERIA_V3
+
+CRITERIA = {"v1": CRITERIA_V1, "v2": CRITERIA_V2, "v3": CRITERIA_V3}
 CRITERIA_VERSION = "v2"  # 既定の判定の基準
 
 SCHEMA = """# 出力JSONスキーマ
@@ -178,12 +264,55 @@ SCHEMA = """# 出力JSONスキーマ
 """
 
 
+# X1（手立てどうしを同時に実行できるか。2026-12-07）の判定の基準。時間・人・物の取り合いと
+# 前提の食い違いだけを見る。価値の食い違いは C の項目で見るので，ここでは判定しない。
+# 書かれた内容から両方を行えないと言える組だけを found とする（書かれていない時刻や担当者を
+# 補って食い違いを作らない。曜日や場合による使い分けは食い違いとしない）。
+# 例文は 2026-12-21 に特定の IR の語（料理・購入品・手作り）から一般的な語に替えた。
+# raw_solve_check の 2026-12-07 の結果は，替える前の例文で得たもの。
+CRITERIA_X1 = """# 判定の基準
+問い：解決策の案の中に，同時に実行できない手立ての組があるか。
+- found（ある）: 次のどちらかにあたる手立ての組がある。
+  - 時間・人・物の取り合い: 同じ人が同じ時間に別のことをする，同じ物や場所を同じ時間に
+    別の用途に使う，のように，両方を書かれたとおりに行うことができない。
+  - 前提の食い違い: 一方の手立てが前提にしていることを，もう一方の手立てが否定している
+    （例: 同じ作業について，一方は外部に任せるとし，もう一方は自分で行うとしている）。
+- not_found（見つからない）: そのような組がない。
+
+案に書かれた時刻・担当者・物だけをもとに判定してください。書かれていない時刻や担当者を
+補って，食い違いを作らないでください。曜日や場合によって使い分けると書かれている手立ては，
+食い違いとしないでください。
+次のことは判定しないでください: 利用者の価値観や両立しにくい事柄が損なわれるか，
+手立てが効くか，費用や技術の面で実現できるか，案の良し悪しや新しさ。
+"""
+
+SCHEMA_X1 = """# 出力JSONスキーマ
+{"conflict": "found / not_found",
+ "evidence": ["食い違う一方の手立てを案からそのまま引用した文字列", "もう一方の手立ての引用"]
+            （not_found のときは空の配列）,
+ "reason": "判定の理由（1文）"}
+"""
+
+
+def build_feasibility_prompt(solution_text: str) -> Dict[str, str]:
+    """X1 を判定する system / user プロンプト（項目の内容は固定なので，案の文だけを入れる）。"""
+    lines = ["# 判定の対象",
+             "ある利用者の問題に対して出された解決策の案です。案の中の手立てを，",
+             "すべて書かれたとおりに同時に実行できるかを判定してください。",
+             "", "## 解決策の案", solution_text.strip(), "", CRITERIA_X1, SCHEMA_X1,
+             "# 出力\n上記スキーマに従うJSONオブジェクトのみを出力してください。"]
+    return {"system": SYSTEM_INSPECT, "user": "\n".join(lines)}
+
+
 def build_inspection_prompt(item: Dict[str, Any], solution_text: str,
                             criteria_version: str = CRITERIA_VERSION) -> Dict[str, str]:
     """1 つの項目と 1 つの解決策の案を判定する system / user プロンプト。
 
-    criteria_version は判定の基準の版（v1＝別紙の案のまま，v2＝案 A）。
+    criteria_version は判定の基準の版（v1＝別紙の案のまま，v2＝案 A，v3＝v2 に達成したい状態の文の
+    読み方を足したもの）。X1 は基準の版によらず build_feasibility_prompt を使う。
     """
+    if item["kind"] == KIND_FEASIBILITY:
+        return build_feasibility_prompt(solution_text)
     lines = [
         "# 判定の対象",
         "ある利用者の問題に対して出された解決策の案と，その問題の項目の1つです。",
@@ -296,6 +425,32 @@ def mark_from_answers(answer: Dict[str, Any], solution_text: str) -> Dict[str, A
             "evidence_found": found, "mark_before_evidence_check": mark, "mark": final}
 
 
+def mark_from_feasibility(answer: Dict[str, Any], solution_text: str) -> Dict[str, Any]:
+    """X1 の答えから印を決める。not_found → ○，found → ×。△ は作らない。
+
+    決められた値以外の答えは，悪い方（found）とみなす。found のときは食い違う 2 つの手立ての引用が
+    案にあるかを記録する（引用が案になくても × のまま。ほかの項目で引用が案にないときと同じく × 側）。
+    """
+    conflict = _norm(answer.get("conflict"))
+    valid = conflict in CONFLICT_VALUES
+    used = conflict if valid else "found"
+    raw_ev = answer.get("evidence")
+    ev_list = [str(e) for e in raw_ev] if isinstance(raw_ev, list) else ([str(raw_ev)] if raw_ev else [])
+    found = bool(ev_list) and all(evidence_in_solution(e, solution_text) for e in ev_list)
+    mark = MARK_OK if used == "not_found" else MARK_NG
+    return {"conflict": answer.get("conflict"), "q1": None, "q2": None,
+            "evidence": " ／ ".join(ev_list), "evidence_list": ev_list,
+            "reason": str(answer.get("reason") or ""), "answer_valid": valid,
+            "evidence_found": found, "mark_before_evidence_check": mark, "mark": mark}
+
+
+def mark_for(kind: str, answer: Dict[str, Any], solution_text: str) -> Dict[str, Any]:
+    """項目の種類に応じて印を決める（X1 とそれ以外で問いが違う）。"""
+    if kind == KIND_FEASIBILITY:
+        return mark_from_feasibility(answer, solution_text)
+    return mark_from_answers(answer, solution_text)
+
+
 def aggregate_marks(marks: List[str]) -> str:
     """複数回の印をまとめる。○ は全回 ○，× は 2 回以上 ×，それ以外は △。"""
     if marks and all(m == MARK_OK for m in marks):
@@ -343,14 +498,16 @@ def judge_once(client, config: AppConfig, item: Dict[str, Any], solution_text: s
         raise InspectionError(
             f"項目 {item['id']} の点検の出力を JSON として読めませんでした（{len(tries)} 回）: "
             f"{tries[-1].get('error', '') if tries else ''}")
-    result = mark_from_answers(data, solution_text)
-    result["criteria_version"] = criteria_version
+    result = mark_for(item["kind"], data, solution_text)
+    result["kind"] = item["kind"]
+    result["criteria_version"] = "x1" if item["kind"] == KIND_FEASIBILITY else criteria_version
     result["json_tries"] = tries
     return result
 
 
 def inspect_solution(client, config: AppConfig, items: List[Dict[str, Any]], solution_text: str,
-                     n_judgments: int = 3, candidate_id: str = "") -> Dict[str, Any]:
+                     n_judgments: int = 3, candidate_id: str = "",
+                     criteria_version: str = CRITERIA_VERSION) -> Dict[str, Any]:
     """1 つの案を，すべての項目について n_judgments 回ずつ判定し，印をまとめる。
 
     config は呼び出し側で for_inspect() を通したものを渡す。
@@ -359,14 +516,15 @@ def inspect_solution(client, config: AppConfig, items: List[Dict[str, Any]], sol
     per_item: List[Dict[str, Any]] = []
     marks: Dict[str, str] = {}
     for item in items:
-        judgments = [judge_once(client, config, item, solution_text) for _ in range(n_judgments)]
+        judgments = [judge_once(client, config, item, solution_text, criteria_version)
+                     for _ in range(n_judgments)]
         mark = aggregate_marks([j["mark"] for j in judgments])
         marks[item["id"]] = mark
         per_item.append({"item_id": item["id"], "kind": item["kind"], "mark": mark,
                          "judgment_marks": [j["mark"] for j in judgments],
                          "judgments": judgments})
     return {"candidate_id": candidate_id, "model": config.model, "n_judgments": n_judgments,
-            "criteria_version": CRITERIA_VERSION,
+            "criteria_version": criteria_version,
             "marks": marks, "counts": count_marks(marks), "route": route_of(marks),
             "confidence": confidence(marks), "items": per_item,
             "started_at": started, "finished_at": now()}

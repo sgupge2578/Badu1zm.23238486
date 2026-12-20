@@ -206,6 +206,108 @@ class SearchResolveTest(unittest.TestCase):
         self.assertEqual(res["n_sources"], 0)
 
 
+class RawFlowTest(unittest.TestCase):
+    """改訂案（2026-12-07）: 元の IR を直接解く形。"""
+
+    def test_sentence_items_from_raw_ir(self):
+        items = si.sentence_items(fake_ir())
+        ids = [it["id"] for it in items]
+        self.assertEqual(ids[-1], "X1")
+        self.assertTrue(ids[0].startswith("O"))
+        self.assertEqual([it["content"] for it in items if it["kind"] == si.KIND_CONTRADICTION], [S1, S2])
+        self.assertEqual([it["id"] for it in si.sentence_items(fake_ir(), with_feasibility=False)][-1], "C2")
+
+    def test_feasibility_marks(self):
+        text = "母親は18時に調理する。\n・母親は18時に子どもと遊ぶ。"
+        r = si.mark_for(si.KIND_FEASIBILITY, {"conflict": "found",
+                                              "evidence": ["母親は18時に調理する", "母親は18時に子どもと遊ぶ"]}, text)
+        self.assertEqual(r["mark"], NG)
+        self.assertTrue(r["evidence_found"])
+        self.assertEqual(si.mark_for(si.KIND_FEASIBILITY, {"conflict": "not_found", "evidence": []}, text)["mark"], OK)
+        # 決められた値以外は悪い方
+        self.assertEqual(si.mark_for(si.KIND_FEASIBILITY, {"conflict": "maybe"}, text)["mark"], NG)
+        self.assertIn("同時に実行できない", si.build_inspection_prompt(si.feasibility_item(), text)["user"])
+
+    def test_v3_criteria_only_adds_objective_lines(self):
+        self.assertIn("達成したい状態の文なら", si.CRITERIA["v3"])
+        self.assertNotIn("達成したい状態の文", si.CRITERIA["v2"])
+
+    def test_raw_prompt_has_no_inspection_items(self):
+        from direct_solver import build_raw_solve_prompt
+        user = build_raw_solve_prompt(fake_ir())["user"]
+        for word in ("objective_elements", "contradiction_sentences", "G1", "C1", "item_id"):
+            self.assertNotIn(word, user)
+        seeded = build_raw_solve_prompt(fake_ir(), seeds=[{"source_id": "CR1", "source_title": "t",
+                                                          "idea_seed": "種", "item_id": "O1"}])["user"]
+        self.assertIn("used_source_ids", seeded)
+        self.assertNotIn("O1", seeded)
+
+    def test_raw_flow_s1_search_s2_pool(self):
+        """S1 で △ → S2（解き直しは △ のまま）→ S1 と S2 を合わせても △ → S3 で目標の要素 2 件 → decompose。"""
+        from unittest import mock
+        import search_resolve
+        from models import Source
+
+        ir = fake_ir()
+        n_items = len(si.sentence_items(ir))  # O の文の数 + 2 + X1
+        solve = {"candidates": [{"direction": "方向A", "measures": ["手立てA"]}]}
+        unsure = {"q1": "written", "q2": "no", "evidence": "手立てA", "reason": "r"}
+        x1_ok = {"conflict": "not_found", "evidence": [], "reason": "r"}
+        s1_judgments = [unsure] * 3 * (n_items - 1) + [x1_ok] * 3
+        kw = {"facets": [{"facet": f"f{i}", "ja": [f"a{i}", f"b{i}", f"c{i}"], "en": [f"x{i}", f"y{i}", f"z{i}"]}
+                         for i in range(5)],
+              "queries": [{"target": "文献", "lang": "ja", "direction": "d", "query": "a", "aim": "m"}]}
+        src = Source(source_id="CR1", source_type="CiNii", title="t", abstract="ab")
+        seeds = {"seeds": [{"source_id": "CR1", "idea_seed": "種", "related_ir_item": "problem"}]}
+        resolve = {"candidates": [{"direction": "方向R", "used_source_ids": ["CR1"], "measures": ["手立てR"]}]}
+        unsure_r = dict(unsure, evidence="手立てR")
+        s2_judgments = [unsure_r] * 3 * (n_items - 1) + [x1_ok] * 3
+        targets = n_items - 1  # X1 以外はすべて △
+        responses = ([solve] + s1_judgments + [kw, seeds] * targets + [resolve] + s2_judgments
+                     + [v1_of(ir)])
+        client = FakeClient(responses)
+        captured = {}
+
+        def fake_fetch(keywords, appid, cache_dir, cinii=None):
+            captured["opts"] = cinii
+            return [src]
+
+        with tempfile.TemporaryDirectory() as d, \
+                mock.patch.object(search_resolve, "fetch_for_item", side_effect=fake_fetch):
+            res = flow.run_raw_flow(ir, client, _config(cinii_app_id="dummy"), d, "unused")
+            for name in ("s1.json", "s2.json", "flow.json", "flow.md", "ir_s3.json"):
+                self.assertTrue(os.path.exists(os.path.join(d, name)), name)
+        self.assertEqual(client.responses, [])
+        self.assertEqual([st["step"] for st in res["steps"]], ["S1", "S2", "S3"])
+        self.assertEqual(res["steps"][0]["route"], si.ROUTE_SEARCH)
+        # 印が同じなら S2 の候補を選ぶ
+        self.assertEqual(res["steps"][1]["best_from"], "S2")
+        self.assertEqual(res["final"]["candidate_id"], "R1")
+        self.assertEqual(res["route"], flow.ROUTE_DECOMPOSE)
+        # 観点ごとに 1 語ずつ（5 観点 → 5 語）
+        self.assertEqual(captured["opts"]["num_queries"], 5)
+        # S1 の解き方のプロンプトには点検の項目が入らない
+        self.assertNotIn("objective_elements", client.calls[0]["messages"][1]["content"])
+        # 解き直しには S1 の解決策を渡さない
+        resolve_prompt = client.calls[1 + len(s1_judgments) + 2 * targets]["messages"][1]["content"]
+        self.assertNotIn("手立てA", resolve_prompt)
+        self.assertIn("種", resolve_prompt)
+        # 元の IR は変えない
+        self.assertNotIn("objective_elements", ir["objective_card"])
+
+    def test_raw_flow_done_at_s1(self):
+        ir = fake_ir()
+        n_items = len(si.sentence_items(ir))
+        solve = {"candidates": [{"direction": "方向A", "measures": ["手立てA"]}]}
+        ok = {"q1": "written", "q2": "yes", "evidence": "手立てA", "reason": "r"}
+        x1_ok = {"conflict": "not_found", "evidence": [], "reason": "r"}
+        client = FakeClient([solve] + [ok] * 3 * (n_items - 1) + [x1_ok] * 3)
+        with tempfile.TemporaryDirectory() as d:
+            res = flow.run_raw_flow(ir, client, _config(), d, "unused")
+        self.assertEqual(res["route"], si.ROUTE_DONE)
+        self.assertEqual(res["final"]["confidence"], 1.0)
+
+
 class IdeaPromptTest(unittest.TestCase):
     def test_solution_section_is_optional(self):
         from idea_generator import build_prompt
