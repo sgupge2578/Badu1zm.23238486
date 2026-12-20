@@ -5,10 +5,11 @@ run_inspection_check.py
 各案を，対応する 1 つの項目について 3 回ずつ判定する（src/solution_inspector.py の judge_once）。
 divergence_module/ から実行する:
 
-    .venv/bin/python experiments/raw_solve_check/run_inspection_check.py [v3]
+    .venv/bin/python experiments/raw_solve_check/run_inspection_check.py [v3 [保存先の名前]]
 
-引数は判定の基準の版（src/solution_inspector.py の CRITERIA。省略時は既定の版）。
-結果は inspection_runs/<版>/judgments.json に書く。途中で止まっても，判定済みの分は残し，
+1 つ目の引数は判定の基準の版（src/solution_inspector.py の CRITERIA。省略時は v3）。
+結果は inspection_runs/<保存先の名前>/judgments.json に書く（保存先の名前の省略時は版の名前）。
+2026-12-21 に例文を替えた後の確認は，保存先の名前を v3_wording1221 として実行した。途中で止まっても，判定済みの分は残し，
 もう一度実行すると残りだけを判定する（やり直しで置き換えない）。
 """
 
@@ -36,7 +37,8 @@ WORKERS = 4
 VERSION = sys.argv[1] if len(sys.argv) > 1 else "v3"
 if VERSION not in si.CRITERIA:
     raise SystemExit(f"判定の基準の版は {', '.join(si.CRITERIA)} のどれかです: {VERSION}")
-OUT_DIR = os.path.join(HERE, "inspection_runs", VERSION)
+RUN_NAME = sys.argv[2] if len(sys.argv) > 2 else VERSION
+OUT_DIR = os.path.join(HERE, "inspection_runs", RUN_NAME)
 OUT = os.path.join(OUT_DIR, "judgments.json")
 
 
