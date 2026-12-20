@@ -1,0 +1,2048 @@
+{
+  "session_id": "session-001",
+  "revision": 2,
+  "stage": "evidence",
+  "objective_card": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "target_user_root_explanation": [
+      "平日は17時に退社して保育園へ迎えに行く流れ、夫と役割分担をしている、子どもは2人（上の子・下の子）で保育園児である記述がある（[1][7][8]）。",
+      "フルタイム勤務に加え持ち帰り仕事があることが明言されている（[1][2][8]）。",
+      "年齢・居住地・職種（経営コンサルタント）はログ内での直接言及はなし。"
+    ],
+    "problem": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+    "problem_root_explanation": [
+      "17〜20時は迎え・調理・配膳・片付け・入浴対応が連続し、子どもと落ち着いて向き合えるのは食卓の15〜30分程度にとどまる（[1]）。",
+      "詰まった日の描写では、子どもの空腹・ぐずり対応と調理が衝突し、焦りや消耗感が強い（[2]）。",
+      "外食・総菜を避けたい価値観があり、自炊を優先する分だけ手間や片付け負担が増える（[3][6]）。",
+      "下味冷凍などの仕込みがない週は一からの調理で負荷が増し、子どもとの時間が削られ罪悪感と疲労が残る（[8]）。"
+    ],
+    "contradiction": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+    "contradiction_sentences": [
+      "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+      "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+    ],
+    "contradiction_root_explanation": [
+      "納得感のある夕食の条件として、自分の調味で仕上げる・主食主菜副菜＋汁物・野菜量確保など“手作り実感”と栄養バランスへの強いこだわりが示されている（[3]）。",
+      "外食や総菜は味の濃さ・油っぽさ・原材料の不透明さ・容器ゴミなどでモヤモヤし、避けたいと述べている（[6]）。",
+      "一方で帰宅後は子どもの対応と調理・片付け・風呂準備が同時多発し時間が不足（[1][2]）。",
+      "ワンパンや品数削減で回避する場面でも「ちゃんと作れなかった」という感情が残りやすい（[2][5]）。",
+      "外部活用の許容も“主菜だけ外・ご飯と汁は自宅”など手作り実感を残す範囲に限定している（[9]）。"
+    ],
+    "objective": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+    "objective_elements": [
+      {
+        "id": "G1",
+        "content": "子どもと関わる時間を確保する",
+        "conditions": [
+          "平日17〜20時に",
+          "30〜60分は",
+          "穏やかに"
+        ],
+        "quotes": [
+          "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+        ]
+      },
+      {
+        "id": "G2",
+        "content": "食事づくりを終える",
+        "conditions": [
+          "平日17〜20時に",
+          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+          "栄養と納得感のある",
+          "無理なく"
+        ],
+        "quotes": [
+          "平日17〜20時に",
+          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+          "栄養と納得感のある食事づくり",
+          "無理なく終えられる状態"
+        ]
+      },
+      {
+        "id": "G3",
+        "content": "片付けを終える",
+        "conditions": [
+          "平日17〜20時に",
+          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+          "必要最小限の",
+          "無理なく"
+        ],
+        "quotes": [
+          "平日17〜20時に",
+          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+          "必要最小限の片付けを無理なく終えられる状態"
+        ]
+      }
+    ],
+    "objective_root_explanation": [
+      "理想の進行は18:30〜40に食べ始め、主食・主菜・副菜1〜2・汁物・野菜小鉢1杯相当、19:45にシンクほぼ空など具体条件が述べられている（[3]）。",
+      "下味冷凍＋オーブン調理の日は18:20過ぎに食べ始め、洗い物も少なく子どもとゆっくり関われた（[4]）。",
+      "夫婦の明確な役割分担と声かけ・タイマー運用で20:00までに片付けも目途、食後に絵本時間を確保できた事例（[7]）。",
+      "一鍋に切り替えた日は20分で食卓、家族同時に温かいものを食べ、食後に上の子の話を30分聞く時間を残せた（[5]）。"
+    ],
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+    "value_root_explanation": [
+      "下味冷凍や段取りが決まった日は焦りが引き、味の納得感と洗い物の少なさで“気持ちに余裕”が残る（[4]）。",
+      "夫婦連携がハマった日は食後に絵本時間を取り、19:45〜20:00に台所の目処も立ち、子どもも落ち着いていた（[7]）。",
+      "外の手を適度に借りる運用（主菜のみ購入・ご飯と汁は自宅、簡便なミールキット）にすると罪悪感が小さく、食後の余裕や子どもとの時間が生まれる（[9]）。",
+      "詰まった日は「ちゃんと作れなかった」悔しさや罪悪感、夜の仕事に入る頃には消耗が大きいなど負の影響が出る（[2]）。",
+      "外食・総菜中心だと喉の渇きや寝つきの悪化、片付けの煩雑さで気持ちがざわつき、翌日以降の負担にもつながる（[6]）。",
+      "仕込みゼロ週は子どもとの情緒的な時間が削られ、罪悪感と疲労が残った（[8]）。"
+    ],
+    "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+    "extras": [
+      "平日17時退社→保育園迎え→18時調理開始",
+      "夜に持ち帰り仕事あり",
+      "土日は片方が家族外出、片方は家事",
+      "手作り志向・外食は極力回避"
+    ],
+    "quality": {
+      "is_consistent": true,
+      "issues": [],
+      "needs_clarification": false
+    },
+    "refs": []
+  },
+  "log": {
+    "reason_codes": [],
+    "ask_back": [],
+    "saved_at": "2025-12-05T07:28:20.709300Z"
+  },
+  "refs": [
+    {
+      "type": "upload",
+      "note": "user uploaded file used in extraction"
+    }
+  ],
+  "divergence_log": [
+    {
+      "process": "problem_decomposition/goal_elements",
+      "by": "llm",
+      "added": [
+        "objective_card.objective_elements"
+      ],
+      "model": {
+        "requested": "gpt-5.5",
+        "response": "gpt-5.5-2026-04-23"
+      },
+      "attempts": 1,
+      "success_attempt": 1,
+      "started_at": "2026-12-07T03:49:10+09:00",
+      "finished_at": "2026-12-07T03:49:36+09:00"
+    },
+    {
+      "process": "problem_decomposition/contradiction_sentences",
+      "by": "code",
+      "added": [
+        "objective_card.contradiction_sentences"
+      ],
+      "started_at": "2026-12-07T03:49:36+09:00",
+      "finished_at": "2026-12-07T03:49:36+09:00"
+    },
+    {
+      "process": "problem_decomposition/decomposition",
+      "by": "llm",
+      "added": [
+        "problem_decomposition"
+      ],
+      "model": {
+        "requested": "gpt-5.5",
+        "response": "gpt-5.5-2026-04-23"
+      },
+      "attempts": 1,
+      "success_attempt": 1,
+      "started_at": "2026-12-21T05:06:04+09:00",
+      "finished_at": "2026-12-21T05:07:42+09:00"
+    },
+    {
+      "process": "problem_decomposition/postprocess",
+      "by": "code",
+      "added": [
+        "problem_decomposition.generator_mode",
+        "problem_decomposition.ir_analysis",
+        "problem_decomposition.model",
+        "problem_decomposition.patterns[*].subproblems[*].background",
+        "problem_decomposition.patterns[*].subproblems[*].contradiction.content",
+        "problem_decomposition.patterns[*].subproblems[*].linked_ir_items",
+        "problem_decomposition.patterns[*].subproblems[*].quote_sources",
+        "problem_decomposition.patterns[*].subproblems[*].target_user",
+        "problem_decomposition.patterns[*].subproblems[*].value",
+        "problem_decomposition.prompt_version",
+        "problem_decomposition.temperature",
+        "problem_decomposition.v2_flags",
+        "problem_decomposition.validation"
+      ],
+      "modified": [
+        "problem_decomposition.patterns[0].subproblems[0].scope_out[0]",
+        "problem_decomposition.patterns[0].subproblems[0].scope_out[1]",
+        "problem_decomposition.patterns[0].subproblems[0].scope_out[2]",
+        "problem_decomposition.patterns[0].subproblems[1].scope_out[0]",
+        "problem_decomposition.patterns[0].subproblems[1].scope_out[1]",
+        "problem_decomposition.patterns[0].subproblems[1].scope_out[2]",
+        "problem_decomposition.patterns[0].subproblems[2].scope_out[0]",
+        "problem_decomposition.patterns[0].subproblems[2].scope_out[1]",
+        "problem_decomposition.patterns[0].subproblems[2].scope_out[2]",
+        "problem_decomposition.patterns[0].subproblems[3].scope_out[0]",
+        "problem_decomposition.patterns[0].subproblems[3].scope_out[1]",
+        "problem_decomposition.patterns[0].subproblems[3].scope_out[2]",
+        "problem_decomposition.patterns[1].subproblems[0].scope_out[0]",
+        "problem_decomposition.patterns[1].subproblems[0].scope_out[1]",
+        "problem_decomposition.patterns[1].subproblems[0].scope_out[2]",
+        "problem_decomposition.patterns[1].subproblems[1].scope_out[0]",
+        "problem_decomposition.patterns[1].subproblems[1].scope_out[1]",
+        "problem_decomposition.patterns[1].subproblems[1].scope_out[2]",
+        "problem_decomposition.patterns[1].subproblems[2].scope_out[0]",
+        "problem_decomposition.patterns[1].subproblems[2].scope_out[1]",
+        "problem_decomposition.patterns[1].subproblems[2].scope_out[2]",
+        "problem_decomposition.patterns[1].subproblems[3].scope_out[0]",
+        "problem_decomposition.patterns[1].subproblems[3].scope_out[1]",
+        "problem_decomposition.patterns[1].subproblems[3].scope_out[2]",
+        "problem_decomposition.patterns[2].subproblems[0].scope_out[0]",
+        "problem_decomposition.patterns[2].subproblems[0].scope_out[1]",
+        "problem_decomposition.patterns[2].subproblems[0].scope_out[2]",
+        "problem_decomposition.patterns[2].subproblems[1].scope_out[0]",
+        "problem_decomposition.patterns[2].subproblems[1].scope_out[1]",
+        "problem_decomposition.patterns[2].subproblems[1].scope_out[2]",
+        "problem_decomposition.patterns[2].subproblems[2].scope_out[0]",
+        "problem_decomposition.patterns[2].subproblems[2].scope_out[1]",
+        "problem_decomposition.patterns[2].subproblems[2].scope_out[2]",
+        "problem_decomposition.patterns[2].subproblems[3].scope_out[0]",
+        "problem_decomposition.patterns[2].subproblems[3].scope_out[1]",
+        "problem_decomposition.patterns[2].subproblems[3].scope_out[2]"
+      ],
+      "removed": [],
+      "started_at": "2026-12-21T05:07:42+09:00",
+      "finished_at": "2026-12-21T05:07:42+09:00"
+    },
+    {
+      "process": "problem_decomposition/filter_result",
+      "by": "code",
+      "added": [
+        "problem_decomposition.filter"
+      ],
+      "started_at": "2026-12-21T05:07:42+09:00",
+      "finished_at": "2026-12-21T05:11:45+09:00"
+    }
+  ],
+  "problem_decomposition": {
+    "generator_mode": "llm",
+    "model": "gpt-5.5",
+    "temperature": null,
+    "prompt_version": "v2",
+    "v2_flags": {
+      "c1a": true,
+      "c1b": true,
+      "c2": true,
+      "c3": true,
+      "c4": true,
+      "c5": true,
+      "c6": true,
+      "c7": false,
+      "irw": true
+    },
+    "ir_analysis": {
+      "note": "分割エージェントが，目標の要素を部分問題に割り当てるために objective を読み取った作業メモ。評価に使う中心概念（ルールで取り出し，人が確定するもの）とは別物であり，評価の基準には使わない。",
+      "objective_elements_path": "objective_card.objective_elements"
+    },
+    "patterns": [
+      {
+        "pattern_id": "DP-001",
+        "pattern_name": "目標要素別の分割",
+        "viewpoint": "objective のどの要素を中心に据えるか",
+        "reason": "達成したい状態が子どもとの関わり、食事づくり、片付けという複数の目標要素で構成されているため、それぞれを調査単位に分けることで、各要素の阻害要因を個別に確認できる。",
+        "subproblems": [
+          {
+            "subproblem_id": "SP-001",
+            "name": "子どもと穏やかに関わる時間の確保",
+            "description": "平日夕方以降に、家事負荷によって子どもと落ち着いて向き合う時間が不足する問題を調べる。",
+            "decomposition_axis": "goal_element",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "共働き家庭の平日夕方における親子の情緒的関わり時間の不足要因や評価指標に関する知見を探す。",
+            "constraints": [
+              "平日17〜20時",
+              "平日は17時に退社して保育園へ迎え",
+              "保育園児の子ども2人",
+              "フルタイム勤務"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降の家事により、子どもと落ち着いて向き合う時間が確保しづらい。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に子どもと30〜60分は穏やかに関わる時間を確保する。",
+              "quotes": [
+                "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+              ]
+            },
+            "contradiction": {
+              "content": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+              "quotes": [
+                "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+              ]
+            },
+            "goal_elements": [
+              "G1"
+            ],
+            "scope_in": [
+              "子どもと向き合う時間の不足",
+              "平日17〜20時の親子の関わり",
+              "家事負荷による情緒的余白の低下"
+            ],
+            "scope_out": [
+              {
+                "content": "栄養と納得感のある食事づくりの詳細",
+                "subproblem_ids": []
+              },
+              {
+                "content": "片付け工程の詳細",
+                "subproblem_ids": []
+              },
+              {
+                "content": "週末の過ごし方",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。"
+              },
+              {
+                "ir_item": "background",
+                "quote": "一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "家事を減らすことと子どもとの情緒的な関わりの増加が単純には両立しない点を、この部分問題の制約として扱う。",
+            "quote_sources": [
+              {
+                "where": "DP-001/SP-001/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-001/objective[0]",
+                "ir_item": "objective",
+                "quote": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-001/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-001/ir_evidence[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-001/ir_evidence[1]",
+                "ir_item": "background",
+                "quote": "一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-002",
+            "name": "栄養と納得感のある食事づくりの負担",
+            "description": "外食や総菜を避けたい思いにより自炊負担が増え、限られた時間内で食事づくりを終えることが難しくなる問題を調べる。",
+            "decomposition_axis": "goal_element",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective"
+            ],
+            "search_intent": "平日夕方の自炊負担、栄養バランス、食事への納得感の関係を扱う研究・特許上の課題設定を探す。",
+            "constraints": [
+              "平日17〜20時",
+              "仕事後の限られた時間",
+              "18時から夕食準備を開始",
+              "フルタイム勤務"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+              "quotes": [
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に、子どもと関わる時間を確保しつつ栄養と納得感のある食事づくりを無理なく終える。",
+              "quotes": [
+                "栄養と納得感のある食事づくり",
+                "無理なく終えられる状態"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+              ]
+            },
+            "goal_elements": [
+              "G2"
+            ],
+            "scope_in": [
+              "自炊負担",
+              "食事の栄養と納得感",
+              "仕事後の調理時間の不足"
+            ],
+            "scope_out": [
+              {
+                "content": "親子の会話や遊びそのもの",
+                "subproblem_ids": []
+              },
+              {
+                "content": "食後の片付け工程",
+                "subproblem_ids": []
+              },
+              {
+                "content": "外食や総菜の評価一般",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              },
+              {
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-001/SP-002/problem[0]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-002/objective[0]",
+                "ir_item": "objective",
+                "quote": "栄養と納得感のある食事づくり",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-002/objective[1]",
+                "ir_item": "objective",
+                "quote": "無理なく終えられる状態",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-002/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-002/contradiction[1]",
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-002/ir_evidence[0]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-002/ir_evidence[1]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-003",
+            "name": "必要最小限の片付け負担",
+            "description": "夕食後の片付けが平日夕方の時間と気力を圧迫し、20時までの生活進行に影響する問題を調べる。",
+            "decomposition_axis": "goal_element",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "家庭内の夕食後片付け負担が時間余裕や心理的余裕に与える影響に関する知見を探す。",
+            "constraints": [
+              "平日17〜20時",
+              "仕事後の限られた時間",
+              "夜に持ち帰り仕事あり"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降は家事に追われ、片付けを含む家事負荷で心身の余裕が削られている。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に必要最小限の片付けを無理なく終える。",
+              "quotes": [
+                "必要最小限の片付けを無理なく終えられる状態"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              ]
+            },
+            "goal_elements": [
+              "G3"
+            ],
+            "scope_in": [
+              "夕食後の片付け負担",
+              "必要最小限の片付け",
+              "20時までの家事進行"
+            ],
+            "scope_out": [
+              {
+                "content": "調理内容の栄養評価",
+                "subproblem_ids": []
+              },
+              {
+                "content": "保育園送迎そのもの",
+                "subproblem_ids": []
+              },
+              {
+                "content": "週末の積み残し家事",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "objective",
+                "quote": "必要最小限の片付けを無理なく終えられる状態。"
+              },
+              {
+                "ir_item": "background",
+                "quote": "一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-001/SP-003/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-003/problem[1]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-003/objective[0]",
+                "ir_item": "objective",
+                "quote": "必要最小限の片付けを無理なく終えられる状態",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-003/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-003/ir_evidence[0]",
+                "ir_item": "objective",
+                "quote": "必要最小限の片付けを無理なく終えられる状態。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-003/ir_evidence[1]",
+                "ir_item": "background",
+                "quote": "一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-004",
+            "name": "親子時間と食事づくり・片付けの時間配分調整",
+            "description": "子どもと関わる時間、食事づくり、片付けが同じ平日17〜20時に集中するため、どの要素をどの程度満たすかの調整問題を調べる。",
+            "decomposition_axis": "goal_element",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective"
+            ],
+            "search_intent": "限られた夕方時間の中で親子時間、調理、片付けが相互に干渉する構造を扱った知見を探す。",
+            "constraints": [
+              "平日17〜20時",
+              "仕事後の限られた時間",
+              "送迎・調理・片付け"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降は家事に追われ、自炊負担も増えるため、子どもと落ち着いて向き合う時間と心身の余裕が削られている。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に、子どもと関わる時間を確保しつつ、食事づくりと片付けを無理なく終える。",
+              "quotes": [
+                "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+              ]
+            },
+            "goal_elements": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "scope_in": [
+              "親子時間と家事時間の調整",
+              "食事づくりと片付けの同時達成上の干渉",
+              "平日17〜20時内の時間配分"
+            ],
+            "scope_out": [
+              {
+                "content": "各家事工程の個別詳細",
+                "subproblem_ids": []
+              },
+              {
+                "content": "子どもの発達支援一般",
+                "subproblem_ids": []
+              },
+              {
+                "content": "仕事時間の削減",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              },
+              {
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+              }
+            ],
+            "subproblem_type": "integration",
+            "related_subproblem_ids": [
+              "SP-001",
+              "SP-002",
+              "SP-003"
+            ],
+            "overlaps": [],
+            "contradiction_note": "通常の部分問題で分けた親子時間、食事づくり、片付けの間で、同じ時間帯と気力を配分する必要がある点を扱う。",
+            "quote_sources": [
+              {
+                "where": "DP-001/SP-004/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-004/problem[1]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-004/objective[0]",
+                "ir_item": "objective",
+                "quote": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-004/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-004/contradiction[1]",
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-004/ir_evidence[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-001/SP-004/ir_evidence[1]",
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          }
+        ],
+        "viewpoint_evidence": [
+          {
+            "ir_item": "objective",
+            "quote": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+          }
+        ],
+        "division_basis": "objective_elements の G1、G2、G3 の違いによって部分問題を分ける。",
+        "difference_from_others": "DP-002 は夕方の時間帯・手順の違いで分け、DP-003 は負担を生む原因・背景の違いで分けるのに対し、DP-001 は達成したい目標要素そのものを単位にして分ける。"
+      },
+      {
+        "pattern_id": "DP-002",
+        "pattern_name": "平日夕方の場面・手順別の分割",
+        "viewpoint": "問題が起きる場面・時間・手順の違い",
+        "reason": "問題が17時退社後から20時までの連続した生活手順の中で起きているため、どの場面で時間・気力が圧迫されるかを分けて調査できる。",
+        "subproblems": [
+          {
+            "subproblem_id": "SP-005",
+            "name": "退社・迎え後から夕食準備開始までの余裕不足",
+            "description": "17時退社後から保育園迎えを経て18時に夕食準備を始めるまでの移行場面で、親子の落ち着いた関わりが確保しづらい問題を調べる。",
+            "decomposition_axis": "evening_sequence",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "退社後から保育園迎え後の家庭内移行場面における時間不足と親子関わりの課題に関する知見を探す。",
+            "constraints": [
+              "17時に退社",
+              "保育園へ迎え",
+              "18時から夕食準備を開始",
+              "平日17〜20時"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降は家事に追われるため、退社・迎え後の時点から子どもと落ち着いて向き合う時間が確保しづらい。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保する。",
+              "quotes": [
+                "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              ]
+            },
+            "goal_elements": [
+              "G1"
+            ],
+            "scope_in": [
+              "17時退社後の移行時間",
+              "保育園迎え後の親子の関わり",
+              "夕食準備開始前の時間圧迫"
+            ],
+            "scope_out": [
+              {
+                "content": "調理中の作業負荷",
+                "subproblem_ids": []
+              },
+              {
+                "content": "食後の片付け",
+                "subproblem_ids": []
+              },
+              {
+                "content": "週末の家族外出",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "background",
+                "quote": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。"
+              },
+              {
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-002/SP-005/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-005/objective[0]",
+                "ir_item": "objective",
+                "quote": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-005/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-005/ir_evidence[0]",
+                "ir_item": "background",
+                "quote": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-005/ir_evidence[1]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-006",
+            "name": "調理・配膳場面での食事づくり負荷",
+            "description": "18時以降の調理・配膳場面で、栄養と納得感のある食事づくりを限られた時間内に終える難しさを調べる。",
+            "decomposition_axis": "evening_sequence",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "共働き家庭の夕方調理・配膳場面における時間負荷と食事品質への納得感に関する知見を探す。",
+            "constraints": [
+              "18時から夕食準備を開始",
+              "仕事後の限られた時間",
+              "平日17〜20時"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "外食や総菜を避けたい思いから、調理・配膳場面で自炊負担が増え、心身の余裕が削られている。",
+              "quotes": [
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に、栄養と納得感のある食事づくりを無理なく終える。",
+              "quotes": [
+                "栄養と納得感のある食事づくり",
+                "無理なく終えられる状態"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              ]
+            },
+            "goal_elements": [
+              "G2"
+            ],
+            "scope_in": [
+              "18時以降の調理",
+              "配膳までの時間圧迫",
+              "栄養と納得感のある食事づくり"
+            ],
+            "scope_out": [
+              {
+                "content": "保育園迎え前の勤務時間",
+                "subproblem_ids": []
+              },
+              {
+                "content": "食後の片付け",
+                "subproblem_ids": []
+              },
+              {
+                "content": "親子会話の内容",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "background",
+                "quote": "18時から夕食準備を開始する生活が続いています。"
+              },
+              {
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-002/SP-006/problem[0]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-006/objective[0]",
+                "ir_item": "objective",
+                "quote": "栄養と納得感のある食事づくり",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-006/objective[1]",
+                "ir_item": "objective",
+                "quote": "無理なく終えられる状態",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-006/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-006/ir_evidence[0]",
+                "ir_item": "background",
+                "quote": "18時から夕食準備を開始する生活が続いています。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-006/ir_evidence[1]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-007",
+            "name": "食卓場面での親子の関わりと食事納得感",
+            "description": "夕食時に家族で食べる場面で、子どもと穏やかに関わる時間と食事への納得感がどのように制約されるかを調べる。",
+            "decomposition_axis": "evening_sequence",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective"
+            ],
+            "search_intent": "夕食の食卓場面における親子コミュニケーション、食事満足、家事負荷の関係に関する知見を探す。",
+            "constraints": [
+              "平日17〜20時",
+              "保育園児の子ども2人",
+              "夜に持ち帰り仕事あり"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降の家事負荷により、食卓場面でも子どもと落ち着いて向き合う時間が限られ、心身の余裕が削られている。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりを終える。",
+              "quotes": [
+                "子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくり"
+              ]
+            },
+            "contradiction": {
+              "content": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+              "quotes": [
+                "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+              ]
+            },
+            "goal_elements": [
+              "G1",
+              "G2"
+            ],
+            "scope_in": [
+              "食卓での親子の関わり",
+              "食事への納得感",
+              "夕食時の心理的余裕"
+            ],
+            "scope_out": [
+              {
+                "content": "調理前の送迎",
+                "subproblem_ids": []
+              },
+              {
+                "content": "洗い物やシンクの状態",
+                "subproblem_ids": []
+              },
+              {
+                "content": "持ち帰り仕事の内容",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。"
+              },
+              {
+                "ir_item": "objective",
+                "quote": "子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくり"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-002/SP-007/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-007/problem[1]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-007/objective[0]",
+                "ir_item": "objective",
+                "quote": "子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくり",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-007/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-007/ir_evidence[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-007/ir_evidence[1]",
+                "ir_item": "objective",
+                "quote": "子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくり",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-008",
+            "name": "食後から20時までの片付け負担",
+            "description": "食後から20時までの場面で、必要最小限の片付けを無理なく終えることが難しい問題を調べる。",
+            "decomposition_axis": "evening_sequence",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "夕食後から20時までの片付け作業が家庭内の時間配分と心理的余裕に及ぼす影響に関する知見を探す。",
+            "constraints": [
+              "平日17〜20時",
+              "20時まで",
+              "夜に持ち帰り仕事あり",
+              "夫と分担"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降は家事に追われ、食後の片付け負担によって子どもと向き合う時間や心身の余裕が削られている。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に必要最小限の片付けを無理なく終える。",
+              "quotes": [
+                "必要最小限の片付けを無理なく終えられる状態"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              ]
+            },
+            "goal_elements": [
+              "G3"
+            ],
+            "scope_in": [
+              "食後の片付け",
+              "20時までの家事完了",
+              "片付けによる時間・気力の圧迫"
+            ],
+            "scope_out": [
+              {
+                "content": "退社から迎えまでの移動",
+                "subproblem_ids": []
+              },
+              {
+                "content": "調理中の栄養設計",
+                "subproblem_ids": []
+              },
+              {
+                "content": "週末の積み残し家事",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "objective",
+                "quote": "必要最小限の片付けを無理なく終えられる状態。"
+              },
+              {
+                "ir_item": "background",
+                "quote": "夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-002/SP-008/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-008/problem[1]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-008/objective[0]",
+                "ir_item": "objective",
+                "quote": "必要最小限の片付けを無理なく終えられる状態",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-008/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-008/ir_evidence[0]",
+                "ir_item": "objective",
+                "quote": "必要最小限の片付けを無理なく終えられる状態。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-002/SP-008/ir_evidence[1]",
+                "ir_item": "background",
+                "quote": "夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          }
+        ],
+        "viewpoint_evidence": [
+          {
+            "ir_item": "background",
+            "quote": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。"
+          },
+          {
+            "ir_item": "problem",
+            "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。"
+          }
+        ],
+        "division_basis": "17時以降の送迎後、調理・配膳、食卓、食後片付けという場面の違いによって部分問題を分ける。",
+        "difference_from_others": "DP-001 は目標要素単位、DP-003 は原因・背景単位で分けるのに対し、DP-002 は同じ夕方内で問題が発生する時点と手順の違いを単位にして分ける。"
+      },
+      {
+        "pattern_id": "DP-003",
+        "pattern_name": "原因・背景別の分割",
+        "viewpoint": "problem や根拠の記述に書かれた原因・背景の違い",
+        "reason": "同じ夕方の困難でも、自炊志向、勤務制約、子ども対応、役割分担とタスク集中という背景が異なるため、原因ごとに調査すべき知見が変わる。",
+        "subproblems": [
+          {
+            "subproblem_id": "SP-009",
+            "name": "外食・総菜回避による自炊負担の増加",
+            "description": "外食や総菜を避けたい価値観により、平日夕方の自炊負担が増え、食事づくりの時間と心理的余裕が圧迫される問題を調べる。",
+            "decomposition_axis": "causal_background",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "外食・総菜を避ける価値観と自炊負担、食事満足、心理的負荷の関係に関する知見を探す。",
+            "constraints": [
+              "平日17〜20時",
+              "18時から夕食準備を開始",
+              "フルタイム勤務"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+              "quotes": [
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "栄養と納得感のある食事づくりを無理なく終える。",
+              "quotes": [
+                "栄養と納得感のある食事づくり",
+                "無理なく終えられる状態"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+              ]
+            },
+            "goal_elements": [
+              "G2"
+            ],
+            "scope_in": [
+              "外食・総菜回避による自炊負担",
+              "食事への納得感",
+              "栄養を意識した食事づくり"
+            ],
+            "scope_out": [
+              {
+                "content": "片付け単独の作業負荷",
+                "subproblem_ids": []
+              },
+              {
+                "content": "保育園送迎の負担",
+                "subproblem_ids": []
+              },
+              {
+                "content": "職場での業務内容",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              },
+              {
+                "ir_item": "background",
+                "quote": "一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-003/SP-009/problem[0]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-009/objective[0]",
+                "ir_item": "objective",
+                "quote": "栄養と納得感のある食事づくり",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-009/objective[1]",
+                "ir_item": "objective",
+                "quote": "無理なく終えられる状態",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-009/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-009/contradiction[1]",
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-009/ir_evidence[0]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-009/ir_evidence[1]",
+                "ir_item": "background",
+                "quote": "一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-010",
+            "name": "フルタイム勤務と持ち帰り業務による夕方余力不足",
+            "description": "フルタイム勤務と持ち帰り業務により、夕方の可処分時間と気力が不足し、食事づくりと片付けを終える余裕が限られる問題を調べる。",
+            "decomposition_axis": "causal_background",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "フルタイム勤務と持ち帰り業務が夕方家事の遂行余力に与える影響に関する知見を探す。",
+            "constraints": [
+              "フルタイム勤務",
+              "持ち帰り業務",
+              "17時に退社",
+              "18時から夕食準備を開始",
+              "平日17〜20時"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降は家事に追われ、自炊負担も増えるため、心身の余裕が削られている。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に、食事づくりと必要最小限の片付けを無理なく終える。",
+              "quotes": [
+                "平日17〜20時に",
+                "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              ]
+            },
+            "goal_elements": [
+              "G2",
+              "G3"
+            ],
+            "scope_in": [
+              "フルタイム勤務後の時間不足",
+              "持ち帰り業務による気力低下",
+              "食事づくりと片付けの完了負担"
+            ],
+            "scope_out": [
+              {
+                "content": "食事の好みや味の評価",
+                "subproblem_ids": []
+              },
+              {
+                "content": "子どもの園生活",
+                "subproblem_ids": []
+              },
+              {
+                "content": "週末の外出予定",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "background",
+                "quote": "フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。"
+              },
+              {
+                "ir_item": "background",
+                "quote": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-003/SP-010/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-010/problem[1]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-010/objective[0]",
+                "ir_item": "objective",
+                "quote": "平日17〜20時に",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-010/objective[1]",
+                "ir_item": "objective",
+                "quote": "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-010/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-010/ir_evidence[0]",
+                "ir_item": "background",
+                "quote": "フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-010/ir_evidence[1]",
+                "ir_item": "background",
+                "quote": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-011",
+            "name": "子ども対応と家事の衝突による情緒的余白不足",
+            "description": "保育園児の子ども2人への対応と夕方家事が重なり、子どもと穏やかに関わる余白が生まれにくい問題を調べる。",
+            "decomposition_axis": "causal_background",
+            "linked_ir_items": [
+              "target_user",
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "保育園児をもつ共働き家庭で、夕方家事と子ども対応が重なることによる情緒的関わり不足に関する知見を探す。",
+            "constraints": [
+              "保育園児の子ども2人",
+              "平日17〜20時",
+              "保育園へ迎え",
+              "18時から夕食準備を開始"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。"
+              ]
+            },
+            "objective": {
+              "content": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保する。",
+              "quotes": [
+                "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ"
+              ]
+            },
+            "contradiction": {
+              "content": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+              "quotes": [
+                "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+              ]
+            },
+            "goal_elements": [
+              "G1"
+            ],
+            "scope_in": [
+              "保育園児2人への対応",
+              "家事と親子関わりの衝突",
+              "情緒的な関わりの余白不足"
+            ],
+            "scope_out": [
+              {
+                "content": "食事づくりの栄養設計",
+                "subproblem_ids": []
+              },
+              {
+                "content": "片付けの作業手順",
+                "subproblem_ids": []
+              },
+              {
+                "content": "夫婦関係一般",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "target_user",
+                "quote": "夫と保育園児の子ども2人の保護者。"
+              },
+              {
+                "ir_item": "background",
+                "quote": "一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-003/SP-011/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-011/objective[0]",
+                "ir_item": "objective",
+                "quote": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-011/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-011/ir_evidence[0]",
+                "ir_item": "target_user",
+                "quote": "夫と保育園児の子ども2人の保護者。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-011/ir_evidence[1]",
+                "ir_item": "background",
+                "quote": "一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          },
+          {
+            "subproblem_id": "SP-012",
+            "name": "夫婦分担下での夕方タスク集中",
+            "description": "夫と分担していても、夕方に送迎・調理・片付けなどのタスクが集中することで、片付け完了と親子の関わりの余白が確保しづらい問題を調べる。",
+            "decomposition_axis": "causal_background",
+            "linked_ir_items": [
+              "problem",
+              "contradiction",
+              "objective",
+              "background"
+            ],
+            "search_intent": "夫婦で分担している家庭における夕方タスク集中と、片付け完了・親子時間確保の関係に関する知見を探す。",
+            "constraints": [
+              "夫と分担",
+              "送迎・調理・片付け",
+              "平日17〜20時",
+              "仕事後の限られた時間"
+            ],
+            "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+            "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+            "background": "平日は17時に退社して保育園へ迎え、18時から夕食準備を開始する生活が続いています。フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。一方で外食を避けたい価値観から自炊と片付けに時間がかかり、その分子どもとの会話や遊びが削られます。週末も外出と積み残し家事が重なり、休息と納得の両立が崩れがちです。夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+            "problem": {
+              "content": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらく、心身の余裕が削られている。",
+              "quotes": [
+                "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+              ]
+            },
+            "objective": {
+              "content": "子どもと関わる時間を確保しつつ、必要最小限の片付けを無理なく終える。",
+              "quotes": [
+                "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                "必要最小限の片付けを無理なく終えられる状態"
+              ]
+            },
+            "contradiction": {
+              "content": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+              "quotes": [
+                "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+              ]
+            },
+            "goal_elements": [
+              "G1",
+              "G3"
+            ],
+            "scope_in": [
+              "夫婦分担下の夕方タスク集中",
+              "送迎・調理・片付けの重なり",
+              "親子時間と片付け完了の余白不足"
+            ],
+            "scope_out": [
+              {
+                "content": "個別の献立内容",
+                "subproblem_ids": []
+              },
+              {
+                "content": "勤務先制度の変更",
+                "subproblem_ids": []
+              },
+              {
+                "content": "週末の家事分担",
+                "subproblem_ids": []
+              }
+            ],
+            "ir_evidence": [
+              {
+                "ir_item": "background",
+                "quote": "夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。"
+              },
+              {
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+              }
+            ],
+            "subproblem_type": "regular",
+            "related_subproblem_ids": [],
+            "overlaps": [],
+            "contradiction_note": "",
+            "quote_sources": [
+              {
+                "where": "DP-003/SP-012/problem[0]",
+                "ir_item": "problem",
+                "quote": "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-012/problem[1]",
+                "ir_item": "problem",
+                "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-012/objective[0]",
+                "ir_item": "objective",
+                "quote": "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-012/objective[1]",
+                "ir_item": "objective",
+                "quote": "必要最小限の片付けを無理なく終えられる状態",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-012/contradiction[0]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-012/contradiction[1]",
+                "ir_item": "contradiction",
+                "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-012/ir_evidence[0]",
+                "ir_item": "background",
+                "quote": "夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              },
+              {
+                "where": "DP-003/SP-012/ir_evidence[1]",
+                "ir_item": "contradiction",
+                "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+                "location": "text",
+                "status": "ok",
+                "also_in": [],
+                "found_in": []
+              }
+            ]
+          }
+        ],
+        "viewpoint_evidence": [
+          {
+            "ir_item": "problem",
+            "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+          },
+          {
+            "ir_item": "background",
+            "quote": "フルタイム勤務に加え持ち帰り業務もあり、夕方の可処分時間は慢性的に不足。"
+          },
+          {
+            "ir_item": "background",
+            "quote": "夫と分担しつつも夕方のタスク集中が負担となり、情緒的な関わりを増やす余白が生まれにくい状況です。"
+          }
+        ],
+        "division_basis": "負担や時間不足を生む原因・背景の違いによって部分問題を分ける。",
+        "difference_from_others": "DP-001 は目標要素ごとの到達状態を単位にし、DP-002 は夕方の手順を単位にするのに対し、DP-003 は問題を発生させる背景要因を単位にして分ける。"
+      }
+    ],
+    "validation": {
+      "note": "プログラムで確かめた結果。記録するだけで分割は止めない。",
+      "quotes": {
+        "total": 89,
+        "ok": 89,
+        "ng": []
+      },
+      "pattern_count": {
+        "expected": 3,
+        "actual": 3,
+        "ok": true
+      },
+      "subproblem_count": {
+        "min": 2,
+        "max": 6,
+        "per_pattern": {
+          "DP-001": 3,
+          "DP-002": 4,
+          "DP-003": 4
+        },
+        "ng_patterns": [],
+        "note": "通常の部分問題だけを数える（統合課題は数えない）"
+      },
+      "goal_coverage": {
+        "DP-001": {
+          "unassigned": [],
+          "unknown_ids": []
+        },
+        "DP-002": {
+          "unassigned": [],
+          "unknown_ids": []
+        },
+        "DP-003": {
+          "unassigned": [],
+          "unknown_ids": []
+        }
+      },
+      "overlaps": {
+        "total": 0,
+        "ok": 0,
+        "ng": [],
+        "scope_out_with_ids": 0
+      },
+      "integration": {
+        "max_per_pattern": 1,
+        "per_pattern": {
+          "DP-001": {
+            "count": 1,
+            "ok_count": true,
+            "integration_ids": [
+              "SP-004"
+            ],
+            "problems": [],
+            "unknown_types": []
+          },
+          "DP-002": {
+            "count": 0,
+            "ok_count": true,
+            "integration_ids": [],
+            "problems": [],
+            "unknown_types": []
+          },
+          "DP-003": {
+            "count": 0,
+            "ok_count": true,
+            "integration_ids": [],
+            "problems": [],
+            "unknown_types": []
+          }
+        }
+      },
+      "contradiction_sentences": {
+        "sentences_path": "objective_card.contradiction_sentences",
+        "total": 16,
+        "ok": 16,
+        "ng": []
+      },
+      "quote_sources": {
+        "total": 75,
+        "ok": 75,
+        "in_explanation": 0,
+        "also_in_other_items": 0,
+        "ng": []
+      },
+      "ids": {
+        "duplicate_ids_in_llm_output": [],
+        "renumbered": []
+      }
+    },
+    "filter": {
+      "usable_pattern_ids": [
+        "DP-001",
+        "DP-002",
+        "DP-003"
+      ],
+      "unusable": [],
+      "removed_subproblems": [],
+      "rebuilds": 0,
+      "adds": 0,
+      "n_judgments": 3,
+      "reject_min": 3,
+      "max_rebuild": 2,
+      "max_add": 2,
+      "subproblem_count": {
+        "min": 2,
+        "max": 6
+      },
+      "note": "フィルター（6要件）の結果。明らかに論外なものだけを弾く。詳細は s4_filter.json。"
+    }
+  }
+}

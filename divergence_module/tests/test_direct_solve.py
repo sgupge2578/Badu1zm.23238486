@@ -264,7 +264,7 @@ class RawFlowTest(unittest.TestCase):
         s2_judgments = [unsure_r] * 3 * (n_items - 1) + [x1_ok] * 3
         targets = n_items - 1  # X1 以外はすべて △
         responses = ([solve] + s1_judgments + [kw, seeds] * targets + [resolve] + s2_judgments
-                     + [v1_of(ir)])
+                     + [v1_of(ir)] + [{"label": "target", "evidence": "e", "reason": "r"}] * 6)
         client = FakeClient(responses)
         captured = {}
 

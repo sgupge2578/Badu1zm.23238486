@@ -1,0 +1,2461 @@
+{
+  "started_at": "2026-12-21T05:06:03+09:00",
+  "tries": [
+    {
+      "filter_model": "gpt-6-luna",
+      "rebuild_model": "gpt-5.5",
+      "summary": {
+        "usable_pattern_ids": [
+          "DP-001",
+          "DP-002",
+          "DP-003"
+        ],
+        "unusable": [],
+        "removed_subproblems": [],
+        "rebuilds": 0,
+        "adds": 0,
+        "n_judgments": 3,
+        "reject_min": 3,
+        "max_rebuild": 2,
+        "max_add": 2,
+        "subproblem_count": {
+          "min": 2,
+          "max": 6
+        },
+        "note": "フィルター（6要件）の結果。明らかに論外なものだけを弾く。詳細は s4_filter.json。"
+      },
+      "patterns": [
+        {
+          "pattern_id": "DP-001",
+          "usable": true,
+          "unusable_reasons": [],
+          "final_subproblem_ids": [
+            "SP-001",
+            "SP-002",
+            "SP-003"
+          ],
+          "removed": [],
+          "n_rebuild_calls": 0,
+          "n_add_calls": 0,
+          "events": [
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-001",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                          "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+                          "手作り・栄養への納得感を守りたい",
+                          "調理・片付けをこなさねばならない",
+                          "家事を減らすと納得度が下がり"
+                        ],
+                        "reason": "部分問題は子どもとの関わり時間に絞っており、食事づくりの栄養・納得感や片付け、自炊負担に関する元のIRの主な内容を扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:07:45+09:00",
+                          "finished_at": "2026-12-21T05:07:51+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。\",\"栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。\",\"手作り・栄養への納得感を守りたい\",\"調理・片付けをこなさねばならない\",\"家事を減らすと納得度が下がり\"],\"reason\":\"部分問題は子どもとの関わり時間に絞っており、食事づくりの栄養・納得感や片付け、自炊負担に関する元のIRの主な内容を扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 695,
+                            "prompt_tokens": 1136,
+                            "total_tokens": 1831,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 503,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1133
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+                          "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+                        ],
+                        "reason": "部分問題は子どもと関わる時間の確保に絞られており、食事づくりや片付け、手作り・栄養への納得感を含む元のIRの内容は扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:07:51+09:00",
+                          "finished_at": "2026-12-21T05:07:54+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。\",\"手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。\"],\"reason\":\"部分問題は子どもと関わる時間の確保に絞られており、食事づくりや片付け、手作り・栄養への納得感を含む元のIRの内容は扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 444,
+                            "prompt_tokens": 1136,
+                            "total_tokens": 1580,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 284,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1133,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態",
+                          "手作り・栄養への納得感を守りたい一方"
+                        ],
+                        "reason": "部分問題は子どもと穏やかに関わる時間の確保に絞られており、食事づくりの栄養や納得感、片付けに関する内容は扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:07:54+09:00",
+                          "finished_at": "2026-12-21T05:07:59+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態\",\"手作り・栄養への納得感を守りたい一方\"],\"reason\":\"部分問題は子どもと穏やかに関わる時間の確保に絞られており、食事づくりの栄養や納得感、片付けに関する内容は扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 678,
+                            "prompt_tokens": 1136,
+                            "total_tokens": 1814,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 544,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1133,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "共働き家庭の平日夕方における親子の情緒的関わり時間の確保を妨げる要因や、その評価指標について調べる。",
+                        "evidence": "共働き家庭の平日夕方における親子の情緒的関わり時間の確保を阻む要因や評価指標に関する知見を探す。",
+                        "reason": "調査対象が共働き家庭の平日夕方における親子の情緒的関わりと明示され、探す知見も阻害要因や評価指標と読み取れるため。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:07:59+09:00",
+                          "finished_at": "2026-12-21T05:08:02+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"共働き家庭の平日夕方における親子の情緒的関わり時間の確保を妨げる要因や、その評価指標について調べる。\",\"evidence\":\"共働き家庭の平日夕方における親子の情緒的関わり時間の確保を阻む要因や評価指標に関する知見を探す。\",\"reason\":\"調査対象が共働き家庭の平日夕方における親子の情緒的関わりと明示され、探す知見も阻害要因や評価指標と読み取れるため。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 241,
+                            "prompt_tokens": 915,
+                            "total_tokens": 1156,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 76,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "共働き家庭の平日夕方において、親子の情緒的な関わり時間の確保を阻む要因や、その時間を評価する指標について調べる。",
+                        "evidence": "共働き家庭の平日夕方における親子の情緒的関わり時間の確保を阻む要因や評価指標に関する知見を探す。",
+                        "reason": "調査対象が共働き家庭の平日夕方の親子の情緒的関わりと定まり、探す知見も確保を阻む要因や評価指標と読み取れる。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:02+09:00",
+                          "finished_at": "2026-12-21T05:08:04+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"共働き家庭の平日夕方において、親子の情緒的な関わり時間の確保を阻む要因や、その時間を評価する指標について調べる。\",\"evidence\":\"共働き家庭の平日夕方における親子の情緒的関わり時間の確保を阻む要因や評価指標に関する知見を探す。\",\"reason\":\"調査対象が共働き家庭の平日夕方の親子の情緒的関わりと定まり、探す知見も確保を阻む要因や評価指標と読み取れる。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 216,
+                            "prompt_tokens": 915,
+                            "total_tokens": 1131,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 51,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "共働き家庭の平日夕方における親子の情緒的な関わり時間の確保を妨げる要因と、その評価指標を調べる。",
+                        "evidence": "共働き家庭の平日夕方における親子の情緒的関わり時間の確保を阻む要因や評価指標に関する知見を探す。",
+                        "reason": "対象となる家庭・時間帯・行為と、調べる知見である阻害要因・評価指標が読み取れ、まとまった調査主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:04+09:00",
+                          "finished_at": "2026-12-21T05:08:06+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"共働き家庭の平日夕方における親子の情緒的な関わり時間の確保を妨げる要因と、その評価指標を調べる。\",\"evidence\":\"共働き家庭の平日夕方における親子の情緒的関わり時間の確保を阻む要因や評価指標に関する知見を探す。\",\"reason\":\"対象となる家庭・時間帯・行為と、調べる知見である阻害要因・評価指標が読み取れ、まとまった調査主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 226,
+                            "prompt_tokens": 915,
+                            "total_tokens": 1141,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 67,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-002",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "子どもと落ち着いて向き合う時間が確保しづらい。",
+                          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                          "必要最小限の片付けを無理なく終えられる状態。",
+                          "送迎",
+                          "子どもとの情緒的な関わりも増えにくい。"
+                        ],
+                        "reason": "部分問題は食事づくりに範囲を絞っており、親子の関わりや片付け、送迎に関する主な内容は扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:06+09:00",
+                          "finished_at": "2026-12-21T05:08:12+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"子どもと落ち着いて向き合う時間が確保しづらい。\",\"子どもと30〜60分は穏やかに関わる時間を確保しつつ\",\"必要最小限の片付けを無理なく終えられる状態。\",\"送迎\",\"子どもとの情緒的な関わりも増えにくい。\"],\"reason\":\"部分問題は食事づくりに範囲を絞っており、親子の関わりや片付け、送迎に関する主な内容は扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 846,
+                            "prompt_tokens": 1134,
+                            "total_tokens": 1980,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 685,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1131
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "子どもと落ち着いて向き合う時間が確保しづらい",
+                          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                          "必要最小限の片付けを無理なく終えられる",
+                          "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない"
+                        ],
+                        "reason": "部分問題は食事づくりに範囲を絞っており、子どもと関わる時間や片付け、送迎を含む元のIRの主な内容が扱われていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:12+09:00",
+                          "finished_at": "2026-12-21T05:08:15+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"子どもと落ち着いて向き合う時間が確保しづらい\",\"子どもと30〜60分は穏やかに関わる時間を確保しつつ\",\"必要最小限の片付けを無理なく終えられる\",\"仕事後の限られた時間で送迎・調理・片付けをこなさねばならない\"],\"reason\":\"部分問題は食事づくりに範囲を絞っており、子どもと関わる時間や片付け、送迎を含む元のIRの主な内容が扱われていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 452,
+                            "prompt_tokens": 1134,
+                            "total_tokens": 1586,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 288,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1131,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "子どもと落ち着いて向き合う時間が確保しづらい。",
+                          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                          "必要最小限の片付けを無理なく終えられる状態。",
+                          "送迎",
+                          "片付け",
+                          "子どもとの情緒的な関わりも増えにくい。"
+                        ],
+                        "reason": "部分問題は食事づくりに範囲を絞っており、親子で関わる時間や送迎・片付けなど、元のIRの主な内容の一部を扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:15+09:00",
+                          "finished_at": "2026-12-21T05:08:22+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"子どもと落ち着いて向き合う時間が確保しづらい。\",\"子どもと30〜60分は穏やかに関わる時間を確保しつつ\",\"必要最小限の片付けを無理なく終えられる状態。\",\"送迎\",\"片付け\",\"子どもとの情緒的な関わりも増えにくい。\"],\"reason\":\"部分問題は食事づくりに範囲を絞っており、親子で関わる時間や送迎・片付けなど、元のIRの主な内容の一部を扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 894,
+                            "prompt_tokens": 1134,
+                            "total_tokens": 2028,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 722,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1131,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日の短時間の仕事後調理において、栄養バランスと利用者の納得感を両立・評価する方法や知見を調べる。",
+                        "evidence": "短時間の平日調理において栄養バランスと利用者の納得感を評価・両立するための知見を探す。",
+                        "reason": "調査対象が平日の短時間の仕事後調理と読み取れ、栄養バランスと納得感を両立・評価する知見を探す主題も明確である。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:22+09:00",
+                          "finished_at": "2026-12-21T05:08:25+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日の短時間の仕事後調理において、栄養バランスと利用者の納得感を両立・評価する方法や知見を調べる。\",\"evidence\":\"短時間の平日調理において栄養バランスと利用者の納得感を評価・両立するための知見を探す。\",\"reason\":\"調査対象が平日の短時間の仕事後調理と読み取れ、栄養バランスと納得感を両立・評価する知見を探す主題も明確である。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 216,
+                            "prompt_tokens": 913,
+                            "total_tokens": 1129,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 60,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日の短時間調理において、栄養バランスと利用者の納得感を両立・評価する方法や知見を調べる。",
+                        "evidence": "短時間の平日調理において栄養バランスと利用者の納得感を評価・両立するための知見を探す。",
+                        "reason": "対象となる平日の短時間調理と、栄養バランス・納得感を評価して両立するための知見の両方が読み取れる。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:25+09:00",
+                          "finished_at": "2026-12-21T05:08:27+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日の短時間調理において、栄養バランスと利用者の納得感を両立・評価する方法や知見を調べる。\",\"evidence\":\"短時間の平日調理において栄養バランスと利用者の納得感を評価・両立するための知見を探す。\",\"reason\":\"対象となる平日の短時間調理と、栄養バランス・納得感を評価して両立するための知見の両方が読み取れる。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 205,
+                            "prompt_tokens": 913,
+                            "total_tokens": 1118,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 59,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日の短時間調理において、栄養バランスと利用者の納得感を評価し、両立する方法や要因を調べる。",
+                        "evidence": "短時間の平日調理において栄養バランスと利用者の納得感を評価・両立するための知見を探す。",
+                        "reason": "調査対象が平日の短時間調理、探す知見が栄養バランスと納得感の評価・両立方法として読み取れ、まとまった主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:27+09:00",
+                          "finished_at": "2026-12-21T05:08:29+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日の短時間調理において、栄養バランスと利用者の納得感を評価し、両立する方法や要因を調べる。\",\"evidence\":\"短時間の平日調理において栄養バランスと利用者の納得感を評価・両立するための知見を探す。\",\"reason\":\"調査対象が平日の短時間調理、探す知見が栄養バランスと納得感の評価・両立方法として読み取れ、まとまった主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 218,
+                            "prompt_tokens": 913,
+                            "total_tokens": 1131,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 65,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-003",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "子どもと落ち着いて向き合う時間が確保しづらい",
+                          "栄養と納得感のある食事づくり",
+                          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                          "手作り・栄養への納得感を守りたい",
+                          "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい"
+                        ],
+                        "reason": "部分問題の扱う範囲は必要最小限の片付けに絞られており、子どもとの関わりや栄養・納得感のある食事づくりなど、元のIRの主な内容が含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:29+09:00",
+                          "finished_at": "2026-12-21T05:08:33+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"子どもと落ち着いて向き合う時間が確保しづらい\",\"栄養と納得感のある食事づくり\",\"子どもと30〜60分は穏やかに関わる時間を確保しつつ\",\"手作り・栄養への納得感を守りたい\",\"家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい\"],\"reason\":\"部分問題の扱う範囲は必要最小限の片付けに絞られており、子どもとの関わりや栄養・納得感のある食事づくりなど、元のIRの主な内容が含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 563,
+                            "prompt_tokens": 1134,
+                            "total_tokens": 1697,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 366,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1131
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "子どもと落ち着いて向き合う時間が確保しづらい。",
+                          "外食や総菜を避けたい思いから自炊負担が増え",
+                          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                          "栄養と納得感のある食事づくり",
+                          "手作り・栄養への納得感を守りたい一方",
+                          "送迎・調理",
+                          "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+                        ],
+                        "reason": "部分問題の扱う範囲は必要最小限の片付けに絞られており、子どもとの関わりや栄養・納得感のある食事づくりなど、元のIRの主な内容が含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:33+09:00",
+                          "finished_at": "2026-12-21T05:08:38+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"子どもと落ち着いて向き合う時間が確保しづらい。\",\"外食や総菜を避けたい思いから自炊負担が増え\",\"子どもと30〜60分は穏やかに関わる時間を確保しつつ\",\"栄養と納得感のある食事づくり\",\"手作り・栄養への納得感を守りたい一方\",\"送迎・調理\",\"家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。\"],\"reason\":\"部分問題の扱う範囲は必要最小限の片付けに絞られており、子どもとの関わりや栄養・納得感のある食事づくりなど、元のIRの主な内容が含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 560,
+                            "prompt_tokens": 1134,
+                            "total_tokens": 1694,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 333,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1131,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "子どもと落ち着いて向き合う時間が確保しづらい。",
+                          "外食や総菜を避けたい思いから自炊負担が増え",
+                          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                          "栄養と納得感のある食事づくり",
+                          "手作り・栄養への納得感を守りたい",
+                          "送迎・調理",
+                          "家事を減らすと納得度が下がり",
+                          "子どもとの情緒的な関わりも増えにくい。"
+                        ],
+                        "reason": "部分問題の扱う範囲は必要最小限の片付けに絞られており、子どもとの関わりや食事づくりなど元のIRの主な内容が含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:38+09:00",
+                          "finished_at": "2026-12-21T05:08:43+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"子どもと落ち着いて向き合う時間が確保しづらい。\",\"外食や総菜を避けたい思いから自炊負担が増え\",\"子どもと30〜60分は穏やかに関わる時間を確保しつつ\",\"栄養と納得感のある食事づくり\",\"手作り・栄養への納得感を守りたい\",\"送迎・調理\",\"家事を減らすと納得度が下がり\",\"子どもとの情緒的な関わりも増えにくい。\"],\"reason\":\"部分問題の扱う範囲は必要最小限の片付けに絞られており、子どもとの関わりや食事づくりなど元のIRの主な内容が含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 624,
+                            "prompt_tokens": 1134,
+                            "total_tokens": 1758,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 409,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1131,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日夕方の夕食後の片付けについて、必要最小限の片付け範囲を定め、片付け負担やシンクに残る物を少なく保つ条件を調べる。",
+                        "evidence": "夕食準備後の片付け負担やシンク残量などを少なく保つ条件に関する知見を探す。／夕食後の片付け／必要最小限の片付け範囲／20時までの家事集中",
+                        "reason": "調べる対象が平日夕方の夕食後の片付けと明示され、負担やシンク残量を少なく保つ条件という探す知見も読み取れるため、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:43+09:00",
+                          "finished_at": "2026-12-21T05:08:46+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日夕方の夕食後の片付けについて、必要最小限の片付け範囲を定め、片付け負担やシンクに残る物を少なく保つ条件を調べる。\",\"evidence\":\"夕食準備後の片付け負担やシンク残量などを少なく保つ条件に関する知見を探す。／夕食後の片付け／必要最小限の片付け範囲／20時までの家事集中\",\"reason\":\"調べる対象が平日夕方の夕食後の片付けと明示され、負担やシンク残量を少なく保つ条件という探す知見も読み取れるため、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 278,
+                            "prompt_tokens": 913,
+                            "total_tokens": 1191,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 80,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "夕食後の片付けを対象に、片付け負担やシンクに残る食器などを少なく保つ条件を調べる。",
+                        "evidence": "夕食準備後の片付け負担やシンク残量などを少なく保つ条件に関する知見を探す。",
+                        "reason": "夕食後の片付けという調査対象と、負担やシンク残量を少なく保つ条件という探す知見が読み取れる。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:46+09:00",
+                          "finished_at": "2026-12-21T05:08:48+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"夕食後の片付けを対象に、片付け負担やシンクに残る食器などを少なく保つ条件を調べる。\",\"evidence\":\"夕食準備後の片付け負担やシンク残量などを少なく保つ条件に関する知見を探す。\",\"reason\":\"夕食後の片付けという調査対象と、負担やシンク残量を少なく保つ条件という探す知見が読み取れる。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 245,
+                            "prompt_tokens": 913,
+                            "total_tokens": 1158,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 113,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日夕方の夕食後の片付けについて、片付け負担やシンクに残る物を少なく保つ条件を調べる。",
+                        "evidence": "夕食準備後の片付け負担やシンク残量などを少なく保つ条件に関する知見を探す。",
+                        "reason": "調べる対象が夕食後の片付けと読み取れ、負担やシンク残量を少なく保つ条件という探す知見も示されている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:48+09:00",
+                          "finished_at": "2026-12-21T05:08:51+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日夕方の夕食後の片付けについて、片付け負担やシンクに残る物を少なく保つ条件を調べる。\",\"evidence\":\"夕食準備後の片付け負担やシンク残量などを少なく保つ条件に関する知見を探す。\",\"reason\":\"調べる対象が夕食後の片付けと読み取れ、負担やシンク残量を少なく保つ条件という探す知見も示されている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 229,
+                            "prompt_tokens": 913,
+                            "total_tokens": 1142,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 91,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern_id": "DP-002",
+          "usable": true,
+          "unusable_reasons": [],
+          "final_subproblem_ids": [
+            "SP-005",
+            "SP-006",
+            "SP-007"
+          ],
+          "removed": [],
+          "n_rebuild_calls": 0,
+          "n_add_calls": 0,
+          "events": [
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-005",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                          "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+                          "調理・片付けをこなさねばならない",
+                          "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+                        ],
+                        "reason": "部分問題は退社・迎え後から調理開始までに絞られており、食事づくりの納得感や食後の片付け、家事を減らすこととの両立課題は扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:51+09:00",
+                          "finished_at": "2026-12-21T05:08:57+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。\",\"栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。\",\"調理・片付けをこなさねばならない\",\"家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。\"],\"reason\":\"部分問題は退社・迎え後から調理開始までに絞られており、食事づくりの納得感や食後の片付け、家事を減らすこととの両立課題は扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 825,
+                            "prompt_tokens": 1167,
+                            "total_tokens": 1992,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 622,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1164
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                          "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+                          "手作り・栄養への納得感を守りたい",
+                          "片付けをこなさねばならない。"
+                        ],
+                        "reason": "扱う範囲は退社・迎え後から調理開始までに絞られており、食事の栄養・納得感や食後の片付け、自炊負担による心身の余裕までは含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:08:57+09:00",
+                          "finished_at": "2026-12-21T05:09:27+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。\",\"栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。\",\"手作り・栄養への納得感を守りたい\",\"片付けをこなさねばならない。\"],\"reason\":\"扱う範囲は退社・迎え後から調理開始までに絞られており、食事の栄養・納得感や食後の片付け、自炊負担による心身の余裕までは含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 855,
+                            "prompt_tokens": 1167,
+                            "total_tokens": 2022,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 668,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1164,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。",
+                          "手作り・栄養への納得感を守りたい一方",
+                          "調理・片付けをこなさねばならない。",
+                          "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+                        ],
+                        "reason": "部分問題は退社・迎えから調理開始までに範囲を絞っており、食事づくりの納得感や食後の片付けを含む両立課題は扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:09:27+09:00",
+                          "finished_at": "2026-12-21T05:09:33+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。\",\"手作り・栄養への納得感を守りたい一方\",\"調理・片付けをこなさねばならない。\",\"家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。\"],\"reason\":\"部分問題は退社・迎えから調理開始までに範囲を絞っており、食事づくりの納得感や食後の片付けを含む両立課題は扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 716,
+                            "prompt_tokens": 1167,
+                            "total_tokens": 1883,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 531,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1164,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日夕方の退社後から保育園の迎え、帰宅直後の調理開始までにおける時間不足や親子対応負荷について、その要因や実態に関する知見を調べる。",
+                        "evidence": "仕事後から保育園迎え、帰宅直後にかけての時間不足や親子対応負荷に関する知見を探す。",
+                        "reason": "対象となる時間帯・場面と、調べる知見である時間不足や親子対応負荷が読み取れ、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:09:33+09:00",
+                          "finished_at": "2026-12-21T05:09:37+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日夕方の退社後から保育園の迎え、帰宅直後の調理開始までにおける時間不足や親子対応負荷について、その要因や実態に関する知見を調べる。\",\"evidence\":\"仕事後から保育園迎え、帰宅直後にかけての時間不足や親子対応負荷に関する知見を探す。\",\"reason\":\"対象となる時間帯・場面と、調べる知見である時間不足や親子対応負荷が読み取れ、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 370,
+                            "prompt_tokens": 946,
+                            "total_tokens": 1316,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 211,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日夕方に退社後の保育園迎えから帰宅直後にかけて、調理開始までの時間不足や親子対応の負荷に関する知見を調べる。",
+                        "evidence": "仕事後から保育園迎え、帰宅直後にかけての時間不足や親子対応負荷に関する知見を探す。",
+                        "reason": "対象となる人・場面と調べる知見が読み取れ、退社後から調理開始までの流れに関するまとまった調査主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:09:37+09:00",
+                          "finished_at": "2026-12-21T05:09:40+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日夕方に退社後の保育園迎えから帰宅直後にかけて、調理開始までの時間不足や親子対応の負荷に関する知見を調べる。\",\"evidence\":\"仕事後から保育園迎え、帰宅直後にかけての時間不足や親子対応負荷に関する知見を探す。\",\"reason\":\"対象となる人・場面と調べる知見が読み取れ、退社後から調理開始までの流れに関するまとまった調査主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 263,
+                            "prompt_tokens": 946,
+                            "total_tokens": 1209,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 109,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日夕方に退社して保育園へ迎えに行き、帰宅直後に子どもへ対応して調理を始める親について、時間不足や親子対応の負荷に関する知見を調べる。",
+                        "evidence": "仕事後から保育園迎え、帰宅直後にかけての時間不足や親子対応負荷に関する知見を探す。",
+                        "reason": "対象となる人・場面・行為と、探す知見の両方が読み取れ、退社から調理開始までのまとまった調査主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:09:40+09:00",
+                          "finished_at": "2026-12-21T05:09:42+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日夕方に退社して保育園へ迎えに行き、帰宅直後に子どもへ対応して調理を始める親について、時間不足や親子対応の負荷に関する知見を調べる。\",\"evidence\":\"仕事後から保育園迎え、帰宅直後にかけての時間不足や親子対応負荷に関する知見を探す。\",\"reason\":\"対象となる人・場面・行為と、探す知見の両方が読み取れ、退社から調理開始までのまとまった調査主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 244,
+                            "prompt_tokens": 946,
+                            "total_tokens": 1190,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 80,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-006",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "必要最小限の片付け",
+                          "送迎・調理・片付けをこなさねばならない",
+                          "家事を減らすと納得度が下がり"
+                        ],
+                        "reason": "部分問題は調理・配膳中の子どもへの対応に絞られ、片付けや送迎、家事を減らした場合の納得度への影響は扱う範囲に含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:09:42+09:00",
+                          "finished_at": "2026-12-21T05:09:48+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"必要最小限の片付け\",\"送迎・調理・片付けをこなさねばならない\",\"家事を減らすと納得度が下がり\"],\"reason\":\"部分問題は調理・配膳中の子どもへの対応に絞られ、片付けや送迎、家事を減らした場合の納得度への影響は扱う範囲に含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 633,
+                            "prompt_tokens": 1254,
+                            "total_tokens": 1887,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 512,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1251
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "必要最小限の片付けを無理なく終えられる状態",
+                          "送迎",
+                          "片付け"
+                        ],
+                        "reason": "調理中の子ども対応と食事づくりに範囲を絞っており、元のIRにある片付けや送迎は扱っていないため。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:09:48+09:00",
+                          "finished_at": "2026-12-21T05:09:55+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"必要最小限の片付けを無理なく終えられる状態\",\"送迎\",\"片付け\"],\"reason\":\"調理中の子ども対応と食事づくりに範囲を絞っており、元のIRにある片付けや送迎は扱っていないため。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 813,
+                            "prompt_tokens": 1254,
+                            "total_tokens": 2067,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 716,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1251,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "必要最小限の片付けを無理なく終えられる状態。",
+                          "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+                        ],
+                        "reason": "部分問題は調理・配膳中の子どもへの対応に絞られており、送迎や食後の片付けは扱う範囲に含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:09:55+09:00",
+                          "finished_at": "2026-12-21T05:10:00+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"必要最小限の片付けを無理なく終えられる状態。\",\"仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。\"],\"reason\":\"部分問題は調理・配膳中の子どもへの対応に絞られており、送迎や食後の片付けは扱う範囲に含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 594,
+                            "prompt_tokens": 1254,
+                            "total_tokens": 1848,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 478,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1251,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "18時以降の調理・配膳中に子どもの空腹やぐずりに対応する状況について、時間的圧迫や心理的負荷の要因と、食事準備を無理なく完了するための条件を調べる。",
+                        "evidence": "調理中に子どもの対応が重なる状況での時間圧迫、心理的負荷、食事準備の完了条件に関する知見を探す。",
+                        "reason": "調理・配膳中の子ども対応という対象と、その状況の負荷や食事準備の完了条件という探す知見が読み取れ、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:00+09:00",
+                          "finished_at": "2026-12-21T05:10:03+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"18時以降の調理・配膳中に子どもの空腹やぐずりに対応する状況について、時間的圧迫や心理的負荷の要因と、食事準備を無理なく完了するための条件を調べる。\",\"evidence\":\"調理中に子どもの対応が重なる状況での時間圧迫、心理的負荷、食事準備の完了条件に関する知見を探す。\",\"reason\":\"調理・配膳中の子ども対応という対象と、その状況の負荷や食事準備の完了条件という探す知見が読み取れ、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 262,
+                            "prompt_tokens": 1033,
+                            "total_tokens": 1295,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 77,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1030
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "夕食準備中に子どもの空腹やぐずりに対応する人を対象に、調理・配膳の時間圧迫や心理的負荷が食事準備の完了条件とどう関係するかを調べる。",
+                        "evidence": "調理中に子どもの対応が重なる状況での時間圧迫、心理的負荷、食事準備の完了条件に関する知見を探す。",
+                        "reason": "夕食準備中の子ども対応という調査対象と、時間圧迫・心理的負荷・食事準備の完了条件について探す知見が読み取れ、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:03+09:00",
+                          "finished_at": "2026-12-21T05:10:05+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"夕食準備中に子どもの空腹やぐずりに対応する人を対象に、調理・配膳の時間圧迫や心理的負荷が食事準備の完了条件とどう関係するかを調べる。\",\"evidence\":\"調理中に子どもの対応が重なる状況での時間圧迫、心理的負荷、食事準備の完了条件に関する知見を探す。\",\"reason\":\"夕食準備中の子ども対応という調査対象と、時間圧迫・心理的負荷・食事準備の完了条件について探す知見が読み取れ、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 247,
+                            "prompt_tokens": 1033,
+                            "total_tokens": 1280,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 62,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1030,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "夕食の調理・配膳中に子どもの空腹やぐずりに対応する状況を対象に、時間圧迫や心理的負荷が食事準備の完了条件にどう関係するかを調べる。",
+                        "evidence": "調理中に子どもの対応が重なる状況での時間圧迫、心理的負荷、食事準備の完了条件に関する知見を探す。",
+                        "reason": "調理・配膳中の子ども対応という対象と、時間圧迫・心理的負荷・食事準備の完了条件という探す知見が示されており、まとまった調査主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:05+09:00",
+                          "finished_at": "2026-12-21T05:10:08+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"夕食の調理・配膳中に子どもの空腹やぐずりに対応する状況を対象に、時間圧迫や心理的負荷が食事準備の完了条件にどう関係するかを調べる。\",\"evidence\":\"調理中に子どもの対応が重なる状況での時間圧迫、心理的負荷、食事準備の完了条件に関する知見を探す。\",\"reason\":\"調理・配膳中の子ども対応という対象と、時間圧迫・心理的負荷・食事準備の完了条件という探す知見が示されており、まとまった調査主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 230,
+                            "prompt_tokens": 1033,
+                            "total_tokens": 1263,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 45,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1030,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-007",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                          "30〜60分は",
+                          "栄養と納得感のある食事づくり",
+                          "手作り・栄養への納得感を守りたい一方",
+                          "送迎・調理",
+                          "家事を減らすと納得度が下がり",
+                          "子どもとの情緒的な関わりも増えにくい"
+                        ],
+                        "reason": "部分問題は食後の片付けと親子時間に絞られており、元のIRにある自炊負担や食事づくり、手作り・栄養への納得感などは扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:08+09:00",
+                          "finished_at": "2026-12-21T05:10:15+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。\",\"30〜60分は\",\"栄養と納得感のある食事づくり\",\"手作り・栄養への納得感を守りたい一方\",\"送迎・調理\",\"家事を減らすと納得度が下がり\",\"子どもとの情緒的な関わりも増えにくい\"],\"reason\":\"部分問題は食後の片付けと親子時間に絞られており、元のIRにある自炊負担や食事づくり、手作り・栄養への納得感などは扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 960,
+                            "prompt_tokens": 1168,
+                            "total_tokens": 2128,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 764,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1165
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "栄養と納得感のある食事づくり",
+                          "手作り・栄養への納得感を守りたい一方",
+                          "送迎・調理"
+                        ],
+                        "reason": "部分問題は食後の片付けと親子時間に絞られており、元のIRにある食事づくりや送迎・調理の負担は扱う範囲に含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:15+09:00",
+                          "finished_at": "2026-12-21T05:10:19+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"栄養と納得感のある食事づくり\",\"手作り・栄養への納得感を守りたい一方\",\"送迎・調理\"],\"reason\":\"部分問題は食後の片付けと親子時間に絞られており、元のIRにある食事づくりや送迎・調理の負担は扱う範囲に含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 351,
+                            "prompt_tokens": 1168,
+                            "total_tokens": 1519,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 236,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1165,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "「外食や総菜を避けたい思いから自炊負担が増え」",
+                          "「栄養と納得感のある食事づくり」",
+                          "「送迎・調理」",
+                          "「家事を減らすと納得度が下がり」"
+                        ],
+                        "reason": "部分問題は食後の片付けと親子時間に絞っており、食事づくりや自炊負担、送迎・調理、家事を減らした際の納得度に関する内容は扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:19+09:00",
+                          "finished_at": "2026-12-21T05:10:25+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"「外食や総菜を避けたい思いから自炊負担が増え」\",\"「栄養と納得感のある食事づくり」\",\"「送迎・調理」\",\"「家事を減らすと納得度が下がり」\"],\"reason\":\"部分問題は食後の片付けと親子時間に絞っており、食事づくりや自炊負担、送迎・調理、家事を減らした際の納得度に関する内容は扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 744,
+                            "prompt_tokens": 1168,
+                            "total_tokens": 1912,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 591,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1165,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日夕食後から20時までの片付けと親子の関わりについて、片付けを収束させながら親子時間を確保するための時間配分や負荷要因を調べる。",
+                        "evidence": "食後から20時までに片付けを収束させつつ、親子時間を残す時間配分や負荷要因に関する知見を探す。",
+                        "reason": "調査対象が食後から20時までの片付けと親子時間として示され、探す知見も時間配分や負荷要因として読み取れるため。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:25+09:00",
+                          "finished_at": "2026-12-21T05:10:27+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日夕食後から20時までの片付けと親子の関わりについて、片付けを収束させながら親子時間を確保するための時間配分や負荷要因を調べる。\",\"evidence\":\"食後から20時までに片付けを収束させつつ、親子時間を残す時間配分や負荷要因に関する知見を探す。\",\"reason\":\"調査対象が食後から20時までの片付けと親子時間として示され、探す知見も時間配分や負荷要因として読み取れるため。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 238,
+                            "prompt_tokens": 947,
+                            "total_tokens": 1185,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 74,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日夕食後から20時までの家庭における片付けと親子の穏やかな関わりについて、片付けを収束させながら親子時間を確保する時間配分や負荷要因を調べる。",
+                        "evidence": "食後から20時までに片付けを収束させつつ、親子時間を残す時間配分や負荷要因に関する知見を探す。",
+                        "reason": "対象となる時間帯・行為と、調べる知見である時間配分や負荷要因が示されており、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:27+09:00",
+                          "finished_at": "2026-12-21T05:10:30+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日夕食後から20時までの家庭における片付けと親子の穏やかな関わりについて、片付けを収束させながら親子時間を確保する時間配分や負荷要因を調べる。\",\"evidence\":\"食後から20時までに片付けを収束させつつ、親子時間を残す時間配分や負荷要因に関する知見を探す。\",\"reason\":\"対象となる時間帯・行為と、調べる知見である時間配分や負荷要因が示されており、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 239,
+                            "prompt_tokens": 947,
+                            "total_tokens": 1186,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 65,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "平日夕食後から20時までの片付けと親子の関わりについて、片付けを収束させながら親子時間を確保するための時間配分や負荷要因を調べる。",
+                        "evidence": "食後から20時までに片付けを収束させつつ、親子時間を残す時間配分や負荷要因に関する知見を探す。",
+                        "reason": "調べる場面と行為に加え、探す知見も示されており、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:30+09:00",
+                          "finished_at": "2026-12-21T05:10:33+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"平日夕食後から20時までの片付けと親子の関わりについて、片付けを収束させながら親子時間を確保するための時間配分や負荷要因を調べる。\",\"evidence\":\"食後から20時までに片付けを収束させつつ、親子時間を残す時間配分や負荷要因に関する知見を探す。\",\"reason\":\"調べる場面と行為に加え、探す知見も示されており、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 255,
+                            "prompt_tokens": 947,
+                            "total_tokens": 1202,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 97,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pattern_id": "DP-003",
+          "usable": true,
+          "unusable_reasons": [],
+          "final_subproblem_ids": [
+            "SP-009",
+            "SP-010",
+            "SP-011"
+          ],
+          "removed": [],
+          "n_rebuild_calls": 0,
+          "n_add_calls": 0,
+          "events": [
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-009",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                          "必要最小限の片付けを無理なく終えられる状態",
+                          "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+                        ],
+                        "reason": "部分問題は食事づくりの負担と手作り・栄養への納得感に焦点を絞っており、子どもと関わる時間や片付け、家事削減と子どもとの関わりの両立しにくさを扱っていないためです。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:33+09:00",
+                          "finished_at": "2026-12-21T05:10:39+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ\",\"必要最小限の片付けを無理なく終えられる状態\",\"家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。\"],\"reason\":\"部分問題は食事づくりの負担と手作り・栄養への納得感に焦点を絞っており、子どもと関わる時間や片付け、家事削減と子どもとの関わりの両立しにくさを扱っていないためです。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 738,
+                            "prompt_tokens": 1139,
+                            "total_tokens": 1877,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 550,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1136
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "子どもと落ち着いて向き合う時間が確保しづらい",
+                          "必要最小限の片付けを無理なく終えられる状態",
+                          "送迎・調理・片付けをこなさねばならない",
+                          "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+                        ],
+                        "reason": "部分問題は手作り・栄養への納得感と自炊負担に絞られており、子どもとの関わりや片付けなど元のIRの主な内容を扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:39+09:00",
+                          "finished_at": "2026-12-21T05:10:42+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"子どもと落ち着いて向き合う時間が確保しづらい\",\"必要最小限の片付けを無理なく終えられる状態\",\"送迎・調理・片付けをこなさねばならない\",\"家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。\"],\"reason\":\"部分問題は手作り・栄養への納得感と自炊負担に絞られており、子どもとの関わりや片付けなど元のIRの主な内容を扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 525,
+                            "prompt_tokens": 1139,
+                            "total_tokens": 1664,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 358,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1136,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "子どもと落ち着いて向き合う時間が確保しづらい",
+                          "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+                          "必要最小限の片付け",
+                          "子どもとの情緒的な関わりも増えにくい"
+                        ],
+                        "reason": "部分問題は手作り・栄養への納得感と自炊負担に範囲を絞っており、子どもとの関わりや片付けに関する主な内容を扱っていないためです。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:42+09:00",
+                          "finished_at": "2026-12-21T05:10:46+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"子どもと落ち着いて向き合う時間が確保しづらい\",\"子どもと30〜60分は穏やかに関わる時間を確保しつつ\",\"必要最小限の片付け\",\"子どもとの情緒的な関わりも増えにくい\"],\"reason\":\"部分問題は手作り・栄養への納得感と自炊負担に範囲を絞っており、子どもとの関わりや片付けに関する主な内容を扱っていないためです。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 830,
+                            "prompt_tokens": 1139,
+                            "total_tokens": 1969,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 672,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1136,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "家庭の夕食において、手作りや栄養バランスへの納得感を保ちたい思いと自炊負担がどのように関係するかを調べる。",
+                        "evidence": "家庭の夕食における手作り実感、栄養バランスへの納得感、自炊負担の関係に関する知見を探す。",
+                        "reason": "調査対象が家庭の夕食における手作り・栄養への納得感と自炊負担として示され、両者の関係について探す知見も読み取れる。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:46+09:00",
+                          "finished_at": "2026-12-21T05:10:47+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"家庭の夕食において、手作りや栄養バランスへの納得感を保ちたい思いと自炊負担がどのように関係するかを調べる。\",\"evidence\":\"家庭の夕食における手作り実感、栄養バランスへの納得感、自炊負担の関係に関する知見を探す。\",\"reason\":\"調査対象が家庭の夕食における手作り・栄養への納得感と自炊負担として示され、両者の関係について探す知見も読み取れる。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 219,
+                            "prompt_tokens": 918,
+                            "total_tokens": 1137,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 53,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "家庭の夕食において、手作りや栄養バランスへの納得感、外食・総菜を避けたい思いが自炊負担とどのように関係するかを調べる。",
+                        "evidence": "家庭の夕食における手作り実感、栄養バランスへの納得感、自炊負担の関係に関する知見を探す。",
+                        "reason": "調べる対象が家庭の夕食における手作り・栄養への納得感と自炊負担として示され、探す知見もそれらの関係として読み取れるため。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:47+09:00",
+                          "finished_at": "2026-12-21T05:10:49+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"家庭の夕食において、手作りや栄養バランスへの納得感、外食・総菜を避けたい思いが自炊負担とどのように関係するかを調べる。\",\"evidence\":\"家庭の夕食における手作り実感、栄養バランスへの納得感、自炊負担の関係に関する知見を探す。\",\"reason\":\"調べる対象が家庭の夕食における手作り・栄養への納得感と自炊負担として示され、探す知見もそれらの関係として読み取れるため。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 228,
+                            "prompt_tokens": 918,
+                            "total_tokens": 1146,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 55,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "家庭の夕食において、手作りや栄養への納得感を守りたい思いが自炊負担とどのように関係するかを調べる。",
+                        "evidence": "家庭の夕食における手作り実感、栄養バランスへの納得感、自炊負担の関係に関する知見を探す。",
+                        "reason": "家庭の夕食を対象に、手作り・栄養への納得感と自炊負担の関係を調べることが読み取れるため。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:49+09:00",
+                          "finished_at": "2026-12-21T05:10:51+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"家庭の夕食において、手作りや栄養への納得感を守りたい思いが自炊負担とどのように関係するかを調べる。\",\"evidence\":\"家庭の夕食における手作り実感、栄養バランスへの納得感、自炊負担の関係に関する知見を探す。\",\"reason\":\"家庭の夕食を対象に、手作り・栄養への納得感と自炊負担の関係を調べることが読み取れるため。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 199,
+                            "prompt_tokens": 918,
+                            "total_tokens": 1117,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 46,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-010",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "必要最小限の片付けを無理なく終えられる状態。",
+                          "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+                        ],
+                        "reason": "部分問題は納得度や外食・総菜への抵抗感と親子の関わりに絞っており、片付けの完了と限られた時間で送迎・調理・片付けをこなす課題は扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:51+09:00",
+                          "finished_at": "2026-12-21T05:10:55+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"必要最小限の片付けを無理なく終えられる状態。\",\"仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。\"],\"reason\":\"部分問題は納得度や外食・総菜への抵抗感と親子の関わりに絞っており、片付けの完了と限られた時間で送迎・調理・片付けをこなす課題は扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 747,
+                            "prompt_tokens": 1156,
+                            "total_tokens": 1903,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 607,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1153
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない",
+                          "必要最小限の片付けを無理なく終えられる状態"
+                        ],
+                        "reason": "家事削減と食事への納得感、子どもとの関わりは扱っていますが、限られた時間で送迎・調理・片付けをこなすことや片付けを終えることは扱っていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:55+09:00",
+                          "finished_at": "2026-12-21T05:10:58+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"仕事後の限られた時間で送迎・調理・片付けをこなさねばならない\",\"必要最小限の片付けを無理なく終えられる状態\"],\"reason\":\"家事削減と食事への納得感、子どもとの関わりは扱っていますが、限られた時間で送迎・調理・片付けをこなすことや片付けを終えることは扱っていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 622,
+                            "prompt_tokens": 1156,
+                            "total_tokens": 1778,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 496,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1153,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "平日17〜20時に",
+                          "必要最小限の片付け",
+                          "仕事後の限られた時間で送迎・調理・片付けをこなさねばならない"
+                        ],
+                        "reason": "家事削減時の納得度や親子の関わりは扱っていますが、送迎・調理・片付けを限られた時間でこなすことや、必要最小限の片付けは扱う範囲に含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:10:58+09:00",
+                          "finished_at": "2026-12-21T05:11:02+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"平日17〜20時に\",\"必要最小限の片付け\",\"仕事後の限られた時間で送迎・調理・片付けをこなさねばならない\"],\"reason\":\"家事削減時の納得度や親子の関わりは扱っていますが、送迎・調理・片付けを限られた時間でこなすことや、必要最小限の片付けは扱う範囲に含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 643,
+                            "prompt_tokens": 1156,
+                            "total_tokens": 1799,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 512,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1153,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "外食や総菜に抵抗感のある人が家事負担を減らすことによる、食事への納得感や罪悪感、親子の情緒的な関わり時間への影響を調べる。",
+                        "evidence": "家事負担の削減が食事への納得感や罪悪感、親子の関わり時間に与える影響に関する知見を探す。",
+                        "reason": "家事負担の削減という対象と、食事への納得感や親子の関わり時間への影響という探す知見が読み取れ、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:02+09:00",
+                          "finished_at": "2026-12-21T05:11:04+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"外食や総菜に抵抗感のある人が家事負担を減らすことによる、食事への納得感や罪悪感、親子の情緒的な関わり時間への影響を調べる。\",\"evidence\":\"家事負担の削減が食事への納得感や罪悪感、親子の関わり時間に与える影響に関する知見を探す。\",\"reason\":\"家事負担の削減という対象と、食事への納得感や親子の関わり時間への影響という探す知見が読み取れ、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 250,
+                            "prompt_tokens": 935,
+                            "total_tokens": 1185,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 77,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "外食や総菜への抵抗感がある家庭で家事負担を減らすことが、食事への納得感・罪悪感や親子の情緒的な関わり時間に与える影響を調べる。",
+                        "evidence": "家事負担の削減が食事への納得感や罪悪感、親子の関わり時間に与える影響に関する知見を探す。",
+                        "reason": "家事負担の削減という対象と、食事への納得感や親子の関わり時間への影響という探す知見が示されており、まとまった調査の主題として読み取れる。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:04+09:00",
+                          "finished_at": "2026-12-21T05:11:06+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"外食や総菜への抵抗感がある家庭で家事負担を減らすことが、食事への納得感・罪悪感や親子の情緒的な関わり時間に与える影響を調べる。\",\"evidence\":\"家事負担の削減が食事への納得感や罪悪感、親子の関わり時間に与える影響に関する知見を探す。\",\"reason\":\"家事負担の削減という対象と、食事への納得感や親子の関わり時間への影響という探す知見が示されており、まとまった調査の主題として読み取れる。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 404,
+                            "prompt_tokens": 935,
+                            "total_tokens": 1339,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 227,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "家事負担の削減が、外食や総菜への抵抗感を含む食事への納得感や罪悪感、親子の情緒的な関わり時間に与える影響を調べる。",
+                        "evidence": "家事負担の削減が食事への納得感や罪悪感、親子の関わり時間に与える影響に関する知見を探す。",
+                        "reason": "家事負担の削減という対象と、食事への納得感や罪悪感、親子の関わり時間への影響という探す知見が読み取れ、まとまった調査主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:06+09:00",
+                          "finished_at": "2026-12-21T05:11:09+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"家事負担の削減が、外食や総菜への抵抗感を含む食事への納得感や罪悪感、親子の情緒的な関わり時間に与える影響を調べる。\",\"evidence\":\"家事負担の削減が食事への納得感や罪悪感、親子の関わり時間に与える影響に関する知見を探す。\",\"reason\":\"家事負担の削減という対象と、食事への納得感や罪悪感、親子の関わり時間への影響という探す知見が読み取れ、まとまった調査主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 314,
+                            "prompt_tokens": 935,
+                            "total_tokens": 1249,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 140,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "event": "check",
+              "round": 1,
+              "rebuilds_before": 0,
+              "subproblem_id": "SP-011",
+              "passed": true,
+              "reasons": [],
+              "llm_judgments": [
+                {
+                  "judge": "E6",
+                  "requirement": "③",
+                  "labels": [
+                    "part",
+                    "part",
+                    "part"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                          "栄養と納得感のある食事づくり",
+                          "手作り・栄養への納得感を守りたい一方"
+                        ],
+                        "reason": "子どもとの関わり時間や片付けに関する内容は扱っていますが、食事づくりの負担や手作り・栄養への納得感は扱う範囲に含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:09+09:00",
+                          "finished_at": "2026-12-21T05:11:11+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。\",\"栄養と納得感のある食事づくり\",\"手作り・栄養への納得感を守りたい一方\"],\"reason\":\"子どもとの関わり時間や片付けに関する内容は扱っていますが、食事づくりの負担や手作り・栄養への納得感は扱う範囲に含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 431,
+                            "prompt_tokens": 1225,
+                            "total_tokens": 1656,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 288,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 1222
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+                          "栄養と納得感のある食事づくり",
+                          "手作り・栄養への納得感を守りたい一方",
+                          "家事を減らすと納得度が下がり"
+                        ],
+                        "reason": "子どもとの関わり時間や片付けの時間不足は扱っていますが、食事づくりの負担や手作り・栄養への納得感に関する内容は扱う範囲に含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:11+09:00",
+                          "finished_at": "2026-12-21T05:11:14+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。\",\"栄養と納得感のある食事づくり\",\"手作り・栄養への納得感を守りたい一方\",\"家事を減らすと納得度が下がり\"],\"reason\":\"子どもとの関わり時間や片付けの時間不足は扱っていますが、食事づくりの負担や手作り・栄養への納得感に関する内容は扱う範囲に含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 526,
+                            "prompt_tokens": 1225,
+                            "total_tokens": 1751,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 365,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1222,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E6",
+                      "label": "part",
+                      "output": {
+                        "label": "part",
+                        "missing": [
+                          "栄養と納得感のある食事づくり",
+                          "手作り・栄養への納得感を守りたい",
+                          "家事を減らすと納得度が下がり"
+                        ],
+                        "reason": "子どもとの関わり時間や片付けの確保は扱っていますが，食事の栄養・手作りへの納得感や家事を減らした際の納得度は扱う範囲に含まれていません。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:14+09:00",
+                          "finished_at": "2026-12-21T05:11:17+09:00",
+                          "raw": "{\"label\":\"part\",\"missing\":[\"栄養と納得感のある食事づくり\",\"手作り・栄養への納得感を守りたい\",\"家事を減らすと納得度が下がり\"],\"reason\":\"子どもとの関わり時間や片付けの確保は扱っていますが，食事の栄養・手作りへの納得感や家事を減らした際の納得度は扱う範囲に含まれていません。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 556,
+                            "prompt_tokens": 1225,
+                            "total_tokens": 1781,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 428,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 1222,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "judge": "E7",
+                  "requirement": "③",
+                  "labels": [
+                    "clear",
+                    "clear",
+                    "clear"
+                  ],
+                  "n_reject": 0,
+                  "rejected": false,
+                  "judgments": [
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "共働き子育て家庭の退勤後における送迎・持ち帰り業務・夫婦の家事分担が、夕方の可処分時間や片付け時間に与える影響について調べる。",
+                        "evidence": "共働き子育て家庭における退勤後の送迎・家事集中、持ち帰り業務、家庭内分担が可処分時間に与える影響に関する知見を探す。",
+                        "reason": "調べる対象と可処分時間への影響という探す知見が読み取れ、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:17+09:00",
+                          "finished_at": "2026-12-21T05:11:19+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"共働き子育て家庭の退勤後における送迎・持ち帰り業務・夫婦の家事分担が、夕方の可処分時間や片付け時間に与える影響について調べる。\",\"evidence\":\"共働き子育て家庭における退勤後の送迎・家事集中、持ち帰り業務、家庭内分担が可処分時間に与える影響に関する知見を探す。\",\"reason\":\"調べる対象と可処分時間への影響という探す知見が読み取れ、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 223,
+                            "prompt_tokens": 1004,
+                            "total_tokens": 1227,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 53,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "共働き子育て家庭の退勤後の送迎・持ち帰り業務・夫婦の家事分担が、夕方の可処分時間や片付け時間に与える影響について調べる。",
+                        "evidence": "共働き子育て家庭における退勤後の送迎・家事集中、持ち帰り業務、家庭内分担が可処分時間に与える影響に関する知見を探す。",
+                        "reason": "調べる対象と、家庭内の夕方タスクが可処分時間に与える影響という探す知見の両方が読み取れ、まとまった調査主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:19+09:00",
+                          "finished_at": "2026-12-21T05:11:22+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"共働き子育て家庭の退勤後の送迎・持ち帰り業務・夫婦の家事分担が、夕方の可処分時間や片付け時間に与える影響について調べる。\",\"evidence\":\"共働き子育て家庭における退勤後の送迎・家事集中、持ち帰り業務、家庭内分担が可処分時間に与える影響に関する知見を探す。\",\"reason\":\"調べる対象と、家庭内の夕方タスクが可処分時間に与える影響という探す知見の両方が読み取れ、まとまった調査主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 241,
+                            "prompt_tokens": 1004,
+                            "total_tokens": 1245,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 60,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    },
+                    {
+                      "judge": "E7",
+                      "label": "clear",
+                      "output": {
+                        "label": "clear",
+                        "research_target": "共働き子育て家庭の退勤後について、送迎・持ち帰り業務・夫婦間の家事分担が夕方の可処分時間や子どもとの関わり時間、片付け時間に与える影響を調べる。",
+                        "evidence": "共働き子育て家庭における退勤後の送迎・家事集中、持ち帰り業務、家庭内分担が可処分時間に与える影響に関する知見を探す。",
+                        "reason": "調べる対象は共働き子育て家庭の退勤後の場面、探す知見は送迎・持ち帰り業務・家庭内分担が可処分時間に与える影響と読み取れ、まとまった調査の主題になっている。"
+                      },
+                      "json_tries": [
+                        {
+                          "started_at": "2026-12-21T05:11:22+09:00",
+                          "finished_at": "2026-12-21T05:11:24+09:00",
+                          "raw": "{\"label\":\"clear\",\"research_target\":\"共働き子育て家庭の退勤後について、送迎・持ち帰り業務・夫婦間の家事分担が夕方の可処分時間や子どもとの関わり時間、片付け時間に与える影響を調べる。\",\"evidence\":\"共働き子育て家庭における退勤後の送迎・家事集中、持ち帰り業務、家庭内分担が可処分時間に与える影響に関する知見を探す。\",\"reason\":\"調べる対象は共働き子育て家庭の退勤後の場面、探す知見は送迎・持ち帰り業務・家庭内分担が可処分時間に与える影響と読み取れ、まとまった調査の主題になっている。\"}",
+                          "finish_reason": "stop",
+                          "response_model": "gpt-6-luna",
+                          "usage": {
+                            "completion_tokens": 298,
+                            "prompt_tokens": 1004,
+                            "total_tokens": 1302,
+                            "completion_tokens_details": {
+                              "accepted_prediction_tokens": 0,
+                              "audio_tokens": 0,
+                              "reasoning_tokens": 89,
+                              "rejected_prediction_tokens": 0
+                            },
+                            "prompt_tokens_details": {
+                              "audio_tokens": 0,
+                              "cached_tokens": 0,
+                              "cache_write_tokens": 0
+                            }
+                          },
+                          "json_ok": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "started_at": "2026-12-21T05:07:45+09:00",
+      "finished_at": "2026-12-21T05:11:24+09:00",
+      "try": 1
+    }
+  ],
+  "usable_pattern_ids": [
+    "DP-001",
+    "DP-002",
+    "DP-003"
+  ],
+  "n_tries": 1,
+  "route": "filtered",
+  "finished_at": "2026-12-21T05:11:24+09:00"
+}

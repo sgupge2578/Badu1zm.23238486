@@ -2,7 +2,7 @@
 direct_solve_flow.py
 ====================
 試行中の流れ（直接解く → 検索 → 分割）のうち，S0 と S1 をつなぐ（2026-12-06〜）。
-docs/research_context.md の「試行中の方針」。S2（検索）・S3・S4（分割）はまだない。
+docs/research_context.md の「試行中の方針」。改訂案（2026-12-07〜）の S1〜S4 は，このファイルの後半にある。
 
     S0: 目標の要素を取り出す。問題分割第2版の呼び出し 1（IRW）をそのまま使い，
         IR に objective_card.objective_elements を追加する。続いてコードが
@@ -60,7 +60,10 @@ from solution_inspector import (
 
 PROCESS_SOLVE = "direct_solve/solve"
 PROCESS_INSPECT = "direct_solve/inspect"
+PROCESS_GOAL_CHECK = "problem_decomposition/goal_check"   # 要件①（J1）の判定（S3）
 S0_MAX_RETRIES = 2
+S3_MAX_REDO = 2   # 条件・様子だけの目標の要素があったときの，取り出しのやり直しの上限
+S4_MAX_REDO = 2   # 使える分割軸がなかったときの，分割のやり直しの上限
 
 
 class FlowError(Exception):
@@ -211,7 +214,10 @@ def render_markdown(result: Dict[str, Any]) -> str:
 # S1: 元の IR（加工しない）を直接解き，objective・contradiction の文と X1 で点検する。
 # S2: △ だけなら，△ の文ごとに検索して解き直し，S1 と S2 の候補を合わせて最もよい候補を選ぶ。
 # S3: × が残れば，ここで初めて目標の要素を取り出し（問題分割の呼び出し 1），数える。
-#     1 件 → 未解決ありで出力（unresolved），2 件以上 → 問題分割へ（decompose。S4 は未実装）。
+#     1 件 → 未解決ありで出力（unresolved），2 件以上 → 問題分割へ（decompose）。
+#     数える前に要件①（条件・様子だけの目標の要素がないか）を J1 で判定する（2026-12-21）。
+# S4: 分割（呼び出し 2 から。decompose_from_goal_ir）→ フィルター（6要件）→ 作り直し・追加
+#     （run_s4_filter。2026-12-21）。部分問題版 IR・部分問題ごとの S1・S2・統合はまだない。
 # 案 B（2026-12-13 の打ち合わせで既定に決まった）: S1 で完了した（すべて ○）ときも，X1 を除く
 #     すべての項目を 1 回ずつ検索して解き直す（S2 と同じ処理。12-07 の案 A・案 B の比較と同じ範囲）。
 #     S1 と S2 の候補を合わせて最もよい候補を選ぶ（S1 の候補はすべて ○ なので，行き先は完了のまま）。
@@ -251,29 +257,148 @@ def run_s1_raw(ir_record: Dict[str, Any], client, config: AppConfig,
             "route": best["route"] if best else None}
 
 
-def run_s3(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: str) -> Dict[str, Any]:
-    """改訂案の S3。目標の要素を取り出して数える（取り出しは S0 の処理をそのまま使う）。"""
+def run_s3(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: str,
+           judge_goals: bool = True, n_judgments: int = 3, reject_min: int = 3,
+           max_redo: int = S3_MAX_REDO) -> Dict[str, Any]:
+    """改訂案の S3。目標の要素を取り出して数える（取り出しは S0 の処理をそのまま使う）。
+
+    judge_goals なら，数える前に要件①（条件・様子だけの目標の要素がないか）を J1 で判定する
+    （2026-12-21）。条件・様子だけの要素があれば取り出しからやり直し（上限 max_redo 回），
+    それでも残れば分割せずに未解決ありで出力する。judge_goals=False なら 2026-12-07 の形。
+    """
+    from decomposition_filter import judge_goal_elements
     dcfg = config.for_decomposition()
     copy_check = new_copy_check(dcfg)
+    checks: List[Dict[str, Any]] = []
     try:
-        ir = run_s0(ir_record, client, dcfg, copy_check)
+        for attempt in range(1, max_redo + 2):
+            ir = run_s0(ir_record, client, dcfg, copy_check)
+            if not judge_goals:
+                break
+            chk = judge_goal_elements(ir, client, config, n_judgments, reject_min)
+            chk["attempt"] = attempt
+            checks.append(chk)
+            if not chk["condition_only_ids"]:
+                break
     finally:
         _write_json(os.path.join(out_dir, "ir_copy_check.json"), copy_check)
+    out: Dict[str, Any] = {}
+    if judge_goals:
+        last = checks[-1]
+        entry = _summary_entry(PROCESS_GOAL_CHECK, last["model"], checks[0]["started_at"],
+                               last["finished_at"],
+                               {"attempts": len(checks), "condition_only_ids": last["condition_only_ids"],
+                                "n_judgments": n_judgments, "reject_min": reject_min,
+                                "saved_to": "goal_check.json"})
+        append_divergence_log(ir, [entry])
+        _write_json(os.path.join(out_dir, "goal_check.json"), {"attempts": checks})
+        out["goal_check"] = {"attempts": len(checks), "condition_only_ids": last["condition_only_ids"]}
     _write_json(os.path.join(out_dir, "ir_s3.json"), ir)
     elements = ir["objective_card"].get("objective_elements") or []
     ids = [str(e.get("id", "")) for e in elements if isinstance(e, dict)]
-    route = ROUTE_DECOMPOSE if len(ids) >= 2 else ROUTE_UNRESOLVED
-    return {"goal_element_ids": ids, "n_goal_elements": len(ids), "route": route,
-            "saved_to": "ir_s3.json"}
+    if judge_goals and checks[-1]["condition_only_ids"]:
+        route = ROUTE_UNRESOLVED
+        out["unresolved_reason"] = "条件・様子だけの目標の要素が残った（要件①）"
+    else:
+        route = ROUTE_DECOMPOSE if len(ids) >= 2 else ROUTE_UNRESOLVED
+    return dict(goal_element_ids=ids, n_goal_elements=len(ids), route=route, saved_to="ir_s3.json", **out)
+
+
+def run_s4_filter(ir_s3: Dict[str, Any], client, config: AppConfig, out_dir: str,
+                  num_patterns: int = 3, n_judgments: int = 3, reject_min: int = 3,
+                  max_redo: int = S4_MAX_REDO) -> Dict[str, Any]:
+    """S4 の最初の段階: 分割（呼び出し 2 から）→ フィルター → 作り直し・追加（2026-12-21）。
+
+    ir_s3 は S3 で目標の要素を加えた IR。使える分割軸が 1 つもなければ分割からやり直し
+    （上限 max_redo 回），それでもなければ未解決ありで出力する（route=unresolved）。
+    保存するもの: ir_s4.json（フィルターの後の IR。最後の試行），ir_s4_try<k>_decomposed.json
+    （各試行のフィルター前の IR），s4_filter.json（全試行の判定・作り直しの記録），
+    s4_filter.md，ir_copy_check_s4.json（分割の呼び出しの照合の記録）。
+    """
+    from problem_decomposer_v2 import decompose_from_goal_ir
+    from subproblem_rebuilder import filter_decomposition
+    os.makedirs(out_dir, exist_ok=True)
+    copy_check = new_copy_check(config.for_decomposition())
+    tries: List[Dict[str, Any]] = []
+    record: Dict[str, Any] = {"started_at": now(), "tries": tries}
+    try:
+        for k in range(1, max_redo + 2):
+            result = decompose_from_goal_ir(ir_s3, client, config, num_patterns, copy_check=copy_check)
+            ir = result.ir_record
+            _write_json(os.path.join(out_dir, f"ir_s4_try{k}_decomposed.json"), ir)
+            card = normalize_objective_card(ir["objective_card"])
+            rec = filter_decomposition(result, ir, card, client, config, num_patterns,
+                                       n_judgments, reject_min)
+            rec["try"] = k
+            tries.append(rec)
+            _write_json(os.path.join(out_dir, "ir_s4.json"), ir)
+            if rec["summary"]["usable_pattern_ids"]:
+                break
+        usable = tries[-1]["summary"]["usable_pattern_ids"]
+        record.update(usable_pattern_ids=usable, n_tries=len(tries),
+                      route="filtered" if usable else ROUTE_UNRESOLVED, finished_at=now())
+    except Exception as exc:  # noqa: BLE001  途中で止まったことを記録してから投げ直す
+        record.update(error=repr(exc), finished_at=now())
+        raise
+    finally:
+        _write_json(os.path.join(out_dir, "ir_copy_check_s4.json"), copy_check)
+        _write_json(os.path.join(out_dir, "s4_filter.json"), record)
+    with open(os.path.join(out_dir, "s4_filter.md"), "w", encoding="utf-8") as f:
+        f.write(render_s4_markdown(record))
+    return {"route": record["route"], "usable_pattern_ids": record["usable_pattern_ids"],
+            "n_tries": record["n_tries"], "saved_to": "ir_s4.json"}
+
+
+def render_s4_markdown(record: Dict[str, Any]) -> str:
+    """s4_filter.json の要約（人が読む用）。"""
+    lines = ["# S4 の分割とフィルターの結果", "",
+             f"- 分割の試行: {record.get('n_tries')} 回",
+             f"- 使える分割軸: {', '.join(record.get('usable_pattern_ids') or []) or 'なし'}",
+             f"- 行き先: {record.get('route')}", ""]
+    for t in record["tries"]:
+        sm = t["summary"]
+        lines += [f"## 試行 {t['try']}", "",
+                  f"- 作り直し {sm['rebuilds']} 回，追加 {sm['adds']} 回，除いた部分問題 "
+                  f"{len(sm['removed_subproblems'])} 件", ""]
+        for p in t["patterns"]:
+            state = "使える" if p["usable"] else "使えない（" + "，".join(
+                f"{r['requirement']} {r['kind']} {r['detail']}" for r in p["unusable_reasons"]) + "）"
+            lines += [f"### {p['pattern_id']}: {state}", "",
+                      f"- 最後の部分問題: {', '.join(p['final_subproblem_ids'])}", "",
+                      "| 回 | 出来事 | 部分問題 | 結果 |", "|---|---|---|---|"]
+            for ev in p["events"]:
+                if ev["event"] == "check":
+                    if ev["passed"]:
+                        res = "通る"
+                    else:
+                        res = "弾く: " + "；".join(f"{r['requirement']} {r['text']}" for r in ev["reasons"])
+                    labels = " ".join(f"{j['judge']}={'/'.join(str(x) for x in j['labels'])}"
+                                      for j in ev["llm_judgments"])
+                    if labels:
+                        res += f"（{labels}）"
+                    lines.append(f"| {ev['round']} | 確認 | {ev['subproblem_id']} | {res} |")
+                elif ev["event"] == "rebuild":
+                    name = (ev["after"] or {}).get("name", "（読めず）")
+                    lines.append(f"| {ev['round']} | 作り直し {ev['attempt']} 回目 | {ev['subproblem_id']} | {name} |")
+                elif ev["event"] == "add":
+                    name = (ev["after"] or {}).get("name", "（読めず）")
+                    lines.append(f"| {ev['round']} | 追加 | {ev['gaps']} | {name} |")
+                elif ev["event"] == "remove":
+                    lines.append(f"| {ev['round']} | 除く | {ev['subproblem_id']} | |")
+            lines.append("")
+    return "\n".join(lines) + "\n"
 
 
 def run_raw_flow(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: str,
                  cache_dir: str, n_judgments: int = 3, criteria_version: str = "v3",
-                 stop_after_s1: bool = False, search_when_done: bool = True) -> Dict[str, Any]:
+                 stop_after_s1: bool = False, search_when_done: bool = True,
+                 judge_goals: bool = True, run_s4: bool = False) -> Dict[str, Any]:
     """改訂案の S1 → S2 → S3 を，行き先に従って順に行い，結果を out_dir に保存する。
 
     stop_after_s1 なら S1 だけで止める（行き先は記録する）。途中で止まっても，そこまでの記録は残す。
     search_when_done なら，S1 で完了したときも X1 を除くすべての項目を 1 回ずつ検索して解き直す（案 B）。
+    judge_goals なら，S3 で要件①（J1）を判定する。run_s4 なら，S3 で分割へ進んだとき S4 の分割と
+    フィルターまで行う（S4 の残りの段階はまだないので，既定では行わない）。
     """
     from search_resolve import run_s2_raw
     os.makedirs(out_dir, exist_ok=True)
@@ -329,9 +454,15 @@ def run_raw_flow(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: 
                                   "best_from": s2.get("best_from"), "best_marks": s2.get("best_marks"),
                                   "route": route})
         if not stop_after_s1 and route == "split":
-            s3 = run_s3(ir_record, client, config, out_dir)
+            s3 = run_s3(ir_record, client, config, out_dir, judge_goals, n_judgments)
             route = s3["route"]
             flow["steps"].append(dict(step="S3", **s3))
+            if run_s4 and route == ROUTE_DECOMPOSE:
+                with open(os.path.join(out_dir, "ir_s3.json"), encoding="utf-8") as f:
+                    ir_s3 = json.load(f)
+                s4 = run_s4_filter(ir_s3, client, config, out_dir, n_judgments=n_judgments)
+                route = s4["route"]
+                flow["steps"].append(dict(step="S4", **s4))
         flow.update(route=route, final=final, finished_at=now())
     except Exception as exc:  # noqa: BLE001  途中で止まったことを記録してから投げ直す
         flow.update(error=repr(exc), finished_at=now())

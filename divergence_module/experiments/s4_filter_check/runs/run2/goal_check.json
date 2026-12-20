@@ -1,0 +1,372 @@
+{
+  "model": "gpt-6-luna",
+  "n_judgments": 3,
+  "reject_min": 3,
+  "elements": [
+    {
+      "judge": "J1",
+      "requirement": "①",
+      "labels": [
+        "target",
+        "target",
+        "target"
+      ],
+      "n_reject": 0,
+      "rejected": false,
+      "judgments": [
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "子どもと関わる時間を確保する",
+            "reason": "「時間を確保する」という行為が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:05:51+09:00",
+              "finished_at": "2026-12-21T05:05:53+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"子どもと関わる時間を確保する\",\"reason\":\"「時間を確保する」という行為が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 95,
+                "prompt_tokens": 504,
+                "total_tokens": 599,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 42,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        },
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "時間を確保する",
+            "reason": "「時間を確保する」という成果が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:05:53+09:00",
+              "finished_at": "2026-12-21T05:05:54+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"時間を確保する\",\"reason\":\"「時間を確保する」という成果が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 91,
+                "prompt_tokens": 504,
+                "total_tokens": 595,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 46,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        },
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "子どもと関わる時間を確保する",
+            "reason": "「時間を確保する」という成果が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:05:54+09:00",
+              "finished_at": "2026-12-21T05:05:56+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"子どもと関わる時間を確保する\",\"reason\":\"「時間を確保する」という成果が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 97,
+                "prompt_tokens": 504,
+                "total_tokens": 601,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 45,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        }
+      ],
+      "element_id": "G1"
+    },
+    {
+      "judge": "J1",
+      "requirement": "①",
+      "labels": [
+        "target",
+        "target",
+        "target"
+      ],
+      "n_reject": 0,
+      "rejected": false,
+      "judgments": [
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "食事づくりを終える",
+            "reason": "「食事づくりを終える」という行為が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:05:56+09:00",
+              "finished_at": "2026-12-21T05:05:57+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"食事づくりを終える\",\"reason\":\"「食事づくりを終える」という行為が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 85,
+                "prompt_tokens": 524,
+                "total_tokens": 609,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 33,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        },
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "食事づくりを終える",
+            "reason": "「食事づくりを終える」という行為・成果が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:05:57+09:00",
+              "finished_at": "2026-12-21T05:05:58+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"食事づくりを終える\",\"reason\":\"「食事づくりを終える」という行為・成果が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 83,
+                "prompt_tokens": 524,
+                "total_tokens": 607,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 29,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        },
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "食事づくりを終える",
+            "reason": "「食事づくりを終える」という行為・成果が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:05:58+09:00",
+              "finished_at": "2026-12-21T05:06:00+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"食事づくりを終える\",\"reason\":\"「食事づくりを終える」という行為・成果が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 84,
+                "prompt_tokens": 524,
+                "total_tokens": 608,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 30,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        }
+      ],
+      "element_id": "G2"
+    },
+    {
+      "judge": "J1",
+      "requirement": "①",
+      "labels": [
+        "target",
+        "target",
+        "target"
+      ],
+      "n_reject": 0,
+      "rejected": false,
+      "judgments": [
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "片付けを終える",
+            "reason": "「片付けを終える」という行為・成果が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:06:00+09:00",
+              "finished_at": "2026-12-21T05:06:01+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"片付けを終える\",\"reason\":\"「片付けを終える」という行為・成果が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 80,
+                "prompt_tokens": 518,
+                "total_tokens": 598,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 30,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        },
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "片付けを終える",
+            "reason": "片付けを終えるという成果が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:06:01+09:00",
+              "finished_at": "2026-12-21T05:06:02+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"片付けを終える\",\"reason\":\"片付けを終えるという成果が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 68,
+                "prompt_tokens": 518,
+                "total_tokens": 586,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 22,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        },
+        {
+          "judge": "J1",
+          "label": "target",
+          "output": {
+            "label": "target",
+            "evidence": "片付けを終える",
+            "reason": "「片付けを終える」という成果が書かれているためです。"
+          },
+          "json_tries": [
+            {
+              "started_at": "2026-12-21T05:06:02+09:00",
+              "finished_at": "2026-12-21T05:06:04+09:00",
+              "raw": "{\"label\":\"target\",\"evidence\":\"片付けを終える\",\"reason\":\"「片付けを終える」という成果が書かれているためです。\"}",
+              "finish_reason": "stop",
+              "response_model": "gpt-6-luna",
+              "usage": {
+                "completion_tokens": 73,
+                "prompt_tokens": 518,
+                "total_tokens": 591,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": 0,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 26,
+                  "rejected_prediction_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0
+                }
+              },
+              "json_ok": true
+            }
+          ]
+        }
+      ],
+      "element_id": "G3"
+    }
+  ],
+  "condition_only_ids": [],
+  "target_ids": [
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "started_at": "2026-12-21T05:05:51+09:00",
+  "finished_at": "2026-12-21T05:06:04+09:00"
+}

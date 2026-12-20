@@ -51,6 +51,7 @@ from ir_passthrough import (
     now,
     run_ir_call,
 )
+from ir_loader import normalize_objective_card
 from llm_client import LLMError, chat_json
 from models import (
     IR_ANALYSIS_NOTE,
@@ -1162,6 +1163,18 @@ def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], cli
         log_entries.append(divergence_log_entry(PROCESS_SENTENCES, "code", [SENTENCES_PATH],
                                                 started_at=started, finished_at=now()))
 
+    return _irw_call2(card, v1, goal_elements, sentences, client, config, num_patterns, flags,
+                      copy_check, log_entries)
+
+
+def _irw_call2(card: ObjectiveCard, v1: Dict[str, Any], goal_elements: List[Dict[str, Any]],
+               sentences: Optional[List[str]], client, config: AppConfig, num_patterns: int,
+               flags: V2Flags, copy_check: Dict[str, Any],
+               log_entries: List[Dict[str, Any]]) -> ProblemDecompositionResultV2:
+    """IRW の呼び出し 2（分割）から後（照合・後処理・divergence_log）。
+
+    log_entries はこれより前の処理の記録で，呼び出し 2 の記録の前に divergence_log に足す。
+    """
     system, user = build_decomposition_prompt(card, num_patterns, flags, goal_elements, ir_record=v1)
     try:
         v2 = run_ir_call(client, config, system, user, v1, [("problem_decomposition",)],
@@ -1184,6 +1197,56 @@ def _decompose_irw(card: ObjectiveCard, ir_record: Optional[Dict[str, Any]], cli
     ])
     result.ir_record = v2
     return result
+
+
+def decompose_from_goal_ir(ir_v1: Dict[str, Any], client, config: AppConfig,
+                           num_patterns: int = 3, flags: Optional[V2Flags] = None,
+                           copy_check: Optional[Dict[str, Any]] = None) -> ProblemDecompositionResultV2:
+    """目標の要素を追加済みの IR（IR（v1）。改訂案の流れの S3 の ir_s3.json）から，IRW の呼び出し 2 以降を行う。
+
+    改訂案の流れ（2026-12-07）では，目標の要素の取り出し（呼び出し 1）は S3 で行う。S4 で同じ取り出しを
+    繰り返さないよう，ここでは呼び出し 2（分割）から始める。処理は decompose_problem_v2 の IRW と同じ。
+    contradiction_sentences がなければ（C5），呼び出し 2 の前にコードが追加する。
+    config は全体の設定（for_decomposition() はここで通す）。
+    """
+    flags = flags or V2Flags()
+    if not (flags.irw and flags.c1a):
+        raise ProblemDecompositionError("decompose_from_goal_ir は IRW と C1a が有効なときだけ使えます。")
+    if client is None or config is None or not config.use_llm:
+        raise ProblemDecompositionError(
+            "問題分割AIエージェントを実行できません。"
+            "OPENAI_API_KEY を設定し，LLMを利用できる状態にしてください。")
+    config = config.for_decomposition()
+    v1 = copy.deepcopy(ir_v1)
+    card_dict = v1.get("objective_card")
+    if not isinstance(card_dict, dict):
+        raise ProblemDecompositionError("最上位に objective_card がある IR だけを扱います。")
+    if "problem_decomposition" in v1:
+        raise ProblemDecompositionError("この IR には problem_decomposition がすでにあります。"
+                                        "分割の前の IR を入力にしてください。")
+    goal_elements = _parse_elements(card_dict.get("objective_elements"), flags.c1b)
+    if not goal_elements:
+        raise ProblemDecompositionError("IR に目標の要素（objective_card.objective_elements）がありません。")
+    flags = replace(flags, c7=False)
+    if copy_check is None:
+        copy_check = new_copy_check(config)
+    else:
+        copy_check.update({k: v for k, v in new_copy_check(config).items() if k not in copy_check})
+
+    sentences: Optional[List[str]] = None
+    log_entries: List[Dict[str, Any]] = []
+    if flags.c5:
+        if isinstance(card_dict.get("contradiction_sentences"), list):
+            sentences = [str(x) for x in card_dict["contradiction_sentences"]]
+        else:
+            started = now()
+            sentences = split_sentences(card_dict.get("contradiction", ""))
+            v1 = with_contradiction_sentences(v1, sentences)
+            log_entries.append(divergence_log_entry(PROCESS_SENTENCES, "code", [SENTENCES_PATH],
+                                                    started_at=started, finished_at=now()))
+    card = normalize_objective_card(v1["objective_card"])
+    return _irw_call2(card, v1, goal_elements, sentences, client, config, num_patterns, flags,
+                      copy_check, log_entries)
 
 
 def with_contradiction_sentences(ir: Dict[str, Any], sentences: List[str]) -> Dict[str, Any]:

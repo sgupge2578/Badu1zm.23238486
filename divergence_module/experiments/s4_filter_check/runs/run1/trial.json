@@ -1,0 +1,39 @@
+{
+  "run": "run1",
+  "source": "experiments/raw_solve_check/runs/run1/ir_s3.json",
+  "ir_s3_sha256_before": "2e40b2c37f5f200cf5cd3eaef84fd9540dedcc54b22f7a972e0f060bc4478a4b",
+  "started_at": "2026-12-21T05:05:14+09:00",
+  "condition_only_ids": [],
+  "j1_labels": {
+    "G1": [
+      "target",
+      "target",
+      "target"
+    ],
+    "G2": [
+      "target",
+      "target",
+      "target"
+    ],
+    "G3": [
+      "target",
+      "target",
+      "target"
+    ]
+  },
+  "route": "filtered",
+  "usable_pattern_ids": [
+    "DP-001",
+    "DP-002",
+    "DP-003"
+  ],
+  "n_tries": 1,
+  "saved_to": "ir_s4.json",
+  "finished_at": "2026-12-21T05:11:23+09:00",
+  "ir_s3_sha256_after": "2e40b2c37f5f200cf5cd3eaef84fd9540dedcc54b22f7a972e0f060bc4478a4b",
+  "n_api_calls": 76,
+  "response_models": [
+    "gpt-5.5-2026-04-23",
+    "gpt-6-luna"
+  ]
+}
