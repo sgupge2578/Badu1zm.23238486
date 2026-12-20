@@ -1,0 +1,127 @@
+{
+  "session_id": "session-001/DP-003/SP-010",
+  "revision": 1,
+  "stage": "subproblem",
+  "derived_from": {
+    "session_id": "session-001",
+    "revision": 2,
+    "pattern_id": "DP-003",
+    "subproblem_id": "SP-010"
+  },
+  "objective_card": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "target_user_root_explanation": [],
+    "problem": "外食や総菜を避けたい思いがあるため、家事負担を減らしにくく心身の余裕が削られている。",
+    "problem_root_explanation": [],
+    "contradiction": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+    "contradiction_root_explanation": [
+      "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+      "外食や総菜は味の濃さ・油っぽさ・原材料の不透明さ・容器ゴミなどでモヤモヤし、避けたいと述べている（[6]）。",
+      "ワンパンや品数削減で回避する場面でも「ちゃんと作れなかった」という感情が残りやすい（[2][5]）。"
+    ],
+    "objective": "子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりを無理なく終える。",
+    "objective_root_explanation": [],
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+    "value_root_explanation": [],
+    "background": "",
+    "extras": [
+      "平日17時退社→保育園迎え→18時調理開始",
+      "夜に持ち帰り仕事あり",
+      "土日は片方が家族外出、片方は家事",
+      "手作り志向・外食は極力回避"
+    ],
+    "refs": []
+  },
+  "refs": [
+    {
+      "type": "upload",
+      "note": "user uploaded file used in extraction"
+    }
+  ],
+  "subproblem": {
+    "name": "外部・簡便化で納得度が下がる問題",
+    "description": "家事を減らそうとすると納得度が下がり、子どもとの情緒的な関わりも増えにくい問題を調べる。",
+    "decomposition_axis": "cause_background",
+    "search_intent": "家事負担の削減が食事への納得感や罪悪感、親子の関わり時間に与える影響に関する知見を探す。",
+    "constraints": [
+      "平日17〜20時",
+      "仕事後",
+      "保育園児の子ども2人",
+      "夜に持ち帰り仕事あり"
+    ],
+    "scope_in": [
+      "家事削減時の納得度低下",
+      "外食や総菜への抵抗感",
+      "情緒的な関わりが増えにくいこと"
+    ],
+    "scope_out": [
+      {
+        "content": "調理工程そのものの詳細",
+        "subproblem_ids": []
+      },
+      {
+        "content": "片付け完了の基準",
+        "subproblem_ids": []
+      },
+      {
+        "content": "勤務時間の変更",
+        "subproblem_ids": []
+      }
+    ],
+    "goal_elements": [
+      "G1",
+      "G2"
+    ],
+    "linked_ir_items": [
+      "problem",
+      "contradiction",
+      "objective"
+    ],
+    "ir_evidence": [
+      {
+        "ir_item": "contradiction",
+        "quote": "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      },
+      {
+        "ir_item": "contradiction",
+        "quote": "外食や総菜は味の濃さ・油っぽさ・原材料の不透明さ・容器ゴミなどでモヤモヤし、避けたいと述べている（[6]）。"
+      },
+      {
+        "ir_item": "contradiction",
+        "quote": "ワンパンや品数削減で回避する場面でも「ちゃんと作れなかった」という感情が残りやすい（[2][5]）。"
+      }
+    ],
+    "quotes": {
+      "problem": [
+        "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      ],
+      "objective": [
+        "子どもと30〜60分は穏やかに関わる時間を確保しつつ",
+        "栄養と納得感のある食事づくり",
+        "無理なく終えられる"
+      ],
+      "contradiction": [
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    },
+    "pattern_name": "負荷を生む原因・背景別の分割",
+    "pattern_viewpoint": "problem や根拠の記述に書かれた原因・背景の違い"
+  },
+  "divergence_log": [
+    {
+      "process": "subproblem_ir/build",
+      "by": "code",
+      "added": [
+        "session_id",
+        "revision",
+        "stage",
+        "derived_from",
+        "objective_card",
+        "refs",
+        "subproblem"
+      ],
+      "started_at": "2026-12-21T08:07:27+09:00",
+      "finished_at": "2026-12-21T08:07:27+09:00"
+    }
+  ]
+}

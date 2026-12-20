@@ -217,7 +217,7 @@ def render_markdown(result: Dict[str, Any]) -> str:
 #     1 件 → 未解決ありで出力（unresolved），2 件以上 → 問題分割へ（decompose）。
 #     数える前に要件①（条件・様子だけの目標の要素がないか）を J1 で判定する（2026-12-21）。
 # S4: 分割（呼び出し 2 から。decompose_from_goal_ir）→ フィルター（6要件）→ 作り直し・追加
-#     （run_s4_filter。2026-12-21）。部分問題版 IR・部分問題ごとの S1・S2・統合はまだない。
+#     （run_s4_filter。2026-12-21）。部分問題版 IR の生成（subproblem_ir_builder.py）は作った。部分問題ごとの S1・S2・統合はまだない。
 # 案 B（2026-12-13 の打ち合わせで既定に決まった）: S1 で完了した（すべて ○）ときも，X1 を除く
 #     すべての項目を 1 回ずつ検索して解き直す（S2 と同じ処理。12-07 の案 A・案 B の比較と同じ範囲）。
 #     S1 と S2 の候補を合わせて最もよい候補を選ぶ（S1 の候補はすべて ○ なので，行き先は完了のまま）。
@@ -398,7 +398,7 @@ def run_raw_flow(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: 
     stop_after_s1 なら S1 だけで止める（行き先は記録する）。途中で止まっても，そこまでの記録は残す。
     search_when_done なら，S1 で完了したときも X1 を除くすべての項目を 1 回ずつ検索して解き直す（案 B）。
     judge_goals なら，S3 で要件①（J1）を判定する。run_s4 なら，S3 で分割へ進んだとき S4 の分割と
-    フィルターまで行う（S4 の残りの段階はまだないので，既定では行わない）。
+    フィルターと部分問題版 IR の生成まで行う（S4 の残りの段階はまだないので，既定では行わない）。
     """
     from search_resolve import run_s2_raw
     os.makedirs(out_dir, exist_ok=True)
@@ -463,6 +463,14 @@ def run_raw_flow(ir_record: Dict[str, Any], client, config: AppConfig, out_dir: 
                 s4 = run_s4_filter(ir_s3, client, config, out_dir, n_judgments=n_judgments)
                 route = s4["route"]
                 flow["steps"].append(dict(step="S4", **s4))
+                if route == "filtered":
+                    # 部分問題版 IR の生成（コード。2026-12-21）
+                    from subproblem_ir_builder import write_all
+                    with open(os.path.join(out_dir, "ir_s4.json"), encoding="utf-8") as f:
+                        ir_s4 = json.load(f)
+                    index = write_all(ir_s4, out_dir)
+                    flow["steps"].append({"step": "S4-subproblem_ir", "count": index["count"],
+                                          "saved_to": "subproblem_ir/index.json"})
         flow.update(route=route, final=final, finished_at=now())
     except Exception as exc:  # noqa: BLE001  途中で止まったことを記録してから投げ直す
         flow.update(error=repr(exc), finished_at=now())

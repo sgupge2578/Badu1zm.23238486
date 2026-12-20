@@ -1,0 +1,128 @@
+{
+  "session_id": "session-001/DP-002/SP-006",
+  "revision": 1,
+  "stage": "subproblem",
+  "derived_from": {
+    "session_id": "session-001",
+    "revision": 2,
+    "pattern_id": "DP-002",
+    "subproblem_id": "SP-006"
+  },
+  "objective_card": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "target_user_root_explanation": [],
+    "problem": "外食や総菜を避けたい思いにより調理・配膳の自炊負担が増え、心身の余裕が削られている。",
+    "problem_root_explanation": [
+      "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+    ],
+    "contradiction": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+    "contradiction_root_explanation": [
+      "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+    ],
+    "objective": "平日17〜20時に、子どもとの関わりを確保しつつ栄養と納得感のある食事づくりを無理なく終える。",
+    "objective_root_explanation": [
+      "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+    ],
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+    "value_root_explanation": [],
+    "background": "",
+    "extras": [
+      "平日17時退社→保育園迎え→18時調理開始",
+      "夜に持ち帰り仕事あり",
+      "土日は片方が家族外出、片方は家事",
+      "手作り志向・外食は極力回避"
+    ],
+    "refs": []
+  },
+  "refs": [
+    {
+      "type": "upload",
+      "note": "user uploaded file used in extraction"
+    }
+  ],
+  "subproblem": {
+    "name": "調理・配膳中の自炊負担と子ども対応の衝突",
+    "description": "夕食準備中に、自炊の調理・配膳と子どもへの対応が同時に生じることで負担が高まる場面を調べる。",
+    "decomposition_axis": "time_sequence",
+    "search_intent": "夕食調理・配膳時の同時並行負荷、子ども対応との干渉、食事づくりに要する認知的・時間的負担に関する知見を探す。",
+    "constraints": [
+      "18時から夕食準備を開始",
+      "平日17〜20時",
+      "仕事後",
+      "保育園児の子ども2人"
+    ],
+    "scope_in": [
+      "調理",
+      "配膳",
+      "自炊負担",
+      "調理中の子ども対応"
+    ],
+    "scope_out": [
+      {
+        "content": "退社から送迎までの移動",
+        "subproblem_ids": []
+      },
+      {
+        "content": "食後の片付け完了",
+        "subproblem_ids": []
+      },
+      {
+        "content": "夜の持ち帰り仕事の内容",
+        "subproblem_ids": []
+      }
+    ],
+    "goal_elements": [
+      "G1",
+      "G2"
+    ],
+    "linked_ir_items": [
+      "problem",
+      "contradiction",
+      "objective"
+    ],
+    "ir_evidence": [
+      {
+        "ir_item": "problem",
+        "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      },
+      {
+        "ir_item": "contradiction",
+        "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      },
+      {
+        "ir_item": "objective",
+        "quote": "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+      }
+    ],
+    "quotes": {
+      "problem": [
+        "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      ],
+      "objective": [
+        "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+      ],
+      "contradiction": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    "pattern_name": "夕方の場面・手順別の分割",
+    "pattern_viewpoint": "問題が起きる場面・時間・手順の違いに注目し、送迎後から調理開始、調理・配膳、食後片付けまでを分ける。"
+  },
+  "divergence_log": [
+    {
+      "process": "subproblem_ir/build",
+      "by": "code",
+      "added": [
+        "session_id",
+        "revision",
+        "stage",
+        "derived_from",
+        "objective_card",
+        "refs",
+        "subproblem"
+      ],
+      "started_at": "2026-12-21T08:07:28+09:00",
+      "finished_at": "2026-12-21T08:07:28+09:00"
+    }
+  ]
+}

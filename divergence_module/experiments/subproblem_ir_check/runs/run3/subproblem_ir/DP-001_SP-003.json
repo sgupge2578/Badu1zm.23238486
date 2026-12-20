@@ -1,0 +1,128 @@
+{
+  "session_id": "session-001/DP-001/SP-003",
+  "revision": 1,
+  "stage": "subproblem",
+  "derived_from": {
+    "session_id": "session-001",
+    "revision": 2,
+    "pattern_id": "DP-001",
+    "subproblem_id": "SP-003"
+  },
+  "objective_card": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "target_user_root_explanation": [],
+    "problem": "平日夕方以降は家事に追われ、片付けを含む家事負担で心身の余裕が削られている。",
+    "problem_root_explanation": [
+      "17〜20時は迎え・調理・配膳・片付け・入浴対応が連続し、子どもと落ち着いて向き合えるのは食卓の15〜30分程度にとどまる（[1]）。"
+    ],
+    "contradiction": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+    "contradiction_root_explanation": [],
+    "objective": "平日17〜20時に、必要最小限の片付けを無理なく終える。",
+    "objective_root_explanation": [
+      "必要最小限の片付け",
+      "理想の進行は18:30〜40に食べ始め、主食・主菜・副菜1〜2・汁物・野菜小鉢1杯相当、19:45にシンクほぼ空など具体条件が述べられている（[3]）。"
+    ],
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+    "value_root_explanation": [],
+    "background": "",
+    "extras": [
+      "平日17時退社→保育園迎え→18時調理開始",
+      "夜に持ち帰り仕事あり",
+      "土日は片方が家族外出、片方は家事",
+      "手作り志向・外食は極力回避"
+    ],
+    "refs": []
+  },
+  "refs": [
+    {
+      "type": "upload",
+      "note": "user uploaded file used in extraction"
+    }
+  ],
+  "subproblem": {
+    "name": "必要最小限の片付けの完了",
+    "description": "夕方の家事が連続する中で、必要最小限の片付けを無理なく終える問題を調べる。",
+    "decomposition_axis": "goal_element",
+    "search_intent": "夕食準備後の片付け負担やシンク残量などを少なく保つ条件に関する知見を探す。",
+    "constraints": [
+      "平日17〜20時",
+      "19:45にシンクほぼ空",
+      "仕事後",
+      "保育園児の子ども2人"
+    ],
+    "scope_in": [
+      "夕食後の片付け",
+      "必要最小限の片付け範囲",
+      "20時までの家事集中"
+    ],
+    "scope_out": [
+      {
+        "content": "食事の栄養設計",
+        "subproblem_ids": []
+      },
+      {
+        "content": "子どもとの会話内容",
+        "subproblem_ids": []
+      },
+      {
+        "content": "休日の積み残し家事",
+        "subproblem_ids": []
+      }
+    ],
+    "goal_elements": [
+      "G3"
+    ],
+    "linked_ir_items": [
+      "problem",
+      "contradiction",
+      "objective"
+    ],
+    "ir_evidence": [
+      {
+        "ir_item": "objective",
+        "quote": "必要最小限の片付け"
+      },
+      {
+        "ir_item": "problem",
+        "quote": "17〜20時は迎え・調理・配膳・片付け・入浴対応が連続し、子どもと落ち着いて向き合えるのは食卓の15〜30分程度にとどまる（[1]）。"
+      },
+      {
+        "ir_item": "objective",
+        "quote": "理想の進行は18:30〜40に食べ始め、主食・主菜・副菜1〜2・汁物・野菜小鉢1杯相当、19:45にシンクほぼ空など具体条件が述べられている（[3]）。"
+      }
+    ],
+    "quotes": {
+      "problem": [
+        "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+        "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      ],
+      "objective": [
+        "平日17〜20時に",
+        "必要最小限の片付け",
+        "無理なく終えられる"
+      ],
+      "contradiction": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    "pattern_name": "目標要素別の分割",
+    "pattern_viewpoint": "objective のどの要素を中心に据えるか"
+  },
+  "divergence_log": [
+    {
+      "process": "subproblem_ir/build",
+      "by": "code",
+      "added": [
+        "session_id",
+        "revision",
+        "stage",
+        "derived_from",
+        "objective_card",
+        "refs",
+        "subproblem"
+      ],
+      "started_at": "2026-12-21T08:07:27+09:00",
+      "finished_at": "2026-12-21T08:07:27+09:00"
+    }
+  ]
+}

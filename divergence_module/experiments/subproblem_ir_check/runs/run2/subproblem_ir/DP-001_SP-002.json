@@ -1,0 +1,122 @@
+{
+  "session_id": "session-001/DP-001/SP-002",
+  "revision": 1,
+  "stage": "subproblem",
+  "derived_from": {
+    "session_id": "session-001",
+    "revision": 2,
+    "pattern_id": "DP-001",
+    "subproblem_id": "SP-002"
+  },
+  "objective_card": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "target_user_root_explanation": [],
+    "problem": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+    "problem_root_explanation": [
+      "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+    ],
+    "contradiction": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+    "contradiction_root_explanation": [
+      "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+    ],
+    "objective": "平日17〜20時に、子どもと関わる時間を確保しつつ栄養と納得感のある食事づくりを無理なく終える。",
+    "objective_root_explanation": [],
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+    "value_root_explanation": [],
+    "background": "",
+    "extras": [
+      "平日17時退社→保育園迎え→18時調理開始",
+      "夜に持ち帰り仕事あり",
+      "土日は片方が家族外出、片方は家事",
+      "手作り志向・外食は極力回避"
+    ],
+    "refs": []
+  },
+  "refs": [
+    {
+      "type": "upload",
+      "note": "user uploaded file used in extraction"
+    }
+  ],
+  "subproblem": {
+    "name": "栄養と納得感のある食事づくりの負担",
+    "description": "外食や総菜を避けたい思いにより自炊負担が増え、限られた時間内で食事づくりを終えることが難しくなる問題を調べる。",
+    "decomposition_axis": "goal_element",
+    "search_intent": "平日夕方の自炊負担、栄養バランス、食事への納得感の関係を扱う研究・特許上の課題設定を探す。",
+    "constraints": [
+      "平日17〜20時",
+      "仕事後の限られた時間",
+      "18時から夕食準備を開始",
+      "フルタイム勤務"
+    ],
+    "scope_in": [
+      "自炊負担",
+      "食事の栄養と納得感",
+      "仕事後の調理時間の不足"
+    ],
+    "scope_out": [
+      {
+        "content": "親子の会話や遊びそのもの",
+        "subproblem_ids": []
+      },
+      {
+        "content": "食後の片付け工程",
+        "subproblem_ids": []
+      },
+      {
+        "content": "外食や総菜の評価一般",
+        "subproblem_ids": []
+      }
+    ],
+    "goal_elements": [
+      "G2"
+    ],
+    "linked_ir_items": [
+      "problem",
+      "contradiction",
+      "objective"
+    ],
+    "ir_evidence": [
+      {
+        "ir_item": "problem",
+        "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      },
+      {
+        "ir_item": "contradiction",
+        "quote": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      }
+    ],
+    "quotes": {
+      "problem": [
+        "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      ],
+      "objective": [
+        "栄養と納得感のある食事づくり",
+        "無理なく終えられる状態"
+      ],
+      "contradiction": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    },
+    "pattern_name": "目標要素別の分割",
+    "pattern_viewpoint": "objective のどの要素を中心に据えるか"
+  },
+  "divergence_log": [
+    {
+      "process": "subproblem_ir/build",
+      "by": "code",
+      "added": [
+        "session_id",
+        "revision",
+        "stage",
+        "derived_from",
+        "objective_card",
+        "refs",
+        "subproblem"
+      ],
+      "started_at": "2026-12-21T08:07:27+09:00",
+      "finished_at": "2026-12-21T08:07:27+09:00"
+    }
+  ]
+}

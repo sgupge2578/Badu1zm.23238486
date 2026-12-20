@@ -1,0 +1,161 @@
+{
+  "parent_session_id": "session-001",
+  "parent_revision": 2,
+  "usable_pattern_ids": [
+    "DP-001",
+    "DP-002",
+    "DP-003"
+  ],
+  "count": 11,
+  "subproblem_irs": [
+    {
+      "file": "DP-001_SP-001.json",
+      "session_id": "session-001/DP-001/SP-001",
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-001",
+      "name": "子どもと穏やかに関わる時間の確保",
+      "goal_elements": [
+        "G1"
+      ],
+      "contradiction_quotes": [
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    },
+    {
+      "file": "DP-001_SP-002.json",
+      "session_id": "session-001/DP-001/SP-002",
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-002",
+      "name": "栄養と納得感のある食事づくりの負担",
+      "goal_elements": [
+        "G2"
+      ],
+      "contradiction_quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    },
+    {
+      "file": "DP-001_SP-003.json",
+      "session_id": "session-001/DP-001/SP-003",
+      "pattern_id": "DP-001",
+      "subproblem_id": "SP-003",
+      "name": "必要最小限の片付け負担",
+      "goal_elements": [
+        "G3"
+      ],
+      "contradiction_quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    {
+      "file": "DP-002_SP-005.json",
+      "session_id": "session-001/DP-002/SP-005",
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-005",
+      "name": "退社・迎え後から夕食準備開始までの余裕不足",
+      "goal_elements": [
+        "G1"
+      ],
+      "contradiction_quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    {
+      "file": "DP-002_SP-006.json",
+      "session_id": "session-001/DP-002/SP-006",
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-006",
+      "name": "調理・配膳場面での食事づくり負荷",
+      "goal_elements": [
+        "G2"
+      ],
+      "contradiction_quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    {
+      "file": "DP-002_SP-007.json",
+      "session_id": "session-001/DP-002/SP-007",
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-007",
+      "name": "食卓場面での親子の関わりと食事納得感",
+      "goal_elements": [
+        "G1",
+        "G2"
+      ],
+      "contradiction_quotes": [
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    },
+    {
+      "file": "DP-002_SP-008.json",
+      "session_id": "session-001/DP-002/SP-008",
+      "pattern_id": "DP-002",
+      "subproblem_id": "SP-008",
+      "name": "食後から20時までの片付け負担",
+      "goal_elements": [
+        "G3"
+      ],
+      "contradiction_quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    {
+      "file": "DP-003_SP-009.json",
+      "session_id": "session-001/DP-003/SP-009",
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-009",
+      "name": "外食・総菜回避による自炊負担の増加",
+      "goal_elements": [
+        "G2"
+      ],
+      "contradiction_quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    },
+    {
+      "file": "DP-003_SP-010.json",
+      "session_id": "session-001/DP-003/SP-010",
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-010",
+      "name": "フルタイム勤務と持ち帰り業務による夕方余力不足",
+      "goal_elements": [
+        "G2",
+        "G3"
+      ],
+      "contradiction_quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    {
+      "file": "DP-003_SP-011.json",
+      "session_id": "session-001/DP-003/SP-011",
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-011",
+      "name": "子ども対応と家事の衝突による情緒的余白不足",
+      "goal_elements": [
+        "G1"
+      ],
+      "contradiction_quotes": [
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    },
+    {
+      "file": "DP-003_SP-012.json",
+      "session_id": "session-001/DP-003/SP-012",
+      "pattern_id": "DP-003",
+      "subproblem_id": "SP-012",
+      "name": "夫婦分担下での夕方タスク集中",
+      "goal_elements": [
+        "G1",
+        "G3"
+      ],
+      "contradiction_quotes": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    }
+  ]
+}

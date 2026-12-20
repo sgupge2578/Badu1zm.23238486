@@ -1,0 +1,123 @@
+{
+  "session_id": "session-001/DP-003/SP-013",
+  "revision": 1,
+  "stage": "subproblem",
+  "derived_from": {
+    "session_id": "session-001",
+    "revision": 2,
+    "pattern_id": "DP-003",
+    "subproblem_id": "SP-013"
+  },
+  "objective_card": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "target_user_root_explanation": [],
+    "problem": "自炊負担が増えることで、子どもと落ち着いて向き合う時間と心身の余裕が削られている。",
+    "problem_root_explanation": [
+      "下味冷凍などの仕込みがない週は一からの調理で負荷が増し、子どもとの時間が削られ罪悪感と疲労が残る（[8]）。"
+    ],
+    "contradiction": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。",
+    "contradiction_root_explanation": [],
+    "objective": "子どもと穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりを無理なく終える。",
+    "objective_root_explanation": [
+      "下味冷凍＋オーブン調理の日は18:20過ぎに食べ始め、洗い物も少なく子どもとゆっくり関われた（[4]）。"
+    ],
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+    "value_root_explanation": [],
+    "background": "",
+    "extras": [
+      "平日17時退社→保育園迎え→18時調理開始",
+      "夜に持ち帰り仕事あり",
+      "土日は片方が家族外出、片方は家事",
+      "手作り志向・外食は極力回避"
+    ],
+    "refs": []
+  },
+  "refs": [
+    {
+      "type": "upload",
+      "note": "user uploaded file used in extraction"
+    }
+  ],
+  "subproblem": {
+    "name": "仕込み有無による平日負荷の変動",
+    "description": "下味冷凍などの仕込みがない週に、一からの調理で負荷が増え、子どもとの時間や疲労感に影響する問題を調べる。",
+    "decomposition_axis": "burden_cause",
+    "search_intent": "事前準備の有無によって平日夕食準備の負担、食事満足度、親子時間がどう変動するかに関する知見を探す。",
+    "constraints": [
+      "平日17〜20時",
+      "18時から夕食準備を開始",
+      "保育園児の子ども2人",
+      "夜に持ち帰り仕事あり"
+    ],
+    "scope_in": [
+      "仕込みがない週の一からの調理",
+      "平日負荷の増減",
+      "調理負荷と子ども時間の関係"
+    ],
+    "scope_out": [
+      {
+        "content": "片付けだけの負荷",
+        "subproblem_ids": []
+      },
+      {
+        "content": "夫婦分担だけの問題",
+        "subproblem_ids": []
+      },
+      {
+        "content": "外食中心の日の詳細",
+        "subproblem_ids": []
+      }
+    ],
+    "goal_elements": [
+      "G1",
+      "G2"
+    ],
+    "linked_ir_items": [
+      "problem",
+      "contradiction",
+      "objective"
+    ],
+    "ir_evidence": [
+      {
+        "ir_item": "problem",
+        "quote": "下味冷凍などの仕込みがない週は一からの調理で負荷が増し、子どもとの時間が削られ罪悪感と疲労が残る（[8]）。"
+      },
+      {
+        "ir_item": "objective",
+        "quote": "下味冷凍＋オーブン調理の日は18:20過ぎに食べ始め、洗い物も少なく子どもとゆっくり関われた（[4]）。"
+      }
+    ],
+    "quotes": {
+      "problem": [
+        "平日夕方以降は家事に追われ、子どもと落ち着いて向き合う時間が確保しづらい。",
+        "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      ],
+      "objective": [
+        "平日17〜20時に、子どもと30〜60分は穏やかに関わる時間を確保しつつ、栄養と納得感のある食事づくりと必要最小限の片付けを無理なく終えられる状態。"
+      ],
+      "contradiction": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+        "家事を減らすと納得度が下がり、子どもとの情緒的な関わりも増えにくい。"
+      ]
+    },
+    "pattern_name": "負担を生む原因・背景別の分割",
+    "pattern_viewpoint": "problem や根拠の記述に書かれた原因・背景の違い"
+  },
+  "divergence_log": [
+    {
+      "process": "subproblem_ir/build",
+      "by": "code",
+      "added": [
+        "session_id",
+        "revision",
+        "stage",
+        "derived_from",
+        "objective_card",
+        "refs",
+        "subproblem"
+      ],
+      "started_at": "2026-12-21T08:07:27+09:00",
+      "finished_at": "2026-12-21T08:07:27+09:00"
+    }
+  ]
+}

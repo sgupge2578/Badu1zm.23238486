@@ -1,0 +1,119 @@
+{
+  "session_id": "session-001/DP-002/SP-006",
+  "revision": 1,
+  "stage": "subproblem",
+  "derived_from": {
+    "session_id": "session-001",
+    "revision": 2,
+    "pattern_id": "DP-002",
+    "subproblem_id": "SP-006"
+  },
+  "objective_card": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "target_user_root_explanation": [],
+    "problem": "外食や総菜を避けたい思いから、調理・配膳場面で自炊負担が増え、心身の余裕が削られている。",
+    "problem_root_explanation": [
+      "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+    ],
+    "contradiction": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+    "contradiction_root_explanation": [],
+    "objective": "平日17〜20時に、栄養と納得感のある食事づくりを無理なく終える。",
+    "objective_root_explanation": [],
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+    "value_root_explanation": [],
+    "background": "18時から夕食準備を開始する生活が続いています。",
+    "extras": [
+      "平日17時退社→保育園迎え→18時調理開始",
+      "夜に持ち帰り仕事あり",
+      "土日は片方が家族外出、片方は家事",
+      "手作り志向・外食は極力回避"
+    ],
+    "refs": []
+  },
+  "refs": [
+    {
+      "type": "upload",
+      "note": "user uploaded file used in extraction"
+    }
+  ],
+  "subproblem": {
+    "name": "調理・配膳場面での食事づくり負荷",
+    "description": "18時以降の調理・配膳場面で、栄養と納得感のある食事づくりを限られた時間内に終える難しさを調べる。",
+    "decomposition_axis": "evening_sequence",
+    "search_intent": "共働き家庭の夕方調理・配膳場面における時間負荷と食事品質への納得感に関する知見を探す。",
+    "constraints": [
+      "18時から夕食準備を開始",
+      "仕事後の限られた時間",
+      "平日17〜20時"
+    ],
+    "scope_in": [
+      "18時以降の調理",
+      "配膳までの時間圧迫",
+      "栄養と納得感のある食事づくり"
+    ],
+    "scope_out": [
+      {
+        "content": "保育園迎え前の勤務時間",
+        "subproblem_ids": []
+      },
+      {
+        "content": "食後の片付け",
+        "subproblem_ids": []
+      },
+      {
+        "content": "親子会話の内容",
+        "subproblem_ids": []
+      }
+    ],
+    "goal_elements": [
+      "G2"
+    ],
+    "linked_ir_items": [
+      "problem",
+      "contradiction",
+      "objective",
+      "background"
+    ],
+    "ir_evidence": [
+      {
+        "ir_item": "background",
+        "quote": "18時から夕食準備を開始する生活が続いています。"
+      },
+      {
+        "ir_item": "problem",
+        "quote": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      }
+    ],
+    "quotes": {
+      "problem": [
+        "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      ],
+      "objective": [
+        "栄養と納得感のある食事づくり",
+        "無理なく終えられる状態"
+      ],
+      "contradiction": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    "pattern_name": "平日夕方の場面・手順別の分割",
+    "pattern_viewpoint": "問題が起きる場面・時間・手順の違い"
+  },
+  "divergence_log": [
+    {
+      "process": "subproblem_ir/build",
+      "by": "code",
+      "added": [
+        "session_id",
+        "revision",
+        "stage",
+        "derived_from",
+        "objective_card",
+        "refs",
+        "subproblem"
+      ],
+      "started_at": "2026-12-21T08:07:27+09:00",
+      "finished_at": "2026-12-21T08:07:27+09:00"
+    }
+  ]
+}

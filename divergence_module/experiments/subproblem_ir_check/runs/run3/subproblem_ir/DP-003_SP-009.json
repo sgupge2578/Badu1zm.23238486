@@ -1,0 +1,130 @@
+{
+  "session_id": "session-001/DP-003/SP-009",
+  "revision": 1,
+  "stage": "subproblem",
+  "derived_from": {
+    "session_id": "session-001",
+    "revision": 2,
+    "pattern_id": "DP-003",
+    "subproblem_id": "SP-009"
+  },
+  "objective_card": {
+    "target_user": "東京在住の35歳、フルタイムで働く経営コンサルタントの母親。夫と保育園児の子ども2人の保護者。",
+    "target_user_root_explanation": [],
+    "problem": "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。",
+    "problem_root_explanation": [
+      "外食・総菜を避けたい価値観があり、自炊を優先する分だけ手間や片付け負担が増える（[3][6]）。"
+    ],
+    "contradiction": "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。",
+    "contradiction_root_explanation": [
+      "納得感のある夕食の条件として、自分の調味で仕上げる・主食主菜副菜＋汁物・野菜量確保など“手作り実感”と栄養バランスへの強いこだわりが示されている（[3]）。"
+    ],
+    "objective": "平日17〜20時に、栄養と納得感のある食事づくりを無理なく終える。",
+    "objective_root_explanation": [
+      "栄養と納得感のある食事づくり"
+    ],
+    "value": "親子の情緒が安定し、罪悪感や疲労感が軽減する。可処分時間と気力が回復し、仕事のパフォーマンスや週末の充実度も高まる。",
+    "value_root_explanation": [],
+    "background": "",
+    "extras": [
+      "平日17時退社→保育園迎え→18時調理開始",
+      "夜に持ち帰り仕事あり",
+      "土日は片方が家族外出、片方は家事",
+      "手作り志向・外食は極力回避"
+    ],
+    "refs": []
+  },
+  "refs": [
+    {
+      "type": "upload",
+      "note": "user uploaded file used in extraction"
+    }
+  ],
+  "subproblem": {
+    "name": "手作り・栄養への納得感が自炊負担を増やす問題",
+    "description": "手作り・栄養への納得感を守りたいことが、平日夕方の食事づくり負担を増やす問題を調べる。",
+    "decomposition_axis": "cause_background",
+    "search_intent": "家庭の夕食における手作り実感、栄養バランスへの納得感、自炊負担の関係に関する知見を探す。",
+    "constraints": [
+      "平日17〜20時",
+      "仕事後",
+      "送迎",
+      "調理",
+      "片付け"
+    ],
+    "scope_in": [
+      "手作りへの納得感",
+      "栄養への納得感",
+      "外食や総菜を避けたい思い",
+      "自炊負担"
+    ],
+    "scope_out": [
+      {
+        "content": "片付け作業の詳細",
+        "subproblem_ids": []
+      },
+      {
+        "content": "子どもの情緒的反応",
+        "subproblem_ids": []
+      },
+      {
+        "content": "夫婦分担の設計",
+        "subproblem_ids": []
+      }
+    ],
+    "goal_elements": [
+      "G2"
+    ],
+    "linked_ir_items": [
+      "problem",
+      "contradiction",
+      "objective"
+    ],
+    "ir_evidence": [
+      {
+        "ir_item": "contradiction",
+        "quote": "納得感のある夕食の条件として、自分の調味で仕上げる・主食主菜副菜＋汁物・野菜量確保など“手作り実感”と栄養バランスへの強いこだわりが示されている（[3]）。"
+      },
+      {
+        "ir_item": "problem",
+        "quote": "外食・総菜を避けたい価値観があり、自炊を優先する分だけ手間や片付け負担が増える（[3][6]）。"
+      },
+      {
+        "ir_item": "objective",
+        "quote": "栄養と納得感のある食事づくり"
+      }
+    ],
+    "quotes": {
+      "problem": [
+        "外食や総菜を避けたい思いから自炊負担が増え、心身の余裕が削られている。"
+      ],
+      "objective": [
+        "平日17〜20時に",
+        "栄養と納得感のある食事づくり",
+        "無理なく終えられる"
+      ],
+      "contradiction": [
+        "手作り・栄養への納得感を守りたい一方、仕事後の限られた時間で送迎・調理・片付けをこなさねばならない。"
+      ]
+    },
+    "pattern_name": "負荷を生む原因・背景別の分割",
+    "pattern_viewpoint": "problem や根拠の記述に書かれた原因・背景の違い"
+  },
+  "divergence_log": [
+    {
+      "process": "subproblem_ir/build",
+      "by": "code",
+      "added": [
+        "session_id",
+        "revision",
+        "stage",
+        "derived_from",
+        "objective_card",
+        "refs",
+        "subproblem"
+      ],
+      "started_at": "2026-12-21T08:07:27+09:00",
+      "finished_at": "2026-12-21T08:07:27+09:00"
+    }
+  ]
+}
